@@ -1,0 +1,411 @@
+{
+  "lesson": {
+    "id": "ana",
+    "s": "fun",
+    "dr": "bank",
+    "dn": 2,
+    "see": [
+      [
+        "imm",
+        "Immunodeficiency"
+      ]
+    ],
+    "sn": "Anaphylaxis",
+    "c": "#d6336c",
+    "src": "⚠️ supplemental",
+    "n": "Allergy, anaphylaxis and hypersensitivity",
+    "kn": [
+      [
+        "IM",
+        "Epinephrine",
+        "first drug, always"
+      ],
+      [
+        "0.01",
+        "mg/kg",
+        "max 0.5 mg, thigh"
+      ],
+      [
+        "≥2",
+        "Organ systems",
+        "clinical diagnosis"
+      ],
+      [
+        "10–20",
+        "Minutes",
+        "onset after exposure"
+      ],
+      [
+        "Type I",
+        "IgE",
+        "anaphylaxis"
+      ],
+      [
+        "Type III",
+        "Immune complex",
+        "serum sickness, PSGN"
+      ]
+    ],
+    "o": "Recognise anaphylaxis, treat it in the right order, and sort the four hypersensitivity types.",
+    "a": "Analogy: a false fire alarm. IgE on mast cells trips on a harmless allergen and floods the body with histamine. Epinephrine shuts the alarm fast; antihistamines are the slow follow-up.",
+    "one": [
+      "*Anaphylaxis = type I (IgE) reaction on repeat exposure, usually within 10–20 minutes",
+      "*Diagnosis is clinical: ≥2 organ systems (skin, respiratory, cardiovascular, GI)",
+      "*First treatment is ALWAYS IM epinephrine 0.01 mg/kg (max 0.5 mg), anterolateral thigh. Never wait for tryptase/histamine",
+      "*Then oxygen, IV fluids, H1 blocker, corticosteroid, nebulized β2-agonist; antihistamine alone is too slow",
+      "*Hypersensitivity: I IgE · II antibody on cells (hemolytic anemia, rheumatic fever, myasthenia, Goodpasture) · III immune complex (serum sickness, SLE, PSGN, HSP) · IV T-cell (contact dermatitis, PPD, graft rejection)",
+      "Common triggers: foods (peanut), insect stings, penicillin",
+      "Food allergy: food challenge is the gold standard; commonest allergens cow’s milk, egg, peanut",
+      "Cow’s milk allergy: extensively hydrolyzed formula (amino-acid formula if severe)",
+      "Hereditary angioedema: C1-inhibitor deficiency, swelling without urticaria",
+      "Serum sickness: fever, rash, arthralgia 1–2 weeks after drug or antivenom",
+      "Anaphylaxis to a vaccine component → do not give that vaccine^",
+      "Allergy or asthma is not a vaccine contraindication (except a known component allergy)^"
+    ],
+    "tr": [
+      "Tempting wrong answer: wait for tryptase/histamine levels, or give an antihistamine first. Epinephrine IM comes first.",
+      "Look-alike: rheumatic fever is type II; PSGN is type III."
+    ],
+    "cf": [
+      "🚩 No allergy lecture uploaded: sources are bank notes (⚠️). Vaccine-component rules come from your vaccination lecture (✅)."
+    ],
+    "ck": [
+      [
+        "First drug and route?",
+        "Epinephrine IM, 0.01 mg/kg"
+      ],
+      [
+        "Hypersensitivity type of PSGN?",
+        "Type III (immune complex)"
+      ]
+    ],
+    "at": [
+      [
+        "Acute Urticaria & Angioedema in Anaphylaxis",
+        "Raised pruritic wheals + mucosal/lip swelling + wheezing or hypotension within 10–20 min of exposure → inject IM Epinephrine 0.01 mg/kg (max 0.5 mg) into anterolateral thigh immediately.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d6336c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23d6336c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23d6336c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23d6336c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ETYPE%20I%20HYPERSENSITIVITY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%9A%A1%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EAnaphylaxis%3A%20Urticaria%20%2B%20Multisystem%20Crisis%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EImmediate%20IM%20Epinephrine%200.01%20mg/kg%20%28max%200.5%20mg%29%20anterolateral%20thigh%3C/text%3E%3C/svg%3E",
+        "Child develops generalized hives, lip swelling, and wheezing 15 minutes after eating peanuts. Name the 1st drug, route, dose, and injection site."
+      ],
+      [
+        "Type IV Delayed Hypersensitivity (Positive PPD Skin Test)",
+        "T-cell mediated induration read at 48–72 hours (same mechanism as allergic contact dermatitis and graft rejection).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mantoux_tuberculin_skin_test.jpg?width=640",
+        "Indurated erythematous skin reaction 48 hours after intradermal antigen injection. Which Gell-Coombs hypersensitivity type (I–IV) is this?"
+      ]
+    ],
+    "mc": [
+      [
+        "Allergen to shock",
+        [
+          "Sensitization: IgE on mast cells",
+          "Re-exposure cross-links IgE",
+          "Degranulation (histamine, tryptase)",
+          "Vasodilation, bronchospasm, edema",
+          "Hypotension, airway obstruction"
+        ],
+        2,
+        "Epinephrine counters these mediator effects within minutes."
+      ]
+    ],
+    "lk": [
+      [
+        "Hypersensitivity types",
+        [
+          "Type",
+          "Mediator",
+          "Examples"
+        ],
+        [
+          [
+            "I",
+            "IgE",
+            "Anaphylaxis, urticaria, asthma, food allergy"
+          ],
+          [
+            "II",
+            "IgG/IgM on cells",
+            "Hemolytic anemia, rheumatic fever, myasthenia, Goodpasture"
+          ],
+          [
+            "III",
+            "Immune complexes",
+            "Serum sickness, SLE, PSGN, HSP"
+          ],
+          [
+            "IV",
+            "T cells",
+            "Contact dermatitis, PPD, graft rejection"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Anaphylaxis diagnosis rule?",
+        "Clinical: ≥2 organ systems"
+      ],
+      [
+        "First-line drug?",
+        "IM epinephrine 0.01 mg/kg (max 0.5 mg)"
+      ],
+      [
+        "Which hypersensitivity is anaphylaxis?",
+        "Type I, IgE"
+      ],
+      [
+        "Type III examples?",
+        "Serum sickness, SLE, PSGN, HSP"
+      ],
+      [
+        "Gold standard for food allergy?",
+        "Food challenge"
+      ],
+      [
+        "Type IV examples?",
+        "Contact dermatitis, PPD, graft rejection"
+      ]
+    ],
+    "rp": [
+      "No lecture file, so no professor emphasis to report. Past paper: epinephrine first, never wait for lab levels.",
+      "tryptase · IgE · epinephrine · serum sickness",
+      "🧠 Invented: EPI first, everything else second."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Anaphylaxis\nDefinition & Pathophysiology\n• Acute, life-threatening, systemic Type I (IgE-mediated) hypersensitivity reaction (or non-IgE anaphylactoid direct mast cell degranulation).\n• IL-4, IL-13 → B-cell IgE class switching → re-exposure triggers mast cell/basophil release of histamine, tryptase, leukotrienes, prostaglandins, PAF → vasodilation, ↑ permeability, bronchospasm.\n\nClinical Presentation & Diagnosis\n• Clinical diagnosis: Sudden multisystem involvement (≥2 organ systems: dermal hives/angioedema, mucosal, upper/lower airway stridor/wheeze, GI cramps/vomiting, CV hypotension/shock) within 10-20 minutes.\n• Differential: Shock (no rash), Vasovagal (bradycardia, pallor, no rash/bronchospasm), Hereditary Angioedema (C1-inhibitor def., no urticaria, poor response to adrenaline).\n\nManagement\n• First-line (immediate): Epinephrine (adrenaline) IM 0.01 mg/kg of 1:1000 (max 0.5 mg) in anterolateral thigh — repeat q5-15 mins if needed. NEVER wait for tryptase/histamine labs!\n• ABCs: Airway support, O₂, 30 mL/kg isotonic saline bolus, nebulized β₂-agonists, H1 + H2 antihistamines, corticosteroids (to prevent biphasic recurrence), Glucagon if on beta-blockers."
+  },
+  "questions": [
+    {
+      "id": "q17",
+      "l": "ana",
+      "v": "Which is NOT true for an anaphylactic reaction?",
+      "o": [
+        "Develops 10–20 minutes after antigen exposure",
+        "Treatment starts after high serum tryptase and histamine results",
+        "First medical treatment is always IM adrenaline",
+        "Occurs on repeated exposure",
+        "Type I hypersensitivity"
+      ],
+      "a": 1,
+      "r": [
+        "True.",
+        "Right: never wait for labs; treat on clinical grounds.",
+        "True.",
+        "True: needs prior sensitization.",
+        "True: IgE-mediated."
+      ],
+      "g": "Anaphylaxis is a clinical diagnosis",
+      "one": "Epinephrine IM first, labs never first.",
+      "src": "bank"
+    },
+    {
+      "id": "ana_b1",
+      "l": "ana",
+      "v": "Which one is not true for an anaphylactic reaction?",
+      "o": [
+        "Develops 10-20 minutes following antigen exposure",
+        "Treatment should be initiated following results of high serum tryptase and histamine levels",
+        "First medical treatment should always be intramuscular adrenaline",
+        "The reaction occurs on repeated exposure to allergen",
+        "Represents type 1 Hypersensitivity reaction"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Anaphylaxis): 'Develops 10-20 minutes following antigen exposure' matches the diagnostic/management criterion in Allergy, anaphylaxis and hypersensitivity.",
+        "Incorrect here: 'Treatment should be initiated following results of high serum tryptase and histamine levels' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
+        "Incorrect here: 'First medical treatment should always be intramuscular adrenaline' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
+        "Incorrect here: 'The reaction occurs on repeated exposure to allergen' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
+        "Incorrect here: 'Represents type 1 Hypersensitivity reaction' applies to a different clinical situation or entity rather than this Anaphylaxis criterion."
+      ],
+      "g": "Anaphylaxis past-paper application",
+      "one": "Anaphylaxis: Develops 10-20 minutes following antigen exposure.",
+      "src": "bank"
+    },
+    {
+      "id": "ana_m1",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), first drug and route?",
+      "o": [
+        "≥2 (Pneumonias: per year = red flag)",
+        "IVIG (XLA and CVID: replacement)",
+        "Epinephrine IM, 0.01 mg/kg",
+        "BCG, OPV, MMR, varicella, rotavirus, yellow fever",
+        "Within 96–120 h"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for Pneumonias), not Anaphylaxis.",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for XLA and CVID), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (First drug and route).",
+        "Incorrect: this applies to Vaccinations (Live vaccines), not Anaphylaxis.",
+        "Incorrect: this applies to Vaccinations (Post-exposure varicella), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: First drug and route",
+      "one": "Anaphylaxis — First drug and route: Epinephrine IM, 0.01 mg/kg.",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m2",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), hypersensitivity type of PSGN?",
+      "o": [
+        "+2–8 °C",
+        "≥3 months",
+        "Wait 4 weeks",
+        "4 wk (After measles: before BCG)",
+        "Type III (immune complex)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Vaccinations (Cold chain), not Anaphylaxis.",
+        "Incorrect: this applies to Vaccinations (After immunosuppressive therapy), not Anaphylaxis.",
+        "Incorrect: this applies to Vaccinations (Measles then BCG), not Anaphylaxis.",
+        "Incorrect: this applies to Vaccinations (Key benchmark for After measles), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (Hypersensitivity type of PSGN)."
+      ],
+      "g": "Anaphylaxis: Hypersensitivity type of PSGN",
+      "one": "Anaphylaxis — Hypersensitivity type of PSGN: Type III (immune complex).",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m3",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), anaphylaxis diagnosis rule?",
+      "o": [
+        "+2–8 °C (Cold chain: never freeze toxoids)",
+        "Clinical: ≥2 organ systems",
+        "≥3 mo (After IG / immunosuppression)",
+        "5 months",
+        "PKU, biotinidase, CF, CAH (+ TSH, SMA)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Vaccinations (Key benchmark for Cold chain), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (Anaphylaxis diagnosis rule).",
+        "Incorrect: this applies to Vaccinations (Key benchmark for After IG / immunosuppression), not Anaphylaxis.",
+        "Incorrect: this applies to Healthy kids check (Weight doubles when), not Anaphylaxis.",
+        "Incorrect: this applies to Healthy kids check (Guthrie screens), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: Anaphylaxis diagnosis rule",
+      "one": "Anaphylaxis — Anaphylaxis diagnosis rule: Clinical: ≥2 organ systems.",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m4",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), first-line drug?",
+      "o": [
+        "~75 cm",
+        "OAE; repeat at 2 mo, then ABR",
+        "48–72 h, after feeding starts",
+        "IM epinephrine 0.01 mg/kg (max 0.5 mg)",
+        "75 (cm at 1 y: birth ~50 cm)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Healthy kids check (Height at 1 y), not Anaphylaxis.",
+        "Incorrect: this applies to Healthy kids check (Hearing screen), not Anaphylaxis.",
+        "Incorrect: this applies to Healthy kids check (Newborn blood sample timing), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (First-line drug).",
+        "Incorrect: this applies to Healthy kids check (Key benchmark for cm at 1 y), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: First-line drug",
+      "one": "Anaphylaxis — First-line drug: IM epinephrine 0.01 mg/kg (max 0.5 mg).",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m5",
+      "l": "ana",
+      "v": "Which hypersensitivity is anaphylaxis?",
+      "o": [
+        "Type I, IgE",
+        "20–30 (g/day: weight gain, 0–6 mo)",
+        "33–35 (Head circ.: cm at birth)",
+        "6 months",
+        "One at a time, gradually"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Anaphylaxis (Which hypersensitivity is anaphylaxis).",
+        "Incorrect: this applies to Healthy kids check (Key benchmark for g/day), not Anaphylaxis.",
+        "Incorrect: this applies to Healthy kids check (Key benchmark for Head circ.), not Anaphylaxis.",
+        "Incorrect: this applies to Nutrition (Exclusive BF duration), not Anaphylaxis.",
+        "Incorrect: this applies to Nutrition (One new food how often), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: Which hypersensitivity is anaphylaxis",
+      "one": "Anaphylaxis — Which hypersensitivity is anaphylaxis: Type I, IgE.",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m6",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), type III examples?",
+      "o": [
+        "None before 1 year",
+        "Absolute contraindication",
+        "Serum sickness, SLE, PSGN, HSP",
+        "End of 6th month",
+        "<1 y (No honey: botulism)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Nutrition (Honey rule), not Anaphylaxis.",
+        "Incorrect: this applies to Nutrition (Galactosemia and BF), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (Type III examples).",
+        "Incorrect: this applies to Nutrition (When start solids), not Anaphylaxis.",
+        "Incorrect: this applies to Nutrition (Key benchmark for No honey), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: Type III examples",
+      "one": "Anaphylaxis — Type III examples: Serum sickness, SLE, PSGN, HSP.",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m7",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), gold standard for food allergy?",
+      "o": [
+        "6 mo (Exclusive BF: then weaning)",
+        "6–9 (Feeds/day: week 1)",
+        "Viral, fungal, mycobacterial; fatal live-vaccine reactions",
+        "LAD-1 (CD18)",
+        "Food challenge"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Nutrition (Key benchmark for Exclusive BF), not Anaphylaxis.",
+        "Incorrect: this applies to Nutrition (Key benchmark for Feeds/day), not Anaphylaxis.",
+        "Incorrect: this applies to Immunodeficiency (T-cell infections), not Anaphylaxis.",
+        "Incorrect: this applies to Immunodeficiency (Late cord separation), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (Gold standard for food allergy)."
+      ],
+      "g": "Anaphylaxis: Gold standard for food allergy",
+      "one": "Anaphylaxis — Gold standard for food allergy: Food challenge.",
+      "src": "mat"
+    },
+    {
+      "id": "ana_m8",
+      "l": "ana",
+      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), type IV examples?",
+      "o": [
+        "IVIG",
+        "Contact dermatitis, PPD, graft rejection",
+        "Maternal IgG wanes",
+        "≥2 (Serious sinus infections: per year)",
+        "No live (SCID / immunodeficiency: vaccines)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Immunodeficiency (XLA / CVID treatment), not Anaphylaxis.",
+        "Correct: directly matches Anaphylaxis (Type IV examples).",
+        "Incorrect: this applies to Immunodeficiency (Why do B-cell diseases start at 5–6 months), not Anaphylaxis.",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for Serious sinus infections), not Anaphylaxis.",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for SCID / immunodeficiency), not Anaphylaxis."
+      ],
+      "g": "Anaphylaxis: Type IV examples",
+      "one": "Anaphylaxis — Type IV examples: Contact dermatitis, PPD, graft rejection.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,372 @@
+{
+  "lesson": {
+    "id": "fv",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 1,
+    "sn": "Fever",
+    "c": "#e0503c",
+    "n": "Approach to the febrile child",
+    "see": [
+      [
+        "ge",
+        "Gastroenteritis"
+      ],
+      [
+        "uri",
+        "URTI"
+      ]
+    ],
+    "kn": [
+      [
+        "Amp+Gent",
+        "0–1 mo",
+        "hospitalise, cultures, LP"
+      ],
+      [
+        "7–13%",
+        "Occult bacteremia",
+        "newborn"
+      ],
+      [
+        ">39 °C",
+        "3–36 mo",
+        "CBC, urine, CXR"
+      ],
+      [
+        "10–15",
+        "Paracetamol",
+        "mg/kg q4–6 h"
+      ],
+      [
+        "5–10",
+        "Ibuprofen",
+        "mg/kg q6–8 h, >6 mo"
+      ],
+      [
+        "No",
+        "Aspirin",
+        "Reye syndrome"
+      ]
+    ],
+    "o": "Triage a febrile child by age and appearance, and use antipyretics safely.",
+    "a": "Analogy: fever is the smoke alarm, not the fire. Judge the child (appearance, perfusion, source), not just the thermometer.",
+    "one": [
+      "*Fever is an immune response and a symptom; general appearance matters more than the number",
+      "*Thresholds: rectal >38–38.5, oral >37.5–37.8, axillary >37–37.2, tympanic >37.8–38 °C",
+      "*Toxic appearance: pale/cyanotic, agitated, no sucking, drowsy, abnormal breathing, excessive crying",
+      "*Sepsis agents: 0–1 mo GBS, E. coli, Listeria, enterococcus; 1–3 mo GBS, S. pneumoniae, H. influenzae; 3–36 mo S. pneumoniae, N. meningitidis, H. influenzae, Salmonella, S. aureus",
+      "*0–1 mo: always hospitalise, blood/urine culture, LP; ampicillin + gentamicin (or cefotaxime/ceftazidime)",
+      "*3–36 mo: toxic → admit; well and <39 °C → observe; well and >39 °C → CBC, urine, CXR; WBC >15,000 → blood culture",
+      "1–3 mo low-risk: well, non-toxic, no source, WBC 5–15k, band <1500, clean urine and CXR",
+      "Paracetamol 10–15 mg/kg q4–6 h (max 60 mg/kg/day); ibuprofen 5–10 mg/kg q6–8 h (max 50), not <6 mo",
+      "Avoid aspirin (Reye) and metamizole (hypothermia, cytopenia); cool room, light clothes, fluids",
+      "Risk groups: chronic kidney/liver/lung/heart disease, immunosuppression, prior seizure, metabolic, adrenal insufficiency"
+    ],
+    "tr": [
+      "Tempting wrong answer: ‘the degree of fever is the most important thing.’ Appearance is.",
+      "Look-alike: a 1–3 mo infant is approached like a newborn when high-risk, but low-risk criteria can allow observation."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Newborn fever plan?",
+        "Admit, cultures + LP, ampicillin + gentamicin"
+      ],
+      [
+        "Why not aspirin?",
+        "Reye syndrome"
+      ]
+    ],
+    "at": [
+      [
+        "Capillary Refill Time (>2 s Sepsis Red Flag)",
+        "Press nail bed/sternum for 5 s and release; refill >2 seconds with mottling or lethargy signals poor perfusion / sepsis.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e0503c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0503c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e0503c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e0503c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ESEPSIS%20TRIAGE%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%8F%B1%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ECapillary%20Refill%20Time%20%26gt%3B2%20Seconds%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EMottled/pale%20skin%20%2B%20delayed%20perfusion%20%3D%20pediatric%20sepsis%20red%20flag%3C/text%3E%3C/svg%3E",
+        "Bedside perfusion check in a febrile infant with pale, mottled skin and lethargy. What cutoff (in seconds) is a red flag for sepsis?"
+      ]
+    ],
+    "mc": [
+      [
+        "Fever & Neonatal Sepsis triage",
+        [
+          "Pyrogens raise hypothalamic set-point",
+          "Immune boost (↑neutrophils, ↑IFN, ↑T-cells) vs. metabolic cost",
+          "Toxic appearance OR age 0–1 month",
+          "Never rely on fever degree alone; admit 0–1 mo immediately",
+          "Blood/urine culture + LP + empiric Ampicillin & Gentamicin"
+        ],
+        2,
+        "General appearance and age (<1 mo) drive admission, not the thermometer number."
+      ]
+    ],
+    "cd": [
+      [
+        "Newborn sepsis agents?",
+        "GBS, E. coli, Listeria"
+      ],
+      [
+        "Paracetamol dose?",
+        "10–15 mg/kg q4–6 h"
+      ],
+      [
+        "Ibuprofen age limit?",
+        "Not <6 months"
+      ],
+      [
+        "Occult bacteremia in newborn?",
+        "7–13%"
+      ],
+      [
+        "3–36 mo well, >39 °C?",
+        "CBC, urine, CXR"
+      ],
+      [
+        "Toxic signs?",
+        "Pale, agitated, no sucking, drowsy"
+      ]
+    ],
+    "rp": [
+      "Slides pose: how to tell viral from bacterial, who needs a culture, whether to start antibiotics early.",
+      "toxic · occult bacteremia · Amp+Gent",
+      "🧠 Invented: Look at the Child, not the number."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Fever\nThresholds\n• Rectal: >38-38.5°C\n• Oral: >37.5-37.8°C\n• Axillary: >37-37.2°C\n• Tympanic: >37.8-38°C\n\nImportant Concepts\n• Fever = Symptom, not a disease\n• General appearance is more important than the number\n• Normal immune response (↑ neutrophils, IFN, T cell proliferation, ↓ iron) but can have complications (↑ O₂ & caloric needs, dehydration, febrile convulsions, risk of neurologic damage >42°C)\n\nCauses of Fever\n1. Infections (most common): Viral (URTI, gastroenteritis, exanthems); Bacterial (UTI, pneumonia, sepsis, meningitis)\n2. Non-infectious: Vaccines, heat stroke, rheumatologic (JIA), malignancy, drugs\n\nPhysical Examination: Red Flags\n• Toxic appearance: pale/cyanotic, drowsy, weak cry, poor feeding\n• Signs of sepsis: tachypnea, poor perfusion, irritability, jaundice, hypotonia\n• Capillary refill time > 2 seconds\n\nSepsis Pathogens by Age\n• 0-1 month: GBS, E. coli, Listeria\n• 1-3 months: GBS, S. pneumoniae, H. influenzae\n• 3-36 months: S. pneumoniae, N. meningitidis, Salmonella, Staph aureus\n\nInitial Management by Age Group\n• 0-1 month (Neonate): Hospitalize all; Labs: CBC, blood/urine/CSF cultures; Empiric: Ampicillin + Gentamicin or Cefotaxime\n• 1-3 months: Assess low-risk criteria (previously healthy, nontoxic, no infection focus, WBC 5,000-15,000/mm³, bands <1,500/mm³, normal UA, stool, CXR). Low risk: observe or outpatient; High risk: hospitalize + 3rd-gen cephalosporin (e.g., Ceftriaxone)\n• 3-36 months: Toxic: hospitalize + full work-up; Well, T <39°C: observe; Well, T >39°C: Do CBC, Urine, cultures / If WBC >15,000/mm³: consider antibiotics\n• >36 months: Usually viral or focal bacterial infections - Investigate vasculitis, autoimmune if prolonged fever\n\nLaboratory Clues for Bacterial Infection\n• WBC <5,000 or >15,000/mm³; Neutrophils >10,000/mm³; Bands >1,500/mm³ or >10%\n• CRP >4 mg/dL (consider) / CRP >7 mg/dL (important); ESR >30 mm/h\n\nTreatment Basics\n• Paracetamol: 10-15 mg/kg/dose, q4-6h, max 60 mg/kg/day\n• Ibuprofen: 5-10 mg/kg/dose, q6-8h, max 50 mg/kg/day (Avoid <6 months; side effects: GI upset, renal damage)\n• Avoid aspirin (Reye's syndrome risk)\n• Supportive care: Undress, hydrate, cool room (<25°C), tepid sponging"
+  },
+  "questions": [
+    {
+      "id": "q38",
+      "l": "fv",
+      "v": "Which statement about childhood fever is NOT true?",
+      "o": [
+        "Over 36 mo, fever is mostly from localised infection",
+        "Vasculitis and autoimmune disease can cause fever in older children",
+        "1–3 month infants are approached like newborns",
+        "A febrile newborn is hospitalised and examined",
+        "The most important factor is the degree of fever"
+      ],
+      "a": 4,
+      "r": [
+        "True.",
+        "True.",
+        "True (high-risk).",
+        "True.",
+        "Right (not true): appearance matters more than the number."
+      ],
+      "g": "Appearance over temperature",
+      "one": "Judge the child, not the thermometer.",
+      "src": "bank"
+    },
+    {
+      "id": "q39",
+      "l": "fv",
+      "v": "Which regimen is recommended for a term baby with suspected early neonatal sepsis?",
+      "o": [
+        "Ceftriaxone + gentamicin",
+        "Vancomycin + gentamicin",
+        "Imipenem + gentamicin",
+        "Ampicillin + gentamicin",
+        "Vancomycin + imipenem"
+      ],
+      "a": 3,
+      "r": [
+        "Ceftriaxone is avoided in neonates.",
+        "Reserved for MRSA/line infections.",
+        "Reserved for resistant organisms.",
+        "Right: covers GBS, E. coli and Listeria.",
+        "Too broad."
+      ],
+      "g": "Empiric neonatal sepsis therapy",
+      "one": "Newborn sepsis: ampicillin + gentamicin.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b1",
+      "l": "fv",
+      "v": "Which of the following is a correct statement for febrile convulsions?",
+      "o": [
+        "In case of simple febrile seizures: seizure lasts more than 15 minutes",
+        "Febrile seizures usually seen after 5 years of age",
+        "Focal seizures seen in complex febrile seizures",
+        "Febrile convulsion is a rare cause of convulsion in pediatric age group",
+        "Most of them are complex febrile convulsions"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Fever): 'In case of simple febrile seizures: seizure lasts more than 15 minutes' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Febrile seizures usually seen after 5 years of age' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Focal seizures seen in complex febrile seizures' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Febrile convulsion is a rare cause of convulsion in pediatric age group' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Most of them are complex febrile convulsions' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: In case of simple febrile seizures: seizure lasts more than 15 minutes.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b2",
+      "l": "fv",
+      "v": "A 3-year-old male patient brought to pediatric outpatient clinic. You detect fever (38.5°C), weight loss, nystagmus, broad-based gait, persistent vomiting, and he was falling down frequently for last 6 months. Most likely diagnosis?",
+      "o": [
+        "Retinoblastoma",
+        "Medulloblastoma",
+        "Ataxia",
+        "Fibroma",
+        "Hepatoblastoma"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Fever): 'Retinoblastoma' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Medulloblastoma' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Ataxia' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Fibroma' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Hepatoblastoma' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Retinoblastoma.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b3",
+      "l": "fv",
+      "v": "Which of the following should be considered as a priority in a 3-year-old patient who presented with swelling in the neck, high fever 39°C and a 2.5 cm diameter lymphadenopathy in right cervical examination?",
+      "o": [
+        "Posterior chest X-ray",
+        "Magnetic resonance imaging (MRI)",
+        "CT scan",
+        "Empirical antibiotic initiation",
+        "Excisional biopsy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Fever): 'Posterior chest X-ray' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Magnetic resonance imaging (MRI)' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'CT scan' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Empirical antibiotic initiation' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Excisional biopsy' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Posterior chest X-ray.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b4",
+      "l": "fv",
+      "v": "A healthy 3-year-old presents with fever to 39.8°C and stridor. Child reportedly has had 1-day history of \"bark-like\" cough, severe distress in hours, intense sore throat, difficulty swallowing. She became acutely worse today and appears \"toxic\". Most likely diagnosis?",
+      "o": [
+        "Pneumonia",
+        "Asthma",
+        "Epiglottitis",
+        "Croup",
+        "Foreign Body"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Fever): 'Pneumonia' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Asthma' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Epiglottitis' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Croup' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Foreign Body' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Pneumonia.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b5",
+      "l": "fv",
+      "v": "Which of the following is true in acute rheumatic fever?",
+      "o": [
+        "Use of corticosteroid in carditis is contraindicated",
+        "Frequently developed after group A beta hemolytic streptococcal skin infection",
+        "Penicillin is given for prophylaxis because it is repetitive",
+        "None",
+        "3 minor criteria from Jones criteria are sufficient for diagnosis"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Use of corticosteroid in carditis is contraindicated' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Correct (Fever): 'Frequently developed after group A beta hemolytic streptococcal skin infection' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Penicillin is given for prophylaxis because it is repetitive' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'None' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: '3 minor criteria from Jones criteria are sufficient for diagnosis' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Frequently developed after group A beta hemolytic streptococcal skin infection.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b6",
+      "l": "fv",
+      "v": "A 7-year-old girl presents with fever and sore throat. Exam reveals tonsillar erythema and exudates. Rapid strep test is positive. What is the next step?",
+      "o": [
+        "Advise rest and fluids with follow-up as needed",
+        "Obtain a blood culture",
+        "Perform a second rapid strep test for confirmation",
+        "Swab the throat for culture",
+        "Prescribe penicillin"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Advise rest and fluids with follow-up as needed' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Correct (Fever): 'Obtain a blood culture' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Perform a second rapid strep test for confirmation' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Swab the throat for culture' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Prescribe penicillin' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Obtain a blood culture.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b7",
+      "l": "fv",
+      "v": "An 8-hour-old AGA male infant born at 35 weeks gestation has fed poorly and develops temperature instability and bradycardia. His mother had intrapartum fever to 39°C. After collection of specimens for laboratory evaluation, which treatment regimen is most appropriate?",
+      "o": [
+        "Ampicillin and sulbactam",
+        "Cefotaxime and piperacillin",
+        "Ampicillin and gentamicin",
+        "Vancomycin, with or without gentamicin",
+        "Cefotaxime and oxacillin"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Ampicillin and sulbactam' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Cefotaxime and piperacillin' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Correct (Fever): 'Ampicillin and gentamicin' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Vancomycin, with or without gentamicin' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Cefotaxime and oxacillin' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Ampicillin and gentamicin.",
+      "src": "bank"
+    },
+    {
+      "id": "fv_b8",
+      "l": "fv",
+      "v": "A 3-year-old boy admitted with fever and cough for 2 days. Bilateral crepitation detected on lung auscultation. Oxygen saturation 90%. Respiratory rate 60/minute. What is the most probable diagnosis?",
+      "o": [
+        "Viral pneumonia",
+        "Bacterial pneumonia",
+        "Bronchiolitis",
+        "Foreign body aspiration",
+        "Asthma"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Fever): 'Viral pneumonia' matches the diagnostic/management criterion in Approach to the febrile child.",
+        "Incorrect here: 'Bacterial pneumonia' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Bronchiolitis' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Foreign body aspiration' applies to a different clinical situation or entity rather than this Fever criterion.",
+        "Incorrect here: 'Asthma' applies to a different clinical situation or entity rather than this Fever criterion."
+      ],
+      "g": "Fever past-paper application",
+      "one": "Fever: Viral pneumonia.",
+      "src": "bank"
+    }
+  ],
+  "written": []
+}

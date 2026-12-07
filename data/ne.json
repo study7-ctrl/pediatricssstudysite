@@ -1,0 +1,439 @@
+{
+  "lesson": {
+    "id": "ne",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 2,
+    "sn": "Newborn exam",
+    "c": "#c44f9e",
+    "see": [
+      [
+        "nr",
+        "Resuscitation"
+      ]
+    ],
+    "n": "Newborn physical examination",
+    "kn": [
+      [
+        "<10th / >90th",
+        "SGA / LGA",
+        "percentile"
+      ],
+      [
+        "120–130",
+        "Normal HR",
+        "bpm; >160 persistent = investigate"
+      ],
+      [
+        "3 mo",
+        "Moro lasts",
+        "incomplete = neuro defect"
+      ],
+      [
+        "4 mo",
+        "ATNR lasts",
+        "fencing posture"
+      ],
+      [
+        "C5–C6",
+        "Erb palsy",
+        "shoulder abduction/rotation"
+      ],
+      [
+        "2 + 1",
+        "Cord vessels",
+        "arteries + vein"
+      ]
+    ],
+    "o": "Do the newborn exam in order and recognise the common benign findings versus the red flags.",
+    "a": "Analogy: a newborn exam is a detective’s walk-through. Watch first (observation is the most important part), then go head to toe, asking at every stop: is this benign, or does it need a work-up?",
+    "one": [
+      "*Observation is the most important part; exam at delivery room, admission and discharge",
+      "*Gestational age uncertain → New Ballard Score (physical + neuromuscular maturity)",
+      "*Size: SGA <10th, AGA, LGA >90th percentile",
+      "*Scalp: caput = diffuse edema above periosteum, resolves in days; cephalohematoma = subperiosteal, firm, does not cross sutures, may calcify (2–3 wk); subgaleal = not confined, massive blood loss",
+      "*Red reflex before discharge: cataract, retinoblastoma, coloboma; cloudy cornea = glaucoma until proven otherwise",
+      "*Pass a catheter through each nostril (choanal atresia) and into the stomach (esophageal atresia) in the delivery room",
+      "*Diaphragmatic hernia: respiratory distress, bowel sounds in chest, scaphoid abdomen",
+      "Skin: erythema toxicum (70% of term babies, eosinophils), transient pustular melanosis (leaves pigmented macule), miliaria crystallina/rubra, milia, Mongolian spots, hemangioma",
+      "HSV: 2–4 mm vesicles on erythematous base → pustules → eschar; mucosal ulcers",
+      "Perioral cyanosis is benign; cyanosis of tongue/mucosa is always abnormal",
+      "Proximal obstruction (esophageal/duodenal atresia) does not cause distension",
+      "Heart: ↓ femoral vs brachial pulses or BP difference in 4 limbs → coarctation; pulse oximetry screens critical CHD",
+      "Cord: 2 arteries + 1 vein; Genitalia: hydrocele transilluminates; enlarged clitoris → CAH",
+      "Reflexes: Moro (≤3 mo), ATNR (≤4 mo), Galant, palmar/plantar grasp, Babinski, placing/stepping",
+      "Erb palsy (C5–C6): can’t abduct/externally rotate shoulder, flex elbow, supinate; follows difficult delivery"
+    ],
+    "tr": [
+      "Tempting wrong answer: cephalohematoma crosses suture lines. That’s caput; cephalohematoma stops at sutures.",
+      "Look-alike: scaphoid abdomen + distress = diaphragmatic hernia; esophageal/duodenal atresia does NOT distend the abdomen."
+    ],
+    "cf": [
+      "🚩 Lecture gives normal HR 120–130 (usual teaching ~120–160); the trigger it gives is persistent >160 bpm.",
+      "🚩 Caput ‘crosses sutures’ comes from the bank notes (⚠️), not the lecture slide text."
+    ],
+    "ck": [
+      [
+        "Which scalp swelling does NOT cross sutures?",
+        "Cephalohematoma"
+      ],
+      [
+        "Cloudy cornea means?",
+        "Glaucoma until proven otherwise"
+      ]
+    ],
+    "at": [
+      [
+        "Erythema Toxicum Neonatorum",
+        "Most common benign newborn rash (70% of term babies); day 1–2, 1–2 mm papule/pustule on 1–3 cm erythematous base, eosinophils.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Erytherma_toxicum_neonatorum.jpg?width=640",
+        "Day-2 term newborn with evanescent ‘flea-bitten’ erythematous macules and pustules containing eosinophils. Name this benign rash."
+      ],
+      [
+        "Mongolian Spots (Dermal Melanocytosis)",
+        "Slate-grey/blue macules on lower back/buttocks; benign, fade over time.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mongolianspotphoto.jpg?width=640",
+        "Blue-gray macular patches over the lumbosacral area in a healthy term newborn. Name the finding & distinguish from bruising."
+      ],
+      [
+        "Gastroschisis (Abdominal Wall Defect)",
+        "Herniation of bowel loops through an abdominal wall defect (usually right of the umbilicus) WITHOUT a covering peritoneal sac (unlike omphalocele).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gastroschisis-full.jpg?width=640",
+        "Newborn with eviscerated bowel loops right of the umbilicus and NO covering peritoneal sac. Name the defect & how it differs from omphalocele."
+      ],
+      [
+        "Cephalohematoma vs Caput Succedaneum",
+        "Cephalohematoma: subperiosteal hemorrhage, firm, NEVER crosses suture lines, takes 2–3 wk to resolve. Caput: subcutaneous edema, crosses sutures, resolves in days.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cephalohematoma.jpg?width=640",
+        "Firm newborn parietal scalp swelling that stops sharply at the sagittal and lambdoid suture lines. Name this lesion vs. caput succedaneum."
+      ]
+    ],
+    "mc": [
+      [
+        "Diaphragmatic hernia picture",
+        [
+          "Bowel herniates into the chest",
+          "Lung compressed/hypoplastic",
+          "Respiratory distress at birth",
+          "Scaphoid abdomen, bowel sounds in chest",
+          "Hypoxemia"
+        ],
+        0,
+        "Diagnosis is on exam + chest film; surgical repair after stabilisation ⚠️."
+      ]
+    ],
+    "lk": [
+      [
+        "Scalp swellings",
+        [
+          "Feature",
+          "Caput",
+          "Cephalohematoma",
+          "Subgaleal"
+        ],
+        [
+          [
+            "Layer",
+            "Above periosteum",
+            "Under periosteum",
+            "Not confined"
+          ],
+          [
+            "Crosses sutures",
+            "Yes ⚠️",
+            "No",
+            "Yes (unconfined)"
+          ],
+          [
+            "Timing",
+            "At birth",
+            "Hours later",
+            "Variable"
+          ],
+          [
+            "Course",
+            "Days",
+            "2–3 wk, may calcify",
+            "Can be life-threatening"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Best way to estimate gestational age?",
+        "New Ballard Score"
+      ],
+      [
+        "Cephalohematoma sutures?",
+        "Does not cross"
+      ],
+      [
+        "Red reflex absent: think?",
+        "Cataract, retinoblastoma, coloboma"
+      ],
+      [
+        "Cyanosis that must always be investigated?",
+        "Tongue and mucous membranes"
+      ],
+      [
+        "Erb palsy roots?",
+        "C5–C6"
+      ],
+      [
+        "Moro reflex disappears?",
+        "~3 months"
+      ],
+      [
+        "Cord vessels?",
+        "2 arteries, 1 vein"
+      ],
+      [
+        "Diaphragmatic hernia exam?",
+        "Distress, bowel sounds in chest, scaphoid abdomen"
+      ]
+    ],
+    "rp": [
+      "Slide: ‘The most important in the examination of the newborn is observation.’",
+      "caput · cephalohematoma · red reflex · Ballard · Moro · Erb",
+      "🧠 Invented: Caput crosses, Cephalo is Contained."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Physical examination of the newborn\n1. Purpose & Timing\n• Main Goal: Detect abnormalities and benign variations. Observation is most important.\n• Examination Timings: Delivery Room (ABC, rule out anomalies), Nursery Admission (Full PE + risk assessment), Discharge (Full PE + readiness for home).\n\n2. Gestational Age & 3. General Measurements & Vitals\n• Use New Ballard Score if GA is uncertain (physical and neuromuscular maturity).\n• SGA: <10th percentile | LGA: >90th percentile\n• Vital signs: Temp, HR (120–130 bpm normal), RR, 4-limb BP if circulation in question, Pulse oximetry screens critical CHD.\n\n4. General Inspection & 5. Skin Findings\n• Benign: Erythema toxicum neonatorum (most common skin rash in newborn), Transient neonatal pustular melanosis, Miliaria crystallina & rubra, Mongolian spots, Milia, Epstein pearls, Bohn nodules.\n• Concerning: \"Blueberry muffin\" lesions (TORCH), Diffuse erythema (Candidiasis), Vesicles with ulcers/eschar (HSV), Hemangiomas (may respond to topical timolol).\n\n6. Head & Fontanels\n• Caput succedaneum: Crosses sutures, resolves fast\n• Cephalohematoma: Subperiosteal, doesn't cross sutures\n• Subgaleal hematoma: Dangerous, crosses sutures, risk of hemorrhage\n\n7–14. Organ Systems\n• Eyes: Red reflex must be checked (absent = cataracts, retinoblastoma); Coloboma; Cloudy cornea = glaucoma until proven otherwise.\n• Nose & Mouth: Check patency (choanal atresia); Perioral cyanosis is common, mucosal cyanosis is not.\n• Chest & Lungs: Diaphragmatic hernia = bowel sounds in chest, scaphoid abdomen.\n• Heart: Weak/delayed femoral pulses = CoA.\n• Abdomen: Omphalocele, gastroschisis, patent urachus; Genitalia: clitoral enlargement = CAH; Back: hair tufts/pits = spina bifida occulta; Hips: Barlow & Ortolani.\n\n15. Neonatal Reflexes & 16. Neurologic Findings\n• Moro reflex (disappears by 3 months); Tonic neck / fencing (disappears by 4 months); Palmar/plantar grasp, Galant, Babinski, stepping.\n• Brachial plexus injury: Erb's palsy (C5-C6: arm adducted, internally rotated); Klumpke palsy (C8-T1: weak wrist/finger flexion)."
+  },
+  "questions": [
+    {
+      "id": "q28",
+      "l": "ne",
+      "v": "Which test evaluates gestational age when it is uncertain?",
+      "o": [
+        "Apgar score",
+        "Newborn Pugh score",
+        "The New Ballard Score",
+        "Modified Finnegan score",
+        "Bayley scales"
+      ],
+      "a": 2,
+      "r": [
+        "Condition at birth, not age.",
+        "Not a newborn tool.",
+        "Right: physical + neuromuscular maturity.",
+        "Neonatal abstinence assessment.",
+        "Developmental testing."
+      ],
+      "g": "Neonatal scoring tools",
+      "one": "Ballard = age; Apgar = status; Finnegan = withdrawal.",
+      "src": "bank"
+    },
+    {
+      "id": "q29",
+      "l": "ne",
+      "v": "A newborn scalp swelling does not cross suture lines. What should you think of first? (🚩 options A and C are the same entity in the bank)",
+      "o": [
+        "Cephalohematoma",
+        "Caput succedaneum",
+        "Subperiosteal bleeding",
+        "Subgaleal hematoma",
+        "Epidural bleeding"
+      ],
+      "a": 0,
+      "r": [
+        "Right: subperiosteal, stops at sutures.",
+        "Crosses sutures; resolves in days.",
+        "Same as cephalohematoma; the bank key is A.",
+        "Unconfined, can bleed massively.",
+        "Intracranial, not a scalp swelling."
+      ],
+      "g": "Scalp swelling layers",
+      "one": "Stops at suture = cephalohematoma.",
+      "src": "bank"
+    },
+    {
+      "id": "q30",
+      "l": "ne",
+      "v": "A 24-hour-old term newborn has respiratory distress, a scaphoid abdomen, heart sounds in the right hemithorax and absent left breath sounds. Most likely diagnosis?",
+      "o": [
+        "Kartagener syndrome",
+        "Midgut volvulus",
+        "Diaphragmatic hernia",
+        "Pneumothorax",
+        "Situs inversus"
+      ],
+      "a": 2,
+      "r": [
+        "Chronic sinusitis, bronchiectasis.",
+        "Bilious vomiting, not this picture.",
+        "Right: bowel in the chest, scaphoid abdomen.",
+        "Hyperresonance, not a scaphoid abdomen.",
+        "Would not give distress and absent breath sounds."
+      ],
+      "g": "Neonatal respiratory distress patterns",
+      "one": "Scaphoid abdomen + distress = diaphragmatic hernia.",
+      "src": "bank"
+    },
+    {
+      "id": "q31",
+      "l": "ne",
+      "v": "Which skin finding in a newborn is NOT expected to disappear spontaneously?",
+      "o": [
+        "Port-wine hemangioma",
+        "Mongolian spots",
+        "Harlequin color change",
+        "Toxic erythema",
+        "Cutis marmorata"
+      ],
+      "a": 0,
+      "r": [
+        "Right: port-wine stains persist (capillary malformation).",
+        "Fade over time.",
+        "Transient.",
+        "Transient.",
+        "Transient."
+      ],
+      "g": "Transient vs persistent skin lesions",
+      "one": "Port-wine persists; the rest are transient.",
+      "src": "bank"
+    },
+    {
+      "id": "ne_b1",
+      "l": "ne",
+      "v": "On scalp examination of newborns, determination of local lands lag that does not pass the sutures - which of the following should primarily be considered?",
+      "o": [
+        "Cephalic hematoma",
+        "Caput succedaneum",
+        "Subperiosteal bleeding",
+        "Subgaleal hematoma",
+        "Epidural bleeding"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Cephalic hematoma' applies to a different clinical situation or entity rather than this Newborn exam criterion.",
+        "Incorrect here: 'Caput succedaneum' applies to a different clinical situation or entity rather than this Newborn exam criterion.",
+        "Incorrect here: 'Subperiosteal bleeding' applies to a different clinical situation or entity rather than this Newborn exam criterion.",
+        "Incorrect here: 'Subgaleal hematoma' applies to a different clinical situation or entity rather than this Newborn exam criterion.",
+        "Correct (Newborn exam): 'Epidural bleeding' matches the diagnostic/management criterion in Newborn physical examination."
+      ],
+      "g": "Newborn exam past-paper application",
+      "one": "Newborn exam: Epidural bleeding.",
+      "src": "bank"
+    },
+    {
+      "id": "ne_m1",
+      "l": "ne",
+      "v": "Which scalp swelling does NOT cross sutures?",
+      "o": [
+        "0–4 mo (Posterior fontanel: closes)",
+        "~10% (<1% extensive)",
+        "3:1; 120 events/min (90 + 30)",
+        "10 mL/kg isotonic crystalloid",
+        "Cephalohematoma"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Pediatric exam (Key benchmark for Posterior fontanel), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (% newborns needing breathing help), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (Compression ratio/rate), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (Volume expansion dose), not Newborn exam.",
+        "Correct: directly matches Newborn exam (Which scalp swelling does NOT cross sutures)."
+      ],
+      "g": "Newborn exam: Which scalp swelling does NOT cross sutures",
+      "one": "Newborn exam — Which scalp swelling does NOT cross sutures: Cephalohematoma.",
+      "src": "mat"
+    },
+    {
+      "id": "ne_m2",
+      "l": "ne",
+      "v": "In Newborn physical examination (Newborn exam), cloudy cornea means?",
+      "o": [
+        "HR <60 after compressions + ventilation",
+        "Glaucoma until proven otherwise",
+        "Mask, Reposition, Suction, Open mouth, Pressure, Alternative airway",
+        "~10% (Need help: to start breathing)",
+        "0.01–0.03 (Epinephrine: mg/kg IV, 1:10,000)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Resuscitation (When to give epinephrine), not Newborn exam.",
+        "Correct: directly matches Newborn exam (Cloudy cornea means).",
+        "Incorrect: this applies to Resuscitation (MR SOPA), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for Need help), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for Epinephrine), not Newborn exam."
+      ],
+      "g": "Newborn exam: Cloudy cornea means",
+      "one": "Newborn exam — Cloudy cornea means: Glaucoma until proven otherwise.",
+      "src": "mat"
+    },
+    {
+      "id": "ne_m3",
+      "l": "ne",
+      "v": "In Newborn physical examination (Newborn exam), best way to estimate gestational age?",
+      "o": [
+        "<100 (HR → PPV: 40–60 breaths/min)",
+        "10 (mL/kg: volume expansion)",
+        "GBS, E. coli, Listeria monocytogenes",
+        "New Ballard Score",
+        "Procalcitonin (rises at 4 h)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → PPV), not Newborn exam.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for mL/kg), not Newborn exam.",
+        "Incorrect: this applies to Neonatal sepsis (Top 3 primary neonatal sepsis pathogens), not Newborn exam.",
+        "Correct: directly matches Newborn exam (Best way to estimate gestational age).",
+        "Incorrect: this applies to Neonatal sepsis (Earlier biomarker: CRP or Procalcitonin), not Newborn exam."
+      ],
+      "g": "Newborn exam: Best way to estimate gestational age",
+      "one": "Newborn exam — Best way to estimate gestational age: New Ballard Score.",
+      "src": "mat"
+    },
+    {
+      "id": "ne_m4",
+      "l": "ne",
+      "v": "In Newborn physical examination (Newborn exam), cephalohematoma sutures?",
+      "o": [
+        "Does not cross",
+        "Staph. epidermidis (+ Pseudomonas, Klebsiella)",
+        "Ampicillin + Gentamicin (or Cefotaxime)",
+        "Blood culture for sepsis; Lumbar puncture (CSF) for meningitis",
+        "≥7 d (Late-onset: nosocomial/horizontal)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Newborn exam (Cephalohematoma sutures).",
+        "Incorrect: this applies to Neonatal sepsis (Top nosocomial pathogen), not Newborn exam.",
+        "Incorrect: this applies to Neonatal sepsis (Empiric neonatal sepsis antibiotics), not Newborn exam.",
+        "Incorrect: this applies to Neonatal sepsis (Gold standard for neonatal sepsis vs meningitis), not Newborn exam.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Late-onset), not Newborn exam."
+      ],
+      "g": "Newborn exam: Cephalohematoma sutures",
+      "one": "Newborn exam — Cephalohematoma sutures: Does not cross.",
+      "src": "mat"
+    },
+    {
+      "id": "ne_m5",
+      "l": "ne",
+      "v": "In Newborn physical examination (Newborn exam), red reflex absent: think?",
+      "o": [
+        "2 weeks Gram+; 3 weeks Gram−",
+        "Blood Cx (Gold standard: positive in 24–48 h)",
+        "Cataract, retinoblastoma, coloboma",
+        "2 / 3 wk (Meningitis Rx: Gram+ / Gram− min)",
+        "Ground-glass + air bronchograms + low lung volume"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Minimum meningitis antibiotic duration), not Newborn exam.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Gold standard), not Newborn exam.",
+        "Correct: directly matches Newborn exam (Red reflex absent: think).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Meningitis Rx), not Newborn exam.",
+        "Incorrect: this applies to RD in Newborn (RDS classic CXR), not Newborn exam."
+      ],
+      "g": "Newborn exam: Red reflex absent: think",
+      "one": "Newborn exam — Red reflex absent: think: Cataract, retinoblastoma, coloboma.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

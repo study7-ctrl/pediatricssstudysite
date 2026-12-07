@@ -1,0 +1,423 @@
+{
+  "lesson": {
+    "id": "ns",
+    "s": "neph",
+    "dr": "mustafa",
+    "dn": 3,
+    "sn": "Nephrotic",
+    "c": "#5b3fc4",
+    "n": "Nephrotic syndrome",
+    "kn": [
+      [
+        "<2.5",
+        "Albumin",
+        "g/dL"
+      ],
+      [
+        ">40",
+        "Proteinuria",
+        "mg/m²/h"
+      ],
+      [
+        "60",
+        "Prednisolone",
+        "mg/m²/day ×4 wk"
+      ],
+      [
+        "~76%",
+        "MCNS",
+        "of childhood NS"
+      ],
+      [
+        "1–6",
+        "Peak age",
+        "years, boys 2:1"
+      ],
+      [
+        "1 g/kg",
+        "Albumin 20%",
+        "for hypovolemia"
+      ]
+    ],
+    "o": "Recognise NS, explain why each feature happens, and know the steroid plan.",
+    "a": "Analogy: the glomerulus is a sieve that suddenly gets huge holes. Albumin pours out → blood turns watery (low oncotic pressure) → fluid seeps into tissue (edema) → the liver overcompensates and floods blood with fat.",
+    "one": [
+      "*Tetrad: proteinuria (>40 mg/m²/h or 50 mg/kg/day), albumin <2.5 g/dL, edema, hypercholesterolemia",
+      "*Minimal change (MCNS) = ~76% of childhood primary NS; age 1–6 y, boys 2:1",
+      "*Steroid response predicts outcome better than biopsy",
+      "*First episode: prednisolone 60 mg/m²/day (max 80) ×4 wk → 40 mg/m² alternate days ×4 wk",
+      "*Steroid-resistant = no remission after 4 wk of 60 mg/m²/day",
+      "Complications: infection (pneumococcal peritonitis), thrombosis, hypovolemia, AKI",
+      "Live vaccines contraindicated; pneumococcal vaccine / penicillin prophylaxis",
+      "Hypovolemia: albumin 20% 1 g/kg or plasma 20 mL/kg; diuretics only after volume restored",
+      "Biopsy if <12 mo, >11 y, low C3, gross hematuria, severe HT, persistent renal failure",
+      "Frequent relapse/toxicity: levamisole, cyclophosphamide, chlorambucil, cyclosporine"
+    ],
+    "tr": [
+      "Tempting wrong answer: PSGN or FSGS for a 1–6 y child with pure edema + heavy proteinuria. MCNS is the default.",
+      "Look-alike: PSGN also has edema. NS = normal BP, normal C3. PSGN = HTN, hematuria, low C3."
+    ],
+    "cf": [
+      "🚩 Hematuria: lecture lists microscopic hematuria in ~20%, but the past MCQ treats hematuria as NOT a feature of NS. Answer the bank, know the nuance.",
+      "🚩 Question-bank notes give proteinuria >3.5 g/day (adult cutoff). Lecture uses >40 mg/m²/h for children."
+    ],
+    "ck": [
+      [
+        "Albumin cutoff in NS?",
+        "<2.5 g/dL"
+      ],
+      [
+        "Best-prognosis lesion, and what does EM show?",
+        "MCNS; foot-process effacement"
+      ]
+    ],
+    "at": [
+      [
+        "Periorbital Edema in Nephrotic Syndrome",
+        "Classic morning eyelid puffiness progressing to generalized edema/ascites; hypoalbuminemia <2.5 g/dL, proteinuria >40 mg/m²/h, hypercholesterolemia.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%235b3fc4%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235b3fc4%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%235b3fc4%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%235b3fc4%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ENEPHROTIC%20SYNDROME%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%91%81%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EPeriorbital%20%26amp%3B%20Generalized%20Edema%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EAlbumin%20%26lt%3B2.5%20g/dL%20%C2%B7%20Proteinuria%20%26gt%3B40%20mg/m%C2%B2/h%20%C2%B7%20Normal%20BP%20%26amp%3B%20C3%3C/text%3E%3C/svg%3E",
+        "4-year-old boy waking up with marked periorbital edema, normal BP, 4+ proteinuria, and albumin 1.8 g/dL. Name the syndrome & most likely histology."
+      ],
+      [
+        "Minimal Change Disease EM: Podocyte Foot-Process Effacement",
+        "Light microscopy normal; Electron microscopy shows diffuse podocyte foot-process effacement; Immunofluorescence negative (no Ig/C3 deposits).",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%235b3fc4%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235b3fc4%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%235b3fc4%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%235b3fc4%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ERENAL%20ULTRASTRUCTURE%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%AC%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EEM%3A%20Podocyte%20Foot-Process%20Effacement%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ELight%20microscopy%20normal%20%C2%B7%20Immunofluorescence%20negative%20%28MCNS%29%3C/text%3E%3C/svg%3E",
+        "Electron micrograph of a glomerulus showing diffuse flattening/fusion of podocyte foot processes with normal light microscopy. Name the lesion & 1st-line therapy."
+      ]
+    ],
+    "mc": [
+      [
+        "Why NS causes edema and hypovolemia",
+        [
+          "GBM charge loss / T-cell dysfunction → albuminuria",
+          "Hypoalbuminemia",
+          "↓ Oncotic pressure → edema",
+          "↓ Intravascular volume → abdominal pain, hypotension, AKI",
+          "Liver ↑ lipoprotein synthesis → hypercholesterolemia"
+        ],
+        0,
+        "Steroids act here: they stop the leak and everything downstream resolves."
+      ]
+    ],
+    "lk": [
+      [
+        "Nephrotic (MCNS) vs PSGN",
+        [
+          "Feature",
+          "Nephrotic",
+          "PSGN"
+        ],
+        [
+          [
+            "Edema",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "BP",
+            "Normal/↑",
+            "↑ (60–80%)"
+          ],
+          [
+            "Hematuria",
+            "Usually absent (micro ~20%)",
+            "Hallmark"
+          ],
+          [
+            "C3",
+            "Normal",
+            "Low (>90%)"
+          ],
+          [
+            "Proteinuria",
+            "Massive",
+            "Moderate"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "NS tetrad?",
+        "Proteinuria, hypoalbuminemia (<2.5 g/dL), edema, hypercholesterolemia"
+      ],
+      [
+        "Commonest NS histology in children?",
+        "Minimal change (~76%)"
+      ],
+      [
+        "Initial prednisolone dose?",
+        "60 mg/m²/day (max 80) ×4 wk, then 40 mg/m² alternate days ×4 wk"
+      ],
+      [
+        "Steroid-resistant NS?",
+        "No remission after 4 wk of 60 mg/m²/day"
+      ],
+      [
+        "Main infection in NS?",
+        "Pneumococcal peritonitis"
+      ],
+      [
+        "Hypovolemia treatment in NS?",
+        "Albumin 20% 1 g/kg or plasma 20 mL/kg; diuretic after"
+      ],
+      [
+        "Vaccine rule in NS?",
+        "Live vaccines contraindicated; pneumococcal prophylaxis"
+      ],
+      [
+        "Strongest prognostic factor?",
+        "Steroid response (more than biopsy)"
+      ]
+    ],
+    "rp": [
+      "Slide text stresses that steroid response matters more than histology. (Slides only; no professor audio was provided.)",
+      "foot-process effacement · steroid-sensitive · late non-responders 1–3% · pneumococcal peritonitis",
+      "🧠 Invented: PAEL = Protein lost, Albumin low, Edema, Lipids high."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Nephrotic syndrome\n1. Definition and Core Features\n• Nephrotic Syndrome = Heavy proteinuria (>40 mg/m²/hr or urine protein:creatinine >2), hypoalbuminemia (<2.5 g/dL), edema, and hyperlipidemia.\n• Pediatric NS is usually idiopathic; 85-90% of <6 yr olds have Minimal Change Disease (MCD).\n\n2. Pathophysiology\n• Proteinuria: Glomerular dysfunction → increased permeability.\n• Hypoalbuminemia: Urinary loss + proximal tubular catabolism + redistribution.\n• Edema: Na retention (distal nephron), hypoalbuminemia, intravascular underfilling or overfilling.\n• Hyperlipidemia: Increased hepatic lipoprotein synthesis due to low oncotic pressure.\n• Hypercoagulability: Loss of ATIII, protein C/S; ↑ fibrinogen, platelets.\n\n3. Etiologies in Children\n• Idiopathic (90%):\n  - Minimal Change Disease (MCD) – Most common in ages 2-6; steroid-responsive.\n  - Focal Segmental Glomerulosclerosis (FSGS) – Common in adolescents; steroid-resistant.\n  - Mesangial Proliferative GN – Variable response.\n• Secondary Causes: SLE, infections (HBV, HIV), drugs, malignancy.\n\n4. Clinical Features\n• Edema: Starts periorbital, then generalized (ascites, scrotal/labial).\n• No hematuria, no hypertension in MCD.\n• Preceded by infections, insect bites, allergens.\n• Differential includes CHF, liver failure, protein-losing enteropathy.\n\n5. Diagnosis\n• Urinalysis: 3+ or 4+ protein; spot protein:Cr >2.\n• Serum: Low albumin, high cholesterol/triglycerides; Normal complement in idiopathic NS.\n• Renal biopsy: Not needed in classic MCD presentation; Indicated if age <1 or >8, hematuria, HTN, low C3, or steroid-resistant.\n\n6. Treatment & 7. Special Terms\n• Initial Episode: Prednisone 60 mg/m²/day for 4-6 weeks, then taper over 2-3 months; Expected remission in 80-90% within 2-3 weeks.\n• Supportive: Salt restriction; diuretics if needed; Albumin + furosemide if hypovolemic and edematous; Pneumococcal and influenza vaccines (no live vaccines on high-dose steroids).\n• Steroid-sensitive: Remission in 8 weeks | Steroid-resistant: No remission after 8 weeks (biopsy needed - often FSGS).\n• Steroid-dependent: Relapse on taper or within 14-28 days of stopping | Frequent relapser: ≥2 relapses in 6 months or ≥4/year.\n\n8–10. Alternative Treatments, Complications & Prognosis\n• Cyclophosphamide (frequent relapsers/steroid-dependent; monitor WBC), Calcineurin inhibitors (cyclosporine, tacrolimus for steroid-resistant NS), Mycophenolate mofetil, Levamisole, ACE inhibitors/ARBs.\n• Complications: Infections (especially SBP — Strep pneumoniae, UTI, cellulitis), Thromboembolism (renal vein thrombosis, PE), Growth retardation, steroid toxicity, Hyperlipidemia.\n• Prognosis: MCD = Excellent, low risk of CKD; FSGS = Poorer prognosis (30-50% recurrence post-transplant)."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "l": "ns",
+      "v": "A 5-year-old boy has generalized edema, normal BP, proteinuria >50 mg/m²/h and hyperlipidemia, with no hematuria or azotemia. Diagnosis?",
+      "o": [
+        "Post-infectious acute GN",
+        "Rapidly progressive GN",
+        "Minimal change disease",
+        "Wegener granulomatosis",
+        "Goodpasture syndrome"
+      ],
+      "a": 2,
+      "r": [
+        "Nephritic: HTN, hematuria, low C3.",
+        "Nephritic with rising creatinine and crescents.",
+        "Right: age 1–6, pure nephrotic picture, normal BP, no hematuria → MCNS.",
+        "c-ANCA vasculitis, systemic and nephritic.",
+        "Anti-GBM disease: RPGN ± hemoptysis."
+      ],
+      "g": "Nephrotic vs nephritic pattern recognition",
+      "one": "Pure edema + heavy proteinuria at 1–6 y = MCNS.",
+      "src": "bank"
+    },
+    {
+      "id": "q4",
+      "l": "ns",
+      "v": "Which is NOT a feature of nephrotic syndrome? (🚩 lecture lists micro-hematuria ~20%, but the bank key is D)",
+      "o": [
+        "Hypoalbuminemia",
+        "Edema",
+        "Tendency to infections",
+        "Hematuria",
+        "Risk of thrombosis"
+      ],
+      "a": 3,
+      "r": [
+        "Core feature.",
+        "Core feature.",
+        "Low IgG, edema, steroids.",
+        "Bank answer: hematuria suggests nephritic or non-minimal-change disease.",
+        "Antithrombin III ↓, fibrinogen ↑, hypovolemia."
+      ],
+      "g": "Nephrotic vs nephritic hallmarks",
+      "one": "Hematuria = nephritic hallmark; nephrotic = proteinuria.",
+      "src": "bank"
+    },
+    {
+      "id": "ns_b1",
+      "l": "ns",
+      "v": "Which one is not a feature of nephrotic syndrome?",
+      "o": [
+        "Hypoalbuminemia",
+        "Edema",
+        "Tendency to infections",
+        "Hematuria",
+        "Risk for thrombosis"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Hypoalbuminemia' applies to a different clinical situation or entity rather than this Nephrotic criterion.",
+        "Incorrect here: 'Edema' applies to a different clinical situation or entity rather than this Nephrotic criterion.",
+        "Correct (Nephrotic): 'Tendency to infections' matches the diagnostic/management criterion in Nephrotic syndrome.",
+        "Incorrect here: 'Hematuria' applies to a different clinical situation or entity rather than this Nephrotic criterion.",
+        "Incorrect here: 'Risk for thrombosis' applies to a different clinical situation or entity rather than this Nephrotic criterion."
+      ],
+      "g": "Nephrotic past-paper application",
+      "one": "Nephrotic: Tendency to infections.",
+      "src": "bank"
+    },
+    {
+      "id": "ns_m1",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), albumin cutoff in NS?",
+      "o": [
+        "20 mL/kg isotonic saline, repeat 1–2×",
+        "Late: rises only after ~50% damage",
+        "65/35/5 (% pre/intrinsic/post: by site)",
+        "<2.5 g/dL",
+        "2–5 (mg/kg furosemide: hypervolemic bolus)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to AKI (Hypovolemic AKI fluid), not Nephrotic.",
+        "Incorrect: this applies to AKI (Why creatinine is a poor marker), not Nephrotic.",
+        "Incorrect: this applies to AKI (Key benchmark for % pre/intrinsic/post), not Nephrotic.",
+        "Correct: directly matches Nephrotic (Albumin cutoff in NS).",
+        "Incorrect: this applies to AKI (Key benchmark for mg/kg furosemide), not Nephrotic."
+      ],
+      "g": "Nephrotic: Albumin cutoff in NS",
+      "one": "Nephrotic — Albumin cutoff in NS: <2.5 g/dL.",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m2",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), best-prognosis lesion, and what does EM show?",
+      "o": [
+        "MCNS; foot-process effacement",
+        "<1% (FENa prerenal: vs >2% in ATN)",
+        ">150 (BUN mg/dL: dialysis indication)",
+        "Throat 7–15 d; skin 3–5 wk",
+        "Garland / starry sky"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Nephrotic (Best-prognosis lesion, and what does EM show).",
+        "Incorrect: this applies to AKI (Key benchmark for FENa prerenal), not Nephrotic.",
+        "Incorrect: this applies to AKI (Key benchmark for BUN mg/dL), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Latent period after throat vs skin), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Biopsy IF pattern), not Nephrotic."
+      ],
+      "g": "Nephrotic: Best-prognosis lesion, and what does EM show",
+      "one": "Nephrotic — Best-prognosis lesion, and what does EM show: MCNS; foot-process effacement.",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m3",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), nS tetrad?",
+      "o": [
+        "C3 low (>90%), C4 normal",
+        "Fluid + salt restriction, loop diuretic, treat HTN",
+        "Proteinuria, hypoalbuminemia (<2.5 g/dL), edema, hypercholesterolemia",
+        "C3 (C4 usually normal)",
+        "7–15 (Throat latent: days)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Nephritic (Complement in PSGN), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Core management), not Nephrotic.",
+        "Correct: directly matches Nephrotic (NS tetrad).",
+        "Incorrect: this applies to Nephritic (Which complement is low), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Key benchmark for Throat latent), not Nephrotic."
+      ],
+      "g": "Nephrotic: NS tetrad",
+      "one": "Nephrotic — NS tetrad: Proteinuria, hypoalbuminemia (<2.5 g/dL), edema, hypercholesterolemia.",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m4",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), commonest NS histology in children?",
+      "o": [
+        "Anti-DNase B",
+        "3–5 (Skin latent: weeks)",
+        "~80% (Streptozyme +: anti-DNase B for skin)",
+        "Underestimates true systolic and diastolic BP",
+        "Minimal change (~76%)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Nephritic (Strep test after skin infection), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Key benchmark for Skin latent), not Nephrotic.",
+        "Incorrect: this applies to Nephritic (Key benchmark for Streptozyme +), not Nephrotic.",
+        "Incorrect: this applies to Hypertension (Effect of an oversized BP cuff), not Nephrotic.",
+        "Correct: directly matches Nephrotic (Commonest NS histology in children)."
+      ],
+      "g": "Nephrotic: Commonest NS histology in children",
+      "one": "Nephrotic — Commonest NS histology in children: Minimal change (~76%).",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m5",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), initial prednisolone dose?",
+      "o": [
+        "Average SBP and/or DBP ≥95th percentile for age, sex, and height on ≥3 occasions",
+        "60 mg/m²/day (max 80) ×4 wk, then 40 mg/m² alternate days ×4 wk",
+        "Normal dip = 10–20%; Non-dipper = <10% (high LVH/organ-damage risk)",
+        "ACE inhibitors, ARBs, Calcium channel blockers, Diuretics",
+        "Reduce by no more than 25% in the first hour, and do not lower MAP below the 95th percentile within 24–48 hours"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Hypertension (Definition of pediatric hypertension), not Nephrotic.",
+        "Correct: directly matches Nephrotic (Initial prednisolone dose).",
+        "Incorrect: this applies to Hypertension (Normal nocturnal BP dipping vs. non-dipper), not Nephrotic.",
+        "Incorrect: this applies to Hypertension (First-line outpatient antihypertensive classes in children), not Nephrotic.",
+        "Incorrect: this applies to Hypertension (How fast should BP be lowered in a pediatric hypertensive emergency), not Nephrotic."
+      ],
+      "g": "Nephrotic: Initial prednisolone dose",
+      "one": "Nephrotic — Initial prednisolone dose: 60 mg/m²/day (max 80) ×4 wk, then 40 mg/m² alternate days ×4 wk.",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m6",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), steroid-resistant NS?",
+      "o": [
+        "Reduce by ≤25% in 1st hour; keep MAP ≥95th percentile for 24–48 h",
+        "≥95th % (Hypertension: on ≥3 separate occasions)",
+        "10–20% (Nocturnal dip: <10% = non-dipper (LVH))",
+        "No remission after 4 wk of 60 mg/m²/day",
+        "Abnormal kidney structure/function ≥3 months, or GFR <60"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Hypertension (First-hour BP reduction target in hypertensive emergency), not Nephrotic.",
+        "Incorrect: this applies to Hypertension (Key benchmark for Hypertension), not Nephrotic.",
+        "Incorrect: this applies to Hypertension (Key benchmark for Nocturnal dip), not Nephrotic.",
+        "Correct: directly matches Nephrotic (Steroid-resistant NS).",
+        "Incorrect: this applies to CKD (CKD definition), not Nephrotic."
+      ],
+      "g": "Nephrotic: Steroid-resistant NS",
+      "one": "Nephrotic — Steroid-resistant NS: No remission after 4 wk of 60 mg/m²/day.",
+      "src": "mat"
+    },
+    {
+      "id": "ns_m7",
+      "l": "ns",
+      "v": "In Nephrotic syndrome (Nephrotic), main infection in NS?",
+      "o": [
+        "Pneumococcal peritonitis",
+        "≥25% / >50% (ABPM BP load: HTN / high organ-damage risk)",
+        "<15 mL/min/1.73 m² (or dialysis)",
+        "Glomerular (FSGS, HUS) and familial (Alport, cystic)",
+        "Transplant"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Nephrotic (Main infection in NS).",
+        "Incorrect: this applies to Hypertension (Key benchmark for ABPM BP load), not Nephrotic.",
+        "Incorrect: this applies to CKD (Stage 5 GFR), not Nephrotic.",
+        "Incorrect: this applies to CKD (Commonest causes >5 y), not Nephrotic.",
+        "Incorrect: this applies to CKD (Best renal replacement), not Nephrotic."
+      ],
+      "g": "Nephrotic: Main infection in NS",
+      "one": "Nephrotic — Main infection in NS: Pneumococcal peritonitis.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w7",
+      "l": "ns",
+      "q": "A 4-year-old boy wakes up with periorbital puffiness that progresses over 4 days to generalized edema and ascites. BP is 95/60 mmHg. Urinalysis: 4+ protein, 0 RBCs. Spot urine protein/creatinine is 4.2 mg/mg, serum albumin 1.7 g/dL, total cholesterol 340 mg/dL, C3 normal. (1) What is the syndrome and most likely underlying histopathology? (2) What would electron microscopy of a kidney biopsy show? (3) Outline the first-line corticosteroid regimen. (4) Name 3 major life-threatening complications of this condition.",
+      "a": "(1) Idiopathic Nephrotic Syndrome; Minimal Change Nephrotic Syndrome (MCNS, ~76–85% of childhood cases). (2) Normal light microscopy, negative immunofluorescence, and diffuse effacement (flattening) of podocyte foot processes on electron microscopy. (3) Oral Prednisolone 60 mg/m²/day (max 80 mg/day) for 4 weeks, followed by 40 mg/m² every other day for 4 weeks. (4) Spontaneous bacterial peritonitis (especially Streptococcus pneumoniae), thromboembolism (renal vein thrombosis, PE), hypovolemic shock / acute kidney injury."
+    }
+  ]
+}

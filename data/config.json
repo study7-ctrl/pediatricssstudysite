@@ -1,0 +1,48 @@
+{
+  "subjects": {
+    "neph": "Nephrology",
+    "fun": "Fundamentals",
+    "immu": "Allergy / Immunology",
+    "endo": "Endocrinology",
+    "gi": "Gastroenterology",
+    "nrl": "Neurology",
+    "neo": "Neonatology",
+    "emg": "Emergency",
+    "card": "Cardiology",
+    "rheum": "Rheumatology"
+  },
+  "doctors": {
+    "ipek": "Dr. İpek Özunan",
+    "ceyhun": "Prof. Ceyhun Dalkan",
+    "arzu": "Prof. Arzu Babayiğit",
+    "nese": "Dr. Neşe Akcan Özlük",
+    "zeynep": "Doç. Zeynep Cerit",
+    "selman": "Prof. Selman Vefa Yıldırım",
+    "mustafa": "Dr. Mustafa",
+    "isil": "Dr. Işıl İnan Erdoğan",
+    "nerin": "Prof. Nerin Bahçeciler",
+    "neuro": "Pediatric Neurology",
+    "bank": "Question Bank / Supplemental"
+  },
+  "notebooks": {
+    "gastro": "https://notebook.google.com/notebook/7249cc21-641b-49a1-9d28-153282daaa1c?authuser=1",
+    "cardio": "https://notebook.google.com/notebook/6f61155d-7623-4d76-a6d3-2629aff8bfa5?authuser=1",
+    "neuro": "https://notebook.google.com/notebook/ea0e952b-2745-4ac7-b0f9-6708bfa19c4e?authuser=1",
+    "neonate": "https://notebook.google.com/notebook/15c2c315-ae28-4921-bd0e-f179477bc8b4?authuser=1",
+    "nephro": "https://notebook.google.com/notebook/2ba73004-8f3d-4dde-b3c0-fb2feb471995?authuser=1",
+    "immu": "https://notebook.google.com/notebook/fb6686ab-ce27-40eb-aab7-67265f1bcc91?authuser=1",
+    "endo": "https://notebook.google.com/notebook/c3685425-7183-4a90-9716-9c3e42a7b7c4?authuser=1"
+  },
+  "notebookBySubject": {
+    "gi": "gastro",
+    "card": "cardio",
+    "nrl": "neuro",
+    "neo": "neonate",
+    "emg": "neonate",
+    "neph": "nephro",
+    "rheum": "nephro",
+    "immu": "immu",
+    "fun": "immu",
+    "endo": "endo"
+  }
+}

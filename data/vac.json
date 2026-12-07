@@ -1,0 +1,422 @@
+{
+  "lesson": {
+    "id": "vac",
+    "s": "fun",
+    "dr": "mustafa",
+    "dn": 1,
+    "sn": "Vaccinations",
+    "c": "#d9486b",
+    "n": "Vaccination practice",
+    "see": [
+      [
+        "ns",
+        "Nephrotic (infections)"
+      ],
+      [
+        "ana",
+        "Anaphylaxis"
+      ]
+    ],
+    "kn": [
+      [
+        "+2–8 °C",
+        "Cold chain",
+        "never freeze toxoids"
+      ],
+      [
+        "4 wk",
+        "Live vaccines",
+        "if not same day"
+      ],
+      [
+        "4 wk",
+        "After measles",
+        "before BCG"
+      ],
+      [
+        "≥3 mo",
+        "After IG / immunosuppression",
+        ""
+      ],
+      [
+        "2 cm",
+        "Between sites",
+        "same limb"
+      ],
+      [
+        "<38.5 °C",
+        "Mild illness",
+        "not a contraindication"
+      ]
+    ],
+    "o": "Know vaccine types, spacing rules, true vs false contraindications and the TRNC/Turkey schedule.",
+    "a": "Analogy: vaccines are training drills for the immune system. Live ones are full-contact drills (avoid in weak teams); killed ones are classroom drills (safe for all).",
+    "one": [
+      "*Live: BCG, OPV, MMR, varicella, rotavirus, yellow fever; avoid in pregnancy and immunosuppression",
+      "*Inactivated: toxoids (diphtheria, tetanus), whole-cell (HepA, IPV), subunit (HepB, aP), split (flu), polysaccharide/conjugate (PCV, Hib, meningococcal), mRNA/vector",
+      "*KKTC (TRNC) 2026 Schedule: Birth HepB · 2, 4, 6 mo DTaP-IPV-Hib-HepB + PCV · 12 mo PCV booster, MMR, Varicella · 18 mo DTaP-IPV-Hib, HepA · 24 mo HepA · 4 y DTaP-IPV, MMR, Varicella · 10 y dT/Tdap · 13–14 y dT, HPV",
+      "*Several vaccines can be given same day with separate syringes and limbs (≥2 cm apart); don’t mix except pentavalent",
+      "*Two live parenteral vaccines: same day or ≥4 weeks apart; after measles vaccine/disease wait 4 weeks before BCG; BCG first → no wait",
+      "*NOT contraindications: mild illness <38.5 °C, antibiotics, allergy/asthma, prematurity, malnutrition, CP, family history, neonatal jaundice; true: anaphylaxis to a component, live vaccines in immunosuppression/pregnancy",
+      "Infants: IM in anterolateral thigh; adjuvanted vaccines deep IM (not SC); HepB never gluteal",
+      "Too-early doses are invalid; delays don’t restart the series",
+      "Immunosuppressive therapy: vaccinate ≥3 mo after; immunoglobulin: ≥3 mo interval; transplant: ≥6 mo after, live vaccines ≥1 mo before",
+      "HepB: birth dose; baby of HBsAg+ mother: within 12 h + HBIG; test response after vaccination in those infants, dialysis, HIV, sharps exposure",
+      "Post-exposure: varicella 96–120 h, measles 72 h, HepA 10–14 d; HepB, rabies, tetanus immediately with immunoglobulin",
+      "Catch-up ≥6 y: Visit 1 (Td, OPV, HepB, MMR) → 1 mo later (Td, OPV, HepB, MMR) → 8 mo later (Td, OPV, HepB)",
+      "Pneumococcal vaccine recommended in nephrotic syndrome and chronic kidney disease; Td every 10 y; HPV 9–13 y (2 doses <15 y)"
+    ],
+    "tr": [
+      "Tempting wrong answer: ‘a cold or on antibiotics → postpone.’ Mild illness under 38.5 °C is not a contraindication.",
+      "Look-alike: two live vaccines are fine on the same day, but if separate they need 4 weeks."
+    ],
+    "cf": [
+      "🚩 Turkey 2020 schedule gives BCG at 2 mo and HepB at 0, 1, 6 mo; KKTC 2026 uses hexavalent (DTaP-IPV-Hib-HepB) at 2, 4, 6 mo and OPV only for WHO polio-risk regions."
+    ],
+    "ck": [
+      [
+        "Live vaccine spacing?",
+        "Same day or ≥4 weeks"
+      ],
+      [
+        "Measles then BCG?",
+        "Wait 4 weeks"
+      ]
+    ],
+    "at": [
+      [
+        "Infant IM Injection Site (Anterolateral Thigh)",
+        "Vastus lateralis in the anterolateral thigh is the mandatory IM injection site in infants; Hep B is never given gluteally.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d9486b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23d9486b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23d9486b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23d9486b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EVACCINE%20INJECTION%20SITE%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%89%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EVastus%20Lateralis%20%28Anterolateral%20Thigh%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EMandatory%20infant%20IM%20site%20%C2%B7%20Never%20inject%20Hep%20B%20gluteally%3C/text%3E%3C/svg%3E",
+        "Recommended intramuscular injection site for a 2-month-old infant receiving DTaP-IPV-Hib-HepB + PCV. Name the anatomical muscle/site."
+      ],
+      [
+        "BCG Vaccine Scar (Left Deltoid)",
+        "Intradermal live-attenuated Mycobacterium bovis vaccine; wait ≥4 weeks if measles vaccine/infection occurred first.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/BCG_scar.jpg?width=640",
+        "Classic left upper-arm scar from a live-attenuated vaccine. How long must you wait after measles vaccine before giving this vaccine?"
+      ]
+    ],
+    "mc": [
+      [
+        "Live vaccine spacing & Measles → BCG rule",
+        [
+          "Live measles vaccine or natural measles infection",
+          "Transient T-lymphocyte suppression",
+          "Giving BCG within 4 weeks reduces cellular immune response",
+          "Wait ≥4 weeks after measles before giving BCG",
+          "Same-day parenteral live vaccines OK; otherwise space ≥4 weeks"
+        ],
+        2,
+        "If BCG is given first, no wait is needed; if measles is first, wait 4 weeks."
+      ]
+    ],
+    "lk": [
+      [
+        "KKTC 2026 National Schedule",
+        [
+          "Age",
+          "Vaccines"
+        ],
+        [
+          [
+            "Birth",
+            "Hep B"
+          ],
+          [
+            "2, 4, 6 mo",
+            "DTaP-IPV-Hib-HepB + PCV"
+          ],
+          [
+            "12 mo",
+            "PCV booster, MMR, Varicella"
+          ],
+          [
+            "18 mo",
+            "DTaP-IPV-Hib, Hep A"
+          ],
+          [
+            "24 mo",
+            "Hep A (2nd)"
+          ],
+          [
+            "4 y",
+            "DTaP-IPV, MMR (2nd), Varicella (2nd)"
+          ],
+          [
+            "10–14 y",
+            "Tdap/dT, HPV (2 doses)"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Live vaccines?",
+        "BCG, OPV, MMR, varicella, rotavirus, yellow fever"
+      ],
+      [
+        "Cold chain?",
+        "+2–8 °C"
+      ],
+      [
+        "Not contraindications?",
+        "Mild illness, antibiotics, allergy, prematurity, malnutrition"
+      ],
+      [
+        "Post-exposure varicella?",
+        "Within 96–120 h"
+      ],
+      [
+        "After immunosuppressive therapy?",
+        "≥3 months"
+      ],
+      [
+        "Needle site infants?",
+        "Anterolateral thigh"
+      ]
+    ],
+    "rp": [
+      "Slide ‘Footnotes to remember’: all vaccines are safe at the same visit; longer spacing doesn’t reduce effect; too-close doses may.",
+      "live vs inactivated · 4 weeks · cold chain",
+      "🧠 Invented: Live = Leave 4 weeks."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nVaccination Practice & Immunization Rules\n1. Vaccine Categories\n• Live attenuated: BCG, OPV, MMR, Varicella, Rotavirus, Yellow fever (contraindicated in pregnancy & severe immunosuppression)\n• Inactivated / Subunit / Toxoid / Conjugate: HepB, HepA, IPV, DTaP/Tdap/dT, PCV, Hib, Meningococcal, Influenza, HPV\n\n2. Administration & Spacing Rules\n• Cold chain: +2 to +8 °C (never freeze toxoids/adjuvanted vaccines)\n• Infants: IM in anterolateral thigh; never inject HepB into the gluteal region; ≥2 cm apart if same limb\n• Two live parenteral vaccines: give on the SAME day OR space ≥4 weeks apart\n• Measles → BCG rule: wait ≥4 weeks after measles vaccine or natural measles before giving BCG (if BCG is given first, no wait is needed)\n• Post-immunosuppression or immunoglobulin: wait ≥3 months\n\n3. Contraindications (True vs. False)\n• True: severe anaphylaxis to a vaccine component; live vaccines in pregnancy or immunodeficiency\n• FALSE (safe to vaccinate): mild illness <38.5 °C, current antibiotic therapy, mild allergy/asthma, prematurity, malnutrition, cerebral palsy, neonatal jaundice"
+  },
+  "questions": [
+    {
+      "id": "q33",
+      "l": "vac",
+      "v": "Which statement about vaccines is TRUE?",
+      "o": [
+        "Live vaccines should be given 1 week apart",
+        "Measles vaccine is a dead vaccine",
+        "MMR and varicella should not be given at the same time",
+        "Meningococcal vaccines are not given before 1 year",
+        "Live vaccines can be given at the same time"
+      ],
+      "a": 4,
+      "r": [
+        "Same day or ≥4 weeks.",
+        "Measles is live.",
+        "Live vaccines may be given together.",
+        "Infants can receive it (notes).",
+        "Right: two live parenteral vaccines may be given simultaneously (lecture)."
+      ],
+      "g": "Live-vaccine spacing",
+      "one": "Live vaccines: same day or ≥4 weeks apart.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b1",
+      "l": "vac",
+      "v": "An 11-year-old girl brought to emergency department after falling off bicycle on trail in forest. Has few minor wounds, some contain dirt or tree debris. She is up-to-date on vaccines. What treatment should she receive?",
+      "o": [
+        "Tetanus vaccine only",
+        "Diphtheria vaccine only",
+        "Tetanus and diphtheria (Td) vaccine only",
+        "Td vaccine + tetanus immune globulin (TIG)",
+        "TIG only"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Tetanus vaccine only' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Diphtheria vaccine only' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Correct (Vaccinations): 'Tetanus and diphtheria (Td) vaccine only' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Td vaccine + tetanus immune globulin (TIG)' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'TIG only' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Tetanus and diphtheria (Td) vaccine only.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b2",
+      "l": "vac",
+      "v": "Which one of the following is not a sign for B CELL immune deficiency?",
+      "o": [
+        "Recurrent fungal, viral and mycobacterial infections",
+        "Fatal reactions after live virus or BCG vaccination",
+        "Failure to thrive",
+        "Diarrhea and weight loss",
+        "Symptoms starting after 5 months of age"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vaccinations): 'Recurrent fungal, viral and mycobacterial infections' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Fatal reactions after live virus or BCG vaccination' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Failure to thrive' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Diarrhea and weight loss' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Symptoms starting after 5 months of age' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Recurrent fungal, viral and mycobacterial infections.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b3",
+      "l": "vac",
+      "v": "Which of the following statements regarding vaccination is false?",
+      "o": [
+        "If there is a history of anaphylactic reaction to a substance inside the vaccine, this vaccine is strictly not applied to children",
+        "Premature infants with birth weight over 2,000 grams are vaccinated according to vaccination scheme applied to mature babies",
+        "A patient with upper respiratory tract infection, live vaccines are not contraindicated",
+        "Two live vaccines, on the same day, can be not applied from different places",
+        "Diphtheria-pertussis-tetanus (DBT) is not contraindicated in patients with immunodeficiency"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'If there is a history of anaphylactic reaction to a substance inside the vaccine, this vaccine is strictly not applied to children' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Premature infants with birth weight over 2,000 grams are vaccinated according to vaccination scheme applied to mature babies' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Correct (Vaccinations): 'A patient with upper respiratory tract infection, live vaccines are not contraindicated' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Two live vaccines, on the same day, can be not applied from different places' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Diphtheria-pertussis-tetanus (DBT) is not contraindicated in patients with immunodeficiency' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: A patient with upper respiratory tract infection, live vaccines are not contraindicated.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b4",
+      "l": "vac",
+      "v": "Which of the following statements is true about vaccines?",
+      "o": [
+        "Live vaccines should be administered 1 week apart",
+        "Measles vaccine is a dead vaccine",
+        "MMR vaccine and Chickenpox vaccine should not be administered at the same time",
+        "Vaccines of N. meningitidis are not given before 1 year of age",
+        "Live vaccines can be given at the same time"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vaccinations): 'Live vaccines should be administered 1 week apart' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Measles vaccine is a dead vaccine' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'MMR vaccine and Chickenpox vaccine should not be administered at the same time' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Vaccines of N. meningitidis are not given before 1 year of age' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Live vaccines can be given at the same time' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Live vaccines should be administered 1 week apart.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b5",
+      "l": "vac",
+      "v": "Which of the following is true about vaccines?",
+      "o": [
+        "Live vaccines should be administered 1 week apart",
+        "Measles vaccine is a dead vaccine",
+        "MMR vaccine and Chickenpox vaccine should not be administered at the same time",
+        "Vaccines of N. meningitidis are not given before 1 year of age",
+        "Live vaccines can be given at the same time"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vaccinations): 'Live vaccines should be administered 1 week apart' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Measles vaccine is a dead vaccine' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'MMR vaccine and Chickenpox vaccine should not be administered at the same time' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Vaccines of N. meningitidis are not given before 1 year of age' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Live vaccines can be given at the same time' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Live vaccines should be administered 1 week apart.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b6",
+      "l": "vac",
+      "v": "Which vaccine is contraindicated in pregnancy?",
+      "o": [
+        "Influenza",
+        "Hepatitis B",
+        "Rubella",
+        "Tetanus",
+        "Typhoid"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Influenza' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Hepatitis B' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Rubella' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Correct (Vaccinations): 'Tetanus' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'Typhoid' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Tetanus.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_b7",
+      "l": "vac",
+      "v": "A 6-month-old baby boy brought to pediatric health clinic for routine check-ups and vaccinations. Which is wrong from the following supplementary feeding suggestions?",
+      "o": [
+        "New nutrients are mixed with other foods in every 3-4 days",
+        "Feeding with iron-rich foods",
+        "The new food should not be insisted for the baby to eat who rejected or show an allergic reaction to it",
+        "Baby's feeding starts with fish",
+        "Starting additional nutrition because the baby's growth is sufficient"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'New nutrients are mixed with other foods in every 3-4 days' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Correct (Vaccinations): 'Feeding with iron-rich foods' matches the diagnostic/management criterion in Vaccination practice.",
+        "Incorrect here: 'The new food should not be insisted for the baby to eat who rejected or show an allergic reaction to it' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Baby's feeding starts with fish' applies to a different clinical situation or entity rather than this Vaccinations criterion.",
+        "Incorrect here: 'Starting additional nutrition because the baby's growth is sufficient' applies to a different clinical situation or entity rather than this Vaccinations criterion."
+      ],
+      "g": "Vaccinations past-paper application",
+      "one": "Vaccinations: Feeding with iron-rich foods.",
+      "src": "bank"
+    },
+    {
+      "id": "vac_m1",
+      "l": "vac",
+      "v": "In Vaccination practice (Vaccinations), live vaccine spacing?",
+      "o": [
+        "75 (cm at 1 y: birth ~50 cm)",
+        "<2 / >4 (Phe mg/dL: normal / refer)",
+        "Same day or ≥4 weeks",
+        "3.5 vs 1 g/100 mL",
+        "Not suitable"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Healthy kids check (Key benchmark for cm at 1 y), not Vaccinations.",
+        "Incorrect: this applies to Healthy kids check (Key benchmark for Phe mg/dL), not Vaccinations.",
+        "Correct: directly matches Vaccinations (Live vaccine spacing).",
+        "Incorrect: this applies to Nutrition (Cow milk protein vs human), not Vaccinations.",
+        "Incorrect: this applies to Nutrition (Cow/goat milk before 1 y), not Vaccinations."
+      ],
+      "g": "Vaccinations: Live vaccine spacing",
+      "one": "Vaccinations — Live vaccine spacing: Same day or ≥4 weeks.",
+      "src": "mat"
+    },
+    {
+      "id": "vac_m2",
+      "l": "vac",
+      "v": "In Vaccination practice (Vaccinations), measles then BCG?",
+      "o": [
+        "One at a time, gradually",
+        "150 mL/kg/day",
+        "150 (mL/kg/day: formula)",
+        "≥2 in one year",
+        "Wait 4 weeks"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Nutrition (One new food how often), not Vaccinations.",
+        "Incorrect: this applies to Nutrition (Formula volume rule), not Vaccinations.",
+        "Incorrect: this applies to Nutrition (Key benchmark for mL/kg/day), not Vaccinations.",
+        "Incorrect: this applies to Immunodeficiency (Red-flag pneumonias), not Vaccinations.",
+        "Correct: directly matches Vaccinations (Measles then BCG)."
+      ],
+      "g": "Vaccinations: Measles then BCG",
+      "one": "Vaccinations — Measles then BCG: Wait 4 weeks.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

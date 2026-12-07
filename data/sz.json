@@ -1,0 +1,452 @@
+{
+  "lesson": {
+    "id": "sz",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 4,
+    "sn": "Seizures",
+    "c": "#9e3570",
+    "see": [
+      [
+        "nx",
+        "Neurological exam"
+      ],
+      [
+        "fv",
+        "Fever"
+      ]
+    ],
+    "n": "Pediatric & Neonatal Seizures",
+    "kn": [
+      [
+        "53%",
+        "ED seizures",
+        "are febrile seizures"
+      ],
+      [
+        "<15 min",
+        "Simple FS",
+        "generalized, 1×/24 h"
+      ],
+      [
+        "5–30 min",
+        "Early SE",
+        "Status Epilepticus"
+      ],
+      [
+        "20 mg/kg",
+        "Phenobarbital",
+        "neonatal load IV"
+      ],
+      [
+        "0.1 mg/kg",
+        "Lorazepam",
+        "first-line SE (IV)"
+      ],
+      [
+        "50%",
+        "Recurrence",
+        "if first FS <1 y"
+      ]
+    ],
+    "o": "Classify simple vs. complex febrile seizures, run the Status Epilepticus algorithm, and recognise & treat neonatal seizures.",
+    "a": "Analogy: a seizure is an electrical storm in the brain. Simple febrile seizures are brief heat-triggered sparks in a healthy toddler; status epilepticus is a storm that won’t shut off and needs timed benzodiazepine → second-line firebreakers.",
+    "one": [
+      "*Seizure = abnormal neuronal discharge (motor or non-motor); Epilepsy = ≥2 unprovoked seizures >24 h apart",
+      "*Febrile seizures (6 mo–6 y, peak 18–24 mo): 2–8% of kids <5 y; commonest triggers = viral URTI, Roseola, AOM",
+      "*Simple FS: <15 min, generalized, once in 24 h, normal neurology. Complex FS: ≥15 min, focal, >1× in 24 h, or prior neuro abnormality",
+      "*FS work-up: consider LP especially <12 mo (meningeal signs unreliable); EEG only for complex FS; imaging only if ↑ICP, trauma, or focal neuro deficit",
+      "*FS management: treat fever source; NO routine prophylactic anticonvulsants for simple FS; frequent FS (3/6 mo or 4/y) → intermittent rectal/PO diazepam 0.3 mg/kg",
+      "*FS prognosis: recurrence 50% if onset <1 y (30% if >1 y); epilepsy risk 1–2% (up to 9% with ≥2 risk factors: family Hx of epilepsy, complex FS, abnormal development)",
+      "*Status Epilepticus (SE) algorithm: 0–5 min ABCs + check glucose (<60 → D25W 2 mL/kg ≥2 y or D12.5W 4 mL/kg <2 y); 5–20 min Benzodiazepine (IM midazolam, IV lorazepam 0.1 mg/kg, IV diazepam 0.15–0.2 mg/kg); 20–40 min Second-line (IV fosphenytoin 20 mg PE/kg, valproate 40 mg/kg, levetiracetam 60 mg/kg, or phenobarbital 15 mg/kg); 40–60 min anesthetic infusion + EEG",
+      "*Neonatal seizures (0–28 d term): highest incidence of any age; immature CNS cannot sustain generalized tonic-clonic seizures; types = Subtle (most common in preterm: eye deviation, lip smacking, apnea, pedaling), Tonic (preterm), Clonic (term, focal), Myoclonic (rare)",
+      "*Jitteriness vs Seizure: Jitteriness = stimulus-sensitive tremor, stops with passive flexion, NO eye deviation, NO autonomic changes",
+      "*Neonatal seizure acute Rx: fix cause first (glucose 10% 2 mL/kg, Ca gluconate, MgSO₄, pyridoxine B6 50–100 mg); if not metabolic → Phenobarbital 20 mg/kg IV load first-line, then phenytoin 20 mg/kg or lorazepam",
+      "Neonatal prognosis depends on EEG background (normal ≤10% sequelae vs severe ≥90% sequelae) and underlying etiology (HIE #1)"
+    ],
+    "tr": [
+      "Tempting wrong answer: starting continuous anticonvulsants for a simple febrile seizure, or saying complex FS is more common. Most FS are simple and need NO prophylaxis.",
+      "Look-alike: jitteriness (stops when you hold the limb flexed, no eye changes) vs true neonatal seizure."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Simple vs Complex febrile seizure cutoffs?",
+        "Simple: <15 min, generalized, once/24 h, normal neuro; Complex: ≥15 min, focal, >1/24 h, or neuro deficit"
+      ],
+      [
+        "First-line drug for neonatal seizures (after ruling out hypoglycemia)?",
+        "IV Phenobarbital 20 mg/kg"
+      ]
+    ],
+    "at": [
+      [
+        "Neonatal EEG Burst-Suppression / Seizure Pattern",
+        "Neonatal seizure prognosis hinges on EEG background (normal ≤10% sequelae vs. severe burst-suppression ≥90% sequelae) and underlying etiology (HIE #1).",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%239e3570%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%239e3570%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%239e3570%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%239e3570%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ENEONATAL%20EEG%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%93%88%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ENeonatal%20EEG%20Background%20%26amp%3B%20Seizure%20Pattern%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ENormal%20background%20%E2%89%A410%25%20sequelae%20vs.%20burst-suppression%20%E2%89%A590%25%3C/text%3E%3C/svg%3E",
+        "Newborn with subtle eye deviation and lip-smacking movements; passive limb flexion does NOT stop the episodes. Name the 1st-line IV anticonvulsant & dose."
+      ]
+    ],
+    "mc": [
+      [
+        "Convulsive Status Epilepticus Timeline",
+        [
+          "0–5 min: ABCs, O₂, ECG, fingerstick glucose (treat if <60)",
+          "5–20 min: Benzodiazepine (IM midazolam, IV lorazepam, or IV diazepam)",
+          "20–40 min: Second-line IV (fosphenytoin, valproate, levetiracetam, or phenobarbital)",
+          "40–60 min: Refractory SE → anesthetic infusion (midazolam/propofol/thiopental) + continuous EEG"
+        ],
+        1,
+        "Early benzodiazepine termination prevents established and refractory status epilepticus."
+      ]
+    ],
+    "lk": [
+      [
+        "Simple vs Complex Febrile Seizure",
+        [
+          "Feature",
+          "Simple",
+          "Complex"
+        ],
+        [
+          [
+            "Duration",
+            "<15 min",
+            "≥15 min"
+          ],
+          [
+            "Type",
+            "Generalized",
+            "Focal"
+          ],
+          [
+            "Frequency",
+            "Once in 24 h",
+            ">1 in 24 h"
+          ],
+          [
+            "Prior neurology",
+            "Normal",
+            "Abnormal (e.g., CP)"
+          ],
+          [
+            "EEG needed?",
+            "No",
+            "Yes"
+          ]
+        ]
+      ],
+      [
+        "Jitteriness vs Neonatal Seizure",
+        [
+          "Feature",
+          "Jitteriness",
+          "Seizure"
+        ],
+        [
+          [
+            "Eye deviation",
+            "No",
+            "Yes"
+          ],
+          [
+            "Stimulus-sensitive",
+            "Yes",
+            "No"
+          ],
+          [
+            "Movement",
+            "Tremor",
+            "Clonic jerking"
+          ],
+          [
+            "Stops with passive flexion",
+            "Yes",
+            "No"
+          ],
+          [
+            "Autonomic changes",
+            "No",
+            "Yes"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Definition of epilepsy?",
+        "≥2 unprovoked seizures >24 hours apart"
+      ],
+      [
+        "Peak age of febrile seizures?",
+        "18–24 months (range 6 mo–6 y)"
+      ],
+      [
+        "3 features of simple febrile seizure?",
+        "<15 min, generalized, once in 24 h (+ normal neuro)"
+      ],
+      [
+        "When to consider LP in febrile seizure?",
+        "Especially in children <12 months"
+      ],
+      [
+        "SE first-line therapy (5–20 min)?",
+        "Benzodiazepine (lorazepam, diazepam, or IM midazolam)"
+      ],
+      [
+        "SE second-line options (20–40 min)?",
+        "Fosphenytoin, valproate, levetiracetam, or phenobarbital"
+      ],
+      [
+        "How to stop jitteriness on exam?",
+        "Passive flexion of the limb"
+      ],
+      [
+        "First-line AED for neonatal seizures?",
+        "IV Phenobarbital 20 mg/kg"
+      ]
+    ],
+    "rp": [
+      "Slides stress: simple vs complex FS criteria, AES timed Status Epilepticus algorithm, and jitteriness vs subtle neonatal seizures.",
+      "simple vs complex · 15 min · lorazepam · phenobarbital 20 mg/kg · jitteriness",
+      "🧠 Invented: 0-5 Stabilize, 5-20 Benzo, 20-40 Second-line, 40-60 Sleep (anesthesia)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Pediatric seizures\n1. Definitions & 2. Epidemiology\n• Seizure: Abnormal electrical activity → motor, sensory, autonomic, or behavioral symptoms.\n• Epilepsy: ≥2 unprovoked seizures >24 hrs apart (occurs in 0.5-1% of children; 50% of childhood seizures are febrile).\n\n3. Febrile Seizures (6 mo - 6 yrs, peak 18-24 months)\n• Simple Febrile Seizure: <15 mins, generalized, single event in 24 hrs, normal development. Rx: antipyretics only (NO prophylactic anticonvulsants).\n• Complex Febrile Seizure: ≥15 mins, focal, >1 in 24 hrs, or abnormal baseline neurologic exam (e.g., CP). Consider LP <12 mo; EEG for complex FS.\n• Epilepsy risk: 1-2% general population, up to 9% with ≥2 risk factors (family hx of epilepsy, complex FS, abnormal neuro development).\n\n7. Status Epilepticus (≥5 min continuous or ≥2 seizures without recovery)\n• 0-5 min (Stabilization): ABCs, O₂, ECG, fingerstick glucose (<60 mg/dL → 2 mL/kg D25W ≥2y or 4 mL/kg D12.5W <2y).\n• 5-20 min (Initial Therapy): Benzodiazepine — IM midazolam, IV lorazepam (0.1 mg/kg), or IV diazepam (0.15-0.2 mg/kg).\n• 20-40 min (Second Therapy): IV fosphenytoin (20 mg PE/kg), valproic acid (40 mg/kg), levetiracetam (60 mg/kg), or phenobarbital (15 mg/kg).\n• 40-60 min (Third Therapy): Anesthetic infusion (midazolam, propofol, thiopental, pentobarbital) + continuous EEG.\n\n8–11. Neonatal Seizures (<28 days) & Jitteriness\n• Immature CNS cannot sustain synchronized generalized seizures: Subtle (most common in preterm: eye deviation, oral movements, apnea, pedaling), Tonic (preterm), Clonic (term), Myoclonic (rare, poor prognosis).\n• Jitteriness vs. Seizure: Jitteriness has NO eye deviation, IS stimulus-sensitive, tremor movement, CEASES with passive flexion, NO autonomic changes.\n• Neonatal Seizure Rx: Fix glucose/Ca/Mg/Pyridoxine B6 (100 mg IV) first; first-line AED = Phenobarbital 20 mg/kg IV (then phenytoin, lorazepam)."
+  },
+  "questions": [
+    {
+      "id": "q49",
+      "l": "sz",
+      "v": "Which statement is CORRECT for febrile convulsions?",
+      "o": [
+        "Focal seizures are seen in complex febrile seizures",
+        "Febrile convulsion is a rare cause of pediatric convulsion",
+        "Simple febrile seizures last more than 15 minutes",
+        "Febrile seizures usually occur after 5 years of age",
+        "Most febrile seizures are complex"
+      ],
+      "a": 0,
+      "r": [
+        "Right: focal onset, duration ≥15 min, or >1 in 24 h = complex.",
+        "Commonest cause (53% of ED seizures).",
+        "Simple lasts <15 minutes.",
+        "Usually 6 mo–6 y (peak 18–24 mo).",
+        "Most are simple."
+      ],
+      "g": "Simple vs complex febrile seizures",
+      "one": "Focal, ≥15 min, or >1/24 h = complex febrile seizure.",
+      "src": "bank"
+    },
+    {
+      "id": "q50",
+      "l": "sz",
+      "v": "A 16-month-old girl receives 0.5 mg/kg rectal diazepam and then 0.5 mg/kg IV diazepam for a prolonged seizure. Seizure stops, but 2 minutes later SpO₂ drops to 75% with shallow respirations (10/min). Most likely cause?",
+      "o": [
+        "Encephalitis",
+        "Meningitis",
+        "Airway occlusion",
+        "Ongoing nonconvulsive seizure",
+        "Medication-induced suppression of central respiratory drive"
+      ],
+      "a": 4,
+      "r": [
+        "Does not cause abrupt apnea 2 min after IV diazepam.",
+        "Same.",
+        "Shallow slow respirations (10/min) = central depression, not obstruction.",
+        "Seizure terminated.",
+        "Right: repeated high-dose benzodiazepines suppress central respiratory drive."
+      ],
+      "g": "Benzodiazepine toxicity in SE",
+      "one": "Monitor airway/breathing closely after repeated benzodiazepines.",
+      "src": "bank"
+    },
+    {
+      "id": "sz_b1",
+      "l": "sz",
+      "v": "Which of the following statements is correct for Absence epilepsy?",
+      "o": [
+        "Usually seen before 4 years of age",
+        "Seizures last for minutes to hours",
+        "Seizures usually happen once a day",
+        "3Hz spike and wave complexes seen in EEG records",
+        "Seizures are triggered by sleep deprivation"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Usually seen before 4 years of age' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Correct (Seizures): 'Seizures last for minutes to hours' matches the diagnostic/management criterion in Pediatric & Neonatal Seizures.",
+        "Incorrect here: 'Seizures usually happen once a day' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: '3Hz spike and wave complexes seen in EEG records' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Seizures are triggered by sleep deprivation' applies to a different clinical situation or entity rather than this Seizures criterion."
+      ],
+      "g": "Seizures past-paper application",
+      "one": "Seizures: Seizures last for minutes to hours.",
+      "src": "bank"
+    },
+    {
+      "id": "sz_b2",
+      "l": "sz",
+      "v": "In case of a febrile convulsion, which of the following indicates a complex febrile seizure?",
+      "o": [
+        "Lasting less than 15 minutes",
+        "Happening once within 24 hours",
+        "A generalized seizure",
+        "No previous neurological problem",
+        "A focal onset seizure"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Lasting less than 15 minutes' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Happening once within 24 hours' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'A generalized seizure' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'No previous neurological problem' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Correct (Seizures): 'A focal onset seizure' matches the diagnostic/management criterion in Pediatric & Neonatal Seizures."
+      ],
+      "g": "Seizures past-paper application",
+      "one": "Seizures: A focal onset seizure.",
+      "src": "bank"
+    },
+    {
+      "id": "sz_b3",
+      "l": "sz",
+      "v": "A 2-day old, 37-week, 3500g infant born via SVD presents with seizures. Evaluation reveals platelet count 70 × 10³/µL, mildly elevated liver enzymes, head circumference <10%, and CT scan demonstrates periventricular calcifications. History: 3 adult indoor cats, strict vegetarians. Most likely diagnosis?",
+      "o": [
+        "Congenital rubella infection",
+        "Congenital CMV infection",
+        "Congenital toxoplasmosis infection",
+        "Congenital Parvovirus B19 infection",
+        "Congenital herpes simplex virus infection"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Seizures): 'Congenital rubella infection' matches the diagnostic/management criterion in Pediatric & Neonatal Seizures.",
+        "Incorrect here: 'Congenital CMV infection' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Congenital toxoplasmosis infection' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Congenital Parvovirus B19 infection' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Congenital herpes simplex virus infection' applies to a different clinical situation or entity rather than this Seizures criterion."
+      ],
+      "g": "Seizures past-paper application",
+      "one": "Seizures: Congenital rubella infection.",
+      "src": "bank"
+    },
+    {
+      "id": "sz_b4",
+      "l": "sz",
+      "v": "Which one of the following statements is not characteristic for simple febrile seizures?",
+      "o": [
+        "Lasts less than 15 minutes",
+        "Focal Seizures",
+        "Generalized seizures",
+        "Occurs once in a 24-hour period",
+        "No previous neurologic problems"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Seizures): 'Lasts less than 15 minutes' matches the diagnostic/management criterion in Pediatric & Neonatal Seizures.",
+        "Incorrect here: 'Focal Seizures' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Generalized seizures' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'Occurs once in a 24-hour period' applies to a different clinical situation or entity rather than this Seizures criterion.",
+        "Incorrect here: 'No previous neurologic problems' applies to a different clinical situation or entity rather than this Seizures criterion."
+      ],
+      "g": "Seizures past-paper application",
+      "one": "Seizures: Lasts less than 15 minutes.",
+      "src": "bank"
+    },
+    {
+      "id": "sz_m1",
+      "l": "sz",
+      "v": "In Pediatric & Neonatal Seizures (Seizures), simple vs Complex febrile seizure cutoffs?",
+      "o": [
+        "Simple: <15 min, generalized, once/24 h, normal neuro; Complex: ≥15 min, focal, >1/24 h, or neuro deficit",
+        "5k–35k (DMD CK: IU/L (very high))",
+        "Nuchal rigidity (neck stiffness)",
+        "PMN pleocytosis (>80%), glucose <40 mg/dL (<0.31 ratio), elevated protein (100–500)",
+        "6 mo–4 y; basal meningeal enhancement (80%) & tuberculomas"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Seizures (Simple vs Complex febrile seizure cutoffs).",
+        "Incorrect: this applies to Neuromuscular (Key benchmark for DMD CK), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Pathognomonic clinical sign of meningeal irritation), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Classic bacterial meningitis CSF triad), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Typical age & MRI finding of TB meningitis), not Seizures."
+      ],
+      "g": "Seizures: Simple vs Complex febrile seizure cutoffs",
+      "one": "Seizures — Simple vs Complex febrile seizure cutoffs: Simple: <15 min, generalized, once/24 h, normal neuro; Complex: ≥15 min, focal, >1/24 h, or neuro deficit.",
+      "src": "mat"
+    },
+    {
+      "id": "sz_m2",
+      "l": "sz",
+      "v": "In Pediatric & Neonatal Seizures (Seizures), first-line drug for neonatal seizures (after ruling out hypoglycemia)?",
+      "o": [
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)",
+        "Hypertension, bradycardia, irregular breathing",
+        "IV Phenobarbital 20 mg/kg",
+        "<40 mg/dL (Bacterial CSF: glucose (<0.31 ratio))",
+        "6–8% (Herniation: delay LP if ↑ ICP)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Empiric IV antibiotic for bacterial meningitis >3 months), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Cushing triad of brainstem compression), not Seizures.",
+        "Correct: directly matches Seizures (First-line drug for neonatal seizures (after ruling out hypoglycemia)).",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Bacterial CSF), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Herniation), not Seizures."
+      ],
+      "g": "Seizures: First-line drug for neonatal seizures (after ruling out hypoglycemia)",
+      "one": "Seizures — First-line drug for neonatal seizures (after ruling out hypoglycemia): IV Phenobarbital 20 mg/kg.",
+      "src": "mat"
+    },
+    {
+      "id": "sz_m3",
+      "l": "sz",
+      "v": "In Pediatric & Neonatal Seizures (Seizures), definition of epilepsy?",
+      "o": [
+        "10–20% (Waterhouse-F.: meningococcal shock)",
+        "6 mo–4 y (TB meningitis: subacute 1–3 wk + basal MRI)",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBC/mm³)",
+        "Encephalopathy + multifocal CNS deficits",
+        "≥2 unprovoked seizures >24 hours apart"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Key benchmark for Waterhouse-F.), not Seizures.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for TB meningitis), not Seizures.",
+        "Incorrect: this applies to Postinfectious CNS (CSF hallmark of GBS), not Seizures.",
+        "Incorrect: this applies to Postinfectious CNS (Mandatory clinical feature for diagnosing ADEM), not Seizures.",
+        "Correct: directly matches Seizures (Definition of epilepsy)."
+      ],
+      "g": "Seizures: Definition of epilepsy",
+      "one": "Seizures — Definition of epilepsy: ≥2 unprovoked seizures >24 hours apart.",
+      "src": "mat"
+    },
+    {
+      "id": "sz_m4",
+      "l": "sz",
+      "v": "In Pediatric & Neonatal Seizures (Seizures), peak age of febrile seizures?",
+      "o": [
+        "Autonomic disturbances (followed by respiratory failure)",
+        "18–24 months (range 6 mo–6 y)",
+        "Brain MRI T2 / FLAIR (CT is often normal)",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBCs/mm³), more prominent after the 1st week",
+        "2× ULN (GBS CSF protein: <10 WBC (albuminocytologic))"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Postinfectious CNS (Leading cause of death in GBS), not Seizures.",
+        "Correct: directly matches Seizures (Peak age of febrile seizures).",
+        "Incorrect: this applies to Postinfectious CNS (Best imaging modality for ADEM (vs CT)), not Seizures.",
+        "Incorrect: this applies to Postinfectious CNS (What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak), not Seizures.",
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for GBS CSF protein), not Seizures."
+      ],
+      "g": "Seizures: Peak age of febrile seizures",
+      "one": "Seizures — Peak age of febrile seizures: 18–24 months (range 6 mo–6 y).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

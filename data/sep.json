@@ -1,0 +1,419 @@
+{
+  "lesson": {
+    "id": "sep",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 4,
+    "sn": "Neonatal sepsis",
+    "c": "#b8336a",
+    "see": [
+      [
+        "fv",
+        "Fever"
+      ],
+      [
+        "rdn",
+        "RD in Newborn"
+      ]
+    ],
+    "n": "Neonatal Sepsis & Meningitis",
+    "kn": [
+      [
+        "0–6 d",
+        "Early-onset",
+        "vertical; respiratory"
+      ],
+      [
+        "≥7 d",
+        "Late-onset",
+        "nosocomial/horizontal"
+      ],
+      [
+        "Blood Cx",
+        "Gold standard",
+        "positive in 24–48 h"
+      ],
+      [
+        "I:T >0.2",
+        "Neutrophil ratio",
+        "strong sepsis clue"
+      ],
+      [
+        "Amp+Gent",
+        "Empiric Rx",
+        "or Amp + Cefotaxime"
+      ],
+      [
+        "2 / 3 wk",
+        "Meningitis Rx",
+        "Gram+ / Gram− min"
+      ]
+    ],
+    "o": "Differentiate early vs. late-onset neonatal sepsis, order the right work-up, and treat sepsis and neonatal meningitis.",
+    "a": "Analogy: early-onset sepsis arrives with the baby from the birth canal (fast, fulminant, lung-focused); late-onset sneaks in from the NICU or home after day 7 (irritability, fever, meningitis).",
+    "one": [
+      "*Neonatal sepsis = systemic illness in the first month; incidence 1–5/1000 live births (13–27/1000 in <1500 g)",
+      "*Early-onset (birth–day 6): vertical transmission, maternal obstetric complications, respiratory distress/apnea, pneumonia/sepsis; intrapartum antibiotics reduce GBS EOS by 85–90%",
+      "*Late-onset (day 7–3 mo): nosocomial/horizontal, irritability, fever, poor feeding, sepsis/meningitis/osteoarthritis; intrapartum prophylaxis has NO effect",
+      "*Primary pathogens: GBS, E. coli (2nd commonest; very common in VLBW), Listeria monocytogenes (raw milk/cabbage/deli meats, maternal flu-like illness), S. aureus, Enterococcus, H. influenzae",
+      "*Nosocomial pathogens: S. epidermidis, Pseudomonas, Klebsiella, Serratia, Proteus",
+      "*Risk factors: chorioamnionitis, PROM ≥18 h, maternal fever, prematurity/LBW, resuscitation at birth, invasive procedures, galactosemia",
+      "*Gold standard: blood culture (48 h rules out negative); LP is gold standard for neonatal meningitis (GBS meningitis can occur even with a negative blood culture)",
+      "*Labs: WBC <4,000 or >20,000, neutropenia (best predictor), I:T ratio >0.2, platelets <100,000; procalcitonin rises at 4 h (superior early marker) vs CRP peaks 12–24 h",
+      "*Empiric therapy: Ampicillin + Aminoglycoside (Gentamicin) OR Ampicillin + 3rd-gen cephalosporin (Cefotaxime); proven bacteremia without meningitis = 7–10 days",
+      "*Neonatal meningitis: mortality 30%, morbidity 50%; treat ≥2 wk for Gram+ and ≥3 wk for Gram−; repeat CSF on day 3",
+      "Supportive care: O₂/MV, volume/pressors, FFP/cryo for DIC, phenobarbital for seizures"
+    ],
+    "tr": [
+      "Tempting wrong answer: Neisseria meningitidis as a newborn meningitis agent. Newborn meningitis is GBS, E. coli, and Listeria.",
+      "Look-alike: CRP is great for tracking duration, but Procalcitonin rises earlier (4 h vs 12–24 h)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Gold standard for neonatal sepsis vs meningitis?",
+        "Blood culture for sepsis; Lumbar puncture (CSF) for meningitis"
+      ],
+      [
+        "Minimum meningitis antibiotic duration?",
+        "2 weeks Gram+; 3 weeks Gram−"
+      ]
+    ],
+    "at": [
+      [
+        "Neonatal Lumbar Puncture (L3–L4 / L4–L5)",
+        "Gold standard for diagnosing neonatal meningitis; repeat CSF on day 3 of therapy. Treat ≥2 wk Gram+ and ≥3 wk Gram−.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b8336a%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b8336a%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b8336a%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b8336a%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECSF%20DIAGNOSTICS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%89%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ENeonatal%20Lumbar%20Puncture%20%28L3%E2%80%93L4%20/%20L4%E2%80%93L5%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EGold%20standard%20for%20meningitis%20%C2%B7%20Repeat%20CSF%20on%20Day%203%20of%20Rx%3C/text%3E%3C/svg%3E",
+        "Diagnostic procedure required in late-onset neonatal sepsis or bulging fontanel/seizures. Name the anatomical interspace & minimum Gram− antibiotic duration."
+      ],
+      [
+        "Group B Streptococcus (Streptococcus agalactiae) Gram Stain",
+        "Gram-positive cocci in chains—#1 cause of early-onset neonatal sepsis and meningitis; prevented by intrapartum penicillin/ampicillin.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Streptococcus_agalactiae_01.jpg?width=640",
+        "Gram stain from a newborn blood culture after PROM >18 h and maternal fever. Name the #1 organism & empiric antibiotic regimen."
+      ]
+    ],
+    "mc": [
+      [
+        "Inflammatory cascade in neonatal sepsis",
+        [
+          "Vertical (GBS/E. coli/Listeria) or nosocomial invasion",
+          "Macrophage activation by bacterial wall/toxins",
+          "Release of IL-6, IL-8, TNF-α",
+          "↑ Vascular permeability, ↓ myocardial contractility, clotting activation (DIC)",
+          "Respiratory distress, apnea, shock, metabolic acidosis"
+        ],
+        0,
+        "Intrapartum antibiotic prophylaxis prevents 85–90% of early-onset GBS; empiric Amp + Gent stops progression."
+      ]
+    ],
+    "lk": [
+      [
+        "Early-Onset vs Late-Onset GBS Sepsis",
+        [
+          "Feature",
+          "Early-Onset (0–6 d)",
+          "Late-Onset (7 d–3 mo)"
+        ],
+        [
+          [
+            "Transmission",
+            "Vertical / intrapartum",
+            "Nosocomial / horizontal"
+          ],
+          [
+            "Symptoms",
+            "Respiratory distress, apnea",
+            "Irritability, fever, poor feeding"
+          ],
+          [
+            "Main syndromes",
+            "Pneumonia, sepsis",
+            "Sepsis, meningitis, osteoarthritis"
+          ],
+          [
+            "Intrapartum Abx effect",
+            "Reduces by 85–90%",
+            "No effect"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Early vs late-onset cutoff?",
+        "Early: birth–day 6; Late: ≥7 days"
+      ],
+      [
+        "Top 3 primary neonatal sepsis pathogens?",
+        "GBS, E. coli, Listeria monocytogenes"
+      ],
+      [
+        "Top nosocomial pathogen?",
+        "Staph. epidermidis (+ Pseudomonas, Klebsiella)"
+      ],
+      [
+        "Best hematologic predictor of sepsis?",
+        "Neutropenia (and I:T ratio >0.2)"
+      ],
+      [
+        "Earlier biomarker: CRP or Procalcitonin?",
+        "Procalcitonin (rises at 4 h)"
+      ],
+      [
+        "Empiric neonatal sepsis antibiotics?",
+        "Ampicillin + Gentamicin (or Cefotaxime)"
+      ],
+      [
+        "Gram+ vs Gram− meningitis duration?",
+        "≥2 weeks Gram+; ≥3 weeks Gram−"
+      ],
+      [
+        "PROM risk cutoff?",
+        "≥18 hours"
+      ]
+    ],
+    "rp": [
+      "Slides stress: blood culture is the gold standard, neutropenia & I:T >0.2 are key labs, and repeat CSF on day 3 of meningitis treatment.",
+      "GBS · E. coli · Listeria · I:T >0.2 · Amp+Gent",
+      "🧠 Invented: GEL = GBS, E. coli, Listeria."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neonatal Sepsis\n1. Definition & Incidence\n• Systemic infection in the first month of life (1-5/1000 live births; 13-27/1000 in VLBW <1500 g).\n\n4. Early-Onset Sepsis (EOS) vs. 5. Nosocomial (Late-Onset) Sepsis\n• EOS (First 5-7 days): Fulminant, respiratory symptoms prominent; Pathogens: GBS, E. coli, Listeria monocytogenes (also S. aureus, Enterococcus, H. influenzae).\n• Late-Onset / Nosocomial: Staph. epidermidis, Klebsiella, Pseudomonas, Serratia, Proteus (related to invasive NICU procedures).\n• Risk factors: Chorioamnionitis, PROM ≥18 hours, maternal peripartum fever, prematurity/LBW, resuscitation at birth, galactosemia.\n• GBS Chemoprophylaxis: Maternal fever, preterm labor, ROM ≥18h, previous GBS baby.\n\n7. Diagnosis\n• Blood cultures: Gold standard | Urine culture (late-onset) | CSF culture (if signs of meningitis)\n• CBC findings: WBC <4000 or >20,000/mm³, Neutropenia = best predictor, I:T ratio >0.2, Thrombocytopenia (<100,000/mm³)\n• Acute phase reactants: CRP (peaks 12-24h), Procalcitonin (rises earlier, more sensitive early on), IL-6.\n\n9. Treatment & 11. Neonatal Bacterial Meningitis\n• Empiric Antibiotics: Ampicillin + Gentamicin (or Ampicillin + Cefotaxime). Stop after 48h if negative cultures; Bacteremia: 7-10 days.\n• Neonatal Meningitis Pathogens: <1 week (GBS, E. coli, Listeria); >1 week (S. pneumoniae, H. influenzae).\n• Meningitis Duration: Gram-positive minimum 2 weeks; Gram-negative minimum 3 weeks; Complicated cases 4-6 weeks; repeat CSF analysis on day 3 of therapy."
+  },
+  "questions": [
+    {
+      "id": "q51",
+      "l": "sep",
+      "v": "Which agent is NOT expected to cause acute bacterial meningitis in the newborn period?",
+      "o": [
+        "Klebsiella",
+        "Group B streptococcus",
+        "Neisseria meningitidis",
+        "E. coli",
+        "Listeria monocytogenes"
+      ],
+      "a": 2,
+      "r": [
+        "Gram-negative newborn pathogen.",
+        "Commonest newborn meningitis pathogen.",
+        "Right: N. meningitidis affects older infants/children, not newborns.",
+        "2nd commonest newborn pathogen.",
+        "Classic vertical newborn pathogen."
+      ],
+      "g": "Neonatal vs older-child meningitis pathogens",
+      "one": "Newborn meningitis = GBS, E. coli, Listeria (not N. meningitidis).",
+      "src": "bank"
+    },
+    {
+      "id": "q52",
+      "l": "sep",
+      "v": "An 8-hour-old male born at 35 weeks has poor feeding, temperature instability, and bradycardia. Mother had intrapartum fever to 39°C. After cultures, best empiric regimen?",
+      "o": [
+        "Cefotaxime and oxacillin",
+        "Cefotaxime and piperacillin",
+        "Ampicillin and gentamicin",
+        "Vancomycin with or without gentamicin",
+        "Ampicillin and sulbactam"
+      ],
+      "a": 2,
+      "r": [
+        "Does not cover Listeria.",
+        "Does not cover Listeria.",
+        "Right: covers GBS, E. coli, and Listeria.",
+        "Reserved for nosocomial/MRSA sepsis.",
+        "Not standard neonatal sepsis regimen."
+      ],
+      "g": "Empiric early-onset sepsis treatment",
+      "one": "Early neonatal sepsis = Ampicillin + Gentamicin.",
+      "src": "bank"
+    },
+    {
+      "id": "sep_b1",
+      "l": "sep",
+      "v": "A term baby with suspected early neonatal sepsis, which antibiotic treatment regime is recommended?",
+      "o": [
+        "Ceftriaxone + Gentamycin",
+        "Vancomycin + Gentamycin",
+        "Imipenem + Gentamycin",
+        "Ampicillin + Gentamycin",
+        "Vancomycin + Imipenem"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Ceftriaxone + Gentamycin' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Incorrect here: 'Vancomycin + Gentamycin' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Incorrect here: 'Imipenem + Gentamycin' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Correct (Neonatal sepsis): 'Ampicillin + Gentamycin' matches the diagnostic/management criterion in Neonatal Sepsis & Meningitis.",
+        "Incorrect here: 'Vancomycin + Imipenem' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion."
+      ],
+      "g": "Neonatal sepsis past-paper application",
+      "one": "Neonatal sepsis: Ampicillin + Gentamycin.",
+      "src": "bank"
+    },
+    {
+      "id": "sep_b2",
+      "l": "sep",
+      "v": "Which of the following agents is not expected to be a causative agent for acute bacterial meningitis in newborn period?",
+      "o": [
+        "Klebsiella",
+        "Group B streptococcus",
+        "Neisseria meningitidis",
+        "E. coli",
+        "Listeria monocytogenes"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Klebsiella' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Correct (Neonatal sepsis): 'Group B streptococcus' matches the diagnostic/management criterion in Neonatal Sepsis & Meningitis.",
+        "Incorrect here: 'Neisseria meningitidis' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Incorrect here: 'E. coli' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion.",
+        "Incorrect here: 'Listeria monocytogenes' applies to a different clinical situation or entity rather than this Neonatal sepsis criterion."
+      ],
+      "g": "Neonatal sepsis past-paper application",
+      "one": "Neonatal sepsis: Group B streptococcus.",
+      "src": "bank"
+    },
+    {
+      "id": "sep_m1",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), gold standard for neonatal sepsis vs meningitis?",
+      "o": [
+        "Blood culture for sepsis; Lumbar puncture (CSF) for meningitis",
+        "Distress, bowel sounds in chest, scaphoid abdomen",
+        "<10th / >90th (SGA / LGA: percentile)",
+        "4 mo (ATNR lasts: fencing posture)",
+        "~10% (<1% extensive)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Neonatal sepsis (Gold standard for neonatal sepsis vs meningitis).",
+        "Incorrect: this applies to Newborn exam (Diaphragmatic hernia exam), not Neonatal sepsis.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for SGA / LGA), not Neonatal sepsis.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for ATNR lasts), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (% newborns needing breathing help), not Neonatal sepsis."
+      ],
+      "g": "Neonatal sepsis: Gold standard for neonatal sepsis vs meningitis",
+      "one": "Neonatal sepsis — Gold standard for neonatal sepsis vs meningitis: Blood culture for sepsis; Lumbar puncture (CSF) for meningitis.",
+      "src": "mat"
+    },
+    {
+      "id": "sep_m2",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), minimum meningitis antibiotic duration?",
+      "o": [
+        "C5–C6 (Erb palsy: shoulder abduction/rotation)",
+        "Term, clear fluid, breathing/crying, good tone",
+        "2 weeks Gram+; 3 weeks Gram−",
+        "HR <60 after compressions + ventilation",
+        "Mask, Reposition, Suction, Open mouth, Pressure, Alternative airway"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Key benchmark for Erb palsy), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (4 routine-care questions), not Neonatal sepsis.",
+        "Correct: directly matches Neonatal sepsis (Minimum meningitis antibiotic duration).",
+        "Incorrect: this applies to Resuscitation (When to give epinephrine), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (MR SOPA), not Neonatal sepsis."
+      ],
+      "g": "Neonatal sepsis: Minimum meningitis antibiotic duration",
+      "one": "Neonatal sepsis — Minimum meningitis antibiotic duration: 2 weeks Gram+; 3 weeks Gram−.",
+      "src": "mat"
+    },
+    {
+      "id": "sep_m3",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), early vs late-onset cutoff?",
+      "o": [
+        "0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000)",
+        "<60 bpm despite ventilation",
+        "<100 (HR → PPV: 40–60 breaths/min)",
+        "10 (mL/kg: volume expansion)",
+        "Early: birth–day 6; Late: ≥7 days"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Epinephrine IV dose), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (HR cut-off for compressions), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → PPV), not Neonatal sepsis.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for mL/kg), not Neonatal sepsis.",
+        "Correct: directly matches Neonatal sepsis (Early vs late-onset cutoff)."
+      ],
+      "g": "Neonatal sepsis: Early vs late-onset cutoff",
+      "one": "Neonatal sepsis — Early vs late-onset cutoff: Early: birth–day 6; Late: ≥7 days.",
+      "src": "mat"
+    },
+    {
+      "id": "sep_m4",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), top 3 primary neonatal sepsis pathogens?",
+      "o": [
+        "<60 (HR → compressions: 3:1, 90 + 30/min)",
+        "GBS, E. coli, Listeria monocytogenes",
+        "85–95% (SpO₂ at 10 min: target)",
+        "Ground-glass + air bronchograms + low lung volume",
+        "Check-valve obstruction + surfactant inactivation + PPHN"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → compressions), not Neonatal sepsis.",
+        "Correct: directly matches Neonatal sepsis (Top 3 primary neonatal sepsis pathogens).",
+        "Incorrect: this applies to Resuscitation (Key benchmark for SpO₂ at 10 min), not Neonatal sepsis.",
+        "Incorrect: this applies to RD in Newborn (RDS classic CXR), not Neonatal sepsis.",
+        "Incorrect: this applies to RD in Newborn (MAS mechanism), not Neonatal sepsis."
+      ],
+      "g": "Neonatal sepsis: Top 3 primary neonatal sepsis pathogens",
+      "one": "Neonatal sepsis — Top 3 primary neonatal sepsis pathogens: GBS, E. coli, Listeria monocytogenes.",
+      "src": "mat"
+    },
+    {
+      "id": "sep_m5",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), top nosocomial pathogen?",
+      "o": [
+        "TTN (retained lung fluid)",
+        "Cyanotic CHD or PPHN",
+        "RDS: ground-glass + air bronchograms; TTN: perihilar streaking + fluid in fissures",
+        "Staph. epidermidis (+ Pseudomonas, Klebsiella)",
+        "1–3 d (RDS peak: then diuretic phase)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (Commonest neonatal RD), not Neonatal sepsis.",
+        "Incorrect: this applies to RD in Newborn (Tachypnea without distress + poor O₂ response), not Neonatal sepsis.",
+        "Incorrect: this applies to RD in Newborn (Main chest X-ray sign in RDS vs TTN), not Neonatal sepsis.",
+        "Correct: directly matches Neonatal sepsis (Top nosocomial pathogen).",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for RDS peak), not Neonatal sepsis."
+      ],
+      "g": "Neonatal sepsis: Top nosocomial pathogen",
+      "one": "Neonatal sepsis — Top nosocomial pathogen: Staph. epidermidis (+ Pseudomonas, Klebsiella).",
+      "src": "mat"
+    },
+    {
+      "id": "sep_m6",
+      "l": "sep",
+      "v": "In Neonatal Sepsis & Meningitis (Neonatal sepsis), best hematologic predictor of sepsis?",
+      "o": [
+        "Neutropenia (and I:T ratio >0.2)",
+        "90 / 10 (Surfactant: % lipid (lecithin) / protein)",
+        "10% (MAS rate: in term MSAF babies)",
+        "Appears >24 h; lasts <2 wk term, <3 wk preterm",
+        "Lumirubin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Neonatal sepsis (Best hematologic predictor of sepsis).",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for Surfactant), not Neonatal sepsis.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for MAS rate), not Neonatal sepsis.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Physiologic jaundice timing), not Neonatal sepsis.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Main water-soluble photoisomer), not Neonatal sepsis."
+      ],
+      "g": "Neonatal sepsis: Best hematologic predictor of sepsis",
+      "one": "Neonatal sepsis — Best hematologic predictor of sepsis: Neutropenia (and I:T ratio >0.2).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

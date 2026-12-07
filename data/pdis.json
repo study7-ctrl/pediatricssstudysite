@@ -1,0 +1,432 @@
+{
+  "lesson": {
+    "id": "pdis",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 6,
+    "sn": "Postinfectious CNS",
+    "c": "#6c3483",
+    "see": [
+      [
+        "nmd",
+        "Neuromuscular"
+      ],
+      [
+        "cnsi",
+        "CNS Infections"
+      ]
+    ],
+    "n": "Postinfectious Autoimmune Disorders of the CNS",
+    "kn": [
+      [
+        "70%",
+        "Prodrome",
+        "URI/GI/vaccine 2–30 d prior"
+      ],
+      [
+        "2× ULN",
+        "GBS CSF protein",
+        "<10 WBC (albuminocytologic)"
+      ],
+      [
+        "0.4 g/kg",
+        "GBS IVIG",
+        "×5 d (steroids NOT effective)"
+      ],
+      [
+        "Required",
+        "Encephalopathy",
+        "diagnoses ADEM (vs MS)"
+      ],
+      [
+        "20 mg/kg",
+        "ADEM steroid",
+        "IV methylpred. ×3–5 d"
+      ],
+      [
+        "50%",
+        "Bilateral ON",
+        "in children <12–15 y"
+      ]
+    ],
+    "o": "Diagnose and manage Guillain-Barré Syndrome, ADEM, Transverse Myelitis, Optic Neuritis, and Acute Cerebellar Ataxia.",
+    "a": "Analogy: postinfectious CNS syndromes are ‘friendly fire’ 1–4 weeks after a virus (Campylobacter, VZV, EBV, Mycoplasma) or vaccine. Where the immune system strips myelin decides the syndrome: peripheral nerve roots = GBS (ascending paralysis, no reflexes, high CSF protein); brain white matter + encephalopathy = ADEM; spinal cord = Transverse Myelitis; optic nerve = Optic Neuritis.",
+    "one": [
+      "*Autoimmune demyelinating disorders targeting myelin antigens; 70% follow a respiratory/GI infection or immunization within 2–30 days",
+      "*Guillain-Barré Syndrome (GBS): commonest cause of acute generalized paralysis; follows C. jejuni, Mycoplasma, EBV, CMV by 10 d–4 wk; symmetric Landry ascending flaccid paralysis (legs → trunk → arms → bulbar) + universal areflexia/hyporeflexia; autonomic instability (#1 cause of death) & respiratory failure (15–20%, monitor FVC/NIF); NO fever at onset",
+      "*GBS CSF & EMG: Albuminocytologic dissociation — CSF protein >2× ULN (rises after week 1) with <10 WBCs/mm³ and normal glucose; EMG shows multifocal demyelination/conduction block",
+      "*GBS Treatment: ICU monitoring + IVIG 0.4 g/kg/day for 5 days (or plasmapheresis); STEROIDS ARE NOT EFFECTIVE; poor outcome predictors = cranial nerve involvement, intubation, severe deficit at presentation",
+      "*Acute Disseminated Encephalomyelitis (ADEM): monophasic CNS demyelination 4–13 days post-infection/vaccine; MUST include ENCEPHALOPATHY (behavioral change or lethargy/coma) + multifocal deficits (hemiparesis, ataxia, optic neuritis, myelitis)",
+      "*ADEM MRI & CSF: Brain MRI T2/FLAIR shows large (>1–2 cm), bilateral, asymmetric, poorly marginated lesions in deep/subcortical white matter & basal ganglia/thalamus, sparing periventricular white matter (CT is normal); CSF may have ≥50 WBC/mm³; Rx = IV methylprednisolone 20 mg/kg ×3–5 d + 4–6 wk oral taper (or IVIG/plasmapheresis); avoid immune stimulation for 6 mo",
+      "*Transverse Myelitis: acute autoimmune spinal cord inflammation → fever, back pain, para/quadriparesis, sensory level, bowel/bladder dysfunction, initial ↓DTR then ↑DTR + Babinski (+); requires URGENT spinal MRI",
+      "*Optic Neuritis: immune optic nerve demyelination; painful eye movements + subacute vision loss; bilateral in ~50% of children <12–15 y (vs monocular in older children/adults)",
+      "*Acute Cerebellar Ataxia: sudden gait ataxia, nystagmus (50%), dysarthria/tremor days to 3 wk after viral illness (e.g., VZV); NO fever, meningismus, or seizures; recovers spontaneously within weeks without specific treatment"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving corticosteroids for Guillain-Barré Syndrome. Prof. slide explicitly states: ‘Steroids are not effective’ in GBS—use IVIG (0.4 g/kg/d ×5 d) or plasmapheresis!",
+      "Look-alike: ADEM vs Multiple Sclerosis — ADEM is monophasic, requires ENCEPHALOPATHY, often has CSF WBC ≥50, and spares periventricular white matter."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak?",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBCs/mm³), more prominent after the 1st week"
+      ],
+      [
+        "What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis?",
+        "Encephalopathy (acute confusion/irritability or altered consciousness)"
+      ]
+    ],
+    "at": [
+      [
+        "ADEM Brain MRI (Multifocal Subcortical Lesions)",
+        "Bilateral, asymmetric, poorly marginated hyperintense lesions in deep/subcortical white matter (sparing periventricular white matter).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Fulminating_ADEM_showing_many_lesions.png?width=640",
+        "Axial FLAIR brain MRI of a lethargic 7-year-old 10 days after a viral URI showing large bilateral asymmetric subcortical white-matter lesions. Name the diagnosis & 1st-line drug."
+      ],
+      [
+        "Optic Neuritis Fundoscopy (Papillitis)",
+        "Swollen, hyperemic optic disc with blurred margins and painful eye movements; bilateral in ~50% of children <12–15 years.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Optic_Neuritis.png?width=640",
+        "Fundoscopy in a 10-year-old with subacute bilateral vision loss and pain on eye movement. Name the condition."
+      ],
+      [
+        "Optic Neuritis Orbital MRI",
+        "Hyperintense enhancement of the inflamed optic nerve on orbital MRI.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Case-3-mri.png?width=640",
+        "Axial orbital MRI showing thickening and enhancement of the optic nerve. How does pediatric presentation (<12–15 y) differ from adults?"
+      ]
+    ],
+    "mc": [
+      [
+        "Postinfectious Molecular Mimicry",
+        [
+          "Preceding infection (Campylobacter, VZV, EBV, Mycoplasma) or vaccine",
+          "Cross-reactive antibodies/T-cells target myelin antigens",
+          "PNS roots attacked → GBS (ascending paralysis, areflexia, ↑CSF protein)",
+          "CNS white matter attacked → ADEM (encephalopathy + subcortical MRI lesions)"
+        ],
+        2,
+        "Treat GBS with IVIG (no steroids); treat ADEM with high-dose IV methylprednisolone."
+      ]
+    ],
+    "lk": [
+      [
+        "GBS vs ADEM vs Transverse Myelitis vs Acute Cerebellar Ataxia",
+        [
+          "Feature",
+          "GBS",
+          "ADEM",
+          "Transverse Myelitis",
+          "Acute Cerebellar Ataxia"
+        ],
+        [
+          [
+            "Target",
+            "Peripheral nerve roots",
+            "Brain & spinal white matter",
+            "Spinal cord segment",
+            "Cerebellum"
+          ],
+          [
+            "Hallmark signs",
+            "Ascending paralysis, areflexia, no fever",
+            "Encephalopathy + multifocal deficits",
+            "Paraparesis, sensory level, bladder loss",
+            "Gait ataxia, nystagmus, NO fever"
+          ],
+          [
+            "Key test",
+            "CSF (↑protein, <10 WBC), EMG",
+            "Brain MRI T2/FLAIR (subcortical)",
+            "Urgent Spinal MRI",
+            "Clinical (rule out mass/toxin)"
+          ],
+          [
+            "Treatment",
+            "ICU + IVIG 0.4 g/kg ×5 d (NO steroids)",
+            "IV Methylprednisolone 20 mg/kg",
+            "High-dose IV steroids",
+            "Supportive (spontaneous recovery)"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Top bacterial trigger of Guillain-Barré Syndrome?",
+        "Campylobacter jejuni (and Mycoplasma pneumoniae)"
+      ],
+      [
+        "CSF hallmark of GBS?",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBC/mm³)"
+      ],
+      [
+        "Leading cause of death in GBS?",
+        "Autonomic disturbances (followed by respiratory failure)"
+      ],
+      [
+        "First-line treatment of GBS (and steroid rule)?",
+        "IVIG 0.4 g/kg/day ×5 days (steroids are NOT effective)"
+      ],
+      [
+        "Mandatory clinical feature for diagnosing ADEM?",
+        "Encephalopathy + multifocal CNS deficits"
+      ],
+      [
+        "Best imaging modality for ADEM (vs CT)?",
+        "Brain MRI T2 / FLAIR (CT is often normal)"
+      ],
+      [
+        "First-line treatment of ADEM?",
+        "IV Methylprednisolone 20 mg/kg ×3–5 days + oral taper"
+      ],
+      [
+        "Key clinical features of Acute Cerebellar Ataxia?",
+        "Acute gait ataxia + nystagmus without fever, meningismus, or seizures; spontaneous recovery"
+      ]
+    ],
+    "rp": [
+      "Slides stress: GBS albuminocytologic dissociation & IVIG (no steroids!), ADEM requires encephalopathy + MRI FLAIR, urgent spinal MRI in transverse myelitis, and bilateral optic neuritis <12–15 y.",
+      "albuminocytologic dissociation · Landry · IVIG no steroids · ADEM encephalopathy · FLAIR · spontaneous ataxia",
+      "🧠 Invented: GBS = Give IVIG, Ban Steroids; ADEM = Always Demands Encephalopathy + MRI."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Post-infectious disorders of the CNS\nGeneral Overview\n• Autoimmune disorders triggered by infections or vaccinations targeting myelin antigens in CNS or PNS (2-30 days post-exposure in ~70% of cases).\n\n1. Guillain-Barré Syndrome (GBS)\n• Acute postinfectious polyneuropathy (Campylobacter jejuni, EBV, CMV, Mycoplasma; vaccines).\n• Clinical Features: Symmetric ascending weakness (Landry paralysis), ↓/absent DTRs, cranial nerve/facial weakness, respiratory failure (15-20%), autonomic arrhythmias/BP swings (leading cause of death), NO fever at onset.\n• Diagnosis: CSF = Albuminocytologic dissociation (protein >2× ULN, normal glucose, <10 WBCs); EMG/NCV = multifocal demyelination (80%).\n• Treatment: Supportive care + ICU monitoring + IVIG (0.4 g/kg/day × 5 days) or Plasmapheresis. NO steroids (ineffective).\n\n2. Acute Disseminated Encephalomyelitis (ADEM)\n• Monophasic demyelinating CNS disease 4-13 days post-infection/vaccine (molecular mimicry).\n• Clinical Features: MUST include Encephalopathy (behavioral change or altered consciousness) + multifocal neurologic deficits (hemiparesis, ataxia, optic neuritis, myelitis).\n• MRI Findings: T2/FLAIR: large (>1-2 cm), bilateral, asymmetric, poorly marginated lesions in deep/subcortical white matter (sparing periventricular white matter); CT often normal.\n• Treatment: High-dose steroids: Methylprednisolone 20 mg/kg × 3-5 days, then oral taper (or IVIG/plasmapheresis); no immunization for 6 months.\n\n3–5. Transverse Myelitis, Optic Neuritis & Acute Cerebellar Ataxia\n• Transverse Myelitis: Acute spinal cord inflammation → fever, back pain, para/quadriparesis, sensory level, bladder/bowel dysfunction, initial ↓ DTRs then ↑ DTRs + Babinski (+); Urgent spinal MRI.\n• Optic Neuritis: Vision loss, painful eye movements; bilateral in ~50% of younger children (<12-15 yrs).\n• Acute Cerebellar Ataxia: Rapid-onset gait disturbance, nystagmus, slurred speech after viral illness; NO fever or meningeal signs; self-limiting (recovers in days to weeks)."
+  },
+  "questions": [
+    {
+      "id": "q77",
+      "l": "pdis",
+      "v": "An 8-year-old boy develops symmetric ascending leg weakness and absent deep tendon reflexes 2 weeks after Campylobacter gastroenteritis. CSF shows protein 135 mg/dL and 3 WBCs/mm³. Which statement about management is CORRECT?",
+      "o": [
+        "Oral prednisolone is the first-line treatment",
+        "IVIG (0.4 g/kg/day for 5 days) or plasmapheresis is effective, whereas steroids are NOT effective",
+        "High-dose IV ceftriaxone cures the paralysis",
+        "Lumbar puncture should be avoided",
+        "Steroids combined with aspirin is the standard protocol"
+      ],
+      "a": 1,
+      "r": [
+        "Steroids are ineffective in GBS.",
+        "Right: GBS shows albuminocytologic dissociation and is treated with supportive ICU care + IVIG (0.4 g/kg/d ×5 d) or plasmapheresis; steroids do NOT work.",
+        "GBS is postinfectious autoimmune demyelination, not active bacterial infection.",
+        "LP is essential to demonstrate albuminocytologic dissociation.",
+        "Protocol for Kawasaki disease, not GBS."
+      ],
+      "g": "Guillain-Barré Syndrome CSF & therapy",
+      "one": "GBS = albuminocytologic dissociation + IVIG (steroids are NOT effective).",
+      "src": "bank"
+    },
+    {
+      "id": "q78",
+      "l": "pdis",
+      "v": "Which clinical feature is REQUIRED for the diagnosis of Acute Disseminated Encephalomyelitis (ADEM) and helps distinguish it from Multiple Sclerosis?",
+      "o": [
+        "Peripheral nerve conduction block",
+        "Encephalopathy (behavioral change or altered consciousness)",
+        "Complete absence of CSF white blood cells",
+        "Periventricular Dawson fingers on MRI",
+        "Response to oral penicillin"
+      ],
+      "a": 1,
+      "r": [
+        "Seen in Guillain-Barré syndrome.",
+        "Right: encephalopathy is mandatory for ADEM (along with multifocal CNS deficits and subcortical white-matter lesions sparing periventricular white matter).",
+        "ADEM often has CSF pleocytosis ≥50 WBC/mm³.",
+        "Periventricular lesions are classic for MS; ADEM typically spares periventricular white matter.",
+        "ADEM is postinfectious autoimmune, treated with pulse methylprednisolone."
+      ],
+      "g": "ADEM vs MS diagnostic criteria",
+      "one": "ADEM requires ENCEPHALOPATHY + multifocal deficits + subcortical MRI lesions.",
+      "src": "bank"
+    },
+    {
+      "id": "pdis_b1",
+      "l": "pdis",
+      "v": "Which of the followings is correct for Guillain-Barré Syndrome?",
+      "o": [
+        "It is a rare cause of acute generalized paralysis",
+        "It is a congenital disorder",
+        "Descending symmetrical paralysis is observed",
+        "Deep tendon reflexes are hypoactive or absent in examination",
+        "Low glucose level with normal protein levels observed within cerebrospinal fluid"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Postinfectious CNS): 'It is a rare cause of acute generalized paralysis' matches the diagnostic/management criterion in Postinfectious Autoimmune Disorders of the CNS.",
+        "Incorrect here: 'It is a congenital disorder' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Incorrect here: 'Descending symmetrical paralysis is observed' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Incorrect here: 'Deep tendon reflexes are hypoactive or absent in examination' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Incorrect here: 'Low glucose level with normal protein levels observed within cerebrospinal fluid' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion."
+      ],
+      "g": "Postinfectious CNS past-paper application",
+      "one": "Postinfectious CNS: It is a rare cause of acute generalized paralysis.",
+      "src": "bank"
+    },
+    {
+      "id": "pdis_b2",
+      "l": "pdis",
+      "v": "Which of the following is the finding of cerebrospinal fluid expected in cases with Guillain-Barré Syndrome?",
+      "o": [
+        "High protein level with no cells",
+        "High protein level with increased cell count",
+        "High protein level with normal glucose level",
+        "Normal protein level with increased cell count",
+        "Normal protein level with decreased glucose level"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'High protein level with no cells' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Incorrect here: 'High protein level with increased cell count' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Correct (Postinfectious CNS): 'High protein level with normal glucose level' matches the diagnostic/management criterion in Postinfectious Autoimmune Disorders of the CNS.",
+        "Incorrect here: 'Normal protein level with increased cell count' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion.",
+        "Incorrect here: 'Normal protein level with decreased glucose level' applies to a different clinical situation or entity rather than this Postinfectious CNS criterion."
+      ],
+      "g": "Postinfectious CNS past-paper application",
+      "one": "Postinfectious CNS: High protein level with normal glucose level.",
+      "src": "bank"
+    },
+    {
+      "id": "pdis_m1",
+      "l": "pdis",
+      "v": "What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak?",
+      "o": [
+        "IV Phenobarbital 20 mg/kg",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBCs/mm³), more prominent after the 1st week",
+        "53% (ED seizures: are febrile seizures)",
+        "20 mg/kg (Phenobarbital: neonatal load IV)",
+        "Nuchal rigidity (neck stiffness)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Seizures (First-line AED for neonatal seizures), not Postinfectious CNS.",
+        "Correct: directly matches Postinfectious CNS (What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak).",
+        "Incorrect: this applies to Seizures (Key benchmark for ED seizures), not Postinfectious CNS.",
+        "Incorrect: this applies to Seizures (Key benchmark for Phenobarbital), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Pathognomonic clinical sign of meningeal irritation), not Postinfectious CNS."
+      ],
+      "g": "Postinfectious CNS: What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak",
+      "one": "Postinfectious CNS — What is the classic CSF finding in Guillain-Barré Syndrome and when does it peak: Albuminocytologic dissociation (protein >2× ULN, <10 WBCs/mm³), more prominent after the 1st week.",
+      "src": "mat"
+    },
+    {
+      "id": "pdis_m2",
+      "l": "pdis",
+      "v": "What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis?",
+      "o": [
+        "0.1 mg/kg (Lorazepam: first-line SE (IV))",
+        "Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency",
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)",
+        "Encephalopathy (acute confusion/irritability or altered consciousness)",
+        "Hypertension, bradycardia, irregular breathing"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Seizures (Key benchmark for Lorazepam), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Waterhouse-Friderichsen syndrome features), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Empiric IV antibiotic for bacterial meningitis >3 months), not Postinfectious CNS.",
+        "Correct: directly matches Postinfectious CNS (What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis).",
+        "Incorrect: this applies to CNS Infections (Cushing triad of brainstem compression), not Postinfectious CNS."
+      ],
+      "g": "Postinfectious CNS: What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis",
+      "one": "Postinfectious CNS — What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis: Encephalopathy (acute confusion/irritability or altered consciousness).",
+      "src": "mat"
+    },
+    {
+      "id": "pdis_m3",
+      "l": "pdis",
+      "v": "In Postinfectious Autoimmune Disorders of the CNS (Postinfectious CNS), top bacterial trigger of Guillain-Barré Syndrome?",
+      "o": [
+        "Campylobacter jejuni (and Mycoplasma pneumoniae)",
+        "Enteroviruses (Coxsackie, ECHO, polio)",
+        "Signs of ↑ICP/progressive coma, skin infection over LP site, cardiopulmonary instability, and severe thrombocytopenia",
+        "10–20% (Waterhouse-F.: meningococcal shock)",
+        "6 mo–4 y (TB meningitis: subacute 1–3 wk + basal MRI)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Postinfectious CNS (Top bacterial trigger of Guillain-Barré Syndrome).",
+        "Incorrect: this applies to CNS Infections (Commonest cause of viral (aseptic) meningitis), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (What are the 4 absolute contraindications to performing a Lumbar Puncture), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Waterhouse-F.), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for TB meningitis), not Postinfectious CNS."
+      ],
+      "g": "Postinfectious CNS: Top bacterial trigger of Guillain-Barré Syndrome",
+      "one": "Postinfectious CNS — Top bacterial trigger of Guillain-Barré Syndrome: Campylobacter jejuni (and Mycoplasma pneumoniae).",
+      "src": "mat"
+    },
+    {
+      "id": "pdis_m4",
+      "l": "pdis",
+      "v": "In Postinfectious Autoimmune Disorders of the CNS (Postinfectious CNS), cSF hallmark of GBS?",
+      "o": [
+        "40% (Seizures: in bacterial meningitis)",
+        "Cushing (Brainstem triad: ↑BP · ↓HR · irregular RR)",
+        "Albuminocytologic dissociation (protein >2× ULN, <10 WBC/mm³)",
+        "S1–2",
+        "Finger-to-nose, heel-to-shin, tandem"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Key benchmark for Seizures), not Postinfectious CNS.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Brainstem triad), not Postinfectious CNS.",
+        "Correct: directly matches Postinfectious CNS (CSF hallmark of GBS).",
+        "Incorrect: this applies to Neurological exam (Achilles root), not Postinfectious CNS.",
+        "Incorrect: this applies to Neurological exam (Cerebellar tests), not Postinfectious CNS."
+      ],
+      "g": "Postinfectious CNS: CSF hallmark of GBS",
+      "one": "Postinfectious CNS — CSF hallmark of GBS: Albuminocytologic dissociation (protein >2× ULN, <10 WBC/mm³).",
+      "src": "mat"
+    },
+    {
+      "id": "pdis_m5",
+      "l": "pdis",
+      "v": "In Postinfectious Autoimmune Disorders of the CNS (Postinfectious CNS), leading cause of death in GBS?",
+      "o": [
+        "Neck flexion makes hips and knees flex",
+        "CN III palsy",
+        "III (Down and out: ptosis, dilated pupil)",
+        "Kernig (Meningeal: pain extending knee)",
+        "Autonomic disturbances (followed by respiratory failure)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Neurological exam (Brudzinski positive), not Postinfectious CNS.",
+        "Incorrect: this applies to Neurological exam (Down-and-out eye), not Postinfectious CNS.",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Down and out), not Postinfectious CNS.",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Meningeal), not Postinfectious CNS.",
+        "Correct: directly matches Postinfectious CNS (Leading cause of death in GBS)."
+      ],
+      "g": "Postinfectious CNS: Leading cause of death in GBS",
+      "one": "Postinfectious CNS — Leading cause of death in GBS: Autonomic disturbances (followed by respiratory failure).",
+      "src": "mat"
+    },
+    {
+      "id": "pdis_m6",
+      "l": "pdis",
+      "v": "In Postinfectious Autoimmune Disorders of the CNS (Postinfectious CNS), first-line treatment of GBS (and steroid rule)?",
+      "o": [
+        "C5–6 · L2–4 · S1–2 (Biceps · knee · ankle: roots)",
+        "IVIG 0.4 g/kg/day ×5 days (steroids are NOT effective)",
+        "18 mo (Anterior fontanelle: closes)",
+        "12–15 months",
+        "Wechsler"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Neurological exam (Key benchmark for Biceps · knee · ankle), not Postinfectious CNS.",
+        "Correct: directly matches Postinfectious CNS (First-line treatment of GBS (and steroid rule)).",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Anterior fontanelle), not Postinfectious CNS.",
+        "Incorrect: this applies to Neuro development (Walks alone), not Postinfectious CNS.",
+        "Incorrect: this applies to Neuro development (Test for 6–16 y), not Postinfectious CNS."
+      ],
+      "g": "Postinfectious CNS: First-line treatment of GBS (and steroid rule)",
+      "one": "Postinfectious CNS — First-line treatment of GBS (and steroid rule): IVIG 0.4 g/kg/day ×5 days (steroids are NOT effective).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

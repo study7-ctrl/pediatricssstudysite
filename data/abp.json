@@ -1,0 +1,420 @@
+{
+  "lesson": {
+    "id": "abp",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 3,
+    "sn": "Abdominal Pain",
+    "c": "#e67e22",
+    "see": [
+      [
+        "abdx",
+        "Abdominal Exam"
+      ],
+      [
+        "vom",
+        "Vomiting Child"
+      ],
+      [
+        "ge",
+        "Gastroenteritis"
+      ]
+    ],
+    "n": "Acute & Chronic Abdominal Pain",
+    "kn": [
+      [
+        "5–10%",
+        "Organic rate",
+        "90–95% functional"
+      ],
+      [
+        "≥2 mo",
+        "Chronic pain",
+        "definition (≥4 d/mo Rome IV)"
+      ],
+      [
+        "2 h",
+        "Post-meal pain",
+        "lactase deficiency"
+      ],
+      [
+        "Back / Groin",
+        "Radiation",
+        "pancreatitis / renal colic"
+      ],
+      [
+        "High-5",
+        "Jump test",
+        "checks peritoneal rebound"
+      ],
+      [
+        "Coiled spring",
+        "US sign",
+        "intussusception"
+      ]
+    ],
+    "o": "Separate functional from organic abdominal pain using alarm symptoms, localize pain by quadrant/radiation, apply Rome IV criteria, and spot age-specific surgical emergencies.",
+    "a": "Analogy: 9 out of 10 kids with belly pain have a ‘software’ glitch (functional pain, constipation, abdominal migraine). Your #1 job is to scan for ‘hardware’ red flags—like weight loss, blood in stool, waking at night, or peritoneal rebound—before ordering invasive tests.",
+    "one": [
+      "*5–10% of pediatric ED visits are for abdominal pain; only 5–10% have an underlying organic disease (90–95% are benign/functional)",
+      "*Chronic abdominal pain = intermittent or constant pain lasting ≥2 months (affects 10–18% of children/adolescents)",
+      "*Alarm symptoms (organic flags): involuntary weight loss, linear growth deceleration (<5 cm/yr) or delayed puberty, dysphagia/odynophagia, bilious/protracted vomiting, chronic severe diarrhea (≥3 watery stools/d for ≥2 wk), unexplained fever, GI bleeding/guaiac+ stool, perianal tags/fissures/fistulae, oral aphthous ulcers, dysuria/flank/back pain",
+      "*Without alarm findings: children generally need NO work-up beyond thorough history, physical exam (including GU exam), and stool occult blood",
+      "*Pain timing & triggers: ~2 h after meals = lactase deficiency (relieved by avoiding cow’s milk); worsened by eating & relieved by food/antacids = acid-peptic / H. pylori; nighttime pain = GERD; relieved by avoiding fat = cholelithiasis / chronic pancreatitis",
+      "*Pain location & radiation: Periumbilical = functional (or organic if age <8 y); Epigastric = stomach/duodenum/pancreas/dyspepsia; RUQ = gallbladder/liver; RLQ = appendix/terminal ileum/ovary; LLQ = rectosigmoid/UC/constipation/IBS; Radiates to BACK = pancreatitis; Radiates to GROIN = renal colic",
+      "*Physical exam pearls: ask child to jump & give a high-five to test for peritoneal rebound tenderness; always perform external genital exam in all males/females (testicular/ovarian torsion, hernia); rectal exam only when indicated (bloody stool, impaction, Hirschsprung)",
+      "*Rome IV Functional Disorders (≥4 days/month for ≥2 months): Functional Dyspepsia (early satiety/fullness or epigastric pain), IBS (pain with defecation + altered stool frequency/form that persists even after constipation resolves), Abdominal Migraine (paroxysmal midline pain ≥1 h, ≥2×/6 mo, interfering with activity + ≥2 of anorexia/N/V/headache/photophobia/pallor), Functional Constipation (≥2 criteria ≥1×/wk for >1 mo)",
+      "*Acute surgical abdomen by age: Neonate = malrotation/volvulus, NEC; 2 mo–2 y = intussusception (‘coiled spring’/target sign on US, currant jelly stool), incarcerated hernia, Hirschsprung; >5 y & Adolescents = appendicitis (RLQ, ileus, rebound), DKA, primary bacterial peritonitis (nephrotic syndrome), ovarian/testicular torsion, ruptured ectopic pregnancy"
+    ],
+    "tr": [
+      "Tempting wrong answer: diagnosing IBS when abdominal pain completely disappears after treating constipation. Per Rome IV, if pain resolves when constipation clears, it is Functional Constipation—IBS pain persists despite constipation resolution!",
+      "Look-alike: periumbilical pain in a 10-year-old without red flags = functional abdominal pain; periumbilical pain in a child <8 years warrants higher suspicion for organic disease."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain?",
+        "If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS"
+      ],
+      [
+        "Classic ultrasound appearance of intussusception?",
+        "‘Coiled spring’ (target/doughnut) sign"
+      ]
+    ],
+    "at": [
+      [
+        "Intussusception Ultrasound (‘Coiled Spring’ / Target Sign)",
+        "Concentric alternating echogenic and hypoechoic rings (‘coiled spring’ / target sign) on abdominal US; upright X-ray shows small bowel air-fluid levels and absent colonic gas.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e67e22%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e67e22%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e67e22%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e67e22%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EABDOMINAL%20ULTRASOUND%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%AF%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EUltrasound%3A%20Target%20/%20Coiled-Spring%20Sign%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ETelescoped%20bowel%20loop%20%2B%20currant-jelly%20stools%20%28peak%202%20mo%E2%80%932%20y%29%3C/text%3E%3C/svg%3E",
+        "Abdominal ultrasound in a 10-month-old boy with episodic severe colicky pain and bloody mucoid stool showing concentric rings. Name the ultrasound sign."
+      ],
+      [
+        "Upright Abdominal X-Ray: Small Bowel Obstruction",
+        "Dilated loops of small bowel with multiple air-fluid levels and absent distal colonic gas.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/1._Bowel-obstruction-x-ray.jpg?width=640",
+        "Upright abdominal radiograph showing dilated loops of small bowel and absence of colonic gas in a child with acute surgical abdomen. Name the finding."
+      ]
+    ],
+    "mc": [
+      [
+        "Triage of Pediatric Abdominal Pain",
+        [
+          "Assess ABCs, vitals & peritoneal signs (guarding, rebound, jump test)",
+          "Check age-specific surgical emergencies (volvulus → intussusception → appendicitis/torsion)",
+          "Screen for Alarm Symptoms (weight loss, growth delay, GI bleed, fever, perianal tags)",
+          "Alarm (+) → targeted labs (CBC, ESR/CRP, IgA tTG, lipase, UA) + US / MRI / UGI",
+          "Alarm (−) → Rome IV functional diagnosis + reassurance (avoid unnecessary CT radiation)"
+        ],
+        2,
+        "Always screen for alarm findings and perform a genitourinary exam before labeling pain functional."
+      ]
+    ],
+    "lk": [
+      [
+        "Pain Localization & Radiation Clues",
+        [
+          "Location / Radiation",
+          "Suspected Origin"
+        ],
+        [
+          [
+            "Periumbilical",
+            "Functional pain (organic more likely if <8 y)"
+          ],
+          [
+            "Epigastric",
+            "Esophagus, stomach, duodenum, pancreas, functional dyspepsia"
+          ],
+          [
+            "RUQ / RLQ / LLQ",
+            "RUQ: gallbladder/liver · RLQ: appendix/ovary · LLQ: constipation/UC/IBS"
+          ],
+          [
+            "Radiates to BACK",
+            "Acute or chronic pancreatitis"
+          ],
+          [
+            "Radiates to GROIN",
+            "Renal colic / nephrolithiasis"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "% of pediatric abdominal pain with an organic cause?",
+        "Only 5–10% (90–95% functional/benign)"
+      ],
+      [
+        "Duration defining chronic abdominal pain?",
+        "At least 2 months"
+      ],
+      [
+        "Timing of abdominal pain in lactase deficiency?",
+        "Approximately 2 hours after eating"
+      ],
+      [
+        "Pain radiating to the back vs groin?",
+        "Back = pancreatitis; Groin = renal colic"
+      ],
+      [
+        "Bedside playful test for peritoneal rebound tenderness?",
+        "Asking the child to jump and give a high-five"
+      ],
+      [
+        "Key Rome IV difference between IBS and functional constipation?",
+        "IBS pain persists after constipation resolves; constipation pain resolves"
+      ],
+      [
+        "Serious surgical emergencies in 2 mo–2 y age group?",
+        "Intussusception, incarcerated hernia, Hirschsprung disease"
+      ],
+      [
+        "Ultrasound sign of intussusception?",
+        "‘Coiled spring’ (target) pattern"
+      ]
+    ],
+    "rp": [
+      "Slides stress: alarm findings separate organic from functional pain, always check GU exam, jump high-five for rebound, and age-specific acute abdomen.",
+      "5–10% organic · alarm flags · jump high-five · coiled spring · Rome IV",
+      "🧠 Invented: Pain <8 y near navel = Investigate; >8 y + no alarms = Functional."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Abdominal pain\nI. Introduction & Epidemiology\n• Common complaint in pediatric ED/clinics (5-10% of ED visits).\n• <10% have an organic cause. Chronic pain in 10-18% of children/adolescents.\n\nII. Classification\n1. Acute Abdominal Pain\n2. Chronic Abdominal Pain: Duration ≥2 months (Etiology: Organic vs. Functional)\n\nIII. Initial Evaluation & IV. Key Alarm Symptoms\n• History & Physical focusing on growth, GI, GU, rectal, pelvic exams. Labs: tTG-IgA, occult blood in stool.\n• Key Alarm Symptoms: Weight loss, dysphagia, vomiting (esp. bilious), chronic diarrhea, fever, blood in stool/urine, back/flank pain, night pain.\n\nV. Pain Characteristics & VI. History Tips\n• Timing: Night (GERD), Postprandial (GERD, biliary), Post-dairy ~2h (lactose).\n• Quality: Burning (acid), Crampy (gastroenteritis, IBS).\n• Location: Periumbilical (Functional, early appendicitis), Epigastric (GERD, peptic ulcer, pancreatitis), RUQ (Gallbladder/liver), RLQ (Appendicitis), LLQ (Colitis, IBS).\n• Radiation: To back (Pancreatitis); to groin (Renal colic).\n• Habits & Stool: Fiber intake, juice, disordered eating; Soiling = constipation; Diarrhea = possible organic.\n\nVII. Physical Exam & VIII. Alarm Findings on Exam\n• Vital signs: fever, hypotension (shock), tachypnea (DKA).\n• Abdomen: Tenderness, guarding, rebound (jump & high-5 test); Rectal if blood/impaction suspected; GU exam mandatory in males.\n• Alarm Findings on Exam: Localized tenderness, rebound, mass, growth failure (<5 cm/yr), oral aphthous ulcers, perianal skin tags/fissures/fistulae, organomegaly, jaundice.\n\nIX. Labs & Imaging\n• Labs: CBC, CRP, ESR, UA, LFTs, Amylase/Lipase, IgA tTG, stool occult blood.\n• US: First-line for appendicitis, intussusception (\"coiled spring\" sign), GU issues; X-ray: Obstruction, constipation; MRI preferred over CT to avoid radiation.\n\nX. Organic Causes & XI. Functional Disorders (ROME IV)\n• Common Organic: Acid-peptic disease, GERD, lactose intolerance, celiac, constipation, dysmenorrhea.\n• Less Common: Endometriosis, IBD, food allergy, UTI. Rare: Pancreatitis, bezoar, Burkitt, gallstones, FMF, lead poisoning.\n• ROME IV Functional (≥4 days/mo for ≥2 mo): Functional dyspepsia, IBS (pain persists after constipation resolves), Abdominal migraine, Functional abdominal pain NOS, Functional constipation.\n\nXII. Acute Abdominal Pain - Red Flags by Age\n• Neonates: Volvulus, NEC | <2 years: Intussusception, hernia | >5 years: Appendicitis | Adolescents: Reproductive tract pathology (ectopic, torsion, PID).\n• Infections that mimic abdominal pain: Viral gastroenteritis, Streptococcal pharyngitis, Pneumonia, UTI, PID."
+  },
+  "questions": [
+    {
+      "id": "q69",
+      "l": "abp",
+      "v": "Which of the following is an ALARM symptom suggesting an organic etiology rather than functional abdominal pain in a child?",
+      "o": [
+        "Periumbilical pain in a 10-year-old during school exams",
+        "Pain relieved by passing stool",
+        "Involuntary weight loss and linear growth deceleration (<5 cm/yr)",
+        "Normal growth with negative stool occult blood",
+        "Pain lasting 10 minutes once a month with normal exam"
+      ],
+      "a": 2,
+      "r": [
+        "Stress-triggered periumbilical pain in older kids is typically functional.",
+        "Classic for functional constipation / IBS.",
+        "Right: weight loss and linear growth deceleration strongly point to organic disease such as IBD or Celiac disease.",
+        "Reassuring features of functional abdominal pain.",
+        "Mild, self-limited functional pain."
+      ],
+      "g": "Organic alarm signs vs functional pain",
+      "one": "Weight loss, growth failure, GI bleeding, fever, and perianal tags = organic alarm signs.",
+      "src": "bank"
+    },
+    {
+      "id": "q70",
+      "l": "abp",
+      "v": "A 9-month-old infant presents with intermittent severe colicky abdominal pain, vomiting, a sausage-shaped right-sided abdominal mass, and ‘currant jelly’ bloody stools. What is the classic abdominal ultrasound finding?",
+      "o": [
+        "Double-bubble sign",
+        "Steeple sign",
+        "‘Coiled spring’ (target) pattern",
+        "Boot-shaped heart",
+        "Ground-glass lung fields"
+      ],
+      "a": 2,
+      "r": [
+        "Seen in duodenal atresia.",
+        "Seen in croup.",
+        "Right: intussusception classically demonstrates a ‘coiled spring’ / target pattern on ultrasound.",
+        "Seen in Tetralogy of Fallot.",
+        "Seen in neonatal RDS."
+      ],
+      "g": "Intussusception presentation & imaging",
+      "one": "Intussusception = colicky pain + sausage mass + currant jelly stool + ‘coiled spring’ on US.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b1",
+      "l": "abp",
+      "v": "A 5-year-old boy admitted to hospital with Henoch-Schönlein purpura develops abdominal pain and a palpable abdominal mass. What is the likely diagnosis?",
+      "o": [
+        "Intussusception",
+        "Malrotation with volvulus",
+        "Wilm's tumor",
+        "Neuroblastoma",
+        "Pyloric stenosis"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Intussusception' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Correct (Abdominal Pain): 'Malrotation with volvulus' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Wilm's tumor' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Neuroblastoma' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Pyloric stenosis' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Malrotation with volvulus.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b2",
+      "l": "abp",
+      "v": "Which of the following is a factor suggesting a potentially serious organic pathology in cases with abdominal pain?",
+      "o": [
+        "Weight loss",
+        "Elevated acute phase reactants (WBC count, CRP, sedimentation)",
+        "Anemia and edema",
+        "Hepatosplenomegaly",
+        "All of above"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Abdominal Pain): 'Weight loss' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Elevated acute phase reactants (WBC count, CRP, sedimentation)' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Anemia and edema' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Hepatosplenomegaly' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'All of above' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Weight loss.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b3",
+      "l": "abp",
+      "v": "Which of the following is not an indication for surgical consultation in children with abdominal pain?",
+      "o": [
+        "Bile stained or fecaloid vomiting",
+        "Significant abdominal trauma",
+        "Rebound abdominal tenderness, distension",
+        "Abdominal pain with increased intestinal peristalsis",
+        "Involuntary abdominal guarding/rigidity"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Abdominal Pain): 'Bile stained or fecaloid vomiting' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Significant abdominal trauma' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Rebound abdominal tenderness, distension' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Abdominal pain with increased intestinal peristalsis' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Involuntary abdominal guarding/rigidity' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Bile stained or fecaloid vomiting.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b4",
+      "l": "abp",
+      "v": "A 12-year-old girl brought to office for well-child examination. Past two months: fatigue, occasional vague abdominal pain, unintentional weight loss of 3.18 kg. Lipid panel: Total cholesterol 215 mg/dL, LDL 134 mg/dL, HDL 41 mg/dL, Triglycerides 470 mg/dL. Which additional laboratory study is most appropriate next step?",
+      "o": [
+        "Complete blood cell count with differential",
+        "Measurement of serum glucose level",
+        "Liver function studies",
+        "Thyroid function studies",
+        "Measurement of serum amylase level"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Complete blood cell count with differential' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Measurement of serum glucose level' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Correct (Abdominal Pain): 'Liver function studies' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Thyroid function studies' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Measurement of serum amylase level' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Liver function studies.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b5",
+      "l": "abp",
+      "v": "Which one of the following is not an indication for surgical consultation in children with abdominal pain?",
+      "o": [
+        "Bile stained or fecaloid vomiting",
+        "Significant abdominal trauma",
+        "Rebound abdominal tenderness, distension",
+        "Abdominal pain with increased intestinal peristalsis",
+        "Involuntary abdominal guarding/rigidity"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Abdominal Pain): 'Bile stained or fecaloid vomiting' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Significant abdominal trauma' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Rebound abdominal tenderness, distension' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Abdominal pain with increased intestinal peristalsis' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Involuntary abdominal guarding/rigidity' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Bile stained or fecaloid vomiting.",
+      "src": "bank"
+    },
+    {
+      "id": "abp_b6",
+      "l": "abp",
+      "v": "A 12-year-old girl brought for well-child examination. Past two months: fatigue, occasional vague abdominal pain, unintentional weight loss of 3.18 kg. Lipid panel: Total cholesterol 215 mg/dL, LDL 134 mg/dL, HDL 41 mg/dL, Triglycerides 470 mg/dL. Which additional laboratory study is most appropriate next step?",
+      "o": [
+        "Complete blood cell count with differential",
+        "Measurement of serum glucose level",
+        "Liver function studies",
+        "Thyroid function studies",
+        "Measurement of serum amylase level"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Complete blood cell count with differential' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Measurement of serum glucose level' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Correct (Abdominal Pain): 'Liver function studies' matches the diagnostic/management criterion in Acute & Chronic Abdominal Pain.",
+        "Incorrect here: 'Thyroid function studies' applies to a different clinical situation or entity rather than this Abdominal Pain criterion.",
+        "Incorrect here: 'Measurement of serum amylase level' applies to a different clinical situation or entity rather than this Abdominal Pain criterion."
+      ],
+      "g": "Abdominal Pain past-paper application",
+      "one": "Abdominal Pain: Liver function studies.",
+      "src": "hybrid"
+    },
+    {
+      "id": "abp_m1",
+      "l": "abp",
+      "v": "How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain?",
+      "o": [
+        "24-hour esophageal pH / impedance monitoring",
+        "Hypochloremic, hypokalemic metabolic alkalosis",
+        "If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS",
+        "1–1.5 mo (Pyloric stenosis: olive sign + projectile)",
+        "≥3 / yr (Cyclic vomiting: Rome IV (≥2 in 6 mo))"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Vomiting Child (Gold standard test for GERD), not Abdominal Pain.",
+        "Incorrect: this applies to Vomiting Child (Classic electrolyte abnormality in hypertrophic pyloric stenosis), not Abdominal Pain.",
+        "Correct: directly matches Abdominal Pain (How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain).",
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Pyloric stenosis), not Abdominal Pain.",
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Cyclic vomiting), not Abdominal Pain."
+      ],
+      "g": "Abdominal Pain: How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain",
+      "one": "Abdominal Pain — How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain: If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS.",
+      "src": "mat"
+    },
+    {
+      "id": "abp_m2",
+      "l": "abp",
+      "v": "In Acute & Chronic Abdominal Pain (Abdominal Pain), classic ultrasound appearance of intussusception?",
+      "o": [
+        "Hypo-Cl⁻ (Alkalosis: pyloric stenosis · CF · Bartter)",
+        "Terminal ileum",
+        "HLA Class II (DQ2 / DQ8)",
+        "Villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes (IEL)",
+        "‘Coiled spring’ (target/doughnut) sign"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Alkalosis), not Abdominal Pain.",
+        "Incorrect: this applies to Malabsorption (Where are Vitamin B12 and bile acids absorbed), not Abdominal Pain.",
+        "Incorrect: this applies to Malabsorption (HLA association in Celiac Disease), not Abdominal Pain.",
+        "Incorrect: this applies to Malabsorption (3 biopsy hallmarks of Celiac Disease), not Abdominal Pain.",
+        "Correct: directly matches Abdominal Pain (Classic ultrasound appearance of intussusception)."
+      ],
+      "g": "Abdominal Pain: Classic ultrasound appearance of intussusception",
+      "one": "Abdominal Pain — Classic ultrasound appearance of intussusception: ‘Coiled spring’ (target/doughnut) sign.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

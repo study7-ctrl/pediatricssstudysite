@@ -1,0 +1,423 @@
+{
+  "lesson": {
+    "id": "rdn",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 5,
+    "sn": "RD in Newborn",
+    "c": "#2b7cb3",
+    "see": [
+      [
+        "nr",
+        "Resuscitation"
+      ],
+      [
+        "sep",
+        "Neonatal sepsis"
+      ]
+    ],
+    "n": "Respiratory Distress in the Newborn",
+    "kn": [
+      [
+        "90 / 10",
+        "Surfactant",
+        "% lipid (lecithin) / protein"
+      ],
+      [
+        "12 h",
+        "TTN",
+        "improves rapidly"
+      ],
+      [
+        "1–3 d",
+        "RDS peak",
+        "then diuretic phase"
+      ],
+      [
+        "10%",
+        "MAS rate",
+        "in term MSAF babies"
+      ],
+      [
+        "iNO",
+        "PPHN Rx",
+        "pulmonary vasodilator"
+      ],
+      [
+        "Pre–Post",
+        "SpO₂ gap",
+        "R→L ductal shunt"
+      ]
+    ],
+    "o": "Distinguish RDS, TTN, MAS, PPHN, and cyanotic CHD in preterm and term newborns.",
+    "a": "Analogy: RDS is a wet balloon stuck shut (needs surfactant + CPAP to pop open); TTN is a sponge still full of bathwater after a C-section; MAS is sticky tar plugging the pipes with a ball-valve trap.",
+    "one": [
+      "*RDS (Hyaline Membrane Disease): insufficient/dysfunctional surfactant (90% lipid/lecithin, 10% protein from Type II pneumocytes) → alveolar collapse, atelectasis, V/Q mismatch, hypoxemia, acidosis",
+      "*RDS risk factors: prematurity, perinatal asphyxia, maternal DM, lack of labor, NO antenatal steroids, male gender, white race",
+      "*RDS CXR: reticulogranular (ground-glass) pattern, air bronchograms, low lung volumes; worsens days 1–3 then diuretic phase",
+      "*RDS prevention & Rx: antenatal steroids, CPAP, exogenous surfactant, O₂ monitoring (ROP risk), warmth, antibiotics if sepsis suspected",
+      "*TTN (Transient Tachypnea): commonest neonatal RD; failure to clear fetal lung fluid (elective C-section without labor, prematurity, male sex); diagnosis of exclusion",
+      "*TTN CXR: perihilar markings, fluid in fissures, ↑ intercostal diameter; improves in 12–72 h; supportive care",
+      "*MAS (Meconium Aspiration): commonest hypoxemic respiratory failure in term babies; check-valve obstruction + surfactant inactivation + PPHN; CXR = diffuse fluffy infiltrates; Rx = ventilation, antibiotics, treat PPHN",
+      "*PPHN: high PVR → R→L shunt across PDA/foramen ovale → pre- vs post-ductal SpO₂ difference; Rx = iNO, sildenafil, HFOV, ECMO",
+      "*Parenchymal lung disease vs Cyanotic CHD: retractions/grunting/flaring + marked O₂ response = lung disease; tachypnea WITHOUT distress + minimal O₂ response = cyanotic CHD / PPHN",
+      "Asymmetric breath sounds → pneumothorax, congenital diaphragmatic hernia (CDH), or unilateral effusion"
+    ],
+    "tr": [
+      "Tempting wrong answer: girl gender as a risk factor for TTN or RDS. Male sex is the risk factor for both.",
+      "Look-alike: RDS (preterm, ground-glass, low volume) vs TTN (term/C-section, fluid in fissures, improves fast) vs MAS (term/post-term, fluffy infiltrates)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which drug before birth prevents RDS?",
+        "Antenatal corticosteroids"
+      ],
+      [
+        "Main chest X-ray sign in RDS vs TTN?",
+        "RDS: ground-glass + air bronchograms; TTN: perihilar streaking + fluid in fissures"
+      ]
+    ],
+    "at": [
+      [
+        "RDS Chest X-Ray (Hyaline Membrane Disease)",
+        "Diffuse reticulogranular (‘ground-glass’) appearance, air bronchograms, and low lung volumes due to widespread alveolar collapse.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Infant_respiratory_distress_syndrome.jpg?width=640",
+        "CXR of a 29-week preterm infant with grunting and retractions showing low lung volumes, diffuse ground-glass haziness, and air bronchograms. Name the diagnosis & prevention."
+      ],
+      [
+        "Meconium Aspiration Syndrome (MAS) Chest X-Ray",
+        "Diffuse, coarse, patchy/fluffy infiltrates with hyperinflated lungs from check-valve meconium obstruction and surfactant inactivation.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232b7cb3%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232b7cb3%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%232b7cb3%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%232b7cb3%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ENEONATAL%20CXR%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%AB%81%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EMeconium%20Aspiration%20Syndrome%20CXR%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EPatchy%20fluffy%20infiltrates%20%2B%20hyperinflation%20%2B%20check-valve%20air%20trapping%3C/text%3E%3C/svg%3E",
+        "CXR of a 42-week post-term newborn delivered through thick meconium showing patchy fluffy infiltrates and hyperinflation. Name the diagnosis & PPHN vasodilator."
+      ]
+    ],
+    "mc": [
+      [
+        "Surfactant deficiency → RDS",
+        [
+          "Prematurity / maternal DM / no antenatal steroids",
+          "Insufficient lecithin surfactant from Type II pneumocytes",
+          "High alveolar surface tension → diffuse alveolar collapse",
+          "V/Q mismatch → hypoxemia, respiratory acidosis, hyaline membranes",
+          "Grunting (auto-PEEP), retractions, ground-glass CXR"
+        ],
+        1,
+        "Antenatal steroids boost maturation; exogenous surfactant + CPAP keep alveoli open."
+      ]
+    ],
+    "lk": [
+      [
+        "RDS vs TTN vs MAS",
+        [
+          "Feature",
+          "RDS",
+          "TTN",
+          "MAS"
+        ],
+        [
+          [
+            "Typical baby",
+            "Preterm, IDM",
+            "Term, elective C-section",
+            "Term / post-term, MSAF"
+          ],
+          [
+            "Mechanism",
+            "Surfactant lack",
+            "Retained fetal lung fluid",
+            "Check-valve + surfactant inactivation"
+          ],
+          [
+            "CXR",
+            "Ground-glass, air bronchograms, ↓ volume",
+            "Perihilar streaking, fissure fluid",
+            "Diffuse fluffy patchy infiltrates"
+          ],
+          [
+            "Treatment",
+            "Surfactant, CPAP",
+            "Supportive (O₂)",
+            "Ventilation, Abx, iNO/sildenafil if PPHN"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Main phospholipid in surfactant?",
+        "Lecithin (Type II pneumocytes)"
+      ],
+      [
+        "Key prevention for preterm RDS?",
+        "Antenatal steroids"
+      ],
+      [
+        "RDS classic CXR?",
+        "Ground-glass + air bronchograms + low lung volume"
+      ],
+      [
+        "Commonest neonatal RD?",
+        "TTN (retained lung fluid)"
+      ],
+      [
+        "TTN biggest delivery risk factor?",
+        "Elective C-section without labor"
+      ],
+      [
+        "MAS mechanism?",
+        "Check-valve obstruction + surfactant inactivation + PPHN"
+      ],
+      [
+        "Tachypnea without distress + poor O₂ response?",
+        "Cyanotic CHD or PPHN"
+      ],
+      [
+        "PPHN specific vasodilators?",
+        "Inhaled nitric oxide (iNO), sildenafil"
+      ]
+    ],
+    "rp": [
+      "Slides stress: physical exam (distress vs tachypnea alone) + acute O₂ response separate lung disease from cyanotic CHD/PPHN.",
+      "ground-glass · air bronchogram · fissure fluid · iNO · antenatal steroids",
+      "🧠 Invented: RDS = Reticulogranular Deficient Surfactant; TTN = Too-wet Term Newborn."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Respiratory distress in the newborn\nRespiratory Distress Syndrome (RDS / Hyaline Membrane Disease)\n• Risk factors: Prematurity, Maternal diabetes, Perinatal asphyxia, No antenatal steroids, Male sex, White race, No labor.\n• Pathophysiology: ↓ Surfactant → alveolar collapse → atelectasis → V/Q mismatch → hypoxemia, respiratory acidosis; hyaline membranes.\n• Clinical signs: Tachypnea, grunting, nasal flaring, retractions, cyanosis; worsens over 1-3 days, then improves.\n• Diagnosis: ABG (hypoxemia, hypercapnia); CXR: ground-glass appearance, air bronchograms, low lung volumes.\n• Treatment & Prevention: CPAP/ventilation, exogenous surfactant, careful O₂ titration (ROP risk); Prevent with antenatal steroids + CPAP at birth + early surfactant.\n\nTransient Tachypnea of Newborn (TTN)\n• Most common cause of neonatal respiratory distress; delayed clearance of fetal lung fluid.\n• Risk factors: Cesarean without labor, prematurity, male.\n• CXR: Perihilar streaking, fluid in fissures, hyperinflation; improves within 12-24 hours; supportive O₂.\n\nMeconium Aspiration Syndrome (MAS) & PPHN\n• MAS: Term/post-term babies; inhalation of meconium → airway obstruction, inflammation, surfactant inactivation → PPHN; CXR: patchy/fluffy infiltrates, hyperinflated lungs.\n• PPHN: High PVR → right-to-left shunting across foramen ovale/PDA; preductal-postductal SpO₂ difference; Rx: inhaled nitric oxide (iNO), sildenafil, ECMO."
+  },
+  "questions": [
+    {
+      "id": "q53",
+      "l": "rdn",
+      "v": "Which factor REDUCES the risk of developing RDS in a 30-week preterm newborn?",
+      "o": [
+        "Male gender",
+        "Intubation in the delivery room",
+        "Maternal diabetes",
+        "Multiple pregnancy",
+        "Antenatal steroid administration to the mother"
+      ],
+      "a": 4,
+      "r": [
+        "Male gender INCREASES RDS risk.",
+        "Does not prevent surfactant deficiency.",
+        "Maternal DM delays surfactant maturation.",
+        "Increases prematurity risk.",
+        "Right: antenatal corticosteroids accelerate lung maturation and surfactant production."
+      ],
+      "g": "RDS risk factors & prevention",
+      "one": "Antenatal steroids prevent RDS; male sex and maternal DM worsen it.",
+      "src": "bank"
+    },
+    {
+      "id": "q54",
+      "l": "rdn",
+      "v": "Which is NOT a risk factor for Transient Tachypnea of the Newborn (TTN)?",
+      "o": [
+        "Girl gender",
+        "Polycythemia",
+        "Prematurity",
+        "Cesarean delivery",
+        "Maternal asthma"
+      ],
+      "a": 0,
+      "r": [
+        "Right: MALE sex is the risk factor, not female.",
+        "Associated with TTN.",
+        "Risk factor.",
+        "Elective C-section without labor is the #1 risk factor.",
+        "Associated with TTN."
+      ],
+      "g": "TTN risk factors",
+      "one": "TTN risks: elective C-section, prematurity, male sex.",
+      "src": "bank"
+    },
+    {
+      "id": "rdn_b1",
+      "l": "rdn",
+      "v": "Which of the following reduces risk of developing respiratory distress syndrome in a baby at 30th gestational week?",
+      "o": [
+        "The gender of the baby is male",
+        "Intubation of the baby in delivery room",
+        "The mother is diabetic",
+        "Baby born from multiple pregnancy",
+        "Administration of steroids to mother during antenatal period"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (RD in Newborn): 'The gender of the baby is male' matches the diagnostic/management criterion in Respiratory Distress in the Newborn.",
+        "Incorrect here: 'Intubation of the baby in delivery room' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'The mother is diabetic' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Baby born from multiple pregnancy' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Administration of steroids to mother during antenatal period' applies to a different clinical situation or entity rather than this RD in Newborn criterion."
+      ],
+      "g": "RD in Newborn past-paper application",
+      "one": "RD in Newborn: The gender of the baby is male.",
+      "src": "bank"
+    },
+    {
+      "id": "rdn_b2",
+      "l": "rdn",
+      "v": "Which of the following is NOT a risk factor for transient tachypnea of newborn?",
+      "o": [
+        "Girl gender",
+        "Polycythemia",
+        "Prematurity",
+        "Cesarean delivery",
+        "Maternal asthma"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Girl gender' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Correct (RD in Newborn): 'Polycythemia' matches the diagnostic/management criterion in Respiratory Distress in the Newborn.",
+        "Incorrect here: 'Prematurity' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Cesarean delivery' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Maternal asthma' applies to a different clinical situation or entity rather than this RD in Newborn criterion."
+      ],
+      "g": "RD in Newborn past-paper application",
+      "one": "RD in Newborn: Polycythemia.",
+      "src": "bank"
+    },
+    {
+      "id": "rdn_b3",
+      "l": "rdn",
+      "v": "Which of the factor decreases respiratory distress syndrome risk in a preterm baby?",
+      "o": [
+        "Male sex",
+        "Resuscitation after birth",
+        "Diabetic mother's baby",
+        "Twins",
+        "Antenatal steroid usage to mother"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Male sex' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Resuscitation after birth' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Diabetic mother's baby' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Incorrect here: 'Twins' applies to a different clinical situation or entity rather than this RD in Newborn criterion.",
+        "Correct (RD in Newborn): 'Antenatal steroid usage to mother' matches the diagnostic/management criterion in Respiratory Distress in the Newborn."
+      ],
+      "g": "RD in Newborn past-paper application",
+      "one": "RD in Newborn: Antenatal steroid usage to mother.",
+      "src": "bank"
+    },
+    {
+      "id": "rdn_m1",
+      "l": "rdn",
+      "v": "Which drug before birth prevents RDS?",
+      "o": [
+        "3 mo (Moro lasts: incomplete = neuro defect)",
+        "2 + 1 (Cord vessels: arteries + vein)",
+        "40–60 per min",
+        "Antenatal corticosteroids",
+        "0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Key benchmark for Moro lasts), not RD in Newborn.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for Cord vessels), not RD in Newborn.",
+        "Incorrect: this applies to Resuscitation (PPV rate), not RD in Newborn.",
+        "Correct: directly matches RD in Newborn (Which drug before birth prevents RDS).",
+        "Incorrect: this applies to Resuscitation (Epinephrine IV dose), not RD in Newborn."
+      ],
+      "g": "RD in Newborn: Which drug before birth prevents RDS",
+      "one": "RD in Newborn — Which drug before birth prevents RDS: Antenatal corticosteroids.",
+      "src": "mat"
+    },
+    {
+      "id": "rdn_m2",
+      "l": "rdn",
+      "v": "In Respiratory Distress in the Newborn (RD in Newborn), main chest X-ray sign in RDS vs TTN?",
+      "o": [
+        "RDS: ground-glass + air bronchograms; TTN: perihilar streaking + fluid in fissures",
+        "3:1; 120 events/min (90 + 30)",
+        "10 mL/kg isotonic crystalloid",
+        "3:1; 90 compressions + 30 breaths/min",
+        "<60 (HR → compressions: 3:1, 90 + 30/min)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches RD in Newborn (Main chest X-ray sign in RDS vs TTN).",
+        "Incorrect: this applies to Resuscitation (Compression ratio/rate), not RD in Newborn.",
+        "Incorrect: this applies to Resuscitation (Volume expansion dose), not RD in Newborn.",
+        "Incorrect: this applies to Resuscitation (Compression:breath ratio and rate), not RD in Newborn.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → compressions), not RD in Newborn."
+      ],
+      "g": "RD in Newborn: Main chest X-ray sign in RDS vs TTN",
+      "one": "RD in Newborn — Main chest X-ray sign in RDS vs TTN: RDS: ground-glass + air bronchograms; TTN: perihilar streaking + fluid in fissures.",
+      "src": "mat"
+    },
+    {
+      "id": "rdn_m3",
+      "l": "rdn",
+      "v": "In Respiratory Distress in the Newborn (RD in Newborn), main phospholipid in surfactant?",
+      "o": [
+        "~10% (Need help: to start breathing)",
+        "0.01–0.03 (Epinephrine: mg/kg IV, 1:10,000)",
+        "Lecithin (Type II pneumocytes)",
+        "Early: birth–day 6; Late: ≥7 days",
+        "Neutropenia (and I:T ratio >0.2)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Key benchmark for Need help), not RD in Newborn.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for Epinephrine), not RD in Newborn.",
+        "Correct: directly matches RD in Newborn (Main phospholipid in surfactant).",
+        "Incorrect: this applies to Neonatal sepsis (Early vs late-onset cutoff), not RD in Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Best hematologic predictor of sepsis), not RD in Newborn."
+      ],
+      "g": "RD in Newborn: Main phospholipid in surfactant",
+      "one": "RD in Newborn — Main phospholipid in surfactant: Lecithin (Type II pneumocytes).",
+      "src": "mat"
+    },
+    {
+      "id": "rdn_m4",
+      "l": "rdn",
+      "v": "In Respiratory Distress in the Newborn (RD in Newborn), key prevention for preterm RDS?",
+      "o": [
+        "GBS, E. coli, Listeria monocytogenes",
+        "Procalcitonin (rises at 4 h)",
+        "≥18 hours",
+        "0–6 d (Early-onset: vertical; respiratory)",
+        "Antenatal steroids"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Top 3 primary neonatal sepsis pathogens), not RD in Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Earlier biomarker: CRP or Procalcitonin), not RD in Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (PROM risk cutoff), not RD in Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Early-onset), not RD in Newborn.",
+        "Correct: directly matches RD in Newborn (Key prevention for preterm RDS)."
+      ],
+      "g": "RD in Newborn: Key prevention for preterm RDS",
+      "one": "RD in Newborn — Key prevention for preterm RDS: Antenatal steroids.",
+      "src": "mat"
+    },
+    {
+      "id": "rdn_m5",
+      "l": "rdn",
+      "v": "In Respiratory Distress in the Newborn (RD in Newborn), rDS classic CXR?",
+      "o": [
+        "Blood culture for sepsis; Lumbar puncture (CSF) for meningitis",
+        "Ground-glass + air bronchograms + low lung volume",
+        "≥7 d (Late-onset: nosocomial/horizontal)",
+        "Amp+Gent (Empiric Rx: or Amp + Cefotaxime)",
+        "More than 0.5 mg/dL/hour"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Gold standard for neonatal sepsis vs meningitis), not RD in Newborn.",
+        "Correct: directly matches RD in Newborn (RDS classic CXR).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Late-onset), not RD in Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Empiric Rx), not RD in Newborn.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Bilirubin rise suggesting hemolysis), not RD in Newborn."
+      ],
+      "g": "RD in Newborn: RDS classic CXR",
+      "one": "RD in Newborn — RDS classic CXR: Ground-glass + air bronchograms + low lung volume.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

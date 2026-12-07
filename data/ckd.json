@@ -1,0 +1,448 @@
+{
+  "lesson": {
+    "id": "ckd",
+    "s": "neph",
+    "dr": "ipek",
+    "dn": 1,
+    "sn": "CKD",
+    "c": "#b0124a",
+    "n": "Chronic kidney disease in children",
+    "kn": [
+      [
+        "<60",
+        "eGFR",
+        "mL/min/1.73 m², ≥3 months"
+      ],
+      [
+        "<15",
+        "Stage 5",
+        "dialysis range"
+      ],
+      [
+        "0.55",
+        "Schwartz k",
+        "child 2–12 y, pubertal girl"
+      ],
+      [
+        "12–13",
+        "Hb target",
+        "g/dL"
+      ],
+      [
+        "<55",
+        "Ca × P",
+        "target product"
+      ],
+      [
+        ">22",
+        "HCO₃",
+        "mEq/L target"
+      ]
+    ],
+    "o": "Define CKD, stage it by eGFR, and tie each complication to its mechanism.",
+    "a": "Analogy: kidneys carry a huge spare tank (>50% of nephrons must go before CKD). The survivors overwork and burn out too, which is why loss keeps progressing, and why BP and protein control matter.",
+    "one": [
+      "*CKD = abnormal kidney structure/function ≥3 months OR GFR <60 mL/min/1.73 m²",
+      "*Stages by GFR: 1 ≥90 · 2 60–89 · 3 30–59 · 4 15–29 · 5 <15 (or dialysis)",
+      "*Bedside eGFR (Schwartz) = k × height (cm) / creatinine; k = 0.33/0.4 preterm, 0.45 term, 0.55 child 2–12 y/pubertal girl, 0.7 pubertal boy",
+      "*Cause by age: <5 y anatomic (CAKUT: VUR, dysplasia, obstructive uropathy); >5 y glomerular (FSGS, HUS) or familial (Alport, cystic)",
+      "*Hyperfiltration injury: ↑ glomerular capillary pressure → sclerosis; ACE inhibition lowers it, high protein raises it",
+      "*CKD vs AKI: CKD = stable high urea/Cr, growth failure, osteodystrophy, casts, marked anemia, shrunken kidneys",
+      "Anemia: ↓ erythropoietin (+ iron/B12 loss). Give EPO if Hb <10 after iron/B12/folate replaced; keep Hb 12–13",
+      "Bone disease (ROD): ↓ 1α-hydroxylase → ↓ active vitamin D → ↓ Ca → ↑ PTH, ↑ phosphate. Rx: low-P diet, binders, Ca, vitamin D",
+      "Acidosis: keep bicarbonate >22 mEq/L with sodium bicarbonate",
+      "Growth failure is worse the earlier CKD starts; bone age and puberty delayed",
+      "Hypertension: salt restriction, diuretic, ACE inhibitor (watch K and GFR)",
+      "Dialysis/transplant near GFR ~10%; PD is painless, lets school attendance, needs no vascular access; main complication peritonitis",
+      "Vaccines: follow schedule, yearly flu, live vaccines before transplant or off immunosuppression; hep B and pneumococcal respond poorly"
+    ],
+    "tr": [
+      "Tempting wrong answer: “progressive rise in urea/creatinine = CKD.” That is AKI. CKD is stably high with growth failure and bone disease.",
+      "Look-alike: ACE inhibitors protect the kidney but can raise K and drop GFR, so monitor."
+    ],
+    "cf": [
+      "🚩 Lecture case (14-y girl, Blau syndrome + stage 4 CKD) had Hb 14.3, no anemia, yet the bank says CKD has prominent anemia. Anemia is typical, not universal.",
+      "🚩 One slide prints protein intake as “2.5 mg/kg/d” (typo for g/kg/d)."
+    ],
+    "ck": [
+      [
+        "Stage for eGFR 20?",
+        "Stage 4 (15–29)"
+      ],
+      [
+        "Commonest cause of CKD under 5 y?",
+        "CAKUT (VUR, dysplasia, obstructive uropathy)"
+      ]
+    ],
+    "at": [
+      [
+        "Renal Osteodystrophy / Rickets Wrist X-Ray",
+        "Metaphyseal cupping, fraying, widening, osteopenia; ↑ALP, ↑P, ↓Ca, ↑PTH, ↓1,25(OH)₂D.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/RicketsXray.jpg?width=640",
+        "Wrist X-ray in a child with stage 4 CKD showing widened, frayed, cupped metaphyses. Name the skeletal complication."
+      ],
+      [
+        "CKD Electrolyte ECG (Hyperkalemia + Hypocalcemia)",
+        "Classic narrow-based peaked T waves (hyperkalemia) + prolonged QT / long ST segment (hypocalcemia) in chronic renal disease.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Combined_hyperkalemia_and_hypocalcemia.png?width=640",
+        "12-lead ECG in untreated end-stage renal disease showing tall peaked T waves alongside a prolonged ST segment. Name the two electrolyte abnormalities."
+      ],
+      [
+        "Renal Cortical Atrophy & Hydronephrosis (US)",
+        "Dilated anechoic renal pelvis and calyces with cortical thinning—hallmark of chronic obstructive uropathy / CAKUT.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ultrasonography_of_hydronephrosis_with_dilated_anechoic_pelvis_and_calyces%2C_along_with_cortical_atrophy.jpg?width=640",
+        "Renal ultrasound in a 3-year-old boy with recurrent UTIs and eGFR 28 showing severe pelvicalyceal dilation and cortical thinning. Name the underlying CKD category."
+      ],
+      [
+        "Peritoneal Dialysis Cycle",
+        "Fill → dwell → drain. Diffusion + convection. Main complication: peritonitis (also exit-site infection, hernia).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Peritoneal_dialysis.jpg?width=640",
+        "Preferred home-based renal replacement therapy in children that requires no vascular access and works via fill → dwell → drain cycles. Name the modality & its #1 complication."
+      ]
+    ],
+    "mc": [
+      [
+        "The hyperfiltration spiral",
+        [
+          "Loss of nephrons",
+          "Survivors enlarge: ↑ flow and pressure",
+          "Glomerular hypertension (angiotensin II, TGF-β)",
+          "Sclerosis of the survivors",
+          "More GFR loss, loop repeats"
+        ],
+        2,
+        "ACE inhibitor + BP + protein control lowers glomerular pressure."
+      ],
+      [
+        "Why bones break and kids stop growing",
+        [
+          "GFR ~50% → ↓ 1α-hydroxylase",
+          "↓ Active vitamin D → ↓ gut Ca absorption",
+          "Hypocalcemia + ↑ phosphate → ↑ PTH",
+          "Bone resorption = renal osteodystrophy",
+          "Short stature, deformity"
+        ],
+        1,
+        "Low-P diet, binders, active vitamin D."
+      ]
+    ],
+    "lk": [
+      [
+        "CKD vs AKI",
+        [
+          "Feature",
+          "CKD",
+          "AKI"
+        ],
+        [
+          [
+            "Urea / Cr",
+            "Stable high",
+            "Progressive rise"
+          ],
+          [
+            "Growth",
+            "Failure",
+            "Normal"
+          ],
+          [
+            "Bones",
+            "Osteodystrophy",
+            "Normal"
+          ],
+          [
+            "Urine casts",
+            "Present",
+            "Absent"
+          ],
+          [
+            "Anemia",
+            "Prominent",
+            "Slight"
+          ],
+          [
+            "Kidneys (US)",
+            "Shrunken",
+            "Normal / big"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "CKD definition?",
+        "Abnormal kidney structure/function ≥3 months, or GFR <60"
+      ],
+      [
+        "Stage 5 GFR?",
+        "<15 mL/min/1.73 m² (or dialysis)"
+      ],
+      [
+        "Schwartz bedside eGFR?",
+        "k × height (cm) / creatinine"
+      ],
+      [
+        "Commonest cause <5 y?",
+        "CAKUT"
+      ],
+      [
+        "Commonest causes >5 y?",
+        "Glomerular (FSGS, HUS) and familial (Alport, cystic)"
+      ],
+      [
+        "CKD anemia mechanism and rule?",
+        "↓ EPO; give EPO if Hb <10 after iron/B12/folate"
+      ],
+      [
+        "ROD mechanism?",
+        "↓ 1α-hydroxylase → ↓ vit D → ↓ Ca → ↑ PTH, ↑ P"
+      ],
+      [
+        "Best renal replacement?",
+        "Transplant"
+      ]
+    ],
+    "rp": [
+      "Slides stress that the key to slowing progression is blood pressure and proteinuria control. Slides only; no audio.",
+      "hyperfiltration · CAKUT · renal osteodystrophy · Schwartz · peritonitis",
+      "🧠 Invented: CKD kids go SHORT, PALE, BENT = short stature, anemia, bone disease."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Chronic kidney disease (CKD)\n1. Definition\n• CKD: Progressive, irreversible kidney damage ≥3 months.\n• Defined by:\n  - GFR <60 mL/min/1.73 m², or\n  - More than 50% nephron loss is required to have CKD\n  - Structural/functional abnormalities (e.g., proteinuria, abnormal imaging).\n\n2. Incidence & Epidemiology\n• Often asymptomatic; underdiagnosed.\n• More common in boys (due to CAKUT).\n\n3. Etiology\n• < 5 years: Congenital anomalies (CAKUT: VUR, dysplasia, obstruction).\n• > 5 years: Glomerular diseases (FSGS, HUS), hereditary diseases (Alport, cystic kidney).\n\n4. Pathogenesis\n• Nephron loss → Hyperfiltration of remaining nephrons → Glomerular HTN → Sclerosis.\n• Mediated by Angiotensin II, TGF-β, FGF, PDGF → Fibrosis and progression.\n• Tubular proteinuria is an early marker.\n\n5. Clinical Presentation\n• Often asymptomatic in early stages (I & II).\n• How does a CKD patient come? Findings with antenatal USG, Abdominal mass, UTI, Enuresis (polyuria), Growth failure, Short stature, Paleness/fatigue (anemia), Volume overload-edema, Electrolyte abnormalities (Hyperkalemia, hypocalcemia, hyperphosphatemia), Hematuria, Nephrotic syndrome, Cardiac failure, Convulsion, Failure to improve AKI, During screening of index case in family.\n\n6. Grading; GFR estimation (Schwartz formula)\n• GFR = k × height / creatinine\n• k: 0.55 (2-12 yrs), 0.7 (pubertal boys), 0.45 (term), 0.4 (preterm)\n\n7. CKD staging (KDOQI)\n• I: GFR >90 / Asymptomatic\n• II: GFR 60-89 / Asymptomatic, ↑ phosphate\n• III: GFR 30-59 / Growth delay, mild symptoms\n• IV: GFR 15-29 / Anemia, HTN, acidosis, ROD\n• V: GFR <15 / Uremia, needs dialysis/transplant\n\n8. Complications & Pathophysiology\n• Anemia: ↓ EPO, iron/B12/folate deficiency.\n• Growth failure: Poor nutrition, acidosis, anemia, hormonal imbalance.\n• Renal osteodystrophy (ROD): ↓ Vit D → ↓ Ca → ↑ PTH → Bone resorption.\n• Electrolyte abnormalities: ↑ K, P; ↓ Ca; metabolic acidosis.\n• HTN: Volume overload, RAAS activation.\n• Neurologic: Seizures, fatigue, poor school performance.\n\n9. Treatment Goals & Renal Replacement Therapy (RRT)\n• Treat underlying cause (if reversible).\n• Delay progression: ACE inhibitors (monitor for ↑ K, ↓ GFR), BP & proteinuria control, Nutritional support (high-quality protein, avoid fast foods), Correct anemia (EPO + Fe/B12/folate), Manage ROD (Vit D, Ca, phosphate binders), Electrolyte management (K restriction, bicarbonate for acidosis).\n• Immunizations: Avoid live vaccines on immunosuppression; give vaccines before transplant; annual flu shot recommended.\n• RRT Indications: GFR <10 ml/min/1.73 m², or symptomatic uremia.\n• Peritoneal Dialysis (PD): Preferred in pediatrics, painless; home-based, better growth, fewer dietary restrictions; complications: peritonitis, hernias, infections.\n• Hemodialysis: Requires vascular access, center-based | Transplant: Best long-term outcome.\n\n11. Juvenile Idiopathic Systemic Granulomatosis (Blau Syndrome)\n• Polyarthritis, uveitis, dermatitis; Autosomal dominant inheritance; Mutation in NOD2 (CARD15) gene on chromosome 16."
+  },
+  "questions": [
+    {
+      "id": "q8",
+      "l": "ckd",
+      "v": "What is the most common cause of end-stage renal disease in childhood?",
+      "o": [
+        "CAKUT (congenital anomalies of kidney and urinary tract)",
+        "Diabetic nephropathy",
+        "Acute post-infectious glomerulonephritis",
+        "Diffuse cortical necrosis",
+        "Alport syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Right: anatomic anomalies dominate childhood CKD, especially <5 y.",
+        "Adult cause, rare in children.",
+        "Usually recovers; excellent early prognosis.",
+        "Rare cause of AKI.",
+        "Familial, but far less common."
+      ],
+      "g": "Cause of CKD by age",
+      "one": "Childhood CKD: CAKUT first (<5 y), glomerular/familial after.",
+      "src": "bank"
+    },
+    {
+      "id": "q9",
+      "l": "ckd",
+      "v": "Which statement about chronic renal failure in childhood is correct?",
+      "o": [
+        "A progressive rise in urea and creatinine means chronic injury",
+        "Children have high urine density",
+        "Bone metabolism is normal",
+        "There is prominent normocytic normochromic anemia",
+        "Growth is normal"
+      ],
+      "a": 3,
+      "r": [
+        "Progressive rise = AKI; CKD is a stable high.",
+        "Concentrating ability is lost (isosthenuria ~1010).",
+        "Renal osteodystrophy is expected.",
+        "Right: ↓ erythropoietin gives marked anemia (typical, not universal).",
+        "Growth failure is a hallmark."
+      ],
+      "g": "CKD vs AKI features",
+      "one": "CKD: stable high Cr, short, anemic, bony disease, shrunken kidneys.",
+      "src": "bank"
+    },
+    {
+      "id": "ckd_b1",
+      "l": "ckd",
+      "v": "The most common reason of end-stage renal disease in childhood is:",
+      "o": [
+        "CAKUT (Congenital anomalies of kidney and urinary tract)",
+        "Diabetic nephropathy",
+        "Acute postinfectious glomerulonephritis",
+        "Diffuse cortical necrosis",
+        "Alport syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (CKD): 'CAKUT (Congenital anomalies of kidney and urinary tract)' matches the diagnostic/management criterion in Chronic kidney disease in children.",
+        "Incorrect here: 'Diabetic nephropathy' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'Acute postinfectious glomerulonephritis' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'Diffuse cortical necrosis' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'Alport syndrome' applies to a different clinical situation or entity rather than this CKD criterion."
+      ],
+      "g": "CKD past-paper application",
+      "one": "CKD: CAKUT (Congenital anomalies of kidney and urinary tract).",
+      "src": "bank"
+    },
+    {
+      "id": "ckd_b2",
+      "l": "ckd",
+      "v": "Which of the following sentence is correct about chronic renal failure in childhood?",
+      "o": [
+        "If a patient has progressive urea and creatinine increase, the diagnosis is chronic renal injury",
+        "Children with chronic renal failure have high urine density",
+        "Children with chronic renal failure have normal bone metabolism",
+        "In chronic renal failure there is prominent normocytic normochromic anemia",
+        "The growth is normal in chronic renal failure"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (CKD): 'If a patient has progressive urea and creatinine increase, the diagnosis is chronic renal injury' matches the diagnostic/management criterion in Chronic kidney disease in children.",
+        "Incorrect here: 'Children with chronic renal failure have high urine density' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'Children with chronic renal failure have normal bone metabolism' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'In chronic renal failure there is prominent normocytic normochromic anemia' applies to a different clinical situation or entity rather than this CKD criterion.",
+        "Incorrect here: 'The growth is normal in chronic renal failure' applies to a different clinical situation or entity rather than this CKD criterion."
+      ],
+      "g": "CKD past-paper application",
+      "one": "CKD: If a patient has progressive urea and creatinine increase, the diagnosis is chronic renal injury.",
+      "src": "bank"
+    },
+    {
+      "id": "ckd_m1",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), stage for eGFR 20?",
+      "o": [
+        "Acute rapid fall in GFR: ↑ BUN/Cr, acidosis, fluid imbalance",
+        "Stage 4 (15–29)",
+        "<1% vs >2%",
+        "Overload, K+, acidosis, HTN, uremia, BUN >150, anuria >24 h",
+        "2–5 mg/kg bolus; stop if no response"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to AKI (AKI definition), not CKD.",
+        "Correct: directly matches CKD (Stage for eGFR 20).",
+        "Incorrect: this applies to AKI (Prerenal FENa vs ATN), not CKD.",
+        "Incorrect: this applies to AKI (Dialysis indications), not CKD.",
+        "Incorrect: this applies to AKI (Furosemide dose in hypervolemia), not CKD."
+      ],
+      "g": "CKD: Stage for eGFR 20",
+      "one": "CKD — Stage for eGFR 20: Stage 4 (15–29).",
+      "src": "mat"
+    },
+    {
+      "id": "ckd_m2",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), commonest cause of CKD under 5 y?",
+      "o": [
+        "Late: rises only after ~50% damage",
+        "65/35/5 (% pre/intrinsic/post: by site)",
+        "2–5 (mg/kg furosemide: hypervolemic bolus)",
+        "CAKUT (VUR, dysplasia, obstructive uropathy)",
+        "Proteinuria, hypoalbuminemia (<2.5 g/dL), edema, hypercholesterolemia"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to AKI (Why creatinine is a poor marker), not CKD.",
+        "Incorrect: this applies to AKI (Key benchmark for % pre/intrinsic/post), not CKD.",
+        "Incorrect: this applies to AKI (Key benchmark for mg/kg furosemide), not CKD.",
+        "Correct: directly matches CKD (Commonest cause of CKD under 5 y).",
+        "Incorrect: this applies to Nephrotic (NS tetrad), not CKD."
+      ],
+      "g": "CKD: Commonest cause of CKD under 5 y",
+      "one": "CKD — Commonest cause of CKD under 5 y: CAKUT (VUR, dysplasia, obstructive uropathy).",
+      "src": "mat"
+    },
+    {
+      "id": "ckd_m3",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), cKD definition?",
+      "o": [
+        "Abnormal kidney structure/function ≥3 months, or GFR <60",
+        ">150 (BUN mg/dL: dialysis indication)",
+        "Minimal change (~76%)",
+        "Pneumococcal peritonitis",
+        "Steroid response (more than biopsy)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches CKD (CKD definition).",
+        "Incorrect: this applies to AKI (Key benchmark for BUN mg/dL), not CKD.",
+        "Incorrect: this applies to Nephrotic (Commonest NS histology in children), not CKD.",
+        "Incorrect: this applies to Nephrotic (Main infection in NS), not CKD.",
+        "Incorrect: this applies to Nephrotic (Strongest prognostic factor), not CKD."
+      ],
+      "g": "CKD: CKD definition",
+      "one": "CKD — CKD definition: Abnormal kidney structure/function ≥3 months, or GFR <60.",
+      "src": "mat"
+    },
+    {
+      "id": "ckd_m4",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), stage 5 GFR?",
+      "o": [
+        "Albumin 20% 1 g/kg or plasma 20 mL/kg; diuretic after",
+        "<2.5 g/dL",
+        "<15 mL/min/1.73 m² (or dialysis)",
+        ">40 (Proteinuria: mg/m²/h)",
+        "1–6 (Peak age: years, boys 2:1)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Nephrotic (Hypovolemia treatment in NS), not CKD.",
+        "Incorrect: this applies to Nephrotic (Albumin cutoff in NS), not CKD.",
+        "Correct: directly matches CKD (Stage 5 GFR).",
+        "Incorrect: this applies to Nephrotic (Key benchmark for Proteinuria), not CKD.",
+        "Incorrect: this applies to Nephrotic (Key benchmark for Peak age), not CKD."
+      ],
+      "g": "CKD: Stage 5 GFR",
+      "one": "CKD — Stage 5 GFR: <15 mL/min/1.73 m² (or dialysis).",
+      "src": "mat"
+    },
+    {
+      "id": "ckd_m5",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), schwartz bedside eGFR?",
+      "o": [
+        "60 (Prednisolone: mg/m²/day ×4 wk)",
+        "1 g/kg (Albumin 20%: for hypovolemia)",
+        "C3 low (>90%), C4 normal",
+        "Fluid + salt restriction, loop diuretic, treat HTN",
+        "k × height (cm) / creatinine"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Nephrotic (Key benchmark for Prednisolone), not CKD.",
+        "Incorrect: this applies to Nephrotic (Key benchmark for Albumin 20%), not CKD.",
+        "Incorrect: this applies to Nephritic (Complement in PSGN), not CKD.",
+        "Incorrect: this applies to Nephritic (Core management), not CKD.",
+        "Correct: directly matches CKD (Schwartz bedside eGFR)."
+      ],
+      "g": "CKD: Schwartz bedside eGFR",
+      "one": "CKD — Schwartz bedside eGFR: k × height (cm) / creatinine.",
+      "src": "mat"
+    },
+    {
+      "id": "ckd_m6",
+      "l": "ckd",
+      "v": "In Chronic kidney disease in children (CKD), commonest cause <5 y?",
+      "o": [
+        "Subepithelial humps",
+        "CAKUT",
+        "IgA nephropathy, HSP, HUS, vasculitis, anti-GBM",
+        "Anti-DNase B",
+        "3–5 (Skin latent: weeks)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Nephritic (Biopsy EM finding), not CKD.",
+        "Correct: directly matches CKD (Commonest cause <5 y).",
+        "Incorrect: this applies to Nephritic (Normal-C3 nephritic causes), not CKD.",
+        "Incorrect: this applies to Nephritic (Strep test after skin infection), not CKD.",
+        "Incorrect: this applies to Nephritic (Key benchmark for Skin latent), not CKD."
+      ],
+      "g": "CKD: Commonest cause <5 y",
+      "one": "CKD — Commonest cause <5 y: CAKUT.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

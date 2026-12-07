@@ -1,0 +1,420 @@
+{
+  "lesson": {
+    "id": "vom",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 2,
+    "sn": "Vomiting Child",
+    "c": "#d9534f",
+    "see": [
+      [
+        "abdx",
+        "Abdominal Exam"
+      ],
+      [
+        "abp",
+        "Abdominal Pain"
+      ],
+      [
+        "ge",
+        "Gastroenteritis"
+      ]
+    ],
+    "n": "Approach to the Vomiting Child",
+    "kn": [
+      [
+        "2nd Part",
+        "Duodenum",
+        "bilious vs bloody landmark"
+      ],
+      [
+        "3 wk–12 mo",
+        "Regurgitation",
+        "≥2×/day for ≥3 wk, thriving"
+      ],
+      [
+        "1–1.5 mo",
+        "Pyloric stenosis",
+        "olive sign + projectile"
+      ],
+      [
+        "Hypo-Cl⁻",
+        "Alkalosis",
+        "pyloric stenosis · CF · Bartter"
+      ],
+      [
+        "Morning",
+        "No nausea",
+        "↑ ICP (check fundus)"
+      ],
+      [
+        "≥3 / yr",
+        "Cyclic vomiting",
+        "Rome IV (≥2 in 6 mo)"
+      ]
+    ],
+    "o": "Distinguish benign regurgitation from true vomiting, localize obstruction by vomitus color/content, spot surgical & CNS red flags, and diagnose cyclic vomiting syndrome.",
+    "a": "Analogy: the 2nd part of the duodenum (ampulla of Vater) is the yellow-green paint factory. Vomitus from ABOVE it is clear, undigested, or bloody (pyloric stenosis, ulcer, Mallory-Weiss); vomitus from BELOW it is bilious (yellow-green) until proven otherwise!",
+    "one": [
+      "*Vomiting vs. Regurgitation: Vomiting = forceful expulsion via abdominal/diaphragmatic contraction + retching; Regurgitation = effortless backflow into mouth (immature LES + short esophagus) in a thriving, hungry baby",
+      "*Rome IV Infant Regurgitation (3 wk–12 mo): regurgitation ≥2×/day for ≥3 weeks in an otherwise healthy infant with NO retching, hematemesis, aspiration, apnea, FTT, or abnormal posturing",
+      "*Vomitus content localizes the lesion: Undigested food = esophageal atresia/stenosis/achalasia; Bloody (hematemesis) = proximal to 2nd part of duodenum (ulcer, gastritis, esophagitis, varices; Mallory-Weiss tear after repeated retching); Bilious (yellow-green) = obstruction distal to 2nd part of duodenum; Fecaloid = distal small bowel or colonic obstruction",
+      "*Hypertrophic Pyloric Stenosis (1–1.5 mo infant): non-bilious projectile (‘squirting’) vomiting, hungry after feeds, palpable epigastric ‘olive’ mass, hypokalemic hypochloremic metabolic alkalosis",
+      "*Intussusception: vomiting + colicky pain + bloody ‘currant jelly’ stools + sausage-shaped abdominal mass",
+      "*Morning vomiting WITHOUT nausea + headache/diplopia/papilledema = ↑ Intracranial Pressure (perform fundus exam & cranial imaging)",
+      "*Alarm signs: bilious or bloody emesis, onset >6 mo, weight loss/FTT, fever, acidotic breathing (DKA/RTA/IEM), abdominal tenderness/distension, HSM, bulging fontanel, lethargy/meningismus",
+      "*Lab patterns: HypoNa + HyperK = adrenal insufficiency; HypoNa + HypoCl⁻ metabolic alkalosis = pyloric stenosis, Bartter syndrome, CF; Metabolic acidosis + hyperglycemia = DKA; Metabolic acidosis + lactic acidosis ± hypoglycemia = IEM",
+      "*Imaging & GI tests: Erect abdominal X-ray = multiple air-fluid levels (obstruction); Upper GI series = anatomical malrotation/stenosis; 24-h esophageal pH/impedance = GERD; Upper endoscopy = esophagitis/gastritis/ulcer",
+      "*Rome IV Cyclic Vomiting Syndrome: stereotypical acute attacks (<1 wk), ≥3 episodes in 1 yr AND ≥2 in 6 mo (≥1 wk apart), completely well between episodes, personal/family migraine history"
+    ],
+    "tr": [
+      "Tempting wrong answer: ordering labs and X-rays for a thriving 2-month-old spitting up after feeds. Healthy infants with no alarm signs need NO tests—only reassurance.",
+      "Look-alike: Hypertrophic pyloric stenosis (1–1.5 mo, NON-bilious projectile vomiting, ‘olive’ mass, hypochloremic alkalosis) vs Duodenal/jejunal obstruction (BILIOUS vomiting)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What anatomical landmark separates non-bilious/bloody vomiting from bilious vomiting?",
+        "The 2nd part of the duodenum (ampulla of Vater)"
+      ],
+      [
+        "Classic electrolyte abnormality in hypertrophic pyloric stenosis?",
+        "Hypochloremic, hypokalemic metabolic alkalosis"
+      ]
+    ],
+    "at": [
+      [
+        "Erect Abdominal X-Ray (Air-Fluid Levels)",
+        "Multiple step-ladder air-fluid levels on upright abdominal radiography indicate mechanical intestinal obstruction.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Upright_X-ray_demonstrating_small_bowel_obstruction.jpg?width=640",
+        "PA erect abdominal X-ray in a child with bilious vomiting and abdominal distension showing multiple step-ladder air-fluid levels. Name the diagnosis."
+      ],
+      [
+        "Intussusception Ultrasound (Target Sign)",
+        "Concentric alternating rings (‘target’ / ‘coiled spring’ sign) on transverse US in an infant with vomiting and currant-jelly stools.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e67e22%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e67e22%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e67e22%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e67e22%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EABDOMINAL%20ULTRASOUND%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%AF%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EUltrasound%3A%20Target%20/%20Coiled-Spring%20Sign%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ETelescoped%20bowel%20loop%20%2B%20currant-jelly%20stools%20%28peak%202%20mo%E2%80%932%20y%29%3C/text%3E%3C/svg%3E",
+        "Transverse abdominal ultrasound in an 8-month-old with vomiting, intermittent crying, and currant-jelly stools showing concentric rings. Name the sign & diagnosis."
+      ]
+    ],
+    "mc": [
+      [
+        "Vomitus Content → Anatomical Localization",
+        [
+          "Esophagus (atresia / achalasia) → undigested food",
+          "Stomach / 1st duodenum (pyloric stenosis, ulcer, Mallory-Weiss) → non-bilious or hematemesis",
+          "Distal to 2nd part of duodenum (volvulus, malrotation, atresia) → bilious (yellow-green)",
+          "Distal ileum / colon → fecaloid emesis"
+        ],
+        2,
+        "Bilious vomiting in a newborn or infant is a surgical emergency (rule out malrotation with midgut volvulus) until proven otherwise."
+      ]
+    ],
+    "lk": [
+      [
+        "Infant Regurgitation vs Pyloric Stenosis vs Volvulus",
+        [
+          "Feature",
+          "Physiologic Regurgitation",
+          "Pyloric Stenosis",
+          "Malrotation / Volvulus"
+        ],
+        [
+          [
+            "Age",
+            "3 wk–12 mo",
+            "1–1.5 mo (4–6 wk)",
+            "Neonate / infant"
+          ],
+          [
+            "Vomitus",
+            "Effortless milk spit-up",
+            "Forceful non-bilious projectile",
+            "Bilious (yellow-green)"
+          ],
+          [
+            "Exam / Lab",
+            "Normal growth, hungry",
+            "Epigastric ‘olive’, hypo-Cl⁻ alkalosis",
+            "Distension, shock, surgical emergency"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Rome IV criteria for infant regurgitation?",
+        "3 wk–12 mo, ≥2×/day for ≥3 wk, healthy growth, no alarm signs"
+      ],
+      [
+        "What does bilious (yellow-green) vomiting indicate?",
+        "Obstruction distal to the 2nd part of the duodenum"
+      ],
+      [
+        "Hematemesis after repeated retching?",
+        "Mallory-Weiss syndrome (lower esophageal mucosal tear)"
+      ],
+      [
+        "Classic triad of hypertrophic pyloric stenosis?",
+        "1–1.5 mo infant, projectile non-bilious vomiting, epigastric olive mass (+ hypo-Cl⁻ alkalosis)"
+      ],
+      [
+        "Morning vomiting without nausea points to?",
+        "Increased intracranial pressure (check fundus + neuroimaging)"
+      ],
+      [
+        "Electrolyte pattern of adrenal insufficiency vs pyloric stenosis?",
+        "Adrenal: HypoNa + HyperK; Pyloric stenosis: HypoNa + HypoCl⁻ metabolic alkalosis"
+      ],
+      [
+        "Gold standard test for GERD?",
+        "24-hour esophageal pH / impedance monitoring"
+      ],
+      [
+        "Rome IV Cyclic Vomiting frequency criteria?",
+        "≥3 episodes/year and ≥2 in 6 months (≥1 wk apart, <1 wk duration)"
+      ]
+    ],
+    "rp": [
+      "Slides stress: distinguish benign regurgitation from vomiting, recognize alarm findings, and know pyloric stenosis vs intussusception vs ↑ICP.",
+      "2nd part of duodenum · olive sign · currant jelly · morning vomiting · Rome IV CVS",
+      "🧠 Invented: Above 2nd Duodenum = Clear/Red; Below = Bile Green."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Vomiting child\n1. Definition & Mechanism\n• Vomiting: Forceful expulsion of gastric contents via abdominal muscle and diaphragm contraction.\n• Regurgitation: Passive flow of stomach contents into the mouth without effort (common in infants).\n\n2. Key Differentiations\n• Vomiting: Effort present | Any age | Concern if bilious, bloody, FTT\n• Regurgitation: Effort absent | Infants (physiologic GER) | Concern if persistent, with red flags\n\n3. Evaluation Approach\n• Age: Guides likely etiologies.\n• History: Onset, frequency, triggers, vomitus content.\n• Physical exam: Vital signs, hydration, neurological & abdominal findings.\n\n4. Red Flags (Alarm Findings)\n• Bilious or bloody vomiting\n• Weight loss, growth failure\n• Abdominal distension, tenderness\n• Signs of increased ICP: morning vomiting, headache, visual changes, bulging fontanelle\n• Metabolic signs: acidosis, hypoglycemia\n• Systemic signs: fever, hypotension, altered mental state\n• Projectile vomiting + olive mass --> pyloric stenosis\n• Vomiting + currant jelly stool + sausage-shaped mass --> intussusception\n\n5. Common Causes by Age\n• Infancy: GER, overfeeding, pyloric stenosis, metabolic disorders\n• Childhood: AGE, UTI, GERD, anatomical causes, infections\n• Adolescence: AGE, gastritis, appendicitis, migraine, bulimia, intoxications\n\n6. Content of Vomit\n• Bilious: obstruction distal to duodenum\n• Undigested food: esophageal problem\n• Fecaloid: distal bowel obstruction\n• Blood: upper GI bleeding (ulcer, varices, Mallory-Weiss)\n\n7. Specific Diagnoses to Know\n• Hypertrophic pyloric stenosis: 1-2 months old, projectile vomiting, olive mass, hypochloremic metabolic alkalosis\n• Intussusception: vomiting + bloody stool + abdominal mass\n• Cyclic vomiting syndrome: recurrent episodes, normal between attacks (Rome IV criteria)\n• Reye's syndrome: vomiting + confusion + ↑ LFTs after viral illness + aspirin use\n• Inborn errors of metabolism: vomiting, lethargy, metabolic acidosis\n\n8. Investigations & Management\n• No tests if child appears well, no red flags.\n• Basic labs: CBC, electrolytes, glucose, LFTs, renal function, blood gas; Urine (infection, ketones, glucose, RTA clues).\n• Imaging: Abdominal X-ray (air-fluid levels), UGI contrast study, Head CT/MRI (if neuro signs), Endoscopy, 24h pH monitoring for GERD.\n• Management: Identify and treat underlying cause, support hydration and electrolytes, use antiemetics if needed, address alarm signs promptly."
+  },
+  "questions": [
+    {
+      "id": "q67",
+      "l": "vom",
+      "v": "A 5-week-old boy presents with forceful, non-bilious projectile vomiting immediately after feeds, remains hungry, and has a palpable epigastric ‘olive’ mass. Which electrolyte abnormality is classic?",
+      "o": [
+        "Hyperkalemic, hyperchloremic metabolic acidosis",
+        "Hypokalemic, hypochloremic metabolic alkalosis",
+        "Hyponatremic, hyperkalemic metabolic acidosis",
+        "Hypernatremic, hyperchloremic alkalosis",
+        "Normal electrolytes with lactic acidosis"
+      ],
+      "a": 1,
+      "r": [
+        "Seen in renal tubular acidosis.",
+        "Right: loss of gastric HCl leads to hypochloremic, hypokalemic metabolic alkalosis.",
+        "Seen in congenital adrenal hyperplasia / adrenal insufficiency.",
+        "Not seen in pyloric stenosis.",
+        "Seen in inborn errors of metabolism."
+      ],
+      "g": "Pyloric stenosis electrolytes & signs",
+      "one": "4–6 wk boy + non-bilious projectile vomiting + olive sign = hypokalemic hypochloremic metabolic alkalosis.",
+      "src": "bank"
+    },
+    {
+      "id": "q68",
+      "l": "vom",
+      "v": "Bilious (yellow-green) vomiting in a newborn or infant indicates gastrointestinal obstruction at which anatomical level?",
+      "o": [
+        "Above the lower esophageal sphincter",
+        "At the gastric cardia",
+        "Proximal to the pylorus",
+        "Distal to the 2nd part of the duodenum",
+        "In the anal canal only"
+      ],
+      "a": 3,
+      "r": [
+        "Causes undigested food regurgitation.",
+        "Causes non-bilious vomiting.",
+        "Causes non-bilious projectile vomiting (e.g., pyloric stenosis).",
+        "Right: bile enters at the 2nd part of the duodenum, so bilious emesis indicates obstruction beyond this point.",
+        "Causes fecaloid vomiting late in obstruction."
+      ],
+      "g": "Localizing GI obstruction by vomitus",
+      "one": "Bilious vomiting = obstruction distal to the 2nd part of the duodenum.",
+      "src": "bank"
+    },
+    {
+      "id": "vom_b1",
+      "l": "vom",
+      "v": "A 40-day-old baby coming to hospital with bilateral undescended testis, vomiting, unable to gain weight complaints. On examination: 3500 gr, bilateral unpalpable gonads, hyperpigmented scrotum, hypospadias. On pelvic USG: uterus (+). What is your first diagnosis?",
+      "o": [
+        "46,XY, gonadal dysgenesis",
+        "46,XY, testosterone synthesis defect",
+        "46,XY, androgen insensitivity",
+        "46,XX, 21 hydroxylase deficiency",
+        "46,XY, 17 hydroxylase deficiency"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vomiting Child): '46,XY, gonadal dysgenesis' matches the diagnostic/management criterion in Approach to the Vomiting Child.",
+        "Incorrect here: '46,XY, testosterone synthesis defect' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: '46,XY, androgen insensitivity' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: '46,XX, 21 hydroxylase deficiency' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: '46,XY, 17 hydroxylase deficiency' applies to a different clinical situation or entity rather than this Vomiting Child criterion."
+      ],
+      "g": "Vomiting Child past-paper application",
+      "one": "Vomiting Child: 46,XY, gonadal dysgenesis.",
+      "src": "bank"
+    },
+    {
+      "id": "vom_b2",
+      "l": "vom",
+      "v": "A 15-day-old male infant with hyponatremia, hyperkalemia and hypoglycemia was admitted. Vomiting was observed. What is the most likely diagnosis?",
+      "o": [
+        "Pyloric stenosis",
+        "21-hydroxylase deficiency",
+        "11-hydroxylase deficiency",
+        "Sepsis",
+        "Galactosemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vomiting Child): 'Pyloric stenosis' matches the diagnostic/management criterion in Approach to the Vomiting Child.",
+        "Incorrect here: '21-hydroxylase deficiency' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: '11-hydroxylase deficiency' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: 'Sepsis' applies to a different clinical situation or entity rather than this Vomiting Child criterion.",
+        "Incorrect here: 'Galactosemia' applies to a different clinical situation or entity rather than this Vomiting Child criterion."
+      ],
+      "g": "Vomiting Child past-paper application",
+      "one": "Vomiting Child: Pyloric stenosis.",
+      "src": "bank"
+    },
+    {
+      "id": "vom_m1",
+      "l": "vom",
+      "v": "What anatomical landmark separates non-bilious/bloody vomiting from bilious vomiting?",
+      "o": [
+        "At least 2 months",
+        "Asking the child to jump and give a high-five",
+        "‘Coiled spring’ (target) pattern",
+        "5–10% (Organic rate: 90–95% functional)",
+        "The 2nd part of the duodenum (ampulla of Vater)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Duration defining chronic abdominal pain), not Vomiting Child.",
+        "Incorrect: this applies to Abdominal Pain (Bedside playful test for peritoneal rebound tenderness), not Vomiting Child.",
+        "Incorrect: this applies to Abdominal Pain (Ultrasound sign of intussusception), not Vomiting Child.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Organic rate), not Vomiting Child.",
+        "Correct: directly matches Vomiting Child (What anatomical landmark separates non-bilious/bloody vomiting from bilious vomiting)."
+      ],
+      "g": "Vomiting Child: What anatomical landmark separates non-bilious/bloody vomiting from bilious vomiting",
+      "one": "Vomiting Child — What anatomical landmark separates non-bilious/bloody vomiting from bilious vomiting: The 2nd part of the duodenum (ampulla of Vater).",
+      "src": "mat"
+    },
+    {
+      "id": "vom_m2",
+      "l": "vom",
+      "v": "In Approach to the Vomiting Child (Vomiting Child), classic electrolyte abnormality in hypertrophic pyloric stenosis?",
+      "o": [
+        "If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS",
+        "Hypochloremic, hypokalemic metabolic alkalosis",
+        "≥2 mo (Chronic pain: definition (≥4 d/mo Rome IV))",
+        "High-5 (Jump test: checks peritoneal rebound)",
+        "Stool pH <5.5 and positive reducing substances (+ H₂ breath test)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain), not Vomiting Child.",
+        "Correct: directly matches Vomiting Child (Classic electrolyte abnormality in hypertrophic pyloric stenosis).",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Chronic pain), not Vomiting Child.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Jump test), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (Stool findings in carbohydrate malabsorption), not Vomiting Child."
+      ],
+      "g": "Vomiting Child: Classic electrolyte abnormality in hypertrophic pyloric stenosis",
+      "one": "Vomiting Child — Classic electrolyte abnormality in hypertrophic pyloric stenosis: Hypochloremic, hypokalemic metabolic alkalosis.",
+      "src": "mat"
+    },
+    {
+      "id": "vom_m3",
+      "l": "vom",
+      "v": "In Approach to the Vomiting Child (Vomiting Child), rome IV criteria for infant regurgitation?",
+      "o": [
+        "Coiled spring (US sign: intussusception)",
+        "Stool alpha-1 antitrypsin",
+        "Type 1 diabetes, selective IgA deficiency, Down syndrome, Turner syndrome",
+        "3 wk–12 mo, ≥2×/day for ≥3 wk, healthy growth, no alarm signs",
+        "Stool pH <5.5 (+ reducing substances) and Hydrogen (H₂) breath test"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for US sign), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (Stool test used to diagnose protein-losing enteropathy), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (4 conditions associated with Celiac Disease), not Vomiting Child.",
+        "Correct: directly matches Vomiting Child (Rome IV criteria for infant regurgitation).",
+        "Incorrect: this applies to Malabsorption (What stool pH and breath test confirm carbohydrate malabsorption), not Vomiting Child."
+      ],
+      "g": "Vomiting Child: Rome IV criteria for infant regurgitation",
+      "one": "Vomiting Child — Rome IV criteria for infant regurgitation: 3 wk–12 mo, ≥2×/day for ≥3 wk, healthy growth, no alarm signs.",
+      "src": "mat"
+    },
+    {
+      "id": "vom_m4",
+      "l": "vom",
+      "v": "What does bilious (yellow-green) vomiting indicate?",
+      "o": [
+        "Obstruction distal to the 2nd part of the duodenum",
+        "Villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes (IEL)",
+        "Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL)",
+        "H₂ Breath (100% reliable: carbohydrate malabsorption)",
+        "3 Triad (Celiac biopsy: villous atrophy · crypt hyp. · ↑IEL)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Vomiting Child (What does bilious (yellow-green) vomiting indicate).",
+        "Incorrect: this applies to Malabsorption (3 biopsy hallmarks of Celiac Disease), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for 100% reliable), not Vomiting Child.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Celiac biopsy), not Vomiting Child."
+      ],
+      "g": "Vomiting Child: What does bilious (yellow-green) vomiting indicate",
+      "one": "Vomiting Child — What does bilious (yellow-green) vomiting indicate: Obstruction distal to the 2nd part of the duodenum.",
+      "src": "mat"
+    },
+    {
+      "id": "vom_m5",
+      "l": "vom",
+      "v": "In Approach to the Vomiting Child (Vomiting Child), hematemesis after repeated retching?",
+      "o": [
+        "α₁-AT (Stool marker: protein-losing enteropathy)",
+        "Lying down under 2 years; standing up at ≥2 years",
+        "Mallory-Weiss syndrome (lower esophageal mucosal tear)",
+        "Kwashiorkor = 60–80% WFA + edema; Marasmus = <60% WFA without edema",
+        "Phosphate, Potassium, and Magnesium (alongside thiamine deficiency)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Malabsorption (Key benchmark for Stool marker), not Vomiting Child.",
+        "Incorrect: this applies to Malnutrition (How is height measured under age 2 vs ≥2 years), not Vomiting Child.",
+        "Correct: directly matches Vomiting Child (Hematemesis after repeated retching).",
+        "Incorrect: this applies to Malnutrition (Wellcome classification of Kwashiorkor vs Marasmus), not Vomiting Child.",
+        "Incorrect: this applies to Malnutrition (Electrolytes that drop in Refeeding Syndrome), not Vomiting Child."
+      ],
+      "g": "Vomiting Child: Hematemesis after repeated retching",
+      "one": "Vomiting Child — Hematemesis after repeated retching: Mallory-Weiss syndrome (lower esophageal mucosal tear).",
+      "src": "mat"
+    },
+    {
+      "id": "vom_m6",
+      "l": "vom",
+      "v": "In Approach to the Vomiting Child (Vomiting Child), classic triad of hypertrophic pyloric stenosis?",
+      "o": [
+        "1. Hypoglycemia, 2. Hypothermia, 3. Dehydration",
+        "Only in the Rehabilitation phase (Week 2+) once appetite returns and weight gain begins—NEVER in Week 1",
+        "<11.5 cm (MUAC severe: <12.5 cm malnutrition (1–5 y))",
+        "NO Iron (Week 1 rule: add iron ONLY in rehabilitation)",
+        "1–1.5 mo infant, projectile non-bilious vomiting, epigastric olive mass (+ hypo-Cl⁻ alkalosis)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Malnutrition (First 3 priorities in WHO Stabilisation (Days 1–2)), not Vomiting Child.",
+        "Incorrect: this applies to Malnutrition (When do you start iron in a child with severe acute malnutrition), not Vomiting Child.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for MUAC severe), not Vomiting Child.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Week 1 rule), not Vomiting Child.",
+        "Correct: directly matches Vomiting Child (Classic triad of hypertrophic pyloric stenosis)."
+      ],
+      "g": "Vomiting Child: Classic triad of hypertrophic pyloric stenosis",
+      "one": "Vomiting Child — Classic triad of hypertrophic pyloric stenosis: 1–1.5 mo infant, projectile non-bilious vomiting, epigastric olive mass (+ hypo-Cl⁻ alkalosis).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

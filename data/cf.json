@@ -1,0 +1,418 @@
+{
+  "lesson": {
+    "id": "cf",
+    "s": "immu",
+    "dr": "nerin",
+    "dn": 2,
+    "sn": "Cystic Fibrosis",
+    "c": "#0d7a99",
+    "see": [
+      [
+        "rp",
+        "Recurrent LRTI"
+      ],
+      [
+        "cap",
+        "CAP"
+      ],
+      [
+        "hk",
+        "Healthy kids (CF screen)"
+      ]
+    ],
+    "n": "Cystic Fibrosis",
+    "kn": [
+      [
+        "Chr 7q",
+        "CFTR gene",
+        "AR · ΔF508 commonest"
+      ],
+      [
+        "1/2,000",
+        "Incidence",
+        "European live births"
+      ],
+      [
+        ">60",
+        "Sweat Cl⁻",
+        "mEq/L positive (40–60 borderline)"
+      ],
+      [
+        "IRT",
+        "Newborn screen",
+        "immunoreactive trypsinogen"
+      ],
+      [
+        "35–40%",
+        "Fat calories",
+        "high-energy diet"
+      ],
+      [
+        "A D E K",
+        "Vitamins",
+        "+ pancreatic enzymes & NaCl"
+      ]
+    ],
+    "o": "Explain CFTR pathophysiology, recognise multi-organ CF manifestations, diagnose via sweat test/IRT, and outline respiratory & GI therapy.",
+    "a": "Analogy: CFTR is a salt-and-water sprinkler gate on mucous glands. When the gate breaks, mucus turns into thick glue that clogs the lungs (infections/bronchiectasis), pancreas (malabsorption), gut (meconium ileus), and vas deferens—while sweat comes out super salty.",
+    "one": [
+      "*Autosomal recessive disorder of the CFTR chloride channel on the long arm of chromosome 7 (7q); >1,800 mutations, ΔF508 is commonest (~1/2,000 live births)",
+      "*CFTR sits on apical membranes of respiratory, pancreatic, sweat gland, hepatobiliary, intestinal, and reproductive epithelia",
+      "*Lung involvement is the main cause of morbidity and mortality: nasal polyps & pansinusitis (URT); chronic cough, recurrent infections, bronchiectasis, clubbing, pneumothorax, hemoptysis, cor pulmonale",
+      "*Microbiology shifts with age: S. aureus & H. influenzae dominate early childhood (role of S. aureus falls with age); Pseudomonas aeruginosa rises to become the primary pathogen in older patients (also B. cepacia, S. maltophilia)",
+      "*Mucoid P. aeruginosa (alginate-coated): hard to eradicate, antibiotic-resistant, indicates POOR prognosis; airway inflammation is PMN (neutrophil)-predominant",
+      "*Pancreas: exocrine insufficiency → steatorrhea, failure to thrive, hypoproteinemia/edema, fat-soluble vitamin (A, D, E, K) deficiency, recurrent pancreatitis; endocrine → CF-related diabetes",
+      "*GI & Liver: newborn meconium ileus; older patients → DIOS (fecal impaction), intussusception, rectal prolapse; liver → neonatal cholestasis, focal/multilobular biliary cirrhosis, cholelithiasis",
+      "*Reproductive: male infertility (obstructive azoospermia due to congenital absence of vas deferens); impaired female fertility (thick cervical mucus)",
+      "*Sweat glands: salty kiss; hyponatremic, hypochloremic dehydration with metabolic alkalosis",
+      "*Diagnosis: Pilocarpine iontophoresis sweat test — Cl⁻ >60 mEq/L positive, 40–60 borderline; newborn screening = elevated serum immunoreactive trypsinogen (IRT); prenatal = amniocentesis/CVS genetics",
+      "*Respiratory treatment: oral/IV/aerosolized antibiotics, anti-inflammatories, mucolytics, chest physiotherapy (percussion + postural drainage); lung transplant (1-yr survival 80%, 5-yr 50%)",
+      "*GI treatment: high-energy diet (35–40% fat), enteric-coated pancreatic enzymes BEFORE meals/snacks, vitamins A/D/E/K, supplemental NaCl"
+    ],
+    "tr": [
+      "Tempting wrong answer: putting a CF child on a low-fat diet because of steatorrhea. CF requires a HIGH-energy diet with 35–40% fat plus pancreatic enzymes before every meal!",
+      "Look-alike: dehydration in CF causes metabolic ALKALOSIS (loss of NaCl in sweat), not metabolic acidosis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Sweat chloride positive vs borderline cutoffs?",
+        "Positive >60 mEq/L; borderline 40–60 mEq/L"
+      ],
+      [
+        "Which organism dominates older CF patients and signals poor prognosis when mucoid?",
+        "Pseudomonas aeruginosa"
+      ]
+    ],
+    "at": [
+      [
+        "Severe Bronchiectasis on Chest CT",
+        "Markedly dilated thick-walled bronchi (‘signet-ring’ / ‘string-of-pearls’ appearance) with mucus plugging—main cause of morbidity and mortality in CF.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg?width=640",
+        "Chest CT of an adolescent with CF and chronic mucoid Pseudomonas infection showing dilated thick-walled airways. Name the complication."
+      ],
+      [
+        "Digital Clubbing in Chronic CF Lung Disease",
+        "Chronic suppurative airway disease leads to digital clubbing alongside barrel chest and recurrent P. aeruginosa infections.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Clubbing_of_fingers.jpg?width=640",
+        "Hand exam of a child with salty sweat, steatorrhea, and recurrent pneumonia. Name this physical finding & the diagnostic sweat Cl⁻ cutoff."
+      ]
+    ],
+    "mc": [
+      [
+        "CFTR Mutation → Multi-Organ Glue",
+        [
+          "AR mutation on Chr 7q (ΔF508) → defective apical CFTR Cl⁻ channel",
+          "Thick, dehydrated secretions block airways, pancreatic ducts, gut & vas deferens",
+          "Airway stasis → PMN inflammation + S. aureus → mucoid P. aeruginosa → bronchiectasis",
+          "Pancreatic duct blockage → steatorrhea, FTT, ADEK deficiency & CF-related diabetes"
+        ],
+        2,
+        "Chest physiotherapy, mucolytics, targeted antibiotics + pancreatic enzymes & high-fat diet slow progression."
+      ]
+    ],
+    "lk": [
+      [
+        "CF Airway Pathogens by Age",
+        [
+          "Stage",
+          "Primary Pathogens",
+          "Clinical Note"
+        ],
+        [
+          [
+            "Early childhood",
+            "S. aureus, H. influenzae",
+            "S. aureus prevalence falls with age"
+          ],
+          [
+            "Adolescents / Adults",
+            "Pseudomonas aeruginosa",
+            "Alginate-coated mucoid strain = resistant & poor prognosis"
+          ],
+          [
+            "Other notable bugs",
+            "Burkholderia cepacia, S. maltophilia",
+            "Multidrug-resistant"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "CF inheritance & chromosome?",
+        "Autosomal recessive; long arm of chromosome 7 (CFTR)"
+      ],
+      [
+        "Most common CF mutation?",
+        "ΔF508"
+      ],
+      [
+        "Sweat test positive cutoff?",
+        "Chloride >60 mEq/L (40–60 borderline)"
+      ],
+      [
+        "Newborn screening marker for CF?",
+        "Elevated serum immunoreactive trypsinogen (IRT)"
+      ],
+      [
+        "Classic newborn GI presentation of CF?",
+        "Meconium ileus"
+      ],
+      [
+        "Electrolyte disturbance in CF sweat loss?",
+        "Hyponatremic, hypochloremic metabolic alkalosis"
+      ],
+      [
+        "Cause of male infertility in CF?",
+        "Congenital absence of vas deferens (obstructive azoospermia)"
+      ],
+      [
+        "CF dietary fat target & enzyme timing?",
+        "35–40% fat; pancreatic enzymes before meals and snacks"
+      ]
+    ],
+    "rp": [
+      "Slides stress: lung disease is the #1 cause of death, mucoid P. aeruginosa means poor prognosis, and sweat Cl⁻ >60 mEq/L.",
+      "CFTR · ΔF508 · sweat Cl⁻ >60 · meconium ileus · IRT · mucoid Pseudomonas",
+      "🧠 Invented: CF = Chloride Fails → Sticky lungs, Salty skin, Steatorrhea."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Cystic fibrosis (CF)\nDefinition\n• Inherited multisystem disorder affecting exocrine glands.\n• Characterized by thick, sticky secretions in lungs, GI tract, pancreas, reproductive organs, and sweat glands.\n\nEpidemiology\n• Most common in central & western European origin\n• Incidence: 1 in 2000 live births\n• Inheritance: Autosomal recessive\n\nGenetics\n• Mutation in the CFTR gene (Chromosome 7q)\n• Over 1800 mutations, most common: ΔF508\n• CFTR protein: chloride channel at apical membrane\n\nPathophysiology\n• Dysfunctional CFTR → ↓ Cl secretion + ↑ Na absorption → viscous secretions\n• Affects: Lungs - Pancreas - Sweat glands - Intestines - Reproductive tract - Hepatobiliary system\n\nPulmonary Manifestations\n• Early colonizers: S. aureus, H. influenzae\n• Later colonizers: P. aeruginosa (especially mucoid type), Burkholderia cepacia\n• Chronic infection → inflammation (neutrophilic)\n• Complications: Chronic cough - Recurrent pneumonia - Bronchiectasis - Nasal polyps, pansinusitis - Digital clubbing\n\nGastrointestinal & Hepatobiliary Involvement\nPancreas:\n• Exocrine insufficiency → steatorrhea, malnutrition, FTT\n• Vitamin A, D, E, K deficiency\n• CF-related diabetes (CFRD)\n• Recurrent pancreatitis\nIntestine:\n• Neonates: meconium ileus\n• Older kids: DIOS, rectal prolapse, intussusception\nLiver:\n• Neonatal cholestasis\n• Focal/multilobular cirrhosis\n• Biliary tree disease (e.g. sclerosing cholangitis)\n\nReproductive System\n• Males: >95% infertile due to congenital absence of vas deferens\n• Females: subfertility due to thick cervical mucus\n\nElectrolyte Abnormalities\n• Elevated sweat Na and Cl\n• Risk of hypochloremic, hyponatremic metabolic alkalosis\n\nDiagnosis\n1. Sweat chloride test (pilocarpine iontophoresis)\n   - >60 mEq/L = diagnostic\n   - 40-60 mEq/L = borderline\n2. Newborn screening: ↑ Immunoreactive trypsinogen (IRT)\n3. Genetic testing (prenatal: CVS/amniocentesis)\n4. Stool fat test (for pancreatic insufficiency)\n\nTreatment\nRespiratory\n• Antibiotics: oral, IV, inhaled (esp. for P. aeruginosa)\n• Anti-inflammatory: azithromycin, ibuprofen\n• Mucolytics: dornase alfa (DNAse), hypertonic saline\n• Chest physiotherapy\n• Lung/lung-heart transplant\nGastrointestinal\n• High-calorie, high-fat diet\n• Pancreatic enzymes (pH-resistant microspheres)\n• Fat-soluble vitamins (A, D, E, K)\n• Salt supplements\n\nPrognosis\n• Improved with early diagnosis and therapy\n• Lung disease is the major cause of morbidity and mortality\n• Median survival >40 years in developed countries"
+  },
+  "questions": [
+    {
+      "id": "q65",
+      "l": "cf",
+      "v": "A 6-month-old infant with failure to thrive and recurrent pneumonia tastes salty when kissed. Labs show hyponatremia, hypochloremia, and metabolic alkalosis. Which sweat chloride value confirms the diagnosis?",
+      "o": [
+        ">20 mEq/L",
+        ">30 mEq/L",
+        "40–60 mEq/L",
+        ">60 mEq/L",
+        ">100 mEq/L only"
+      ],
+      "a": 3,
+      "r": [
+        "Normal.",
+        "Normal.",
+        "Borderline (requires repeat/genetic testing).",
+        "Right: pilocarpine iontophoresis sweat Cl⁻ >60 mEq/L is positive for CF.",
+        "60 mEq/L is the diagnostic cutoff."
+      ],
+      "g": "CF sweat test cutoffs",
+      "one": "Sweat Cl⁻ >60 mEq/L = positive for CF; 40–60 = borderline.",
+      "src": "bank"
+    },
+    {
+      "id": "q66",
+      "l": "cf",
+      "v": "Which dietary and microbiology statement about Cystic Fibrosis is CORRECT?",
+      "o": [
+        "A low-fat diet is required to prevent steatorrhea",
+        "Pancreatic enzymes are given 2 hours after meals",
+        "S. aureus becomes more common with increasing age",
+        "Mucoid Pseudomonas aeruginosa indicates a poor prognosis",
+        "Vitamins B12 and C are the primary deficiencies"
+      ],
+      "a": 3,
+      "r": [
+        "CF needs a HIGH-energy diet with 35–40% fat.",
+        "Enzymes must be given BEFORE meals and snacks.",
+        "S. aureus falls with age while P. aeruginosa rises.",
+        "Right: alginate-coated mucoid P. aeruginosa is hard to eradicate, antibiotic-resistant, and predicts poor prognosis.",
+        "Fat-soluble vitamins A, D, E, K are deficient."
+      ],
+      "g": "CF microbiology & GI management",
+      "one": "CF: high-fat diet (35–40%) + enzymes before meals + mucoid P. aeruginosa = poor prognosis.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b1",
+      "l": "cf",
+      "v": "J.T. was born at 38 weeks' gestation after uncomplicated pregnancy and delivery. Shortly after birth, noticed hypotonic and feeding poorly. No family history. No history of seizures, hypoxic insults, infection, cardiac abnormalities, or blood glucose/electrolyte abnormalities. On examination: no respiratory distress or dysmorphism; weight and length appropriate for gestational age; severely hypotonic with lethargy, weak cry, decreased reflexes, poor suck. Methylation testing showed abnormal methylation pattern consistent with one hypermethylated copy of SNRPN gene, and chromosomal microarray revealed deletion on chromosome 15q11-q13. What is the diagnosis?",
+      "o": [
+        "Prader-Willi Syndrome",
+        "Angelman Syndrome",
+        "Silver-Russel Syndrome",
+        "Beckwith-Wiedemann Syndrome",
+        "Type 1 Diabetes"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Prader-Willi Syndrome' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Angelman Syndrome' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Silver-Russel Syndrome' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Beckwith-Wiedemann Syndrome' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Correct (Cystic Fibrosis): 'Type 1 Diabetes' matches the diagnostic/management criterion in Cystic Fibrosis."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Type 1 Diabetes.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b2",
+      "l": "cf",
+      "v": "Which of them is the most important bacteria that causes pneumonia in cystic fibrosis patients?",
+      "o": [
+        "Pseudomonas aeruginosa",
+        "Staphylococcus aureus",
+        "Burkholderia cepacia",
+        "Stenotrophomonas maltophilia",
+        "Neisseria meningitidis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): 'Pseudomonas aeruginosa' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Staphylococcus aureus' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Burkholderia cepacia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Stenotrophomonas maltophilia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Neisseria meningitidis' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Pseudomonas aeruginosa.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b3",
+      "l": "cf",
+      "v": "A 10-month-old girl admitted to emergency for recurrent episodes of shortness of breath. Brought after 3 days of worsening cough, difficulty breathing and expiratory wheeze. On examination: well-nourished infant, temperature 38.2°C, BP 90/65 mmHg, HR 130/min regular, RR 65/min with nasal flaring and intercostal retractions, pulse oximetry 92% on room air. No family history of asthma, allergy test negative. Sweat test chloride 30 mEq/L. Auscultation: bilateral expiratory prolonged and crackles present. Nasal aspirate positive for RSV and Streptococcus pneumoniae. Most likely diagnosis?",
+      "o": [
+        "Non-allergic asthma",
+        "Bronchopulmonary dysplasia",
+        "Bronchopneumonia",
+        "Foreign body aspiration",
+        "Cystic fibrosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): 'Non-allergic asthma' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Bronchopulmonary dysplasia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Bronchopneumonia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Foreign body aspiration' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Cystic fibrosis' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Non-allergic asthma.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b4",
+      "l": "cf",
+      "v": "A premature birth at 24 weeks of gestation, baby's first screening for retinopathy when should be done?",
+      "o": [
+        "28 gw",
+        "29 gw",
+        "30 gw",
+        "31 gw",
+        "32 gw"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): '28 gw' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: '29 gw' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: '30 gw' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: '31 gw' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: '32 gw' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: 28 gw.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b5",
+      "l": "cf",
+      "v": "After term birth, newborn has gasping and heart rate is 50/min. He was given PPV and heart rate is still 55/min. Which step should be done?",
+      "o": [
+        "Give IV adrenaline",
+        "Continue PPV and start cardiac massage",
+        "Continue PPV",
+        "Stop PPV start cardiac massage",
+        "Give adrenaline, start cardiac massage and continue PPV"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): 'Give IV adrenaline' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Continue PPV and start cardiac massage' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Continue PPV' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Stop PPV start cardiac massage' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Give adrenaline, start cardiac massage and continue PPV' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Give IV adrenaline.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b6",
+      "l": "cf",
+      "v": "Large for Gestational Age growth is constitutional in majority of cases. However, maternal and fetal conditions can result in birth of LGA infant. Which of following conditions is not associated with LGA birth weight?",
+      "o": [
+        "Beckwith-Wiedemann syndrome",
+        "Maternal steroid use",
+        "Gestational diabetes",
+        "Transposition of the great vessels",
+        "Maternal obesity"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): 'Beckwith-Wiedemann syndrome' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Maternal steroid use' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Gestational diabetes' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Transposition of the great vessels' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Maternal obesity' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Beckwith-Wiedemann syndrome.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b7",
+      "l": "cf",
+      "v": "In the prenatal history, the mother had uncontrolled diabetes during pregnancy. Newborn with birth weight of 4500 gr has seizures. Measured serum glucose level is 20 mg/dl. What should we do for this newborn?",
+      "o": [
+        "IV fenobarbital for his seizures",
+        "Oral feedings as tolerated and re-check her glucose level after 30 min",
+        "Slow IV infusion of Ca gluconate",
+        "2ml/kg 10% dextrose IV bolus",
+        "Start IV fluid 6-8 mg/kg/min"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'IV fenobarbital for his seizures' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Correct (Cystic Fibrosis): 'Oral feedings as tolerated and re-check her glucose level after 30 min' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Slow IV infusion of Ca gluconate' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: '2ml/kg 10% dextrose IV bolus' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Start IV fluid 6-8 mg/kg/min' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Oral feedings as tolerated and re-check her glucose level after 30 min.",
+      "src": "bank"
+    },
+    {
+      "id": "cf_b8",
+      "l": "cf",
+      "v": "10-month-old girl admitted for recurrent episodes of shortness of breath. After 3 days of worsening cough, difficulty breathing and expiratory wheeze. Examination: well-nourished, temperature 38.2°C, BP 90/65 mmHg, HR 130/min, RR 65/min with nasal flaring and intercostal retractions, SpO2 92% on room air. No family history of asthma, allergy test negative. Sweat test chloride 30 mEq/L. Auscultation: bilateral expiratory prolonged and crackles. Nasal aspirate positive for RSV and Streptococcus pneumoniae. Most likely diagnosis?",
+      "o": [
+        "Non-allergic asthma",
+        "Bronchopulmonary dysplasia",
+        "Bronchopneumonia",
+        "Foreign body aspiration",
+        "Cystic fibrosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cystic Fibrosis): 'Non-allergic asthma' matches the diagnostic/management criterion in Cystic Fibrosis.",
+        "Incorrect here: 'Bronchopulmonary dysplasia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Bronchopneumonia' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Foreign body aspiration' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion.",
+        "Incorrect here: 'Cystic fibrosis' applies to a different clinical situation or entity rather than this Cystic Fibrosis criterion."
+      ],
+      "g": "Cystic Fibrosis past-paper application",
+      "one": "Cystic Fibrosis: Non-allergic asthma.",
+      "src": "bank"
+    }
+  ],
+  "written": []
+}

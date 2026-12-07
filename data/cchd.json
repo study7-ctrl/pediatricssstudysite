@@ -1,0 +1,442 @@
+{
+  "lesson": {
+    "id": "cchd",
+    "s": "card",
+    "dr": "selman",
+    "dn": 3,
+    "sn": "Cyanotic CHD",
+    "c": "#2c4da8",
+    "see": [
+      [
+        "icard",
+        "Intro to Peds Card"
+      ],
+      [
+        "rdn",
+        "RD in Newborn"
+      ]
+    ],
+    "n": "Cyanosis & Cyanotic Congenital Heart Disease",
+    "kn": [
+      [
+        "≥5 g/dL",
+        "Reduced Hb",
+        "clinically visible cyanosis"
+      ],
+      [
+        "<95%",
+        "Central SpO₂",
+        "tongue/mucosa (>95% = peripheral)"
+      ],
+      [
+        "4",
+        "TOF defects",
+        "VSD · PS · RVH · overriding Ao"
+      ],
+      [
+        ">65%",
+        "Hct",
+        "polycythemia complication"
+      ],
+      [
+        "0.1 mg/kg",
+        "IV Propranolol",
+        "tet spell (2 mg/kg/d PO)"
+      ],
+      [
+        "PGE₁",
+        "Duct-dependent",
+        "keeps PDA open"
+      ]
+    ],
+    "o": "Differentiate central vs. peripheral cyanosis, classify cyanotic CHD by pulmonary blood flow, and manage TOF, TGA, Tricuspid Atresia, Truncus, Ebstein, and TAPVR.",
+    "a": "Analogy: cyanosis means ≥5 g/dL of deoxygenated hemoglobin. Either not enough blood reaches the lungs (TOF, pulmonary/tricuspid atresia → give PGE₁ or BT shunt) or the two loops are wired in parallel (TGA → mix blood via balloon septostomy, then switch the arteries).",
+    "one": [
+      "*Cyanosis appears when reduced hemoglobin ≥5 g/dL (normal 2 g/dL); check tongue/oral mucosa (lips mislead); SpO₂ <95% = central cyanosis, >95% = peripheral (shock, CHF, acrocyanosis)",
+      "*Intermittent/sudden cyanosis is usually NON-cardiac (neurologic, pneumothorax, GER, TEF, choanal atresia); continuous cyanosis + murmur = CHD",
+      "*3 Cyanotic CHD groups: (1) ↓ Pulmonary blood flow (TOF, tricuspid atresia, pulmonary atresia); (2) Discordant VA + ↑ PBF (TGA); (3) Common mixing + ↑ PBF (TAPVR, single ventricle, truncus arteriosus)",
+      "*Complications of chronic cyanosis: clubbing (>6 mo), polycythemia (Hct >65%), hypoxic spells (TOF), squatting, CNS microinfarcts/emboli/brain abscess (bypassed lung filter), bleeding (↓platelets, ↑PT/PTT, ↓fibrinogen, F5, F8)",
+      "*Tetralogy of Fallot (TOF): (1) VSD, (2) Dextroposition/overriding aorta, (3) RVOT obstruction (pulmonary stenosis), (4) RVH",
+      "*TOF Hypoxic (Tet) Spell Rx: (1) Knee-chest position, (2) Nasal O₂, (3) Morphine 0.01 mg/kg SC/IM, (4) NaHCO₃, (5) IV fluid, (6) Propranolol 0.1 mg/kg IV (2 mg/kg/d PO prophylaxis), (7) Phenylephrine; Surgery = Blalock-Taussig shunt (palliative) or total correction",
+      "*Pulmonary Atresia (with intact ventricular septum or with VSD): single S2, no murmur or continuous PDA murmur; Rx = PGE₁, pulmonary valvotomy (PA+IVS), BT shunt, RV-PA conduit + VSD closure",
+      "*TGA (Transposition of Great Vessels): concordant AV + discordant VA; no murmur, single S2; CXR = cardiomegaly + egg-shaped heart + ↑ pulmonary markings; ECG = RVH + RAD; Rx = Balloon atrial septostomy (palliative), Arterial switch (Jatene), Atrial switch (Senning/Mustard), or Rastelli (if VSD+PS)",
+      "*Tricuspid Atresia: no RA–RV communication; ECG = LEFT axis deviation + LVH + RAE (classic exam clue!); Rx = balloon septostomy → BCPC & Fontan",
+      "*Truncus Arteriosus: single great artery (systemic + pulmonary + coronary) + large VSD → CHF & early pulmonary vascular disease; neonatal surgery",
+      "*Ebstein Anomaly: ECG = RAE (‘Himalayan P waves’), atrial fibrillation, WPW syndrome; CXR = normal to extreme cardiomegaly",
+      "*Single Ventricle (DILV/DORV), TAPVR (supradiaphragmatic / infradiaphragmatic), and Hypoplastic Left Heart Syndrome (HLHS, PDA-dependent)"
+    ],
+    "tr": [
+      "Tempting wrong answer: choosing right axis deviation for Tricuspid Atresia. Because the RV is hypoplastic, Tricuspid Atresia uniquely shows LEFT axis deviation + LVH on ECG!",
+      "Look-alike: TGA CXR = egg-shaped heart with INCREASED lung markings; TOF/PA = decreased lung markings."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the 4 components of Tetralogy of Fallot?",
+        "VSD, overriding/dextroposed aorta, RVOT obstruction (pulmonary stenosis), and RVH"
+      ],
+      [
+        "Which cyanotic CHD classically has LEFT axis deviation and LVH on ECG?",
+        "Tricuspid Atresia"
+      ]
+    ],
+    "at": [
+      [
+        "Tetralogy of Fallot Anatomy",
+        "The 4 hallmark defects: (1) VSD, (2) Overriding/dextroposed aorta, (3) RVOT obstruction / pulmonary stenosis, and (4) Right ventricular hypertrophy.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tetralogy.png?width=640",
+        "Most common cyanotic CHD after infancy; presents with harsh systolic RVOT murmur, squatting, and hypercyanotic spells. Name the 4 defects & 1st physical maneuver in a spell."
+      ],
+      [
+        "Transposition of the Great Arteries (TGA) Anatomy",
+        "Concordant AV + discordant VA connection (aorta arises from RV, pulmonary artery from LV); single S2, no murmur, ‘egg-shaped’ heart on CXR.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Transposition_of_the_great_vessels.png?width=640",
+        "Deeply cyanotic newborn with NO murmur, a single S2, and an ‘egg-shaped’ heart with ↑ pulmonary vascular markings. Name the defect & corrective arterial switch operation."
+      ],
+      [
+        "Ebstein Anomaly (‘Himalayan P Waves’ & Box-Shaped Heart)",
+        "Apical displacement of the tricuspid valve creating a massive right atrium (‘Himalayan P waves’ on ECG), WPW pre-excitation, and severe cardiomegaly.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ebstein's_anomaly.png?width=640",
+        "Cyanotic newborn with massive right atrial enlargement (‘Himalayan P waves’) and WPW syndrome on ECG. Name the congenital heart defect."
+      ]
+    ],
+    "mc": [
+      [
+        "TOF Hypoxic (Tet) Spell & How to Break It",
+        [
+          "Crying/agitation → ↑ O₂ demand & infundibular RVOT spasm",
+          "↑ Right-to-left shunting across VSD → severe hypoxemia & acidosis",
+          "Acidosis lowers SVR & raises PVR → worsening R→L shunt",
+          "Deep rapid breathing, unconsciousness, convulsions"
+        ],
+        1,
+        "Knee-chest (↑SVR), O₂, Morphine (calms spasm), NaHCO₃, IV fluid, Propranolol (relaxes RVOT), Phenylephrine."
+      ]
+    ],
+    "lk": [
+      [
+        "TOF vs TGA vs Tricuspid Atresia vs Ebstein",
+        [
+          "Feature",
+          "TOF",
+          "TGA",
+          "Tricuspid Atresia",
+          "Ebstein"
+        ],
+        [
+          [
+            "Pulmonary flow",
+            "Decreased",
+            "Increased",
+            "Decreased (usually)",
+            "Decreased/Variable"
+          ],
+          [
+            "ECG",
+            "RVH",
+            "RVH + RAD",
+            "LAD + LVH + RAE",
+            "Himalayan P waves, WPW"
+          ],
+          [
+            "CXR / Sound",
+            "Boot heart (RVH), PS murmur",
+            "Egg-shaped heart, single S2, no murmur",
+            "Depends on VSD",
+            "Extreme cardiomegaly"
+          ],
+          [
+            "Key Rx",
+            "Knee-chest, Propranolol, BT shunt / repair",
+            "PGE₁, Balloon septostomy, Jatene switch",
+            "Septostomy, BCPC, Fontan",
+            "Observe, antiarrhythmics, surgery"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Reduced Hb threshold for cyanosis?",
+        "≥5 g/dL"
+      ],
+      [
+        "Central vs peripheral cyanosis SpO₂?",
+        "Central <95% (check tongue); peripheral >95%"
+      ],
+      [
+        "Why do R→L shunts cause brain abscess?",
+        "Pulmonary phagocytic filter is bypassed"
+      ],
+      [
+        "4 components of TOF?",
+        "VSD, overriding aorta, pulmonary stenosis (RVOTO), RVH"
+      ],
+      [
+        "First physical maneuver in a TOF tet spell?",
+        "Knee-chest position"
+      ],
+      [
+        "TGA classic CXR & corrective surgery?",
+        "Egg-shaped heart + ↑ lung markings; Jatene arterial switch"
+      ],
+      [
+        "Cyanotic CHD with LAD + LVH on ECG?",
+        "Tricuspid Atresia"
+      ],
+      [
+        "Ebstein anomaly classic ECG findings?",
+        "Himalayan P waves (RAE), WPW, AF"
+      ]
+    ],
+    "rp": [
+      "Slides stress: central cyanosis check on tongue + SpO₂ <95%, 7-step TOF spell protocol, TGA Jatene/Senning/Rastelli, Tricuspid Atresia LAD, and Ebstein Himalayan P waves.",
+      "≥5 g/dL · knee-chest · Jatene · Himalayan P · LAD · PGE₁",
+      "🧠 Invented: PROVE for TOF (Pulmonary stenosis, RVH, Overriding Ao, VSD — Everything blue!)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Cyanotic congenital heart diseases\nCYANOSIS: Definition & Evaluation\n• Cyanosis = Clinical sign of hypoxia (≥5 g/dL deoxygenated Hb; normal 2 g/dL).\n• Peripheral: Normal saturation (>95%), bluish extremities, lips may mislead (circulatory failure, shock, CHF, newborn acrocyanosis).\n• Central: Low O₂ saturation (<95%), mucous membrane cyanosis (tongue, mouth).\n• Intermittent/sudden onset → think non-cardiac (pneumothorax, TEF, GER, choanal atresia, neurologic); murmur → suggests CHD.\n\nPATHOPHYSIOLOGY OF CYANOTIC CHD\n1. Obstruction + R→L Shunt, ↓ pulmonary blood flow: TOF, Tricuspid Atresia, Pulmonary Atresia\n2. Discordant Ventriculoarterial Connection (↑ pulmonary flow): TGA (parallel circulation)\n3. Common Mixing Lesions (↑ pulmonary flow): TAPVR (atrial), Single ventricle (ventricular), Truncus Arteriosus (arterial)\n\nCOMPLICATIONS OF CYANOTIC CHD\n• Clubbing (>6 months), Polycythemia (Hct >65%), Hypoxic spells (TOF), Squatting\n• CNS complications: microinfarcts, emboli, brain abscess (pulmonary phagocytic filter bypassed in R→L shunts)\n• Bleeding disorders: thrombocytopenia, prolonged PT-PTT (decreased fibrinogen, F5, F8)\n\nMAJOR CYANOTIC CHDs (5 T's + Others)\n1. Tetralogy of Fallot (TOF) – Most common: VSD, dextroposition of aorta, RVOT obstruction, RVH.\n   - Treatment (Hypoxic Spells): 1. Knee-chest position, 2. Nasal O₂, 3. Morphine sulphate (0.01 mg/kg SC/IM), 4. NaHCO₃, 5. IV fluid, 6. Propranolol (0.1 mg/kg IV; 2 mg/kg/d PO prophylaxis), 7. Phenylephrine. Surgery: Blalock-Taussig shunt or total correction.\n2. Pulmonary Atresia (± VSD): Single S2, no murmur or continuous PDA murmur. Tx: Prostaglandin E1, pulmonary valvotomy (PA+IVS), BT shunt, RV-PA conduit + VSD closure.\n3. Transposition of the Great Arteries (TGA): Parallel circulation, cyanosis at birth, no murmur, single S2, \"egg-shaped heart\" X-ray + ↑ pulmonary markings, ECG: RVH + RAD. Tx: Balloon atrial septostomy (palliative), Arterial switch (Jatene), Atrial switch (Senning, Mustard), or Rastelli (TGA+VSD+PS).\n4. Tricuspid Atresia: No RA-RV connection. ECG: Left axis deviation, LVH, RAE. Tx: Balloon atrial septostomy → BCPC and Fontan operation.\n5. Truncus Arteriosus: Single great artery + VSD; CHF, cyanosis, early pulmonary HTN; neonatal surgery.\n6. TAPVR: Mixing lesion (supradiaphragmatic / infradiaphragmatic); surgery.\n7. Ebstein Anomaly: Large RA (\"Himalayan P waves\"), AF, WPW syndrome.\n8. Single Ventricle (DILV/DIRV) & Hypoplastic Left Heart Syndrome (HLHS): ductus-dependent systemic flow (PGE1, Norwood)."
+  },
+  "questions": [
+    {
+      "id": "q62",
+      "l": "cchd",
+      "v": "A 10-month-old infant with Tetralogy of Fallot begins crying continuously, turns deeply cyanotic, and develops rapid deep breathing. Which is NOT part of acute hypoxic spell management?",
+      "o": [
+        "Knee-chest position",
+        "Nasal oxygen",
+        "Morphine sulfate",
+        "IV propranolol",
+        "Digoxin"
+      ],
+      "a": 4,
+      "r": [
+        "Increases SVR to reduce R→L shunting.",
+        "Standard acute measure.",
+        "Calms hyperpnea and infundibular spasm.",
+        "Relaxes RVOT spasm (0.1 mg/kg IV).",
+        "Right (NOT used): digoxin increases infundibular contractility and worsens RVOT spasm!"
+      ],
+      "g": "Tet spell emergency protocol",
+      "one": "Tet spell Rx: knee-chest, O₂, morphine, NaHCO₃, fluids, propranolol, phenylephrine.",
+      "src": "bank"
+    },
+    {
+      "id": "q63",
+      "l": "cchd",
+      "v": "A cyanotic newborn has no murmur, a single S2, and a chest X-ray showing an egg-shaped heart with increased pulmonary vascular markings. What is the corrective arterial switch operation for this defect?",
+      "o": [
+        "Blalock-Taussig shunt",
+        "Fontan operation",
+        "Jatene procedure",
+        "Rastelli procedure",
+        "Norwood procedure"
+      ],
+      "a": 2,
+      "r": [
+        "Palliative systemic-to-pulmonary shunt (TOF/PA).",
+        "Used for tricuspid atresia / single ventricle.",
+        "Right: TGA (egg-shaped heart, single S2) is corrected with the Jatene arterial switch.",
+        "Used for TGA + VSD + PS.",
+        "Used for hypoplastic left heart syndrome."
+      ],
+      "g": "TGA recognition & surgical names",
+      "one": "Simple TGA → balloon atrial septostomy (palliative) → Jatene arterial switch.",
+      "src": "bank"
+    },
+    {
+      "id": "q64",
+      "l": "cchd",
+      "v": "Which cyanotic congenital heart disease classically presents with LEFT axis deviation and left ventricular hypertrophy on ECG?",
+      "o": [
+        "Tetralogy of Fallot",
+        "Transposition of the great arteries",
+        "Tricuspid atresia",
+        "Ebstein anomaly",
+        "Total anomalous pulmonary venous return"
+      ],
+      "a": 2,
+      "r": [
+        "Causes RVH / right axis deviation.",
+        "Causes RVH + right axis deviation.",
+        "Right: absent RA–RV connection leaves a hypoplastic RV → LAD + LVH + RAE.",
+        "Causes Himalayan P waves (RAE) and WPW.",
+        "Causes RV volume overload / RVH."
+      ],
+      "g": "ECG clues in cyanotic CHD",
+      "one": "Cyanotic baby + LAD + LVH = Tricuspid Atresia.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b1",
+      "l": "cchd",
+      "v": "A 16-month-old girl brought to emergency department because of generalized tonic-clonic seizure that began 25 minutes ago and continued despite administration of 0.5 mg/kg rectal diazepam 10 minutes ago. In ED, given additional 0.5 mg/kg diazepam IV and convulsion terminates. Within 2 minutes, oxygen saturation drops to 75% and she appears cyanotic. Respirations 10/min and shallow. She receives bag-valve-mask ventilation, followed by intubation. Medical history unremarkable. Temperature 39.1°C. Most likely underlying cause of respiratory insufficiency?",
+      "o": [
+        "Encephalitis",
+        "Meningitis",
+        "Airway occlusion",
+        "Ongoing nonconvulsive seizure activity",
+        "Medication-induced suppression of central respiratory drive"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Encephalitis' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Meningitis' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Airway occlusion' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Ongoing nonconvulsive seizure activity' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Correct (Cyanotic CHD): 'Medication-induced suppression of central respiratory drive' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Medication-induced suppression of central respiratory drive.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b2",
+      "l": "cchd",
+      "v": "In which of the following do we see cyanosis?",
+      "o": [
+        "PDA",
+        "AVSD",
+        "Liver cysts",
+        "Tetralogy of Fallot",
+        "Sinus Venosus type ASD"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'PDA' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'AVSD' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Liver cysts' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Correct (Cyanotic CHD): 'Tetralogy of Fallot' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'Sinus Venosus type ASD' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Tetralogy of Fallot.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b3",
+      "l": "cchd",
+      "v": "In which congenital heart disease is there no central cyanosis?",
+      "o": [
+        "Tetralogy of Fallot",
+        "TGA (Transposition of Great Arteries)",
+        "TA (Tricuspid Atresia)",
+        "Coarctation of Aorta",
+        "Truncus Arteriosus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cyanotic CHD): 'Tetralogy of Fallot' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'TGA (Transposition of Great Arteries)' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'TA (Tricuspid Atresia)' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Coarctation of Aorta' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Truncus Arteriosus' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Tetralogy of Fallot.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b4",
+      "l": "cchd",
+      "v": "A 5-day-old neonate brought to emergency department 20 minutes after sudden onset of irritability, diaphoresis, and profound dyspnea. No fever or other symptoms of systemic illness. Delivered vaginally at term without complications. Temperature 37.0°C, pulse 200/min, respirations 50/min. Auscultation: grade 2/6 systolic ejection murmur heard best at left upper sternal border radiating to left interscapular area. Palpation: enlargement of liver. Femoral pulses absent bilaterally, lower extremities somewhat cyanotic compared with upper extremities. Most likely diagnosis?",
+      "o": [
+        "Group B streptococcal sepsis",
+        "Coarctation of the aorta",
+        "Tetralogy of Fallot",
+        "Patent ductus arteriosus",
+        "Diaphragmatic hernia"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Group B streptococcal sepsis' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Coarctation of the aorta' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Correct (Cyanotic CHD): 'Tetralogy of Fallot' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'Patent ductus arteriosus' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Diaphragmatic hernia' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Tetralogy of Fallot.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b5",
+      "l": "cchd",
+      "v": "Which of the following does not show central cyanosis?",
+      "o": [
+        "Coarctation of aorta",
+        "Total abnormal pulmonary venous return",
+        "Transposition of large arteries",
+        "None",
+        "Hypoplastic left heart syndrome"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Coarctation of aorta' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Total abnormal pulmonary venous return' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Transposition of large arteries' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Correct (Cyanotic CHD): 'None' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'Hypoplastic left heart syndrome' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: None.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b6",
+      "l": "cchd",
+      "v": "Which is a cardiac manifestation of Tetralogy of Fallot?",
+      "o": [
+        "Right ventricular outflow stenosis",
+        "Wide ventricular septal defect",
+        "Dextroposition of aorta",
+        "Right ventricular hypertrophy",
+        "All of the above"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Cyanotic CHD): 'Right ventricular outflow stenosis' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'Wide ventricular septal defect' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Dextroposition of aorta' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Right ventricular hypertrophy' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'All of the above' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Right ventricular outflow stenosis.",
+      "src": "bank"
+    },
+    {
+      "id": "cchd_b7",
+      "l": "cchd",
+      "v": "Which of the following cardiac anomalies is correctly matched to its classic chest X-ray findings?",
+      "o": [
+        "TAPVR: snowman sign with increased pulmonary vascularity",
+        "TGA: massively enlarged right atrium",
+        "Tricuspid atresia: boot-shaped heart",
+        "Hypoplastic left heart syndrome: normal cardiac silhouette with decreased pulmonary vascularity",
+        "Truncus arteriosus: egg on a string sign"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'TAPVR: snowman sign with increased pulmonary vascularity' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'TGA: massively enlarged right atrium' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Incorrect here: 'Tricuspid atresia: boot-shaped heart' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion.",
+        "Correct (Cyanotic CHD): 'Hypoplastic left heart syndrome: normal cardiac silhouette with decreased pulmonary vascularity' matches the diagnostic/management criterion in Cyanosis & Cyanotic Congenital Heart Disease.",
+        "Incorrect here: 'Truncus arteriosus: egg on a string sign' applies to a different clinical situation or entity rather than this Cyanotic CHD criterion."
+      ],
+      "g": "Cyanotic CHD past-paper application",
+      "one": "Cyanotic CHD: Hypoplastic left heart syndrome: normal cardiac silhouette with decreased pulmonary vascularity.",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w13",
+      "l": "cchd",
+      "q": "A 9-month-old boy with unrepaired Tetralogy of Fallot begins crying inconsolably after blood draw, becoming deeply cyanotic with rapid deep breathing and a disappearing systolic murmur. (1) Name the 4 anatomical components of Tetralogy of Fallot. (2) Explain the pathophysiology of this acute event. (3) List the 7-step emergency management sequence for a hypercyanotic (tet) spell. (4) Why are children with unrepaired cyanotic CHD at risk for brain abscesses?",
+      "a": "(1) Ventricular septal defect (VSD), dextroposition/overriding aorta, right ventricular outflow tract (RVOT) obstruction / pulmonary stenosis, and right ventricular hypertrophy (RVH). (2) Infundibular RVOT spasm + increased O₂ demand drastically reduces pulmonary blood flow and increases right-to-left shunting across the VSD, causing severe hypoxemia and metabolic acidosis. (3) 1. Knee-chest position (increases systemic vascular resistance), 2. Humidified O₂, 3. Morphine sulfate (0.01 mg/kg SC/IM), 4. IV Sodium bicarbonate, 5. IV fluid bolus, 6. IV Propranolol (0.1 mg/kg IV; 2 mg/kg/day PO prophylaxis), 7. Phenylephrine. (4) Right-to-left shunting bypasses the normal pulmonary capillary phagocytic filter, allowing bacteria/microemboli to enter the systemic cerebral circulation."
+    }
+  ]
+}

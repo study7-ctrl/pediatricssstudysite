@@ -1,0 +1,375 @@
+{
+  "lesson": {
+    "id": "rx",
+    "s": "immu",
+    "dr": "arzu",
+    "dn": 1,
+    "sn": "Respiratory exam",
+    "c": "#2d8fcf",
+    "n": "Respiratory system examination",
+    "see": [
+      [
+        "cap",
+        "CAP"
+      ]
+    ],
+    "kn": [
+      [
+        "4",
+        "Steps",
+        "inspect · palpate · percuss · auscultate"
+      ],
+      [
+        "3 / 2",
+        "Lobes",
+        "right / left lung"
+      ],
+      [
+        "↑",
+        "Fremitus",
+        "in consolidation"
+      ],
+      [
+        "Dull",
+        "Percussion",
+        "consolidation, effusion, fibrosis"
+      ],
+      [
+        "Hyper-res.",
+        "Percussion",
+        "pneumothorax, emphysema"
+      ],
+      [
+        "Rub",
+        "Pleural",
+        "pleurisy"
+      ]
+    ],
+    "o": "Perform and interpret a chest exam in the right order.",
+    "a": "Analogy: tap the chest like a melon. Hollow and booming (pneumothorax), dull thud (fluid or solid), and listen for what moves through.",
+    "one": [
+      "*Order: inspection, palpation, percussion, auscultation",
+      "*Distress signs: cyanosis, tripod position, nasal flaring, retractions (subcostal, intercostal, suprasternal)",
+      "*Percussion: hyperresonant = pneumothorax/emphysema; dull = fibrosis, consolidation, effusion, mass",
+      "*Vocal fremitus is increased in consolidation and decreased in other conditions",
+      "*Breath sounds: vesicular peripherally (best on inspiration); bronchial over trachea; bronchovesicular in the periphery = pathology",
+      "*Added sounds: wheezes/rhonchi (asthma, bronchitis), fine crackles (pneumonia, heart failure), coarse crackles (bronchiectasis), pleural rub (pleurisy)",
+      "Reduced unilateral movement: consolidation, collapse, fibrosis, effusion, pneumothorax; bilateral: asthma, emphysema",
+      "Barrel chest = ↑ AP diameter; clubbing and kyphoscoliosis are chronic signs",
+      "Tracheal shift (lecture): toward the affected side in collapse/fibrosis; toward the normal side in effusion/pneumonia"
+    ],
+    "tr": [
+      "Tempting wrong answer: crackles as a sign of respiratory distress. Crackles are an auscultation finding; distress = flaring, tripod, retractions, cyanosis.",
+      "Look-alike: atelectasis gives DECREASED breath sounds."
+    ],
+    "cf": [
+      "🚩 The lecture lists pneumonia with a tracheal shift to the normal side, which is unusual (consolidation seldom shifts the trachea). Follow the slide for the exam."
+    ],
+    "ck": [
+      [
+        "Dull percussion causes?",
+        "Fibrosis, consolidation, effusion, mass"
+      ],
+      [
+        "Hyperresonance causes?",
+        "Pneumothorax, emphysema"
+      ]
+    ],
+    "at": [
+      [
+        "Digital Clubbing (Grade III/IV)",
+        "Bulbous enlargement of distal phalanges with loss of the Lovibond/Schamroth angle—chronic hypoxia, CF, bronchiectasis, cyanotic CHD, IBD.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hands_with_clubbed_fingers.JPG?width=640",
+        "Chronic chest inspection finding showing bulbous distal phalanges and loss of the nail-bed angle. Name the sign & 3 pediatric causes."
+      ],
+      [
+        "Left Tension Pneumothorax on CXR",
+        "Hyperresonant on percussion, absent breath sounds, large area devoid of lung markings, and tracheal/mediastinal shift to the opposite side.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231f6fa8%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231f6fa8%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%231f6fa8%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%231f6fa8%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECAP%20COMPLICATION%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%AB%81%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ENecrotizing%20Pneumonia%20%E2%86%92%20Pneumothorax%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ES.%20aureus%20pneumatocele%20%26amp%3B%20pleural%20air%20leak%20complication%3C/text%3E%3C/svg%3E",
+        "Chest X-ray in acute severe dyspnea showing a hyperlucent hemithorax devoid of lung markings and contralateral mediastinal shift. Name the percussion & auscultation findings."
+      ]
+    ],
+    "mc": [
+      [
+        "Chest exam physics: Consolidation vs. Pleural space",
+        [
+          "Alveoli filled with fluid/exudate (consolidation)",
+          "Sound & vibration conduct BETTER through solid/fluid lung",
+          "↑ Tactile fremitus, bronchial breath sounds, dull percussion",
+          "Air or fluid in pleural space (pneumothorax/effusion) blocks transmission",
+          "↓ Fremitus, ↓ breath sounds, contralateral tracheal shift"
+        ],
+        3,
+        "Pleural air/fluid insulates the chest wall; consolidation conducts sound."
+      ]
+    ],
+    "cd": [
+      [
+        "Exam order?",
+        "Inspect, palpate, percuss, auscultate"
+      ],
+      [
+        "Fremitus in consolidation?",
+        "Increased"
+      ],
+      [
+        "Fine crackles?",
+        "Pneumonia, heart failure"
+      ],
+      [
+        "Coarse crackles?",
+        "Bronchiectasis"
+      ],
+      [
+        "Pleural rub?",
+        "Pleurisy"
+      ],
+      [
+        "Barrel chest?",
+        "↑ AP diameter"
+      ]
+    ],
+    "rp": [
+      "Slides only: the four-step exam and the sounds table.",
+      "fremitus · tripod · retractions · rub",
+      "🧠 Invented: IPPA."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Pediatric Respiratory system examination\n• Primary function: Gas exchange (O₂ & CO₂ between atmosphere & blood).\nDivisions:\n• Upper respiratory tract: Nose to larynx.\n• Lower respiratory tract: Trachea to alveoli.\n• Right lung: 3 lobes (upper, middle, lower).\n• Left lung: 2 lobes (upper, lower).\n• Supporting structures: Chest wall, pleura, respiratory muscles.\n\nII. Basic Steps of Respiratory Examination\n1. Inspection\n2. Palpation\n3. Percussion\n4. Auscultation\n\nIII. Detailed Examination\n1. Inspection\n• General signs: Cyanosis, respiratory rate, retractions, use of accessory muscles.\n• Chest shape:\n  - Barrel-shaped: COPD/emphysema.\n  - Pectus excavatum: Congenital chest wall deformity.\n  - Kyphoscoliosis: Abnormal curvature of spine.\n• Respiratory distress signs:\n  - Tripod position\n  - Nasal flaring\n  - Retractions (subcostal, intercostal, suprasternal)\n• Others: Clubbing, scars, deformities, muscle wasting.\n\n2. Palpation\n• Tracheal position:\n  - Shift toward pathology: Collapse, fibrosis.\n  - Shift away from pathology: Pleural effusion, large consolidation.\n• Thoracic expansion:\n  - Unilateral reduction: Consolidation, collapse, fibrosis, effusion, pneumothorax.\n  - Bilateral reduction: Asthma, emphysema.\n• Tactile fremitus:\n  - Increased: Consolidation.\n  - Decreased: Effusion, pneumothorax, obstruction.\n\n3. Percussion\n• Normal: Resonant.\n• Dullness: Consolidation, effusion, fibrosis, mass.\n• Hyperresonance: Pneumothorax, emphysema.\n• Tympany: Large pneumothorax or air-filled cavity.\n\n4. Auscultation\n• Breath sounds:\n  - Vesicular: Normal over peripheral lungs (inspiration > expiration).\n  - Bronchial: Normal over trachea; abnormal over periphery (e.g., consolidation).\n  - Bronchovesicular: Normal over major bronchi.\n  - Diminished: Obesity, effusion, pneumothorax, collapse.\n• Added (adventitious) sounds:\n  - Rhonchi (wheezes): Asthma, bronchitis.\n  - Fine crackles: Pneumonia, heart failure.\n  - Coarse crackles: Bronchiectasis.\n  - Pleural rub: Pleurisy (grating sound)."
+  },
+  "questions": [
+    {
+      "id": "q34",
+      "l": "rx",
+      "v": "Which pairing about lung sounds is WRONG?",
+      "o": [
+        "Pleural effusion: decreased sounds",
+        "Pneumonia: crepitations",
+        "Atelectasis: increased sounds",
+        "Asthma attack: rhonchi, wheeze",
+        "Bronchiolitis: rhonchi"
+      ],
+      "a": 2,
+      "r": [
+        "True.",
+        "True.",
+        "Right (the wrong one): atelectasis gives decreased breath sounds.",
+        "True.",
+        "True."
+      ],
+      "g": "Chest findings by disease",
+      "one": "Atelectasis and effusion → decreased sounds.",
+      "src": "bank"
+    },
+    {
+      "id": "q35",
+      "l": "rx",
+      "v": "Which is NOT a sign of respiratory distress in childhood?",
+      "o": [
+        "Nasal flaring",
+        "Tripod position",
+        "Crackles",
+        "Cyanosis",
+        "Retractions"
+      ],
+      "a": 2,
+      "r": [
+        "Distress sign.",
+        "Distress sign.",
+        "Right: crackles are an auscultation finding.",
+        "Distress sign.",
+        "Distress sign."
+      ],
+      "g": "Distress signs vs auscultation signs",
+      "one": "Distress = flaring, tripod, retractions, cyanosis.",
+      "src": "bank"
+    },
+    {
+      "id": "rx_m1",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), dull percussion causes?",
+      "o": [
+        "2 / 12 mo (Pneumonias: = recurrent)",
+        "80% (FB aspiration: under 3 y)",
+        "Fibrosis, consolidation, effusion, mass",
+        "Not hospitalised in last 2 weeks",
+        "Mycoplasma, Chlamydophila"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Pneumonias), not Respiratory exam.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for FB aspiration), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Dull percussion causes).",
+        "Incorrect: this applies to Pneumonia (CAP) (CAP definition), not Respiratory exam.",
+        "Incorrect: this applies to Pneumonia (CAP) (Atypical agents), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Dull percussion causes",
+      "one": "Respiratory exam — Dull percussion causes: Fibrosis, consolidation, effusion, mass.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m2",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), hyperresonance causes?",
+      "o": [
+        "<2m ≥60, 3–11m ≥50, 1–5y ≥40, >5y ≥30",
+        "30–50%",
+        "S. pneumoniae",
+        ">15,000 (WBC: get a CXR)",
+        "Pneumothorax, emphysema"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Pneumonia (CAP) (WHO tachypnea cutoffs), not Respiratory exam.",
+        "Incorrect: this applies to Pneumonia (CAP) (Mixed etiology), not Respiratory exam.",
+        "Incorrect: this applies to Pneumonia (CAP) (Commonest bacterial agent), not Respiratory exam.",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for WBC), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Hyperresonance causes)."
+      ],
+      "g": "Respiratory exam: Hyperresonance causes",
+      "one": "Respiratory exam — Hyperresonance causes: Pneumothorax, emphysema.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m3",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), exam order?",
+      "o": [
+        "<3 mo (Admit: always)",
+        "Inspect, palpate, percuss, auscultate",
+        "−10 (RR if febrile: WHO rule)",
+        "Name, age, gender, origin, admission route, time, historian",
+        "Pedigree"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for Admit), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Exam order).",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for RR if febrile), not Respiratory exam.",
+        "Incorrect: this applies to History taking (Identifying data items), not Respiratory exam.",
+        "Incorrect: this applies to History taking (Family history tool), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Exam order",
+      "one": "Respiratory exam — Exam order: Inspect, palpate, percuss, auscultate.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m4",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), fremitus in consolidation?",
+      "o": [
+        "Site, onset, character, radiation, relieving/worsening factors, time course, severity",
+        "Generic name, dose, frequency, duration, OTC, allergy",
+        "In the patient’s own words with duration",
+        "Increased",
+        "3 (Perinatal stages: pre · birth · post)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to History taking (HPC per-symptom list), not Respiratory exam.",
+        "Incorrect: this applies to History taking (Drug history rule), not Respiratory exam.",
+        "Incorrect: this applies to History taking (CC recorded how), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Fremitus in consolidation).",
+        "Incorrect: this applies to History taking (Key benchmark for Perinatal stages), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Fremitus in consolidation",
+      "one": "Respiratory exam — Fremitus in consolidation: Increased.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m5",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), fine crackles?",
+      "o": [
+        "Pneumonia, heart failure",
+        "Open (Questions: avoid leading ones)",
+        "Pedigree (Family history: draw it)",
+        "Chloride >60 mEq/L (40–60 borderline)",
+        "Hyponatremic, hypochloremic metabolic alkalosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Respiratory exam (Fine crackles).",
+        "Incorrect: this applies to History taking (Key benchmark for Questions), not Respiratory exam.",
+        "Incorrect: this applies to History taking (Key benchmark for Family history), not Respiratory exam.",
+        "Incorrect: this applies to Cystic Fibrosis (Sweat test positive cutoff), not Respiratory exam.",
+        "Incorrect: this applies to Cystic Fibrosis (Electrolyte disturbance in CF sweat loss), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Fine crackles",
+      "one": "Respiratory exam — Fine crackles: Pneumonia, heart failure.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m6",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), coarse crackles?",
+      "o": [
+        "Elevated serum immunoreactive trypsinogen (IRT)",
+        "Congenital absence of vas deferens (obstructive azoospermia)",
+        "Bronchiectasis",
+        "Pseudomonas aeruginosa",
+        ">60 (Sweat Cl⁻: mEq/L positive (40–60 borderline))"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Newborn screening marker for CF), not Respiratory exam.",
+        "Incorrect: this applies to Cystic Fibrosis (Cause of male infertility in CF), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Coarse crackles).",
+        "Incorrect: this applies to Cystic Fibrosis (Which organism dominates older CF patients and signals poor prognosis when mucoid), not Respiratory exam.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Sweat Cl⁻), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Coarse crackles",
+      "one": "Respiratory exam — Coarse crackles: Bronchiectasis.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m7",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), pleural rub?",
+      "o": [
+        "Chr 7q (CFTR gene: AR · ΔF508 commonest)",
+        "IRT (Newborn screen: immunoreactive trypsinogen)",
+        "2 in 12 months or 3 ever, with clearing",
+        "Autosomal recessive",
+        "Pleurisy"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for CFTR gene), not Respiratory exam.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Newborn screen), not Respiratory exam.",
+        "Incorrect: this applies to Recurrent LRTI (Recurrent pneumonia), not Respiratory exam.",
+        "Incorrect: this applies to Recurrent LRTI (PCD inheritance), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Pleural rub)."
+      ],
+      "g": "Respiratory exam: Pleural rub",
+      "one": "Respiratory exam — Pleural rub: Pleurisy.",
+      "src": "mat"
+    },
+    {
+      "id": "rx_m8",
+      "l": "rx",
+      "v": "In Respiratory system examination (Respiratory exam), barrel chest?",
+      "o": [
+        "≥3 months",
+        "↑ AP diameter",
+        "Neck hyperextension",
+        "2 / 12 mo (Pneumonias: = recurrent)",
+        "80% (FB aspiration: under 3 y)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Persistent pneumonia), not Respiratory exam.",
+        "Correct: directly matches Respiratory exam (Barrel chest).",
+        "Incorrect: this applies to Recurrent LRTI (Vascular ring posture), not Respiratory exam.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Pneumonias), not Respiratory exam.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for FB aspiration), not Respiratory exam."
+      ],
+      "g": "Respiratory exam: Barrel chest",
+      "one": "Respiratory exam — Barrel chest: ↑ AP diameter.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

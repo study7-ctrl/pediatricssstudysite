@@ -1,0 +1,427 @@
+{
+  "lesson": {
+    "id": "nmd",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 3,
+    "sn": "Neuromuscular",
+    "c": "#5a47a8",
+    "see": [
+      [
+        "nx",
+        "Neurological exam"
+      ],
+      [
+        "hk",
+        "Healthy kids (SMA screen)"
+      ]
+    ],
+    "n": "Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS)",
+    "kn": [
+      [
+        "4 parts",
+        "Motor unit",
+        "horn · nerve · NMJ · muscle"
+      ],
+      [
+        "5q11–13",
+        "SMA locus",
+        "SMN1 deletion"
+      ],
+      [
+        "1/3,500",
+        "DMD males",
+        "Xp21, absent dystrophin"
+      ],
+      [
+        "5k–35k",
+        "DMD CK",
+        "IU/L (very high)"
+      ],
+      [
+        "Normal",
+        "SMA CK",
+        "neurogenic EMG"
+      ],
+      [
+        "3 Hz RNS",
+        "Myasthenia",
+        "decremental response"
+      ]
+    ],
+    "o": "Localise motor unit disorders (anterior horn, peripheral nerve, NMJ, muscle) and diagnose SMA, DMD, Myasthenia, and GBS.",
+    "a": "Analogy: the motor unit is a 4-part electrical chain: wall socket (anterior horn) → cord (peripheral nerve) → plug (NMJ) → appliance (muscle). Where it fails decides whether weakness is proximal or distal, reflexes vanish, or CK spikes.",
+    "one": [
+      "*Motor unit = (1) Anterior horn cell (SMA, polio) · (2) Peripheral nerve (GBS, HMSN, toxic/metabolic) · (3) NMJ (Myasthenia, botulism) · (4) Muscle (DMD/BMD, congenital myopathies, myotonic)",
+      "*Myopathy vs Neuropathy: Myopathy = proximal weakness, no fasciculations, no sensory loss, hypo/absent DTRs; Neuropathy = distal weakness (foot drop/pes cavus), fasciculations possible, sensory loss, absent DTRs",
+      "*SMA (Spinal Muscular Atrophy): AR, 5q11.2–13.3 (SMN1 deletion); anterior horn degeneration; floppy infant, absent DTRs, tongue fasciculations, NO facial weakness, normal social smile, bell-shaped chest, normal CK, neurogenic EMG; genetic test = gold standard",
+      "*SMA Types: Type 1 (Werdnig-Hoffmann, 0–6 mo, never sits, death <2 y), Type 2 (6–18 mo, sits, never stands), Type 3 (Kugelberg-Welander, >18 mo, stands/walks); Rx = Nusinersen (Spinraza), Risdiplam, gene therapy",
+      "*Duchenne Muscular Dystrophy (DMD): X-linked recessive (Xp21, absent dystrophin, 30% new mutations); boys, proximal weakness, Gowers sign, calf pseudohypertrophy, lordosis, wheelchair 10–12 y, cardiomyopathy, death 18–20 y",
+      "*DMD labs: markedly elevated CK (5,000–35,000 IU/L — best initial test; 80% of female carriers also have ↑CK), myopathic EMG, absent dystrophin on biopsy, Xp21 genetic test",
+      "*Congenital myopathies (central core, nemaline, myotubular): neonatal hypotonia, facial weakness, NORMAL CK, specific biopsy findings",
+      "*Myotonic disorders: failure of muscle to relax after contraction (hand-grip/percussion myotonia), V-shaped upper lip, temporal wasting",
+      "*Myasthenia gravis: autoimmune anti-AChR antibodies → fatigable weakness (ptosis, bulbar, respiratory) improving with rest; decremental EMG response, Tensilon/neostigmine test; Rx = AChE inhibitors, steroids, IVIG",
+      "*Guillain-Barré Syndrome (GBS): acute inflammatory demyelinating polyradiculoneuropathy; ascending flaccid paralysis + areflexia; CSF = albuminocytologic dissociation (high protein, normal cells) ⚠️~"
+    ],
+    "tr": [
+      "Tempting wrong answer: ordering a muscle biopsy first in a 4-year-old boy with Gowers sign and big calves. Always check serum CK first!",
+      "Look-alike: SMA (anterior horn, tongue fasciculations, NORMAL CK) vs DMD (muscle, calf pseudohypertrophy, HUGE CK)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Best initial test for a 4-year-old with Gowers sign?",
+        "Serum Creatine Kinase (CK)"
+      ],
+      [
+        "Which disorder shows tongue fasciculations + normal CK + alert smile?",
+        "Spinal Muscular Atrophy (SMA Type 1)"
+      ]
+    ],
+    "at": [
+      [
+        "Gowers Sign (Duchenne Muscular Dystrophy)",
+        "Child uses hands to ‘climb up’ his own legs to stand due to proximal pelvic-girdle muscle weakness; paired with calf pseudohypertrophy and lumbar lordosis.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gowers's_sign.png?width=640",
+        "4-year-old boy with calf pseudohypertrophy using his hands to walk up his thighs when rising from the floor. Name the sign & the best initial lab test."
+      ],
+      [
+        "Distal Neuropathy Footprint (Pes Cavus)",
+        "High-arched foot (pes cavus) with missing midfoot contact and distal muscle wasting—points to peripheral neuropathy rather than proximal myopathy.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Left_footprint_of_a_human_with_hollow_foot_(pes_cavus).jpg?width=640",
+        "High-arched foot deformity with distal leg atrophy and sensory loss. Does this localize to a proximal myopathy or a peripheral neuropathy?"
+      ]
+    ],
+    "mc": [
+      [
+        "Motor Unit Localisation",
+        [
+          "Anterior horn (SMA): tongue fasciculations, 0 DTR, normal CK, 5q deletion",
+          "Peripheral nerve (GBS/HMSN): distal weakness, sensory loss, 0 DTR, ↑CSF protein",
+          "NMJ (Myasthenia): fatigable ptosis/bulbar, decremental EMG, anti-AChR Ab",
+          "Muscle (DMD): proximal weakness, Gowers sign, calf pseudohypertrophy, CK 5k–35k"
+        ],
+        2,
+        "Match the pattern (proximal vs distal, CK, EMG, reflexes) before ordering genetic/biopsy tests."
+      ]
+    ],
+    "lk": [
+      [
+        "SMA vs DMD vs Myasthenia vs GBS",
+        [
+          "Feature",
+          "SMA (Type 1)",
+          "DMD",
+          "Myasthenia Gravis",
+          "GBS"
+        ],
+        [
+          [
+            "Site",
+            "Anterior horn",
+            "Muscle (dystrophin)",
+            "NMJ (AChR)",
+            "Peripheral nerve"
+          ],
+          [
+            "Key sign",
+            "Floppy, tongue fasciculations, alert",
+            "Gowers sign, big calves",
+            "Fatigable ptosis/bulbar",
+            "Ascending paralysis, areflexia"
+          ],
+          [
+            "CK",
+            "Normal",
+            "5,000–35,000 IU/L",
+            "Normal",
+            "Normal"
+          ],
+          [
+            "Key test",
+            "5q SMN1 genetics",
+            "CK → Xp21 genetics",
+            "Decremental EMG, anti-AChR",
+            "CSF (↑protein, 0 cells) ⚠️~"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "4 components of the motor unit?",
+        "Anterior horn cell, peripheral nerve, NMJ, muscle"
+      ],
+      [
+        "SMA genetic locus & gene?",
+        "5q11–13 (SMN1)"
+      ],
+      [
+        "SMA Type 1 hallmark signs?",
+        "Floppy infant, absent DTRs, tongue fasciculations, normal social smile"
+      ],
+      [
+        "DMD inheritance & protein?",
+        "X-linked recessive (Xp21); absent dystrophin"
+      ],
+      [
+        "DMD CK level?",
+        "5,000–35,000 IU/L (initial test)"
+      ],
+      [
+        "Myotonia definition?",
+        "Failure of muscle to relax after contraction"
+      ],
+      [
+        "Myasthenia gravis EMG finding?",
+        "Decremental response"
+      ],
+      [
+        "GBS major clinical features?",
+        "Acute flaccid paralysis and areflexia"
+      ]
+    ],
+    "rp": [
+      "Slides stress: localise the lesion in the 4-part motor unit first; antenatal diagnosis is crucial in SMA/DMD.",
+      "motor unit · tongue fasciculations · Gowers · Xp21 · decremental EMG · areflexia",
+      "🧠 Invented: SMA = Soft baby, Missing reflexes, Alert eyes; DMD = Dystrophin Missing, Dramatic CK."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neuromuscular disorders (NMD)\n1. Motor Unit & 2. Classification\n• Motor neuron (anterior horn cell) → Peripheral nerve → Neuromuscular junction → Muscle fibers.\n• Anterior Horn Cell: SMA, ALS, Poliomyelitis\n• Peripheral Nerve: GBS, CIDP, Diabetic neuropathy, Charcot-Marie-Tooth\n• Neuromuscular Junction: Myasthenia Gravis, Botulism\n• Muscle (Myopathy): DMD, BMD, Congenital Myopathies, Myotonic Dystrophy, Polymyositis\n\n3. Clinical Clues & 7. Myopathy vs. Neuropathy\n• Myopathies: Proximal muscle weakness, NO fasciculations, hypoactive/absent DTRs, NO sensory loss.\n• Neuropathies: Distal muscle weakness (foot drop/pes cavus), fasciculations may be seen, absent DTRs, sensory abnormalities present.\n\n6. Important Disorders\n• Spinal Muscular Atrophy (SMA): AR, SMN1 gene (5q13); Type 1 Werdnig-Hoffmann (0-6 mo, never sits, floppy baby, tongue fasciculations, alert smile, death <2 yrs), Type 2 (<18 mo, sits, never stands), Type 3 Kugelberg-Welander (>18 mo, stands/walks). Normal CK, neurogenic EMG. Rx: Nusinersen (Spinraza), Risdiplam, Zolgensma.\n• Duchenne Muscular Dystrophy (DMD): X-linked recessive, dystrophin deficiency (Xp21); Gowers sign, calf pseudohypertrophy, proximal weakness, cardiomyopathy; CK very high (5,000-35,000 IU/L); Rx: Eteplirsen (exon skipping).\n• Myasthenia Gravis: Autoimmune anti-AChR Ab; fluctuating/fatigable ptosis & bulbar weakness; Dx: AChR Ab, decremental EMG, Tensilon/Neostigmine test; Tx: AChE inhibitors, IVIG, steroids.\n• Guillain-Barré Syndrome (GBS): Acute immune demyelinating polyneuropathy; symmetrical ascending weakness, areflexia; CSF: Albuminocytologic dissociation; Tx: IVIG or plasmapheresis."
+  },
+  "questions": [
+    {
+      "id": "q46",
+      "l": "nmd",
+      "v": "A 4-month-old baby born to consanguineous parents has severe hypotonia, poor feeding, good social smile, absent DTRs, and tongue fasciculations. EMG shows anterior horn cell involvement. Diagnosis?",
+      "o": [
+        "Duchenne muscular dystrophy",
+        "Becker muscular dystrophy",
+        "Congenital myasthenia",
+        "Spinal muscular atrophy",
+        "Peripheral nerve palsy"
+      ],
+      "a": 3,
+      "r": [
+        "Presents later (boys 2–5 y) with high CK, no tongue fasciculations.",
+        "Milder, later-onset dystrophinopathy.",
+        "NMJ defect: ptosis, ophthalmoplegia, decremental EMG.",
+        "Right: anterior horn degeneration (5q SMN1), floppy infant, alert smile, tongue fasciculations.",
+        "Distal weakness, sensory loss, no tongue fasciculations."
+      ],
+      "g": "Motor unit localisation (anterior horn)",
+      "one": "Floppy + alert smile + tongue fasciculations + absent DTRs = SMA.",
+      "src": "bank"
+    },
+    {
+      "id": "q47",
+      "l": "nmd",
+      "v": "A 4-year-old boy has frequent falling, toe-walking, large calves, and uses his hands to climb up his legs to stand (Gowers sign). Most appropriate INITIAL diagnostic test?",
+      "o": [
+        "Electromyography",
+        "Gene testing",
+        "Creatine kinase (CK)",
+        "Lumbar puncture",
+        "Muscle biopsy"
+      ],
+      "a": 2,
+      "r": [
+        "Non-specific and painful; not first-line.",
+        "Confirmatory, ordered after screening CK.",
+        "Right: CK is massively elevated (5,000–35,000 IU/L) and is the best initial test.",
+        "Not indicated for myopathy.",
+        "Invasive; done only if genetics inconclusive."
+      ],
+      "g": "DMD diagnostic sequence",
+      "one": "Gowers sign + big calves → check serum CK first.",
+      "src": "bank"
+    },
+    {
+      "id": "q48",
+      "l": "nmd",
+      "v": "Which disorder affects the neuromuscular junction of the motor unit?",
+      "o": [
+        "Duchenne muscular dystrophy",
+        "Myasthenia gravis",
+        "Guillain-Barré syndrome",
+        "Peripheral neuropathy",
+        "Spinal muscular atrophy"
+      ],
+      "a": 1,
+      "r": [
+        "Primary muscle disorder.",
+        "Right: autoimmune antibodies against ACh receptors at the NMJ.",
+        "Peripheral nerve (acute polyradiculoneuropathy).",
+        "Peripheral nerve.",
+        "Anterior horn cell."
+      ],
+      "g": "Motor unit classification",
+      "one": "Myasthenia gravis & botulism = NMJ.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_b1",
+      "l": "nmd",
+      "v": "Which of the following is a disorder of anterior horn cells of the spinal cord?",
+      "o": [
+        "Myasthenia gravis",
+        "Duchenne muscular dystrophy",
+        "Spinal muscular atrophy",
+        "Guillain-Barré syndrome",
+        "Peripheral neuropathy"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Myasthenia gravis' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Correct (Neuromuscular): 'Duchenne muscular dystrophy' matches the diagnostic/management criterion in Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS).",
+        "Incorrect here: 'Spinal muscular atrophy' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Guillain-Barré syndrome' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Peripheral neuropathy' applies to a different clinical situation or entity rather than this Neuromuscular criterion."
+      ],
+      "g": "Neuromuscular past-paper application",
+      "one": "Neuromuscular: Duchenne muscular dystrophy.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_b2",
+      "l": "nmd",
+      "v": "A 4-month-old baby evaluated for hypotonia and poor feeding born from a relative marriage. On examination: good social contact and smiling, severe hypotonia with head lag, deep tendon reflexes absent, fasciculation on tongue. EMG revealed anterior horn cell involvement. Most possible diagnosis?",
+      "o": [
+        "Duchenne muscular dystrophy",
+        "Becker muscular dystrophy",
+        "Congenital myasthenia",
+        "Spinal muscular atrophy",
+        "Peripheral nerve palsy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neuromuscular): 'Duchenne muscular dystrophy' matches the diagnostic/management criterion in Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS).",
+        "Incorrect here: 'Becker muscular dystrophy' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Congenital myasthenia' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Spinal muscular atrophy' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Peripheral nerve palsy' applies to a different clinical situation or entity rather than this Neuromuscular criterion."
+      ],
+      "g": "Neuromuscular past-paper application",
+      "one": "Neuromuscular: Duchenne muscular dystrophy.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_b3",
+      "l": "nmd",
+      "v": "Which of the following is a disorder of neuromuscular junction of the motor unit?",
+      "o": [
+        "Duchenne muscular dystrophy",
+        "Myasthenia gravis",
+        "Guillain-Barré syndrome",
+        "Peripheral neuropathy",
+        "Spinal muscular atrophy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neuromuscular): 'Duchenne muscular dystrophy' matches the diagnostic/management criterion in Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS).",
+        "Incorrect here: 'Myasthenia gravis' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Guillain-Barré syndrome' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Peripheral neuropathy' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Spinal muscular atrophy' applies to a different clinical situation or entity rather than this Neuromuscular criterion."
+      ],
+      "g": "Neuromuscular past-paper application",
+      "one": "Neuromuscular: Duchenne muscular dystrophy.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_b4",
+      "l": "nmd",
+      "v": "A.Y., a 6-year-old boy, referred for mild developmental delay. Difficulty climbing stairs, running, vigorous physical activities; decreased strength and endurance. On examination: difficulty jumping onto examination table, Gowers sign, proximal weakness, waddling gait, tight heel cords, apparently enlarged calf muscles. Serum creatine kinase level 50-fold higher than normal. Muscle biopsy showed marked variation of muscle fiber size, fiber necrosis, fat and connective tissue proliferation, and no staining for dystrophin. He was found to have deletion of exons 45 through 48. Mother is a carrier. What is the diagnosis?",
+      "o": [
+        "Fragile-X Syndrome",
+        "X-linked RETT Syndrome",
+        "Duchenne Muscular Dystrophy",
+        "Cystic Fibrosis",
+        "Thalassemia"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Fragile-X Syndrome' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'X-linked RETT Syndrome' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Correct (Neuromuscular): 'Duchenne Muscular Dystrophy' matches the diagnostic/management criterion in Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS).",
+        "Incorrect here: 'Cystic Fibrosis' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Thalassemia' applies to a different clinical situation or entity rather than this Neuromuscular criterion."
+      ],
+      "g": "Neuromuscular past-paper application",
+      "one": "Neuromuscular: Duchenne Muscular Dystrophy.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_b5",
+      "l": "nmd",
+      "v": "Which of the followings has high plasma osmolality?",
+      "o": [
+        "Hypernatremic dehydration",
+        "Hyponatremic dehydration",
+        "Isonatremic dehydration",
+        "Dilutional hyponatremia",
+        "Inappropriate secretion of antidiuretic hormone (SIADH)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neuromuscular): 'Hypernatremic dehydration' matches the diagnostic/management criterion in Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS).",
+        "Incorrect here: 'Hyponatremic dehydration' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Isonatremic dehydration' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Dilutional hyponatremia' applies to a different clinical situation or entity rather than this Neuromuscular criterion.",
+        "Incorrect here: 'Inappropriate secretion of antidiuretic hormone (SIADH)' applies to a different clinical situation or entity rather than this Neuromuscular criterion."
+      ],
+      "g": "Neuromuscular past-paper application",
+      "one": "Neuromuscular: Hypernatremic dehydration.",
+      "src": "bank"
+    },
+    {
+      "id": "nmd_m1",
+      "l": "nmd",
+      "v": "In Neuromuscular Disorders (SMA, DMD, Myasthenia, GBS) (Neuromuscular), best initial test for a 4-year-old with Gowers sign?",
+      "o": [
+        "Simple: <15 min, generalized, once/24 h, normal neuro; Complex: ≥15 min, focal, >1/24 h, or neuro deficit",
+        "<15 min (Simple FS: generalized, 1×/24 h)",
+        "Serum Creatine Kinase (CK)",
+        "0.1 mg/kg (Lorazepam: first-line SE (IV))",
+        "Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Seizures (Simple vs Complex febrile seizure cutoffs), not Neuromuscular.",
+        "Incorrect: this applies to Seizures (Key benchmark for Simple FS), not Neuromuscular.",
+        "Correct: directly matches Neuromuscular (Best initial test for a 4-year-old with Gowers sign).",
+        "Incorrect: this applies to Seizures (Key benchmark for Lorazepam), not Neuromuscular.",
+        "Incorrect: this applies to CNS Infections (Waterhouse-Friderichsen syndrome features), not Neuromuscular."
+      ],
+      "g": "Neuromuscular: Best initial test for a 4-year-old with Gowers sign",
+      "one": "Neuromuscular — Best initial test for a 4-year-old with Gowers sign: Serum Creatine Kinase (CK).",
+      "src": "mat"
+    },
+    {
+      "id": "nmd_m2",
+      "l": "nmd",
+      "v": "Which disorder shows tongue fasciculations + normal CK + alert smile?",
+      "o": [
+        "50% (Recurrence: if first FS <1 y)",
+        "↑ICP/coma, local skin infection, cardiopulmonary instability, severe thrombocytopenia",
+        "Enteroviruses (Coxsackie, ECHO, polio)",
+        "Signs of ↑ICP/progressive coma, skin infection over LP site, cardiopulmonary instability, and severe thrombocytopenia",
+        "Spinal Muscular Atrophy (SMA Type 1)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Seizures (Key benchmark for Recurrence), not Neuromuscular.",
+        "Incorrect: this applies to CNS Infections (4 contraindications to Lumbar Puncture), not Neuromuscular.",
+        "Incorrect: this applies to CNS Infections (Commonest cause of viral (aseptic) meningitis), not Neuromuscular.",
+        "Incorrect: this applies to CNS Infections (What are the 4 absolute contraindications to performing a Lumbar Puncture), not Neuromuscular.",
+        "Correct: directly matches Neuromuscular (Which disorder shows tongue fasciculations + normal CK + alert smile)."
+      ],
+      "g": "Neuromuscular: Which disorder shows tongue fasciculations + normal CK + alert smile",
+      "one": "Neuromuscular — Which disorder shows tongue fasciculations + normal CK + alert smile: Spinal Muscular Atrophy (SMA Type 1).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

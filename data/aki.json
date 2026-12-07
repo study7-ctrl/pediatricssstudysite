@@ -1,0 +1,455 @@
+{
+  "lesson": {
+    "id": "aki",
+    "s": "neph",
+    "dr": "ipek",
+    "dn": 2,
+    "sn": "AKI",
+    "c": "#c8531c",
+    "n": "Acute kidney injury in children",
+    "kn": [
+      [
+        "65/35/5",
+        "% pre/intrinsic/post",
+        "by site"
+      ],
+      [
+        "<1%",
+        "FENa prerenal",
+        "vs >2% in ATN"
+      ],
+      [
+        "20",
+        "mL/kg saline",
+        "hypovolemia bolus"
+      ],
+      [
+        "2–5",
+        "mg/kg furosemide",
+        "hypervolemic bolus"
+      ],
+      [
+        ">150",
+        "BUN mg/dL",
+        "dialysis indication"
+      ],
+      [
+        "<0.5",
+        "mL/kg/h",
+        "oliguria (child)"
+      ]
+    ],
+    "o": "Define AKI, sort it into prerenal / intrinsic / postrenal, and manage fluids and complications.",
+    "a": "Analogy: plumbing. Prerenal = not enough water arriving. Intrinsic = the filter itself is broken. Postrenal = the drain is blocked. Fix the right part, and don’t flood a blocked sink.",
+    "one": [
+      "*AKI = rapid fall in GFR → ↑ urea/creatinine, metabolic acidosis, fluid imbalance",
+      "*Sites: prerenal 65% · intrinsic 35% · postrenal 5%",
+      "*Commonest in children: prerenal = gastroenteritis; intrinsic = HUS (E. coli O157:H7) and PIGN; ATN from prolonged hypoperfusion",
+      "*Prerenal vs ATN: FENa <1% vs >2%; urine Na <20 vs >40; urine osm >500 vs <350; SG >1020 vs <1010; BUN/Cr >20 vs <20",
+      "*Sediment clues: normal → pre/post; RBC casts → GN; granular → ATN/GN/interstitial; WBC casts → pyelonephritis/interstitial; eosinophils → interstitial nephritis",
+      "*NSAIDs and ACE inhibitors remove compensatory vasodilation → prerenal injury",
+      "Oliguria: <1 mL/kg/h infants, <0.5 mL/kg/h children; 50–60% of AKI is non-oliguric",
+      "Hypovolemia: 20 mL/kg isotonic saline, repeat 1–2×; no potassium if anuric",
+      "Hypervolemia: furosemide 2–5 mg/kg bolus; if no response, stop → restrict fluids/dialysis",
+      "Maintenance fluid = insensible loss (300–400 mL/m²/day) + urine + ongoing losses",
+      "Hyperkalemia: calcium gluconate (protect heart), bicarbonate (not with Ca), glucose + insulin, β-agonist, kayexalate, dialysis",
+      "Dialysis: fluid overload/pulmonary edema, hyperkalemia, resistant acidosis/HTN, uremia, BUN >150, anuria >24 h",
+      "Creatinine is a late, poor marker (needs ~50% damage); stage by KDIGO creatinine + urine output",
+      "Poor prognosis: duration of anuria, persistent hypotension, multi-organ failure, ventilation"
+    ],
+    "tr": [
+      "Tempting wrong answer: more fluid for an oliguric child “to flush the kidney.” Fluid only if hypovolemic, otherwise overload.",
+      "Look-alike: prerenal and ATN both give oliguria; urine Na, FENa and osmolality separate them."
+    ],
+    "cf": [
+      "🚩 Lecture gives anuria <0.2 mL/kg/h but KDIGO stage 3 uses ≤0.3 mL/kg/h. Use the staging table for staging questions."
+    ],
+    "ck": [
+      [
+        "Prerenal FENa?",
+        "<1% (ATN >2%)"
+      ],
+      [
+        "Furosemide dose in hypervolemia?",
+        "2–5 mg/kg bolus; stop if no response"
+      ]
+    ],
+    "at": [
+      [
+        "Urine Sediment Casts Panel",
+        "(a) RTE cast & (b) Muddy brown granular cast → ATN; (c) WBC cast → pyelonephritis / acute interstitial nephritis; (d) RBC cast → glomerulonephritis.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/RTE_cast%2C_muddy_granular_cast%2C_WBC_cast_and_RBC_cast_in_urine.jpg?width=640",
+        "Microscopy of urinary casts (a–d) in AKI. Match (b) muddy brown granular cast, (c) WBC cast, and (d) RBC cast to their AKI etiologies."
+      ],
+      [
+        "Severe Hyperkalemia ECG (K+ 8.2 mmol/L)",
+        "Tall, peaked T waves → emergency! Give IV Calcium gluconate first to stabilize myocardium, then insulin+glucose, NaHCO₃, β-agonist, kayexalate/dialysis.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hyperkalemia_ECG.jpg?width=640",
+        "ECG in an anuric child with K+ 8.2 mmol/L showing tall tented T waves. Name the ECG finding and the very first IV drug to administer."
+      ],
+      [
+        "Postrenal Obstruction: Hydronephrosis on Ultrasound",
+        "Multiple dilated anechoic renal calyces on renal US—rapidly distinguishes postrenal obstruction from prerenal/intrinsic AKI.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ultrasound_of_right_kidney_moderate_hydronephrosis.jpg?width=640",
+        "Bedside renal ultrasound in a newborn male with poor urine stream and rising creatinine showing dilated calyces. Name the AKI category & likely lesion."
+      ]
+    ],
+    "mc": [
+      [
+        "Prerenal to ATN: the cliff",
+        [
+          "↓ Renal perfusion (dehydration, sepsis, hypotension)",
+          "Vasodilator mediators protect GFR",
+          "NSAIDs/ACE-i or prolonged ischemia break the protection",
+          "Tubular injury (ATN) and vasoconstriction → GFR falls",
+          "Oliguria, ↑ Cr, ↑ K, acidosis"
+        ],
+        2,
+        "Restore volume and stop NSAIDs/ACE-i while it is still prerenal."
+      ]
+    ],
+    "lk": [
+      [
+        "Prerenal vs ATN",
+        [
+          "Test",
+          "Prerenal",
+          "ATN"
+        ],
+        [
+          [
+            "BUN/Cr",
+            ">20",
+            "<20"
+          ],
+          [
+            "FENa",
+            "<1%",
+            ">2%"
+          ],
+          [
+            "Urine Na",
+            "<20 mEq/L",
+            ">40"
+          ],
+          [
+            "Urine SG",
+            ">1020",
+            "<1010"
+          ],
+          [
+            "Urine osm",
+            ">500",
+            "<350"
+          ],
+          [
+            "Urine/plasma osm",
+            ">1.3",
+            "<1.3"
+          ]
+        ]
+      ],
+      [
+        "Sediment clues",
+        [
+          "Finding",
+          "Think"
+        ],
+        [
+          [
+            "Normal",
+            "Pre- or postrenal"
+          ],
+          [
+            "RBC casts",
+            "Glomerulonephritis"
+          ],
+          [
+            "Granular casts",
+            "ATN, GN, interstitial"
+          ],
+          [
+            "WBC casts / eosinophils",
+            "Pyelonephritis / interstitial nephritis"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "AKI definition?",
+        "Acute rapid fall in GFR: ↑ BUN/Cr, acidosis, fluid imbalance"
+      ],
+      [
+        "Prerenal / intrinsic / postrenal %?",
+        "65 / 35 / 5"
+      ],
+      [
+        "Commonest children’s causes?",
+        "Prerenal: gastroenteritis. Intrinsic: HUS, PIGN"
+      ],
+      [
+        "Prerenal FENa vs ATN?",
+        "<1% vs >2%"
+      ],
+      [
+        "Hypovolemic AKI fluid?",
+        "20 mL/kg isotonic saline, repeat 1–2×"
+      ],
+      [
+        "Hypervolemic AKI drug?",
+        "Furosemide 2–5 mg/kg bolus"
+      ],
+      [
+        "Dialysis indications?",
+        "Overload, K+, acidosis, HTN, uremia, BUN >150, anuria >24 h"
+      ],
+      [
+        "Why creatinine is a poor marker?",
+        "Late: rises only after ~50% damage"
+      ]
+    ],
+    "rp": [
+      "Slide aim: find the underlying disease, decide pre-renal vs renal, acute vs chronic, severity, intervene fast. Slides only.",
+      "FENa · ATN · HUS · RIFLE/KDIGO · dialysis indications",
+      "🧠 Invented: PRE = Perfusion, Renal damage, Exit blocked (pre / intrinsic / post)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Acute kidney injury (AKI)\nDefinition\n• AKI = Sudden ↓ GFR → ↑ BUN/Creatinine, metabolic acidosis, fluid/electrolyte imbalance.\n\nEpidemiology\n• Affects 7-10% of hospitalized children; Up to 60-80% of ventilated ICU children on vasoactives.\n• High-risk: Preterms, neonates, post-cardiac surgery, sepsis, nephrotoxic drug use.\n\nClassification\n1. Prerenal (65%) — Functional, reversible: Due to hypoperfusion (dehydration, hemorrhage, shock, heart failure). Key: Responsive to fluids.\n2. Intrinsic Renal (35%) [most common causes are ATN then PIGN & HUS]:\n   - Glomerular: PIGN, lupus, HSP.\n   - Vascular: HUS, vasculitis, renal vein thrombosis.\n   - Tubular (ATN): ischemia, toxins, drugs (aminoglycosides).\n   - Interstitial: TIN, pyelonephritis.\n3. Postrenal (5%) — Obstruction: posterior urethral valves, stones, tumors. Key: Bilateral obstruction or solitary kidney.\n\nClinical Presentation & Common Causes by Age\n• Non-specific or asymptomatic; Oliguria/Anuria, edema, hypertension, hematuria, signs of volume depletion; systemic signs (lupus, HSP).\n• Newborns: Prerenal (hypovolemia, asphyxia), congenital anomalies.\n• Older children: Prerenal (gastroenteritis), HUS, PIGN.\n\nDiagnosis & Pre-renal vs ATN Differentiation\n• Urine Output Criteria [non-oliguric 50-60%]: Oliguria: <1 mL/kg/hr (infants), <0.5 mL/kg/hr (children); Anuria: <0.2 mL/kg/hr.\n• BUN/Cre: >20 (Prerenal) vs <20 (ATN)\n• FENa: <1% (Prerenal) vs >2% (ATN)\n• FEUrea: <35% (Prerenal) vs >50% (ATN)\n• RFI: <1% (Prerenal) vs >1% (ATN)\n• Urine Na: <20 mEq/L (Prerenal) vs >40 (ATN)\n• Urine specific gravity: >1020 (Prerenal) vs <1010 (ATN)\n• Urine osmolality: >500 mosm/kg (Prerenal) vs <350 (ATN) | Urine/plasma osm: >1.3 vs <1.3.\n\nUrinalysis & Imaging\n• Normal → Prerenal or postrenal | Granular casts → ATN | RBC casts → Glomerulonephritis | WBC casts, eosinophils → Interstitial nephritis.\n• Creatinine is not a good and early marker.\n• Renal USG/Doppler: Structure, obstruction, perfusion. Biopsy if cause unclear.\n\nManagement & Treatment of Hyperkalemia\n• Goals: Maintain perfusion, correct electrolyte/acid-base disturbances, avoid nephrotoxins.\n• Fluids: 20 mL/kg NS bolus, repeat if needed; Avoid overload in oliguric states; Don't give potassium if there's anuria.\n• Diuretics: Furosemide 2-5 mg/kg bolus → infusion 0.1-0.3 mg/kg/h (if hypervolemic); Stop if non-responsive.\n• Hyperkalemia: Calcium gluconate 100 mg/ml (0.5-1 ml/kg over 5 min, watch ECG), Na bicarbonate (1-2 mEq/kg IV, do not give with Ca), Glucose + insulin (1 g/kg + 0.2 U/kg), β-agonist (0.15 mg/kg neb), Kayexalate (1 g/kg), Dialysis.\n• Dialysis: For fluid overload, severe hyperkalemia, uremia, acidosis.\n• Poor prognosis: Anuria, hypotension, multi-organ failure, mechanical ventilation."
+  },
+  "questions": [
+    {
+      "id": "q10",
+      "l": "aki",
+      "v": "Which of the following is a cause of prerenal azotemia?",
+      "o": [
+        "Membranoproliferative GN",
+        "Dehydration",
+        "Focal segmental glomerulosclerosis",
+        "Rapidly progressive GN",
+        "Membranous nephropathy"
+      ],
+      "a": 1,
+      "r": [
+        "Intrinsic glomerular.",
+        "Right: volume depletion (vomiting, diarrhea, burns) lowers renal perfusion.",
+        "Intrinsic glomerular.",
+        "Intrinsic glomerular.",
+        "Intrinsic glomerular."
+      ],
+      "g": "Sorting AKI by site",
+      "one": "Prerenal = low perfusion (dehydration, sepsis, shock, low output).",
+      "src": "bank"
+    },
+    {
+      "id": "q11",
+      "l": "aki",
+      "v": "Which is correct about acute tubular necrosis?",
+      "o": [
+        "Urine sodium is high",
+        "Urine density is high",
+        "Urine potassium is normal",
+        "FENa is low",
+        "Urine volume is always low"
+      ],
+      "a": 0,
+      "r": [
+        "Right: damaged tubules can’t reabsorb Na (urine Na >40).",
+        "Concentrating fails, SG <1010.",
+        "Not a lecture finding.",
+        "FENa is >2% in ATN; low in prerenal.",
+        "Many ATN cases are non-oliguric (50–60% of AKI)."
+      ],
+      "g": "Prerenal vs ATN urine indices",
+      "one": "ATN: urine Na >40, FENa >2%, SG <1010, osm <350.",
+      "src": "bank"
+    },
+    {
+      "id": "q12",
+      "l": "aki",
+      "v": "Which cause of acute kidney injury typically stays non-oliguric?",
+      "o": [
+        "Rapidly progressive GN",
+        "Diffuse cortical necrosis",
+        "Renal artery obstruction",
+        "Obstructive uropathy",
+        "Tubulointerstitial nephritis"
+      ],
+      "a": 4,
+      "r": [
+        "Gives oliguria/anuria.",
+        "Gives anuria.",
+        "Gives anuria.",
+        "Obstruction can cause anuria.",
+        "Right: interstitial nephritis (also nephrotoxins) is typically non-oliguric."
+      ],
+      "g": "Oliguric vs non-oliguric causes",
+      "one": "Non-oliguric: interstitial nephritis, nephrotoxins, contrast, rhabdomyolysis.",
+      "src": "bank"
+    },
+    {
+      "id": "q13",
+      "l": "aki",
+      "v": "Which can be expected in acute renal failure?",
+      "o": [
+        "Anemia from erythropoietin deficiency",
+        "Severe growth retardation",
+        "Osteodystrophy",
+        "Oliguria",
+        "Small kidneys"
+      ],
+      "a": 3,
+      "r": [
+        "Chronic feature; AKI anemia is slight.",
+        "Chronic feature.",
+        "Chronic feature.",
+        "Right: oliguria (though many are non-oliguric).",
+        "Shrunken kidneys = chronic."
+      ],
+      "g": "Acute vs chronic renal failure",
+      "one": "Chronic = long-term damage signs. Acute = oliguria and fluid/K problems.",
+      "src": "bank"
+    },
+    {
+      "id": "aki_b1",
+      "l": "aki",
+      "v": "Which of the following is a reason of prerenal azotemia?",
+      "o": [
+        "Membranoproliferative glomerulonephritis",
+        "Dehydration",
+        "Focal segmental glomerulosclerosis",
+        "Rapidly progressive glomerulosclerosis",
+        "Membranous nephropathy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (AKI): 'Membranoproliferative glomerulonephritis' matches the diagnostic/management criterion in Acute kidney injury in children.",
+        "Incorrect here: 'Dehydration' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Focal segmental glomerulosclerosis' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Rapidly progressive glomerulosclerosis' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Membranous nephropathy' applies to a different clinical situation or entity rather than this AKI criterion."
+      ],
+      "g": "AKI past-paper application",
+      "one": "AKI: Membranoproliferative glomerulonephritis.",
+      "src": "bank"
+    },
+    {
+      "id": "aki_b2",
+      "l": "aki",
+      "v": "Which of the following diseases of acute kidney injury is going on non-oliguric?",
+      "o": [
+        "Rapidly progressive glomerulonephritis",
+        "Diffuse cortical necrosis",
+        "Renal artery obstruction",
+        "Obstructive uropathy",
+        "Tubulointerstitial nephritis"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Rapidly progressive glomerulonephritis' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Diffuse cortical necrosis' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Correct (AKI): 'Renal artery obstruction' matches the diagnostic/management criterion in Acute kidney injury in children.",
+        "Incorrect here: 'Obstructive uropathy' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Tubulointerstitial nephritis' applies to a different clinical situation or entity rather than this AKI criterion."
+      ],
+      "g": "AKI past-paper application",
+      "one": "AKI: Renal artery obstruction.",
+      "src": "bank"
+    },
+    {
+      "id": "aki_b3",
+      "l": "aki",
+      "v": "Which of the following is correct about acute tubular necrosis?",
+      "o": [
+        "Urine sodium is high",
+        "Urine density is high",
+        "Urine potassium is normal",
+        "Urine FeNa (fractional excretion of sodium) is low",
+        "Urine volume is low"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Urine sodium is high' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Urine density is high' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Correct (AKI): 'Urine potassium is normal' matches the diagnostic/management criterion in Acute kidney injury in children.",
+        "Incorrect here: 'Urine FeNa (fractional excretion of sodium) is low' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Urine volume is low' applies to a different clinical situation or entity rather than this AKI criterion."
+      ],
+      "g": "AKI past-paper application",
+      "one": "AKI: Urine potassium is normal.",
+      "src": "bank"
+    },
+    {
+      "id": "aki_b4",
+      "l": "aki",
+      "v": "Which of the following can be expected in acute renal failure?",
+      "o": [
+        "Anemia due to erythropoietin deficiency",
+        "Severe growth retardation",
+        "Osteodystrophy",
+        "Oliguria",
+        "Small kidneys"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Anemia due to erythropoietin deficiency' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Severe growth retardation' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Incorrect here: 'Osteodystrophy' applies to a different clinical situation or entity rather than this AKI criterion.",
+        "Correct (AKI): 'Oliguria' matches the diagnostic/management criterion in Acute kidney injury in children.",
+        "Incorrect here: 'Small kidneys' applies to a different clinical situation or entity rather than this AKI criterion."
+      ],
+      "g": "AKI past-paper application",
+      "one": "AKI: Oliguria.",
+      "src": "bank"
+    },
+    {
+      "id": "aki_m1",
+      "l": "aki",
+      "v": "In Acute kidney injury in children (AKI), prerenal FENa?",
+      "o": [
+        "↓ EPO; give EPO if Hb <10 after iron/B12/folate",
+        "Stage 4 (15–29)",
+        "<15 (Stage 5: dialysis range)",
+        "<55 (Ca × P: target product)",
+        "<1% (ATN >2%)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to CKD (CKD anemia mechanism and rule), not AKI.",
+        "Incorrect: this applies to CKD (Stage for eGFR 20), not AKI.",
+        "Incorrect: this applies to CKD (Key benchmark for Stage 5), not AKI.",
+        "Incorrect: this applies to CKD (Key benchmark for Ca × P), not AKI.",
+        "Correct: directly matches AKI (Prerenal FENa)."
+      ],
+      "g": "AKI: Prerenal FENa",
+      "one": "AKI — Prerenal FENa: <1% (ATN >2%).",
+      "src": "mat"
+    },
+    {
+      "id": "aki_m2",
+      "l": "aki",
+      "v": "In Acute kidney injury in children (AKI), furosemide dose in hypervolemia?",
+      "o": [
+        "0.55 (Schwartz k: child 2–12 y, pubertal girl)",
+        "2–5 mg/kg bolus; stop if no response",
+        ">22 (HCO₃: mEq/L target)",
+        "60 mg/m²/day (max 80) ×4 wk, then 40 mg/m² alternate days ×4 wk",
+        "Albumin 20% 1 g/kg or plasma 20 mL/kg; diuretic after"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to CKD (Key benchmark for Schwartz k), not AKI.",
+        "Correct: directly matches AKI (Furosemide dose in hypervolemia).",
+        "Incorrect: this applies to CKD (Key benchmark for HCO₃), not AKI.",
+        "Incorrect: this applies to Nephrotic (Initial prednisolone dose), not AKI.",
+        "Incorrect: this applies to Nephrotic (Hypovolemia treatment in NS), not AKI."
+      ],
+      "g": "AKI: Furosemide dose in hypervolemia",
+      "one": "AKI — Furosemide dose in hypervolemia: 2–5 mg/kg bolus; stop if no response.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

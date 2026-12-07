@@ -1,0 +1,420 @@
+{
+  "lesson": {
+    "id": "bil",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 6,
+    "sn": "Jaundice (Bilirubin)",
+    "c": "#d98a16",
+    "see": [
+      [
+        "ne",
+        "Newborn exam"
+      ],
+      [
+        "hrn",
+        "High Risk Newborn"
+      ]
+    ],
+    "n": "Unconjugated Hyperbilirubinemia",
+    "kn": [
+      [
+        "60% / 80%",
+        "Jaundice",
+        "term / preterm infants"
+      ],
+      [
+        "<24 h",
+        "Pathologic",
+        "always investigate"
+      ],
+      [
+        ">0.5",
+        "mg/dL/h rise",
+        "suggests hemolysis"
+      ],
+      [
+        "420–460",
+        "nm blue light",
+        "phototherapy spectrum"
+      ],
+      [
+        "18–20",
+        "mg/dL",
+        "exchange threshold (hemolytic)"
+      ],
+      [
+        "Direct >2",
+        "Always pathologic",
+        "rule out biliary atresia"
+      ]
+    ],
+    "o": "Tell physiologic from pathologic jaundice, apply the J-A-U-N-D-I-C-E risk mnemonic, and prevent kernicterus.",
+    "a": "Analogy: bilirubin is yellow cargo loaded onto an albumin truck headed to the liver conjugation factory. Too many broken RBCs (hemolysis) or a slow factory overflows free bilirubin into the brain (kernicterus); blue light turns it into a water-soluble form that skips the factory.",
+    "one": [
+      "*Jaundice affects 60% of term and 80% of preterm infants; unconjugated bilirubin is neurotoxic; conjugated (direct) is ALWAYS pathologic",
+      "*Physiologic jaundice: appears >24 h, peak <12 mg/dL (formula), direct <2 mg/dL, resolves <2 wk (term) / <3 wk (preterm)",
+      "*Hemolysis clues: onset <24 h, rise >0.5 mg/dL/h, family history, pallor/HSM, rapid rise after 24–48 h (G6PD), phototherapy failure",
+      "*Risk mnemonic J-A-U-N-D-I-C-E: Jaundice <24 h · A sibling with neonatal jaundice · Unrecognized hemolysis (ABO/Rh) · Non-optimal sucking · Deficiency of G6PD · Infection · Cephalohematoma · East Asian/Mediterranean descent",
+      "*ABO incompatibility: O mother + A/B baby; can affect FIRST child; mild anemia, rare HSM/hydrops",
+      "*Rh disease: sensitized Rh− mother + Rh+ baby; firstborn minimal risk; severe anemia, HSM, hydrops fetalis; prevent with RhoGAM at 28 wk + postpartum + bleeding/amniocentesis",
+      "*Kernicterus (basal ganglia toxicity): Initial (lethargy, hypotonia, poor suck) → Intermediate (irritable, retrocollis/opisthotonos, high-pitched cry) → Advanced (coma, shrill cry); chronic = athetosis, upward gaze palsy, SNHL",
+      "*G6PD deficiency is tied with idiopathic (31.5% each) as the #1 cause of kernicterus in healthy term infants",
+      "*Phototherapy (420–460 nm blue light): converts bilirubin to water-soluble photoisomers (lumirubin) excreted in bile/urine without conjugation; cover eyes + diaper",
+      "*Exchange transfusion (umbilical vein): removes antibody-coated RBCs & bilirubin; indicated if intensive phototherapy fails or ANY signs of acute bilirubin encephalopathy (kernicterus)",
+      "Pharmacologic adjuncts: IVIG (inhibits hemolysis in Rh/ABO), phenobarbital (induces UGT), activated charcoal (blocks enterohepatic circulation)",
+      "Cholestasis signs: dark urine, acholic (light) stools, jaundice >3 wk → rule out biliary atresia immediately"
+    ],
+    "tr": [
+      "Tempting wrong answer: continuing phototherapy alone when a jaundiced baby has neck extension (retrocollis) and a high-pitched cry. Those are acute kernicterus signs → immediate double-volume exchange transfusion!",
+      "Look-alike: ABO affects the 1st pregnancy (mild); Rh usually spares the 1st pregnancy (severe, hydrops)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Mechanism of phototherapy?",
+        "Blue light (420–460 nm) forms water-soluble isomers (lumirubin) excreted without liver conjugation"
+      ],
+      [
+        "Signs of acute bilirubin encephalopathy?",
+        "Lethargy/irritability, retrocollis/opisthotonos, high-pitched cry"
+      ]
+    ],
+    "at": [
+      [
+        "Acute Bilirubin Encephalopathy (Opisthotonos)",
+        "Arched back (opisthotonos), neck hyperextension (retrocollis), high-pitched cry, hypertonia → medical emergency requiring immediate exchange transfusion.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Opisthotonus.jpg?width=640",
+        "4-day-old jaundiced newborn (TSB 28 mg/dL) developing arched back (opisthotonos), retrocollis, and a high-pitched cry. Name the condition & immediate treatment."
+      ],
+      [
+        "Neonatal Blue-Light Phototherapy (420–460 nm)",
+        "Converts unconjugated bilirubin into water-soluble photoisomers (lumirubin) excreted without hepatic conjugation; cover eyes and genitalia.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d98a16%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23d98a16%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23d98a16%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23d98a16%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EJAUNDICE%20THERAPY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%A1%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EBlue-Light%20Phototherapy%20%28420%E2%80%93460%20nm%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EForms%20water-soluble%20lumirubin%20excreted%20without%20liver%20conjugation%3C/text%3E%3C/svg%3E",
+        "Standard first-line treatment for unconjugated neonatal hyperbilirubinemia. Name the light wavelength (nm) & water-soluble isomer formed."
+      ]
+    ],
+    "mc": [
+      [
+        "Unconjugated Bilirubin → Kernicterus",
+        [
+          "Excess RBC breakdown (ABO/Rh/G6PD) or ↓ UGT clearance",
+          "Unconjugated bilirubin exceeds albumin binding capacity",
+          "Lipid-soluble free bilirubin crosses blood-brain barrier",
+          "Deposits in basal ganglia, hippocampus & brainstem nuclei",
+          "Acute encephalopathy (opisthotonos, shrill cry) → chronic athetosis & SNHL"
+        ],
+        1,
+        "Blue-light phototherapy (lumirubin), IVIG (blocks hemolysis), or double-volume exchange transfusion."
+      ]
+    ],
+    "lk": [
+      [
+        "ABO vs Rh Incompatibility",
+        [
+          "Feature",
+          "ABO",
+          "Rh"
+        ],
+        [
+          [
+            "Setup",
+            "O mother, A or B baby",
+            "Sensitized Rh− mother, Rh+ baby"
+          ],
+          [
+            "First child affected?",
+            "Yes",
+            "Rarely (unless prior sensitization)"
+          ],
+          [
+            "Anemia / Hydrops",
+            "Mild / extremely rare",
+            "Severe / hydrops fetalis"
+          ],
+          [
+            "Prevention",
+            "None",
+            "RhoGAM (28 wk & postpartum)"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Physiologic jaundice timing?",
+        "Appears >24 h; lasts <2 wk term, <3 wk preterm"
+      ],
+      [
+        "Bilirubin rise suggesting hemolysis?",
+        "More than 0.5 mg/dL/hour"
+      ],
+      [
+        "Phototherapy light wavelength?",
+        "420–460 nm (blue light)"
+      ],
+      [
+        "Main water-soluble photoisomer?",
+        "Lumirubin"
+      ],
+      [
+        "Immediate action if kernicterus signs appear?",
+        "Double-volume exchange transfusion"
+      ],
+      [
+        "Chronically affected brain area in kernicterus?",
+        "Basal ganglia (athetosis, upward gaze palsy, SNHL)"
+      ],
+      [
+        "Top identifiable cause of term kernicterus?",
+        "G6PD deficiency (31.5%)"
+      ],
+      [
+        "Direct hyperbilirubinemia red flags?",
+        "Dark urine, acholic stools, jaundice >3 wk"
+      ]
+    ],
+    "rp": [
+      "Slides stress: J-A-U-N-D-I-C-E risk factors, hour-specific nomogram screening before discharge, and direct bilirubin is always pathologic.",
+      "lumirubin · opisthotonos · G6PD · RhoGAM · exchange transfusion",
+      "🧠 Invented: J-A-U-N-D-I-C-E (directly from Prof. Ceyhun’s slide!)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neonatal Hyperbilirubinemia\nOverview & Physiologic Jaundice\n• Affects 60% of term, 80% of preterm infants; Unconjugated = neurotoxic (kernicterus); Conjugated = always pathologic.\n• Physiologic Jaundice: Onset >24 hours, peak <12 mg/dL (formula-fed), direct <2 mg/dL, duration <2 weeks (term), <3 weeks (preterm).\n\nRisk Factors for Severe Jaundice (\"JAUNDICE\")\n• J: Jaundice <24h | A: Sibling with neonatal jaundice | U: Unrecognized hemolysis (ABO/Rh) | N: Nonoptimal nursing | D: G6PD Deficiency | I: Infection | C: Cephalhematoma/bruising | E: Ethnic groups (Asian/Mediterranean).\n\nHemolytic Causes\n• ABO Incompatibility: Mother O, baby A/B; Coombs weakly positive.\n• Rh Incompatibility: Sensitized Rh(-) mother and Rh(+) baby; Coombs strongly positive; hydrops risk; RhoGAM at 28 wks, bleeding, postpartum.\n\nKernicterus & Management Thresholds\n• Kernicterus: Brain toxicity from free bilirubin in basal ganglia, hippocampus, brainstem (G6PD, ABO, sepsis, Crigler-Najjar).\n• Phototherapy (420-460 nm blue light → water-soluble photoisomerization):\n  - <24h: Immediate evaluation\n  - 25-48h: Phototherapy >12-15 mg/dL | Exchange >20-25 mg/dL\n  - 49-72h: Phototherapy >15-18 mg/dL | Exchange >25-30 mg/dL\n  - >72h: Phototherapy >17-20 mg/dL | Exchange >25-30 mg/dL\n• Adjuncts: Exchange transfusion (umbilical vein), Phenobarbital (stimulates UGT), IVIG (isoimmune hemolysis).\n• Conjugated Hyperbilirubinemia: Always pathologic (biliary atresia, infections, metabolic); urgent referral to prevent biliary cirrhosis."
+  },
+  "questions": [
+    {
+      "id": "q55",
+      "l": "bil",
+      "v": "A 4-day-old ex-36-wk breastfed infant (A+, Coombs+, mother O+) has TSB 28 mg/dL, direct 1.0 mg/dL, lethargy, frequent neck extension, hypertonia, and a high-pitched cry. Most appropriate action?",
+      "o": [
+        "Perform a double-volume exchange transfusion",
+        "Continue phototherapy and start IV fluids",
+        "Obtain an MRI and continue phototherapy",
+        "Continue phototherapy alone",
+        "Administer IVIG and continue phototherapy"
+      ],
+      "a": 0,
+      "r": [
+        "Right: neck extension (retrocollis) + high-pitched cry = acute bilirubin encephalopathy (kernicterus) → immediate exchange transfusion!",
+        "Too slow for active kernicterus.",
+        "Never delay exchange transfusion for MRI.",
+        "Inadequate.",
+        "IVIG helps hemolysis, but active kernicterus mandates immediate exchange transfusion."
+      ],
+      "g": "Kernicterus emergency management",
+      "one": "Any signs of acute bilirubin encephalopathy → immediate exchange transfusion.",
+      "src": "bank"
+    },
+    {
+      "id": "q56",
+      "l": "bil",
+      "v": "Which of the following is NOT a cause of hyperbilirubinemia?",
+      "o": [
+        "Biliary atresia",
+        "Increased RBC production",
+        "ABO incompatibility",
+        "Increased activity of hepatic glucuronyl transferase",
+        "Cephalohematoma"
+      ],
+      "a": 3,
+      "r": [
+        "Causes conjugated hyperbilirubinemia.",
+        "Increases bilirubin load (polycythemia).",
+        "Causes hemolytic indirect hyperbilirubinemia.",
+        "Right: INCREASED UGT activity clears bilirubin faster (decreased activity causes jaundice).",
+        "Extravasated blood breakdown increases bilirubin."
+      ],
+      "g": "Bilirubin metabolism",
+      "one": "Increased UGT activity lowers bilirubin (phenobarbital induces it).",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b1",
+      "l": "bil",
+      "v": "9 days old baby born 37th week, normal delivery, 3300 gr. Coming to emergency with continuous crying and decreased breast feeding in last 24 hours. On PE: irritability, decreased newborn reflexes and jaundice. On urine microscopy: abundant leukocytes and moving bacteria. What is the gold standard for diagnosis of newborn sepsis?",
+      "o": [
+        "CBC",
+        "CRP",
+        "Blood culture",
+        "Peripheral smear",
+        "Sedimentation rate"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Jaundice (Bilirubin)): 'CBC' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: 'CRP' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Blood culture' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Peripheral smear' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Sedimentation rate' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): CBC.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b2",
+      "l": "bil",
+      "v": "Which of the following is not a risk factor for necrotizing enterocolitis in newborn?",
+      "o": [
+        "Perinatal asphyxia",
+        "Congenital heart disease",
+        "Down syndrome",
+        "Hirschsprung disease",
+        "Indirect hyperbilirubinemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Jaundice (Bilirubin)): 'Perinatal asphyxia' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: 'Congenital heart disease' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Down syndrome' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Hirschsprung disease' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Indirect hyperbilirubinemia' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): Perinatal asphyxia.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b3",
+      "l": "bil",
+      "v": "Which of the following is not the risk factor for developing pathological hyperbilirubinemia in the newborn?",
+      "o": [
+        "Feeding with ready-made food",
+        "35-36 weeks gestational age",
+        "Having a history of siblings who received phototherapy",
+        "Cephalic hematoma",
+        "Male gender"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Jaundice (Bilirubin)): 'Feeding with ready-made food' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: '35-36 weeks gestational age' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Having a history of siblings who received phototherapy' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Cephalic hematoma' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Male gender' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): Feeding with ready-made food.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b4",
+      "l": "bil",
+      "v": "A newborn born 38 gestational weeks, 1600 grams, 33 cm head circumference and 48 cm height, which problem is possible to be seen in first 12 hours?",
+      "o": [
+        "Anemia",
+        "Hyperthermia",
+        "Sclerema",
+        "Hyperbilirubinemia",
+        "Hypoglycemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Jaundice (Bilirubin)): 'Anemia' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: 'Hyperthermia' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Sclerema' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Hyperbilirubinemia' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Hypoglycemia' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): Anemia.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b5",
+      "l": "bil",
+      "v": "A baby was born term, 3600 gr with 9-10 APGAR score. He has jaundice after 12th hour of life. Blood group is A Rh (+), mother's blood group is 0 Rh (+). Total bilirubin level is 10 mg/dl. What should be done?",
+      "o": [
+        "Continue feeding and check bilirubin level after 6 hours",
+        "Start Phenobarbital",
+        "Exchange transfusion",
+        "Start Phototherapy re-check bilirubin level after 4 hours",
+        "Start IV fluid for dehydration"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Continue feeding and check bilirubin level after 6 hours' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Start Phenobarbital' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Exchange transfusion' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Correct (Jaundice (Bilirubin)): 'Start Phototherapy re-check bilirubin level after 4 hours' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: 'Start IV fluid for dehydration' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): Start Phototherapy re-check bilirubin level after 4 hours.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_b6",
+      "l": "bil",
+      "v": "A 4-day old, ex 36-week infant born via repeat C/S to 25-year old, O+ mother who is solely breastfeeding at home, admitted due to jaundice. Infant appeared lethargic and very \"yellow.\" Admission blood work: total serum bilirubin 28 mg/dL, direct serum bilirubin 1.0 mg/dL. Infant is A+ with positive Coombs test. After phototherapy is initiated, examination shows infant frequently extends neck and is somewhat hypertonic. Nursing staff reports \"high pitched\" cry. Based on findings and blood work, most appropriate action?",
+      "o": [
+        "Perform a double volume exchange transfusion",
+        "Continue phototherapy treatment and start IVF",
+        "Obtain an MRI and continue phototherapy treatment",
+        "Continue phototherapy treatment",
+        "Administer IVIG, continue phototherapy treatment, and start IVF"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Jaundice (Bilirubin)): 'Perform a double volume exchange transfusion' matches the diagnostic/management criterion in Unconjugated Hyperbilirubinemia.",
+        "Incorrect here: 'Continue phototherapy treatment and start IVF' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Obtain an MRI and continue phototherapy treatment' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Continue phototherapy treatment' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion.",
+        "Incorrect here: 'Administer IVIG, continue phototherapy treatment, and start IVF' applies to a different clinical situation or entity rather than this Jaundice (Bilirubin) criterion."
+      ],
+      "g": "Jaundice (Bilirubin) past-paper application",
+      "one": "Jaundice (Bilirubin): Perform a double volume exchange transfusion.",
+      "src": "bank"
+    },
+    {
+      "id": "bil_m1",
+      "l": "bil",
+      "v": "In Unconjugated Hyperbilirubinemia (Jaundice (Bilirubin)), mechanism of phototherapy?",
+      "o": [
+        "Term, clear fluid, breathing/crying, good tone",
+        "Blue light (420–460 nm) forms water-soluble isomers (lumirubin) excreted without liver conjugation",
+        "HR <60 after compressions + ventilation",
+        "Mask, Reposition, Suction, Open mouth, Pressure, Alternative airway",
+        "~10% (Need help: to start breathing)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Resuscitation (4 routine-care questions), not Jaundice (Bilirubin).",
+        "Correct: directly matches Jaundice (Bilirubin) (Mechanism of phototherapy).",
+        "Incorrect: this applies to Resuscitation (When to give epinephrine), not Jaundice (Bilirubin).",
+        "Incorrect: this applies to Resuscitation (MR SOPA), not Jaundice (Bilirubin).",
+        "Incorrect: this applies to Resuscitation (Key benchmark for Need help), not Jaundice (Bilirubin)."
+      ],
+      "g": "Jaundice (Bilirubin): Mechanism of phototherapy",
+      "one": "Jaundice (Bilirubin) — Mechanism of phototherapy: Blue light (420–460 nm) forms water-soluble isomers (lumirubin) excreted without liver conjugation.",
+      "src": "mat"
+    },
+    {
+      "id": "bil_m2",
+      "l": "bil",
+      "v": "In Unconjugated Hyperbilirubinemia (Jaundice (Bilirubin)), signs of acute bilirubin encephalopathy?",
+      "o": [
+        "<60 bpm despite ventilation",
+        "<100 (HR → PPV: 40–60 breaths/min)",
+        "10 (mL/kg: volume expansion)",
+        "Lethargy/irritability, retrocollis/opisthotonos, high-pitched cry",
+        "GBS, E. coli, Listeria monocytogenes"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Resuscitation (HR cut-off for compressions), not Jaundice (Bilirubin).",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → PPV), not Jaundice (Bilirubin).",
+        "Incorrect: this applies to Resuscitation (Key benchmark for mL/kg), not Jaundice (Bilirubin).",
+        "Correct: directly matches Jaundice (Bilirubin) (Signs of acute bilirubin encephalopathy).",
+        "Incorrect: this applies to Neonatal sepsis (Top 3 primary neonatal sepsis pathogens), not Jaundice (Bilirubin)."
+      ],
+      "g": "Jaundice (Bilirubin): Signs of acute bilirubin encephalopathy",
+      "one": "Jaundice (Bilirubin) — Signs of acute bilirubin encephalopathy: Lethargy/irritability, retrocollis/opisthotonos, high-pitched cry.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,423 @@
+{
+  "lesson": {
+    "id": "malnu",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 5,
+    "sn": "Malnutrition",
+    "c": "#16a085",
+    "see": [
+      [
+        "nu",
+        "Nutrition"
+      ],
+      [
+        "malab",
+        "Malabsorption"
+      ],
+      [
+        "ge",
+        "Gastroenteritis"
+      ]
+    ],
+    "n": "Pediatric Malnutrition & Refeeding Syndrome",
+    "kn": [
+      [
+        "<2 y / ≥2 y",
+        "Height measure",
+        "lying (<2 y) / standing (≥2 y)"
+      ],
+      [
+        "<11.5 cm",
+        "MUAC severe",
+        "<12.5 cm malnutrition (1–5 y)"
+      ],
+      [
+        "<60%",
+        "Gomez heavy",
+        "weight-for-age (<-3 Z)"
+      ],
+      [
+        "<85%",
+        "Waterlow heavy",
+        "height-for-age (chronic)"
+      ],
+      [
+        "NO Iron",
+        "Week 1 rule",
+        "add iron ONLY in rehabilitation"
+      ],
+      [
+        "↓ P, K, Mg",
+        "Refeeding",
+        "+ thiamine deficiency & edema"
+      ]
+    ],
+    "o": "Classify acute vs. chronic malnutrition (Gomez, Waterlow, Wellcome, MUAC), distinguish Marasmus from Kwashiorkor, execute WHO’s 10-step management safely, and prevent Refeeding Syndrome.",
+    "a": "Analogy: a severely malnourished child’s heart and cells are running in low-power ‘battery-saver’ mode. If you blast them with high calories, IV fluids, or iron on Day 1, iron feeds lethal bacteria and insulin sucks phosphate, potassium, and magnesium into cells—causing fatal Refeeding Syndrome and heart failure.",
+    "one": [
+      "*Definition: insufficiency or excess of energy, protein, or nutrients adversely affecting body shape, weight, composition, and function",
+      "*Mortality risk rises sharply with Z-score: (−1 to −2 SD) = 2×; (−2 to −3 SD) = 5×; (< −3 SD) = 8× mortality risk",
+      "*Anthropometry: measure length LYING DOWN under age 2 y and STANDING UP at ≥2 y; MUAC (1–5 y): <12.5 cm (<125 mm) = malnutrition, <11.5 cm (<115 mm) = severe malnutrition",
+      "*Classification systems: Gomez (Weight-for-age → acute severity: 90–75% mild, 74–60% moderate, <60% or <-3Z severe); Waterlow (Height-for-age → chronic stunting: 95–90% mild, 90–85% moderate, <85% or <-3Z severe; Weight-for-height → wasting); Wellcome (Weight-for-age + Edema)",
+      "*Wellcome Classification: 60–80% WFA + Edema = Kwashiorkor; 60–80% WFA without edema = Underweight; <60% WFA without edema = Marasmus; <60% WFA + Edema = Marasmic-Kwashiorkor",
+      "*Marasmus (<2 y, total calorie/food deficit): severe wasting, very low weight, ‘old man face’, dry wrinkled loose skin, NO edema, NO fatty liver, alert/hungry, good prognosis",
+      "*Kwashiorkor (1–3 y, protein deficiency): generalized edema, ‘flaky paint’ severe skin lesions, thin/depigmented/sparse hair (‘flag sign’), apathy/mental changes, hepatomegaly (fatty liver), infections, harder to feed/manage",
+      "*WHO 10-Step Management — Phase 1 Stabilisation (Days 1–7): (1) Treat/prevent Hypoglycemia, (2) Hypothermia, (3) Dehydration (oral ReSoMal/WHO ORS; avoid IV unless shock), (4) Electrolytes (give K & Mg; restrict Na), (5) Infection (broad-spectrum Abx + measles vaccine <9 mo + Vit A + mebendazole), (6) Micronutrients WITHOUT IRON (zinc, copper, Vit A, folic acid), (7) Cautious starter feeding",
+      "*Phase 2 Rehabilitation (Weeks 2–6): (6b) ADD IRON once appetite returns & weight gain starts, (8) Catch-up growth feeding to rebuild tissues, (9) Sensory stimulation, (10) Follow-up (Weeks 6–26)",
+      "*Refeeding Syndrome: rapid carbohydrate/glucose intake → insulin surge → drives Phosphate, Potassium, and Magnesium into cells → severe hypophosphatemia, hypokalemia, hypomagnesemia, thiamine deficiency, ↓ myocardial contractility, edema/heart failure"
+    ],
+    "tr": [
+      "Tempting wrong answer: starting iron supplementation on Day 1 for anemia in severe malnutrition. Iron is CONTRAINDICATED during the stabilisation phase (Week 1) because free iron promotes bacterial sepsis and oxidative damage—start iron only in Week 2+ (rehabilitation)!",
+      "Look-alike: Marasmus (<60% WFA, NO edema, NO fatty liver, ‘old man face’) vs Kwashiorkor (60–80% WFA, EDEMA, fatty liver, hair/skin changes, apathy)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "When do you start iron in a child with severe acute malnutrition?",
+        "Only in the Rehabilitation phase (Week 2+) once appetite returns and weight gain begins—NEVER in Week 1"
+      ],
+      [
+        "What are the hallmark electrolyte drops in Refeeding Syndrome?",
+        "Hypophosphatemia, hypokalemia, and hypomagnesemia (plus thiamine deficiency)"
+      ]
+    ],
+    "at": [
+      [
+        "Marasmus (Severe Energy/Calorie Malnutrition)",
+        "Extreme muscle and subcutaneous fat wasting, prominent ribs, ‘old man face’, and NO pitting edema (<60% WFA).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Starved_child.jpg?width=640",
+        "Severely wasted infant (<60% weight-for-age) with ‘old man face’, prominent ribs, and NO edema. Name the condition & when to start iron."
+      ],
+      [
+        "Kwashiorkor (‘Flaky Paint’ Dermatosis & Edema)",
+        "Generalized pitting edema, hyperpigmented/ulcerating ‘flaky paint’ skin lesions, sparse depigmented hair, and fatty liver (60–80% WFA + edema).",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2316a085%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2316a085%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%2316a085%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%2316a085%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EWELLCOME%20CLASSIFICATION%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%BA%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EKwashiorkor%3A%20Flaky-Paint%20Dermatosis%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3E60%E2%80%9380%25%20WFA%20%2B%20pitting%20edema%20%2B%20fatty%20liver%20%2B%20sparse%20hair%3C/text%3E%3C/svg%3E",
+        "2-year-old child (68% weight-for-age) with pitting edema, hepatomegaly, sparse discolored hair, and ‘flaky paint’ skin lesions. Name the Wellcome diagnosis."
+      ]
+    ],
+    "mc": [
+      [
+        "Refeeding Syndrome Mechanism",
+        [
+          "Starvation shifts body to fat/protein catabolism & depletes intracellular P, K, Mg",
+          "Sudden high-carbohydrate feeding triggers an insulin spike",
+          "Insulin drives glucose, Phosphate, Potassium & Magnesium rapidly into cells",
+          "Severe serum hypophosphatemia, hypokalemia & hypomagnesemia (+ thiamine depletion)",
+          "Arrhythmias, ↓ myocardial contractility, respiratory failure & edema"
+        ],
+        2,
+        "Start cautious low-calorie feeds, supplement K/Mg/P/thiamine, and delay iron until Week 2."
+      ]
+    ],
+    "lk": [
+      [
+        "Marasmus vs Kwashiorkor (Wellcome)",
+        [
+          "Feature",
+          "Marasmus",
+          "Kwashiorkor"
+        ],
+        [
+          [
+            "Primary deficit",
+            "Total energy (calories)",
+            "Protein"
+          ],
+          [
+            "Weight-for-age",
+            "<60% median",
+            "60–80% median"
+          ],
+          [
+            "Edema & Fatty liver",
+            "Absent",
+            "Present (hallmark)"
+          ],
+          [
+            "Appearance & Mood",
+            "‘Old man face’, alert/hungry",
+            "Moon face, sparse hair, flaky skin, apathetic"
+          ],
+          [
+            "Prognosis / Feeding",
+            "Easier to feed, better outcome",
+            "Harder to feed, higher mortality"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "How is height measured under age 2 vs ≥2 years?",
+        "Lying down under 2 years; standing up at ≥2 years"
+      ],
+      [
+        "MUAC cutoffs for malnutrition and severe malnutrition (1–5 y)?",
+        "<12.5 cm (<125 mm) malnutrition; <11.5 cm (<115 mm) severe"
+      ],
+      [
+        "Gomez vs Waterlow indices?",
+        "Gomez = Weight-for-age (acute); Waterlow = Height-for-age (chronic)"
+      ],
+      [
+        "Wellcome classification of Kwashiorkor vs Marasmus?",
+        "Kwashiorkor = 60–80% WFA + edema; Marasmus = <60% WFA without edema"
+      ],
+      [
+        "First 3 priorities in WHO Stabilisation (Days 1–2)?",
+        "1. Hypoglycemia, 2. Hypothermia, 3. Dehydration"
+      ],
+      [
+        "Rule for iron supplementation in severe malnutrition?",
+        "Do NOT give iron in Week 1 (stabilisation); start in Week 2+ when gaining weight"
+      ],
+      [
+        "Electrolytes that drop in Refeeding Syndrome?",
+        "Phosphate, Potassium, and Magnesium (alongside thiamine deficiency)"
+      ]
+    ],
+    "rp": [
+      "Slides stress: Gomez/Waterlow/Wellcome tables, MUAC <11.5 cm, WHO 10-step stabilisation order (NO iron in Phase 1!), and Refeeding Syndrome.",
+      "MUAC <11.5 cm · Wellcome · Marasmus vs Kwashiorkor · no iron Day 1 · hypophosphatemia",
+      "🧠 Invented: Stabilise 1-2-3 = Sugar, Warmth, Water (and hold Iron!)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Malnutrition\n1. Definition & 2. Causes\n• Malnutrition = Deficiency or excess of energy, protein, or nutrients → affects body shape, weight, composition, and physiological functions.\n• Non-Organic: Socioeconomic status, Inadequate intake (restrictive diets), Neglect, feeding disorders.\n• Organic: Congenital (IUGR, FAS, chromosomal), GI (reflux, pyloric stenosis, CF, celiac, IBD), Renal (RTA, CRF), Endocrine (hyperthyroid, DM, adrenal insuff.), Heart-lung (CHF, asthma), Neurologic, Infectious (TB, HIV).\n\n3. Diseases Affecting Growth & 4. Clinical Importance\n• CF, IBD, celiac, chronic liver disease, CKD, RTA, Congenital heart disease, JIA, HIV, chronic anemias.\n• Mortality (by Z-score): Z < -1: ×2 risk | Z < -2: ×5 risk | Z < -3: ×8 risk.\n• Morbidity: Increased infections, developmental delay, nutritional deficiencies (blindness, rickets), adverse adult health outcomes.\n\n5. Assessment & 6. Classification Systems\n• Anthropometry: Height measured lying down <2 yrs, standing up ≥2 yrs; BMI (>85th% overweight, >95th% obese); MUAC (1-5 yrs: <12.5 cm malnutrition, <11.5 cm severe malnutrition); Z-score (SDS).\n• Gomez: Weight-for-age / Acute malnutrition (<60% or <-3Z = severe).\n• Waterlow: Height-for-age / Chronic malnutrition (<85% or <-3Z = severe).\n• Wellcome: Weight-for-age + Edema:\n  - 60-80% + Edema = Kwashiorkor | 60-80% No Edema = Underweight\n  - <60% + Edema = Marasmic-Kwashiorkor | <60% No Edema = Marasmus\n\n7. Clinical Types\n• Marasmus: Wasting without edema, \"old man face\", no subcutaneous fat, often <2 yrs, low calorie intake, good prognosis if treated.\n• Kwashiorkor: Edema, skin/hair changes, fatty liver, usually 1-3 yrs, protein deficiency, poorer prognosis, harder to feed.\n\n8. Labs & 9. Pathophysiology\n• Labs: CBC, albumin, transferrin, electrolytes (Na, K, Ca, P, Mg), glucose, CRP, HIV, stool/urine tests, micronutrients (Zn, Cu, folate, B12).\n• Pathophysiology: Protein deficiency → muscle breakdown; ↓ Albumin → edema; hypo-K, hypo-P, hypo-Mg; immune suppression; GI mucosal atrophy; ↑ GH, ↑ cortisol, ↓ T3.\n\n10. Treatment Phases & 11. Refeeding Syndrome\n• Stabilization (Day 1-2 / Week 1): Correct hypoglycemia, hypothermia, dehydration (oral rehydration), electrolytes (K, Mg), infections (Abx + measles vaccine if <9 mo), micronutrients (Vit A, folate, Zn, Cu — NO IRON until appetite returns!).\n• Rehabilitation (Week 2-6): Nutritional rehabilitation, weight gain, ADD IRON.\n• Follow-up (Week 6-26): Long-term growth and development.\n• Refeeding Syndrome: ↑ Glucose → ↑ insulin → ↓ K, P, Mg + thiamine deficiency → risk of cardiac failure, neuromuscular effects, edema. Prevent with gradual feeding, thiamine, monitor labs."
+  },
+  "questions": [
+    {
+      "id": "q73",
+      "l": "malnu",
+      "v": "A 15-month-old child has weight-for-age 68% of the median, generalized pitting edema, flaky skin lesions, sparse discolored hair, apathy, and hepatomegaly (fatty liver). According to the Wellcome classification, what is the diagnosis?",
+      "o": [
+        "Marasmus",
+        "Kwashiorkor",
+        "Underweight without edema",
+        "Marasmic-Kwashiorkor",
+        "Refeeding syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "Marasmus is <60% WFA WITHOUT edema.",
+        "Right: Wellcome classification defines 60–80% WFA WITH edema as Kwashiorkor (protein deficiency).",
+        "60–80% WFA WITHOUT edema.",
+        "<60% WFA WITH edema.",
+        "Complication of rapid feeding after starvation."
+      ],
+      "g": "Wellcome malnutrition classification",
+      "one": "60–80% WFA + edema = Kwashiorkor; <60% WFA without edema = Marasmus.",
+      "src": "bank"
+    },
+    {
+      "id": "q74",
+      "l": "malnu",
+      "v": "During the first week (stabilisation phase) of treating a child with severe acute malnutrition, which micronutrient MUST be withheld until appetite returns and weight gain starts?",
+      "o": [
+        "Vitamin A",
+        "Folic acid",
+        "Zinc",
+        "Iron",
+        "Copper"
+      ],
+      "a": 3,
+      "r": [
+        "Given on Day 1.",
+        "Given on Day 1.",
+        "Recommended daily.",
+        "Right: iron is withheld during the stabilisation phase (Week 1) because free iron promotes severe bacterial infections and oxidative stress; start iron only in Week 2+.",
+        "Recommended daily."
+      ],
+      "g": "WHO 10-step malnutrition micronutrient rule",
+      "one": "Never give IRON in Week 1 of severe malnutrition—wait until Rehabilitation (Week 2+).",
+      "src": "bank"
+    },
+    {
+      "id": "malnu_b1",
+      "l": "malnu",
+      "v": "Which of the following is not the first approach in management of severe malnutrition?",
+      "o": [
+        "Giving the whole calories needed by the patient",
+        "Prevention of hypothermia",
+        "Prevention of hypoglycemia",
+        "Vitamin, mineral support",
+        "Preferring the enteral route for paternal feeding"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Malnutrition): 'Giving the whole calories needed by the patient' matches the diagnostic/management criterion in Pediatric Malnutrition & Refeeding Syndrome.",
+        "Incorrect here: 'Prevention of hypothermia' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Prevention of hypoglycemia' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Vitamin, mineral support' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Preferring the enteral route for paternal feeding' applies to a different clinical situation or entity rather than this Malnutrition criterion."
+      ],
+      "g": "Malnutrition past-paper application",
+      "one": "Malnutrition: Giving the whole calories needed by the patient.",
+      "src": "bank"
+    },
+    {
+      "id": "malnu_b2",
+      "l": "malnu",
+      "v": "An 8-month-old male patient brought with complaint of abdominal distension, fatigue, pallor, malnutrition. On physical examination: weak, icteric, cardiac murmur 2-3/6 systolic. Liver and spleen palpated 4-5 cm below ribs. Laboratory: Hemoglobin, MCV and MCH low, Ferritin high, CRP above limit, Target cells in peripheral smear. Hemoglobin electrophoresis: Hb A 0-1%, Hb A2 3-4%, HbF 90-95%. Most likely diagnosis?",
+      "o": [
+        "Infective endocarditis",
+        "Iron deficiency anemia",
+        "Alpha thalassemia",
+        "Hepatoblastoma",
+        "Thalassemia major"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Infective endocarditis' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Correct (Malnutrition): 'Iron deficiency anemia' matches the diagnostic/management criterion in Pediatric Malnutrition & Refeeding Syndrome.",
+        "Incorrect here: 'Alpha thalassemia' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Hepatoblastoma' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Thalassemia major' applies to a different clinical situation or entity rather than this Malnutrition criterion."
+      ],
+      "g": "Malnutrition past-paper application",
+      "one": "Malnutrition: Iron deficiency anemia.",
+      "src": "bank"
+    },
+    {
+      "id": "malnu_b3",
+      "l": "malnu",
+      "v": "An 8-month-old male with abdominal distension, fatigue, pallor, malnutrition. Weak, icteric, cardiac murmur 2-3/6 systolic. Liver and spleen 4-5 cm below ribs. Labs: Hemoglobin, MCV and MCH low, Ferritin high, CRP above limit, Target cells in peripheral smear. Hb electrophoresis: Hb A 0-1%, Hb A2 3-4%, HbF 90-95%. Most likely diagnosis?",
+      "o": [
+        "Infective endocarditis",
+        "Iron deficiency anemia",
+        "Alpha thalassemia",
+        "Hepatoblastoma",
+        "Thalassemia major"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Infective endocarditis' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Correct (Malnutrition): 'Iron deficiency anemia' matches the diagnostic/management criterion in Pediatric Malnutrition & Refeeding Syndrome.",
+        "Incorrect here: 'Alpha thalassemia' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Hepatoblastoma' applies to a different clinical situation or entity rather than this Malnutrition criterion.",
+        "Incorrect here: 'Thalassemia major' applies to a different clinical situation or entity rather than this Malnutrition criterion."
+      ],
+      "g": "Malnutrition past-paper application",
+      "one": "Malnutrition: Iron deficiency anemia.",
+      "src": "bank"
+    },
+    {
+      "id": "malnu_m1",
+      "l": "malnu",
+      "v": "When do you start iron in a child with severe acute malnutrition?",
+      "o": [
+        "≥3 / yr (Cyclic vomiting: Rome IV (≥2 in 6 mo))",
+        "Approximately 2 hours after eating",
+        "IBS pain persists after constipation resolves; constipation pain resolves",
+        "Only in the Rehabilitation phase (Week 2+) once appetite returns and weight gain begins—NEVER in Week 1",
+        "If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Cyclic vomiting), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Pain (Timing of abdominal pain in lactase deficiency), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Pain (Key Rome IV difference between IBS and functional constipation), not Malnutrition.",
+        "Correct: directly matches Malnutrition (When do you start iron in a child with severe acute malnutrition).",
+        "Incorrect: this applies to Abdominal Pain (How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain), not Malnutrition."
+      ],
+      "g": "Malnutrition: When do you start iron in a child with severe acute malnutrition",
+      "one": "Malnutrition — When do you start iron in a child with severe acute malnutrition: Only in the Rehabilitation phase (Week 2+) once appetite returns and weight gain begins—NEVER in Week 1.",
+      "src": "mat"
+    },
+    {
+      "id": "malnu_m2",
+      "l": "malnu",
+      "v": "What are the hallmark electrolyte drops in Refeeding Syndrome?",
+      "o": [
+        "Hypophosphatemia, hypokalemia, and hypomagnesemia (plus thiamine deficiency)",
+        "Intussusception, incarcerated hernia, Hirschsprung disease",
+        "‘Coiled spring’ (target/doughnut) sign",
+        "2 h (Post-meal pain: lactase deficiency)",
+        "Coiled spring (US sign: intussusception)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Malnutrition (What are the hallmark electrolyte drops in Refeeding Syndrome).",
+        "Incorrect: this applies to Abdominal Pain (Serious surgical emergencies in 2 mo–2 y age group), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Pain (Classic ultrasound appearance of intussusception), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Post-meal pain), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for US sign), not Malnutrition."
+      ],
+      "g": "Malnutrition: What are the hallmark electrolyte drops in Refeeding Syndrome",
+      "one": "Malnutrition — What are the hallmark electrolyte drops in Refeeding Syndrome: Hypophosphatemia, hypokalemia, and hypomagnesemia (plus thiamine deficiency).",
+      "src": "mat"
+    },
+    {
+      "id": "malnu_m3",
+      "l": "malnu",
+      "v": "How is height measured under age 2 vs ≥2 years?",
+      "o": [
+        "Back / Groin (Radiation: pancreatitis / renal colic)",
+        "Terminal ileum",
+        "Lying down under 2 years; standing up at ≥2 years",
+        "HLA Class II (DQ2 / DQ8)",
+        "Villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes (IEL)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Radiation), not Malnutrition.",
+        "Incorrect: this applies to Malabsorption (Where are Vitamin B12 and bile acids absorbed), not Malnutrition.",
+        "Correct: directly matches Malnutrition (How is height measured under age 2 vs ≥2 years).",
+        "Incorrect: this applies to Malabsorption (HLA association in Celiac Disease), not Malnutrition.",
+        "Incorrect: this applies to Malabsorption (3 biopsy hallmarks of Celiac Disease), not Malnutrition."
+      ],
+      "g": "Malnutrition: How is height measured under age 2 vs ≥2 years",
+      "one": "Malnutrition — How is height measured under age 2 vs ≥2 years: Lying down under 2 years; standing up at ≥2 years.",
+      "src": "mat"
+    },
+    {
+      "id": "malnu_m4",
+      "l": "malnu",
+      "v": "In Pediatric Malnutrition & Refeeding Syndrome (Malnutrition), mUAC cutoffs for malnutrition and severe malnutrition (1–5 y)?",
+      "o": [
+        "Short stature, refractory iron-deficiency anemia, enamel defects, aphthous stomatitis, dermatitis herpetiformis",
+        "Lifelong strict gluten-free diet",
+        "4 Steps (Absorption: digestion · micelle · uptake · transport)",
+        "α₁-AT (Stool marker: protein-losing enteropathy)",
+        "<12.5 cm (<125 mm) malnutrition; <11.5 cm (<115 mm) severe"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Malabsorption (3 atypical extraintestinal manifestations of Celiac Disease), not Malnutrition.",
+        "Incorrect: this applies to Malabsorption (Mainstay treatment of Celiac Disease), not Malnutrition.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Absorption), not Malnutrition.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Stool marker), not Malnutrition.",
+        "Correct: directly matches Malnutrition (MUAC cutoffs for malnutrition and severe malnutrition (1–5 y))."
+      ],
+      "g": "Malnutrition: MUAC cutoffs for malnutrition and severe malnutrition (1–5 y)",
+      "one": "Malnutrition — MUAC cutoffs for malnutrition and severe malnutrition (1–5 y): <12.5 cm (<125 mm) malnutrition; <11.5 cm (<115 mm) severe.",
+      "src": "mat"
+    },
+    {
+      "id": "malnu_m5",
+      "l": "malnu",
+      "v": "In Pediatric Malnutrition & Refeeding Syndrome (Malnutrition), gomez vs Waterlow indices?",
+      "o": [
+        "pH <5.5 (Stool pH: + reducing substance = CHO malabs.)",
+        "Gomez = Weight-for-age (acute); Waterlow = Height-for-age (chronic)",
+        "tTG-IgA (Celiac screen: + EMA (check total IgA!))",
+        "Peritonitis = lies perfectly still (knees flexed); Colic = restless, writhing",
+        "Mild splenomegaly"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Malabsorption (Key benchmark for Stool pH), not Malnutrition.",
+        "Correct: directly matches Malnutrition (Gomez vs Waterlow indices).",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Celiac screen), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Exam (Posture of a child with peritonitis vs intestinal colic), not Malnutrition.",
+        "Incorrect: this applies to Abdominal Exam (What does dullness in Traube space indicate), not Malnutrition."
+      ],
+      "g": "Malnutrition: Gomez vs Waterlow indices",
+      "one": "Malnutrition — Gomez vs Waterlow indices: Gomez = Weight-for-age (acute); Waterlow = Height-for-age (chronic).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,427 @@
+{
+  "lesson": {
+    "id": "rdc",
+    "s": "emg",
+    "dr": "zeynep",
+    "dn": 3,
+    "sn": "RD in Children",
+    "c": "#e0632c",
+    "see": [
+      [
+        "bls",
+        "Basic life support"
+      ],
+      [
+        "uri",
+        "URTI"
+      ],
+      [
+        "rx",
+        "Respiratory exam"
+      ]
+    ],
+    "n": "Respiratory Distress in Children",
+    "kn": [
+      [
+        "4",
+        "Categories",
+        "upper · lower · lung · CNS"
+      ],
+      [
+        "0.5 mL/kg",
+        "L-epinephrine",
+        "1:1000 neb (max 5 mL)"
+      ],
+      [
+        "0.15 mg/kg",
+        "Salbutamol",
+        ">1 y (<1 y: 0.1)"
+      ],
+      [
+        "1 mg/kg",
+        "Methylpred.",
+        "acute distress"
+      ],
+      [
+        "90%",
+        "FBAO deaths",
+        "in children <5 y"
+      ],
+      [
+        "<2 y",
+        "Bronchiolitis",
+        "80% <1 y (RSV)"
+      ]
+    ],
+    "o": "Rapidly assess pediatric respiratory distress and manage Croup, Epiglottitis, FBAO, and Bronchiolitis.",
+    "a": "Analogy: pediatric airways are tiny straws with low reserve. Upper-straw narrowing whistles on the way IN (stridor: croup, epiglottitis); lower-straw narrowing whistles on the way OUT (wheeze: bronchiolitis, asthma).",
+    "one": [
+      "*Most pediatric cardiac arrest begins as respiratory failure; small airways + horizontal ribs + high O₂ demand = low reserve",
+      "*4 categories: Upper airway obstruction · Lower airway obstruction · Lung tissue disease · Disordered control of breathing",
+      "*Initial stabilization: ABCs, high-flow O₂ (nasal cannula >4 L/min irritates nares → switch to mask/non-rebreather/HFNC), position, suction, IV/IO",
+      "*VBG pearls: venous pH ≥7.25 predicts arterial pH ≥7.2 (98%); venous pCO₂ ≥45 predicts arterial ≥50; VBG cannot measure PaO₂",
+      "*Croup (parainfluenza, 6 mo–4 y): subglottic edema, low-grade fever, seal-bark cough, stridor worse at night. Mild: cool mist; Severe: O₂, oral/IM dexamethasone, nebulized epinephrine (0.5 mL/kg 1:1000, max 5 mL, observe ≥2 h)",
+      "*Epiglottitis (Hib, 4–7 y): supraglottic edema, rapid onset, high fever, sore throat, drooling, sits leaning forward; DO NOT visualize airway; O₂ + IV ceftriaxone + rapid airway secure",
+      "*FBAO: 90% of deaths <5 y; sudden afebrile choking/stridor/wheeze; no blind finger sweeps; if inadequate ventilation → infant 5 back blows/5 chest thrusts, child abdominal thrusts",
+      "*Bronchiolitis (RSV, <2 y, 80% <1 y): bronchiolar edema & air trapping, wheeze + crackles, RR 60–100+; Rx = humidified O₂ / HFNC, suction, salbutamol trial, steroids",
+      "*HFNC benefits: flushes dead space, ↓ work of breathing, CPAP effect (~7 cmH₂O)",
+      "*ED Doses (slide): Salbutamol <1 y 0.1 mg/kg, >1 y 0.15 mg/kg (q20min ×3); Budesonide <1 y 125 mcg, >1 y 250 mcg; Methylprednisolone 1 mg/kg"
+    ],
+    "tr": [
+      "Tempting wrong answer: examining the throat of a drooling, toxic child with epiglottitis. Never agitate or visualize the airway outside the OR—risk of complete obstruction!",
+      "Look-alike: Croup (slow, barking cough, no drooling) vs Epiglottitis (hours, drooling, dysphagia, toxic)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "ED nebulized salbutamol dose?",
+        "<1 y: 0.1 mg/kg; >1 y: 0.15 mg/kg (q20min ×3)"
+      ],
+      [
+        "Observe how long after nebulized epinephrine in croup?",
+        "At least 2 hours"
+      ]
+    ],
+    "at": [
+      [
+        "Croup ‘Steeple Sign’ (AP Neck Radiograph)",
+        "Subglottic tracheal narrowing (‘steeple sign’) caused by parainfluenza viral edema; presents with seal-bark cough and inspiratory stridor.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e0632c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0632c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e0632c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e0632c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EUPPER%20AIRWAY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%97%A3%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ECroup%20AP%20Neck%20X-Ray%3A%20%E2%80%98Steeple%20Sign%E2%80%99%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ESubglottic%20parainfluenza%20edema%20%C2%B7%20Dexamethasone%20%2B%20neb%20epinephrine%3C/text%3E%3C/svg%3E",
+        "AP neck X-ray in a 2-year-old with low-grade fever, seal-bark cough, and inspiratory stridor showing subglottic tapering. Name the sign, virus & treatment."
+      ],
+      [
+        "Epiglottitis ‘Thumbprint Sign’ (Lateral Neck X-Ray)",
+        "Swollen, edematous epiglottis (‘thumbprint sign’) caused by H. influenzae type b; presents with 3 Ds (drooling, dysphagia, distress) — DO NOT examine throat!",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e0632c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0632c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e0632c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e0632c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EAIRWAY%20EMERGENCY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%9A%A8%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EEpiglottitis%20Lateral%20X-Ray%3A%20%E2%80%98Thumbprint%20Sign%E2%80%99%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EHib%20supraglottic%20edema%20%C2%B7%203%20Ds%20%28Drooling%2C%20Dysphagia%2C%20Distress%29%20%C2%B7%20NO%20exam%3C/text%3E%3C/svg%3E",
+        "Lateral neck radiograph of a toxic 5-year-old sitting leaning forward and drooling. Name the X-ray sign & the #1 airway rule."
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric Respiratory Distress → Cardiac Arrest",
+        [
+          "Narrow airway + high O₂ demand + low reserve",
+          "Upper (stridor) or lower (wheeze) obstruction",
+          "Hypoxemia & hypercarbia → tachypnea, flaring, retractions",
+          "Fatigue → bradypnea, altered mental status, bradycardia",
+          "Hypoxic cardiac arrest"
+        ],
+        2,
+        "Early O₂/HFNC, airway-specific meds (dexamethasone/epi or salbutamol), and positioning stop progression."
+      ]
+    ],
+    "lk": [
+      [
+        "Croup vs Epiglottitis vs Bronchiolitis",
+        [
+          "Feature",
+          "Croup",
+          "Epiglottitis",
+          "Bronchiolitis"
+        ],
+        [
+          [
+            "Age",
+            "6 mo–4 y",
+            "4–7 y",
+            "<2 y (80% <1 y)"
+          ],
+          [
+            "Agent",
+            "Parainfluenza",
+            "H. influenzae type b",
+            "RSV"
+          ],
+          [
+            "Key sound",
+            "Inspiratory stridor, seal bark",
+            "Stridor, muffled voice, NO bark",
+            "Expiratory wheeze + crackles"
+          ],
+          [
+            "Key Rx",
+            "Dexamethasone ± neb epi",
+            "Secure airway, IV ceftriaxone, don’t examine throat",
+            "Humidified O₂ / HFNC, suction"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Leading cause of pediatric cardiac arrest?",
+        "Respiratory failure / arrest"
+      ],
+      [
+        "Croup organism & site?",
+        "Parainfluenza; subglottic edema"
+      ],
+      [
+        "Severe croup medications?",
+        "Dexamethasone + nebulized epinephrine (observe ≥2 h)"
+      ],
+      [
+        "Epiglottitis clinical triad?",
+        "Respiratory distress + sore throat + drooling"
+      ],
+      [
+        "Epiglottitis golden rule?",
+        "Do NOT attempt to visualize airway; IV ceftriaxone"
+      ],
+      [
+        "Bronchiolitis age & organism?",
+        "<2 y (80% <1 y); RSV"
+      ],
+      [
+        "Salbutamol dose >1 y?",
+        "0.15 mg/kg/dose (q20min ×3 in ED)"
+      ],
+      [
+        "Methylprednisolone acute dose?",
+        "1 mg/kg/dose"
+      ]
+    ],
+    "rp": [
+      "Slides stress: respiratory distress + sore throat + drooling = Epiglottitis (immediate life threat); know exact Salbutamol/Budesonide/Methylprednisolone doses.",
+      "stridor · tripod · drooling · HFNC · 0.15 mg/kg",
+      "🧠 Invented: Bark = Croup; Drool = Epiglottitis; Wheeze <1 y = RSV."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nRespiratory Distress in Children (Emergency Management)\n1. Four Categories & Initial Stabilization\n• Upper airway obstruction (stridor: croup, epiglottitis, FBAO) · Lower airway obstruction (wheeze: bronchiolitis, asthma) · Lung tissue disease (crackles: pneumonia) · Disordered control of breathing\n• VBG pearls: venous pH ≥7.25 predicts arterial pH ≥7.2 (98%); VBG cannot evaluate PaO₂\n• HFNC flushes anatomical dead space, lowers work of breathing, and provides ~7 cmH₂O CPAP\n\n2. Key Emergencies & ED Doses\n• Croup (Parainfluenza, 6 mo–4 y): seal-bark cough, inspiratory stridor, ‘steeple sign’; Rx = Dexamethasone + nebulized L-epinephrine (0.5 mL/kg of 1:1000, max 5 mL; observe ≥2 h)\n• Epiglottitis (Hib, 4–7 y): 3 Ds (Drooling, Dysphagia, Distress), toxic, leaning forward; DO NOT examine throat; secure airway + IV ceftriaxone\n• Bronchiolitis (RSV, <2 y, 80% <1 y): humidified O₂ / HFNC, nasal suctioning\n• ED Acute Doses: Salbutamol <1 y 0.1 mg/kg, >1 y 0.15 mg/kg (q20min ×3); Methylprednisolone 1 mg/kg"
+  },
+  "questions": [
+    {
+      "id": "q58",
+      "l": "rdc",
+      "v": "A 5-year-old boy has 2 days of low-grade fever, runny nose, seal-bark cough, and mild stridor. He is non-toxic with no increased work of breathing. Next step?",
+      "o": [
+        "Laryngoscopy",
+        "Parenteral steroids",
+        "Nebulized epinephrine",
+        "Chest X-ray for steeple sign",
+        "Reassurance / cool mist with close follow-up if symptoms worsen"
+      ],
+      "a": 4,
+      "r": [
+        "Not indicated in mild croup.",
+        "Mild croup does not require parenteral steroids.",
+        "Reserved for severe croup with stridor at rest / distress.",
+        "Clinical diagnosis; CXR not needed.",
+        "Right: mild croup is managed with reassurance, moist cool air, and return precautions."
+      ],
+      "g": "Mild vs severe croup management",
+      "one": "Mild croup = reassurance/cool air; severe croup = dexamethasone + neb epi.",
+      "src": "bank"
+    },
+    {
+      "id": "rdc_m1",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), eD nebulized salbutamol dose?",
+      "o": [
+        "Only if manufacturer says safe",
+        "Not normal breathing",
+        "⅓ (Chest depth)",
+        "<1 y: 0.1 mg/kg; >1 y: 0.15 mg/kg (q20min ×3)",
+        "1–8 y (Paediatric AED pads)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Basic life support (AED in <1 y), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Agonal gasps), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Chest depth), not RD in Children.",
+        "Correct: directly matches RD in Children (ED nebulized salbutamol dose).",
+        "Incorrect: this applies to Basic life support (Key benchmark for Paediatric AED pads), not RD in Children."
+      ],
+      "g": "RD in Children: ED nebulized salbutamol dose",
+      "one": "RD in Children — ED nebulized salbutamol dose: <1 y: 0.1 mg/kg; >1 y: 0.15 mg/kg (q20min ×3).",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m2",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), observe how long after nebulized epinephrine in croup?",
+      "o": [
+        "At least 2 hours",
+        "~100/min (Rate: slide)",
+        "4 J/kg (Shock: 50–75 J)",
+        "Only if manufacturer says safe",
+        "Not normal breathing"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches RD in Children (Observe how long after nebulized epinephrine in croup).",
+        "Incorrect: this applies to Basic life support (Key benchmark for Rate), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Shock), not RD in Children.",
+        "Incorrect: this applies to Basic life support (AED in <1 y), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Agonal gasps), not RD in Children."
+      ],
+      "g": "RD in Children: Observe how long after nebulized epinephrine in croup",
+      "one": "RD in Children — Observe how long after nebulized epinephrine in croup: At least 2 hours.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m3",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), leading cause of pediatric cardiac arrest?",
+      "o": [
+        "5 back blows + 5 chest compressions",
+        "⅓ of chest",
+        "Respiratory failure / arrest",
+        "~100/min (Rate: slide)",
+        "4 J/kg (Shock: 50–75 J)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Basic life support (Choking infant), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Compression depth), not RD in Children.",
+        "Correct: directly matches RD in Children (Leading cause of pediatric cardiac arrest).",
+        "Incorrect: this applies to Basic life support (Key benchmark for Rate), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Shock), not RD in Children."
+      ],
+      "g": "RD in Children: Leading cause of pediatric cardiac arrest",
+      "one": "RD in Children — Leading cause of pediatric cardiac arrest: Respiratory failure / arrest.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m4",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), croup organism & site?",
+      "o": [
+        "5 (Initial breaths)",
+        "1 y to puberty",
+        "5 back blows + 5 chest compressions",
+        "⅓ of chest",
+        "Parainfluenza; subglottic edema"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Basic life support (Key benchmark for Initial breaths), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Child age range), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Choking infant), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Compression depth), not RD in Children.",
+        "Correct: directly matches RD in Children (Croup organism & site)."
+      ],
+      "g": "RD in Children: Croup organism & site",
+      "one": "RD in Children — Croup organism & site: Parainfluenza; subglottic edema.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m5",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), severe croup medications?",
+      "o": [
+        "30:2",
+        "Dexamethasone + nebulized epinephrine (observe ≥2 h)",
+        "30:2 (Compressions : breaths: single rescuer)",
+        "5 (Initial breaths)",
+        "1 y to puberty"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Basic life support (Single-rescuer ratio), not RD in Children.",
+        "Correct: directly matches RD in Children (Severe croup medications).",
+        "Incorrect: this applies to Basic life support (Key benchmark for Compressions : breaths), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Initial breaths), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Child age range), not RD in Children."
+      ],
+      "g": "RD in Children: Severe croup medications",
+      "one": "RD in Children — Severe croup medications: Dexamethasone + nebulized epinephrine (observe ≥2 h).",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m6",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), epiglottitis clinical triad?",
+      "o": [
+        "1–8 y (Paediatric AED pads)",
+        "2 fingers / 2 thumbs encircling",
+        "30:2",
+        "Respiratory distress + sore throat + drooling",
+        "30:2 (Compressions : breaths: single rescuer)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Basic life support (Key benchmark for Paediatric AED pads), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Infant compression technique), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Single-rescuer ratio), not RD in Children.",
+        "Correct: directly matches RD in Children (Epiglottitis clinical triad).",
+        "Incorrect: this applies to Basic life support (Key benchmark for Compressions : breaths), not RD in Children."
+      ],
+      "g": "RD in Children: Epiglottitis clinical triad",
+      "one": "RD in Children — Epiglottitis clinical triad: Respiratory distress + sore throat + drooling.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m7",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), epiglottitis golden rule?",
+      "o": [
+        "Do NOT attempt to visualize airway; IV ceftriaxone",
+        "Not normal breathing",
+        "⅓ (Chest depth)",
+        "1–8 y (Paediatric AED pads)",
+        "2 fingers / 2 thumbs encircling"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches RD in Children (Epiglottitis golden rule).",
+        "Incorrect: this applies to Basic life support (Agonal gasps), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Chest depth), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Paediatric AED pads), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Infant compression technique), not RD in Children."
+      ],
+      "g": "RD in Children: Epiglottitis golden rule",
+      "one": "RD in Children — Epiglottitis golden rule: Do NOT attempt to visualize airway; IV ceftriaxone.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m8",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), bronchiolitis age & organism?",
+      "o": [
+        "4 J/kg (Shock: 50–75 J)",
+        "Only if manufacturer says safe",
+        "<2 y (80% <1 y); RSV",
+        "Not normal breathing",
+        "⅓ (Chest depth)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Basic life support (Key benchmark for Shock), not RD in Children.",
+        "Incorrect: this applies to Basic life support (AED in <1 y), not RD in Children.",
+        "Correct: directly matches RD in Children (Bronchiolitis age & organism).",
+        "Incorrect: this applies to Basic life support (Agonal gasps), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Chest depth), not RD in Children."
+      ],
+      "g": "RD in Children: Bronchiolitis age & organism",
+      "one": "RD in Children — Bronchiolitis age & organism: <2 y (80% <1 y); RSV.",
+      "src": "mat"
+    },
+    {
+      "id": "rdc_m9",
+      "l": "rdc",
+      "v": "In Respiratory Distress in Children (RD in Children), salbutamol dose >1 y?",
+      "o": [
+        "⅓ of chest",
+        "~100/min (Rate: slide)",
+        "4 J/kg (Shock: 50–75 J)",
+        "Only if manufacturer says safe",
+        "0.15 mg/kg/dose (q20min ×3 in ED)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Basic life support (Compression depth), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Rate), not RD in Children.",
+        "Incorrect: this applies to Basic life support (Key benchmark for Shock), not RD in Children.",
+        "Incorrect: this applies to Basic life support (AED in <1 y), not RD in Children.",
+        "Correct: directly matches RD in Children (Salbutamol dose >1 y)."
+      ],
+      "g": "RD in Children: Salbutamol dose >1 y",
+      "one": "RD in Children — Salbutamol dose >1 y: 0.15 mg/kg/dose (q20min ×3 in ED).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

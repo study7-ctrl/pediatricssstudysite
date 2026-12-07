@@ -1,0 +1,427 @@
+{
+  "lesson": {
+    "id": "cnsi",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 5,
+    "sn": "CNS Infections",
+    "c": "#8e24aa",
+    "see": [
+      [
+        "sep",
+        "Neonatal sepsis"
+      ],
+      [
+        "nx",
+        "Neurological exam"
+      ]
+    ],
+    "n": "Central Nervous System Infections in Childhood",
+    "kn": [
+      [
+        "<40 mg/dL",
+        "Bacterial CSF",
+        "glucose (<0.31 ratio)"
+      ],
+      [
+        "10–20%",
+        "Waterhouse-F.",
+        "meningococcal shock"
+      ],
+      [
+        "40%",
+        "Seizures",
+        "in bacterial meningitis"
+      ],
+      [
+        "6–8%",
+        "Herniation",
+        "delay LP if ↑ ICP"
+      ],
+      [
+        "6 mo–4 y",
+        "TB meningitis",
+        "subacute 1–3 wk + basal MRI"
+      ],
+      [
+        "Cushing",
+        "Brainstem triad",
+        "↑BP · ↓HR · irregular RR"
+      ]
+    ],
+    "o": "Identify age-specific meningitis pathogens, interpret CSF profiles (bacterial vs. viral vs. TB vs. fungal), recognise LP contraindications, and manage cerebral edema/↑ICP.",
+    "a": "Analogy: CSF is the brain’s mirror. Neutrophils eating sugar = Bacterial meningitis (cloudy, >80% PMNs, glucose <40); Lymphocytes leaving sugar alone = Viral meningitis (clear, normal glucose); Lymphocytes + very high protein + low glucose + subacute course = TB meningitis. Always check for ↑ICP before sticking a needle into the back!",
+    "one": [
+      "*Etiology by age: Neonate (<1 mo) = GBS, E. coli, Listeria, Klebsiella; Infant/young child = H. influenzae, N. meningitidis, S. pneumoniae; Older child = N. meningitidis, S. pneumoniae",
+      "*Clinical signs: fever, headache, vomiting, photophobia, nuchal rigidity (pathognomonic), Kernig sign (pain extending knee with hip flexed), Brudzinski sign (passive neck flexion → hip/knee flexion); Infants = bulging anterior fontanel, poor feeding, irritability, hypotonia",
+      "*Meningococcemia: erythematous maculopapular rash progressing rapidly to petechiae/purpura; 10–20% develop Waterhouse-Friderichsen syndrome (petechial hemorrhages, septic shock, DIC, acute adrenal insufficiency)",
+      "*Seizures occur in 40% (mostly focal onset); cerebral herniation occurs in 6–8%",
+      "*LP Contraindications: signs of ↑ICP / progressive coma (DELAY LP until ↑ICP treated!), skin infection over LP site, cardiopulmonary instability, severe thrombocytopenia",
+      "*CSF Profiles: Bacterial = opening pressure >180, WBC 1,000–10,000 (>80% PMNs), protein 100–500, glucose <40 (<0.31 CSF/serum ratio); Viral (aseptic) = clear, <300 lymphocytes, normal protein & glucose (Enteroviruses commonest); TB meningitis = 50–500 lymphocytes, protein 150–200, glucose <40, AFS/PCR",
+      "*Empiric IV antibiotics: <1 mo = Ampicillin + Cefotaxime/Aminoglycoside; 1–3 mo = Ampicillin + Gentamicin or Cefotaxime/Ceftriaxone; >3 mo = Ceftriaxone (100 mg/kg/d) or Cefotaxime (± Vancomycin for resistant pneumococci); Dexamethasone for >2 mo; watch for SIADH hyponatremia",
+      "*Neuroimaging indications in meningitis: newborn, prolonged altered consciousness, seizures >72 h into Rx, persistent irritability, focal signs, persistently abnormal CSF, relapse",
+      "*Tuberculous Meningitis (6 mo–4 y): subacute 1–3 wk progression, cranial nerve palsies, SIADH hyponatremia, basal meningeal enhancement (80%) & tuberculomas (10–20%); Rx = anti-TB drugs + steroids",
+      "*Brain Edema & ↑ICP: Vasogenic edema (BBB disruption, abscess) → corticosteroids; Cytotoxic edema (cell membrane failure) → osmotic agents (mannitol / 3% hypertonic saline); Cushing triad = hypertension, bradycardia, irregular respiration"
+    ],
+    "tr": [
+      "Tempting wrong answer: performing an immediate lumbar puncture in a child with papilledema, asymmetric pupils, or progressive coma. ↑ICP is a strict contraindication to immediate LP due to the 6–8% risk of cerebral herniation!",
+      "Look-alike: Viral meningitis (glucose >40, normal protein, lymphocytes) vs TB meningitis (glucose <40, protein 150–200, lymphocytes, subacute 1–3 wk onset)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the 4 absolute contraindications to performing a Lumbar Puncture?",
+        "Signs of ↑ICP/progressive coma, skin infection over LP site, cardiopulmonary instability, and severe thrombocytopenia"
+      ],
+      [
+        "How do you treat vasogenic vs. cytotoxic brain edema?",
+        "Vasogenic = corticosteroids; Cytotoxic = osmotic agents (mannitol / 3% saline)"
+      ]
+    ],
+    "at": [
+      [
+        "Kernig Sign in Meningitis",
+        "Pain and hamstring spasm resisting passive extension of the knee while the hip is flexed—classic sign of meningeal irritation.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kernig's_sign_cerebrospinal_meningitis.jpg?width=640",
+        "Bedside supine maneuver in a febrile child with headache: flexing the hip 90° and attempting to extend the knee elicits pain and resistance. Name the sign."
+      ],
+      [
+        "Papilledema on Fundoscopy (↑ ICP)",
+        "Swollen, blurred optic disc margins signaling increased intracranial pressure—delay Lumbar Puncture to prevent cerebral herniation!",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Papilledema.jpg?width=640",
+        "Fundoscopy in a child with suspected meningitis showing blurred, swollen optic disc margins. Why is immediate Lumbar Puncture contraindicated?"
+      ]
+    ],
+    "mc": [
+      [
+        "Bacterial Meningitis → Cerebral Herniation & SIADH",
+        [
+          "Hematogenous or contiguous invasion of subarachnoid space",
+          "Purulent exudate inflames meninges → ↑ opening pressure & BBB breakdown",
+          "Vasogenic + cytotoxic cerebral edema → ↑ ICP (6–8% herniation risk) + SIADH hyponatremia",
+          "Performing LP during ↑ ICP triggers downward uncal/tonsillar herniation"
+        ],
+        3,
+        "Treat ↑ICP and start empiric IV antibiotics BEFORE performing LP whenever herniation signs exist."
+      ]
+    ],
+    "lk": [
+      [
+        "CSF Profiles Across Meningitis Types",
+        [
+          "Parameter",
+          "Bacterial",
+          "Viral (Aseptic)",
+          "Tuberculous",
+          "Fungal"
+        ],
+        [
+          [
+            "WBC (/mm³)",
+            "1,000–10,000 (>80% PMN)",
+            "<300 (lymphocytes)",
+            "50–500 (lymphocytes)",
+            "20–500 (lymphocytes)"
+          ],
+          [
+            "Protein (mg/dL)",
+            "100–500 (high)",
+            "Often normal",
+            "150–200 (high)",
+            "50–1,000 (high)"
+          ],
+          [
+            "Glucose (mg/dL)",
+            "<40 (low, <0.31 ratio)",
+            ">40 (normal)",
+            "<40 (low)",
+            "Usually <40 (low)"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Pathognomonic clinical sign of meningeal irritation?",
+        "Nuchal rigidity (neck stiffness)"
+      ],
+      [
+        "Waterhouse-Friderichsen syndrome features?",
+        "Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency"
+      ],
+      [
+        "4 contraindications to Lumbar Puncture?",
+        "↑ICP/coma, local skin infection, cardiopulmonary instability, severe thrombocytopenia"
+      ],
+      [
+        "Classic bacterial meningitis CSF triad?",
+        "PMN pleocytosis (>80%), glucose <40 mg/dL (<0.31 ratio), elevated protein (100–500)"
+      ],
+      [
+        "Empiric IV antibiotic for bacterial meningitis >3 months?",
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)"
+      ],
+      [
+        "Commonest cause of viral (aseptic) meningitis?",
+        "Enteroviruses (Coxsackie, ECHO, polio)"
+      ],
+      [
+        "Typical age & MRI finding of TB meningitis?",
+        "6 mo–4 y; basal meningeal enhancement (80%) & tuberculomas"
+      ],
+      [
+        "Cushing triad of brainstem compression?",
+        "Hypertension, bradycardia, irregular breathing"
+      ]
+    ],
+    "rp": [
+      "Slides stress: delay LP if ↑ICP is suspected, memorize the 4-column CSF table, Waterhouse-Friderichsen syndrome, and vasogenic vs cytotoxic edema treatment.",
+      "Kernig · Brudzinski · Waterhouse-Friderichsen · CSF glucose <40 · Cushing triad · basal enhancement",
+      "🧠 Invented: Bacterial eats Sugar (<40) & summons Neutrophils (>80%); Viral leaves Sugar normal."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "CNS infections in childhood period\nAcute Bacterial Meningitis\n• Etiology by Age: Neonates (GBS, E. coli, Listeria, Klebsiella); Infants/Children (H. influenzae, S. pneumoniae, N. meningitidis); Older Children (S. pneumoniae, N. meningitidis).\n• Clinical Presentation: Fever, vomiting, photophobia, neck stiffness (pathognomonic), Kernig's & Brudzinski's signs, bulging fontanelle (infants), seizures (40%), petechiae/purpura & Waterhouse-Friderichsen syndrome in meningococcemia.\n• CSF Findings: Opening pressure >180 mmH₂O; WBC 1,000-10,000 (>80% neutrophils); Protein 100-500 mg/dL; Glucose <40 mg/dL (CSF/serum <0.31); cloudy; Gram stain + in 60-90%.\n• LP Contraindications: Signs of ↑ICP / progressive coma (risk of herniation), skin infection over LP site, cardiopulmonary instability, severe thrombocytopenia.\n• Empirical Antibiotics: >3 months: Ceftriaxone (+ Vancomycin if resistant pneumococci); add Dexamethasone >2 months.\n\nAseptic, Tuberculous & Fungal Meningitis\n• Aseptic (Viral — Enteroviruses, HSV): Clear fluid, lymphocytic pleocytosis (<300), normal glucose (>40) and normal protein; Acyclovir if HSV suspected.\n• Tuberculous Meningitis (6 mo - 4 yrs): Subacute onset (1-3 weeks), cranial nerve palsies, ↑ opening pressure, lymphocytic, ↑ protein (150-200), ↓ glucose (<40), basal meningeal enhancement on MRI; Rx: RIPE + steroids.\n• Fungal Meningitis (Immunocompromised): Cryptococcus, Histoplasma, Coccidioides; lymphocytic, ↑ protein, ↓ glucose, negative Gram stain.\n\nBrain Edema & ↑ Intracranial Pressure\n• Classical triad: headache, vomiting, papilledema | Cushing triad: hypertension, bradycardia, irregular breathing.\n• Vasogenic edema → corticosteroids | Cytotoxic edema → mannitol, 3% hypertonic saline, hyperventilation."
+  },
+  "questions": [
+    {
+      "id": "q75",
+      "l": "cnsi",
+      "v": "A 7-year-old boy with fever, headache, and vomiting has papilledema, asymmetric pupils, and worsening lethargy. Why must Lumbar Puncture be delayed until increased intracranial pressure is treated?",
+      "o": [
+        "CSF glucose takes 48 hours to normalize",
+        "Risk of cerebral herniation (6–8%)",
+        "Antibiotics cannot be given before an LP",
+        "Viral meningitis never causes elevated opening pressure",
+        "LP causes Waterhouse-Friderichsen syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "Not a reason to delay LP.",
+        "Right: performing an LP in the presence of ↑ICP can precipitate fatal cerebral herniation (6–8% risk); stabilize ↑ICP and start IV antibiotics first.",
+        "IV antibiotics must be started immediately without delaying for LP.",
+        "Viral meningitis can mildly elevate opening pressure.",
+        "Waterhouse-Friderichsen is adrenal hemorrhage from meningococcemia."
+      ],
+      "g": "Contraindications to Lumbar Puncture",
+      "one": "Signs of ↑ICP / progressive coma = delay LP due to herniation risk; start IV antibiotics immediately.",
+      "src": "bank"
+    },
+    {
+      "id": "q76",
+      "l": "cnsi",
+      "v": "Which CSF profile is most characteristic of acute bacterial meningitis in a 4-year-old child?",
+      "o": [
+        "WBC 80/mm³ (90% lymphocytes), protein 35 mg/dL, glucose 65 mg/dL",
+        "WBC 2,400/mm³ (88% neutrophils), protein 240 mg/dL, glucose 22 mg/dL",
+        "WBC 180/mm³ (85% lymphocytes), protein 180 mg/dL, glucose 25 mg/dL",
+        "WBC 2/mm³, protein 140 mg/dL, glucose 60 mg/dL",
+        "WBC 15/mm³ (100% lymphocytes), protein 25 mg/dL, glucose 70 mg/dL"
+      ],
+      "a": 1,
+      "r": [
+        "Viral (aseptic) meningitis profile.",
+        "Right: bacterial meningitis shows marked PMN pleocytosis (>80%), high protein (100–500 mg/dL), and low glucose (<40 mg/dL).",
+        "Tuberculous meningitis profile (lymphocytic + high protein + low glucose).",
+        "Albuminocytologic dissociation of Guillain-Barré syndrome.",
+        "Normal CSF profile."
+      ],
+      "g": "CSF interpretation across meningitis types",
+      "one": "Bacterial CSF = >80% PMNs + protein 100–500 + glucose <40 mg/dL.",
+      "src": "bank"
+    },
+    {
+      "id": "cnsi_b1",
+      "l": "cnsi",
+      "v": "Which of the following is not a characteristic finding for acute bacterial meningitis?",
+      "o": [
+        "Increased protein concentration",
+        "Decreased protein concentration",
+        "Pleocytosis of polymorphonuclear leukocytes",
+        "Increased opening pressure of cerebrospinal fluid in Lumbar Puncture",
+        "Decreased glucose concentration"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (CNS Infections): 'Increased protein concentration' matches the diagnostic/management criterion in Central Nervous System Infections in Childhood.",
+        "Incorrect here: 'Decreased protein concentration' applies to a different clinical situation or entity rather than this CNS Infections criterion.",
+        "Incorrect here: 'Pleocytosis of polymorphonuclear leukocytes' applies to a different clinical situation or entity rather than this CNS Infections criterion.",
+        "Incorrect here: 'Increased opening pressure of cerebrospinal fluid in Lumbar Puncture' applies to a different clinical situation or entity rather than this CNS Infections criterion.",
+        "Incorrect here: 'Decreased glucose concentration' applies to a different clinical situation or entity rather than this CNS Infections criterion."
+      ],
+      "g": "CNS Infections past-paper application",
+      "one": "CNS Infections: Increased protein concentration.",
+      "src": "bank"
+    },
+    {
+      "id": "cnsi_m1",
+      "l": "cnsi",
+      "v": "What are the 4 absolute contraindications to performing a Lumbar Puncture?",
+      "o": [
+        "<15 min, generalized, once in 24 h (+ normal neuro)",
+        "Fosphenytoin, valproate, levetiracetam, or phenobarbital",
+        "Simple: <15 min, generalized, once/24 h, normal neuro; Complex: ≥15 min, focal, >1/24 h, or neuro deficit",
+        "Signs of ↑ICP/progressive coma, skin infection over LP site, cardiopulmonary instability, and severe thrombocytopenia",
+        "<15 min (Simple FS: generalized, 1×/24 h)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Seizures (3 features of simple febrile seizure), not CNS Infections.",
+        "Incorrect: this applies to Seizures (SE second-line options (20–40 min)), not CNS Infections.",
+        "Incorrect: this applies to Seizures (Simple vs Complex febrile seizure cutoffs), not CNS Infections.",
+        "Correct: directly matches CNS Infections (What are the 4 absolute contraindications to performing a Lumbar Puncture).",
+        "Incorrect: this applies to Seizures (Key benchmark for Simple FS), not CNS Infections."
+      ],
+      "g": "CNS Infections: What are the 4 absolute contraindications to performing a Lumbar Puncture",
+      "one": "CNS Infections — What are the 4 absolute contraindications to performing a Lumbar Puncture: Signs of ↑ICP/progressive coma, skin infection over LP site, cardiopulmonary instability, and severe thrombocytopenia.",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m2",
+      "l": "cnsi",
+      "v": "How do you treat vasogenic vs. cytotoxic brain edema?",
+      "o": [
+        "Vasogenic = corticosteroids; Cytotoxic = osmotic agents (mannitol / 3% saline)",
+        "IV Phenobarbital 20 mg/kg",
+        "5–30 min (Early SE: Status Epilepticus)",
+        "50% (Recurrence: if first FS <1 y)",
+        "Autonomic disturbances (followed by respiratory failure)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches CNS Infections (How do you treat vasogenic vs. cytotoxic brain edema).",
+        "Incorrect: this applies to Seizures (First-line drug for neonatal seizures (after ruling out hypoglycemia)), not CNS Infections.",
+        "Incorrect: this applies to Seizures (Key benchmark for Early SE), not CNS Infections.",
+        "Incorrect: this applies to Seizures (Key benchmark for Recurrence), not CNS Infections.",
+        "Incorrect: this applies to Postinfectious CNS (Leading cause of death in GBS), not CNS Infections."
+      ],
+      "g": "CNS Infections: How do you treat vasogenic vs. cytotoxic brain edema",
+      "one": "CNS Infections — How do you treat vasogenic vs. cytotoxic brain edema: Vasogenic = corticosteroids; Cytotoxic = osmotic agents (mannitol / 3% saline).",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m3",
+      "l": "cnsi",
+      "v": "In Central Nervous System Infections in Childhood (CNS Infections), pathognomonic clinical sign of meningeal irritation?",
+      "o": [
+        "Campylobacter jejuni (and Mycoplasma pneumoniae)",
+        "IVIG 0.4 g/kg/day ×5 days (steroids are NOT effective)",
+        "Nuchal rigidity (neck stiffness)",
+        "IV Methylprednisolone 20 mg/kg ×3–5 days + oral taper",
+        "Encephalopathy (acute confusion/irritability or altered consciousness)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Postinfectious CNS (Top bacterial trigger of Guillain-Barré Syndrome), not CNS Infections.",
+        "Incorrect: this applies to Postinfectious CNS (First-line treatment of GBS (and steroid rule)), not CNS Infections.",
+        "Correct: directly matches CNS Infections (Pathognomonic clinical sign of meningeal irritation).",
+        "Incorrect: this applies to Postinfectious CNS (First-line treatment of ADEM), not CNS Infections.",
+        "Incorrect: this applies to Postinfectious CNS (What clinical feature is REQUIRED to diagnose ADEM and separates it from Multiple Sclerosis), not CNS Infections."
+      ],
+      "g": "CNS Infections: Pathognomonic clinical sign of meningeal irritation",
+      "one": "CNS Infections — Pathognomonic clinical sign of meningeal irritation: Nuchal rigidity (neck stiffness).",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m4",
+      "l": "cnsi",
+      "v": "In Central Nervous System Infections in Childhood (CNS Infections), waterhouse-Friderichsen syndrome features?",
+      "o": [
+        "Acute gait ataxia + nystagmus without fever, meningismus, or seizures; spontaneous recovery",
+        "70% (Prodrome: URI/GI/vaccine 2–30 d prior)",
+        "Required (Encephalopathy: diagnoses ADEM (vs MS))",
+        "Lateral rectus abduction",
+        "Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Postinfectious CNS (Key clinical features of Acute Cerebellar Ataxia), not CNS Infections.",
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for Prodrome), not CNS Infections.",
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for Encephalopathy), not CNS Infections.",
+        "Incorrect: this applies to Neurological exam (CN VI function), not CNS Infections.",
+        "Correct: directly matches CNS Infections (Waterhouse-Friderichsen syndrome features)."
+      ],
+      "g": "CNS Infections: Waterhouse-Friderichsen syndrome features",
+      "one": "CNS Infections — Waterhouse-Friderichsen syndrome features: Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency.",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m5",
+      "l": "cnsi",
+      "v": "In Central Nervous System Infections in Childhood (CNS Infections), 4 contraindications to Lumbar Puncture?",
+      "o": [
+        "20 mg/kg (ADEM steroid: IV methylpred. ×3–5 d)",
+        "↑ICP/coma, local skin infection, cardiopulmonary instability, severe thrombocytopenia",
+        "L2–4",
+        "Upper motor neuron lesion",
+        "C5–6"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for ADEM steroid), not CNS Infections.",
+        "Correct: directly matches CNS Infections (4 contraindications to Lumbar Puncture).",
+        "Incorrect: this applies to Neurological exam (Knee reflex root), not CNS Infections.",
+        "Incorrect: this applies to Neurological exam (Abnormal plantar response), not CNS Infections.",
+        "Incorrect: this applies to Neurological exam (Biceps reflex root), not CNS Infections."
+      ],
+      "g": "CNS Infections: 4 contraindications to Lumbar Puncture",
+      "one": "CNS Infections — 4 contraindications to Lumbar Puncture: ↑ICP/coma, local skin infection, cardiopulmonary instability, severe thrombocytopenia.",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m6",
+      "l": "cnsi",
+      "v": "In Central Nervous System Infections in Childhood (CNS Infections), classic bacterial meningitis CSF triad?",
+      "o": [
+        "Finger-to-nose, heel-to-shin, tandem",
+        "12 (Cranial nerves)",
+        "Romberg (Proprioception: falls eyes closed)",
+        "PMN pleocytosis (>80%), glucose <40 mg/dL (<0.31 ratio), elevated protein (100–500)",
+        "2–3 months"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Neurological exam (Cerebellar tests), not CNS Infections.",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Cranial nerves), not CNS Infections.",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Proprioception), not CNS Infections.",
+        "Correct: directly matches CNS Infections (Classic bacterial meningitis CSF triad).",
+        "Incorrect: this applies to Neuro development (Social smile age), not CNS Infections."
+      ],
+      "g": "CNS Infections: Classic bacterial meningitis CSF triad",
+      "one": "CNS Infections — Classic bacterial meningitis CSF triad: PMN pleocytosis (>80%), glucose <40 mg/dL (<0.31 ratio), elevated protein (100–500).",
+      "src": "mat"
+    },
+    {
+      "id": "cnsi_m7",
+      "l": "cnsi",
+      "v": "In Central Nervous System Infections in Childhood (CNS Infections), empiric IV antibiotic for bacterial meningitis >3 months?",
+      "o": [
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)",
+        "Kernig (Meningeal: pain extending knee)",
+        "6–7 months",
+        "Stanford-Binet",
+        "2–3 mo (Social smile)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches CNS Infections (Empiric IV antibiotic for bacterial meningitis >3 months).",
+        "Incorrect: this applies to Neurological exam (Key benchmark for Meningeal), not CNS Infections.",
+        "Incorrect: this applies to Neuro development (Sits alone), not CNS Infections.",
+        "Incorrect: this applies to Neuro development (IQ test 2–6 y), not CNS Infections.",
+        "Incorrect: this applies to Neuro development (Key benchmark for Social smile), not CNS Infections."
+      ],
+      "g": "CNS Infections: Empiric IV antibiotic for bacterial meningitis >3 months",
+      "one": "CNS Infections — Empiric IV antibiotic for bacterial meningitis >3 months: Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin).",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w12",
+      "l": "cnsi",
+      "q": "A 2-year-old unimmunized boy presents with high fever, vomiting, photophobia, neck stiffness, and progressive lethargy. Fundoscopy shows blurred optic disc margins (papilledema) and his right pupil is sluggishly reactive. (1) Should you perform an immediate lumbar puncture? Explain why. (2) What are the 4 absolute contraindications to LP? (3) Describe the classic CSF profile (WBC, differential, protein, glucose) of acute bacterial meningitis vs. viral meningitis. (4) What empiric IV therapy should be started immediately?",
+      "a": "(1) NO — delay the lumbar puncture because papilledema and asymmetric pupil reactivity signal increased intracranial pressure (↑ICP), carrying a 6–8% risk of fatal cerebral herniation. Start empiric IV antibiotics and treat ↑ICP first. (2) Signs of ↑ICP / progressive coma, skin infection over the LP site, cardiopulmonary instability, and severe thrombocytopenia. (3) Bacterial: cloudy, WBC 1,000–10,000/mm³ (>80% neutrophils), protein 100–500 mg/dL, glucose <40 mg/dL (CSF/serum ratio <0.31). Viral: clear, WBC <300/mm³ (lymphocytes), normal protein, normal glucose (>40 mg/dL). (4) IV Ceftriaxone (100 mg/kg/day) or Cefotaxime + Vancomycin (for resistant S. pneumoniae) + Dexamethasone."
+    }
+  ]
+}

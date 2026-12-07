@@ -1,0 +1,405 @@
+{
+  "lesson": {
+    "id": "dm",
+    "s": "endo",
+    "dr": "bank",
+    "dn": 4,
+    "sn": "Diabetes",
+    "c": "#e08a00",
+    "src": "⚠️ supplemental",
+    "n": "Diabetes, DKA and hypoglycemia",
+    "kn": [
+      [
+        "≥126",
+        "Fasting glucose",
+        "mg/dL + symptoms"
+      ],
+      [
+        "≥200",
+        "Casual glucose",
+        "mg/dL + symptoms"
+      ],
+      [
+        "≥6.5%",
+        "HbA1c",
+        "diagnostic"
+      ],
+      [
+        "~3 mo",
+        "HbA1c reflects",
+        "average glucose"
+      ],
+      [
+        "<60",
+        "Hypoglycemia",
+        "mg/dL"
+      ],
+      [
+        "2 mL/kg",
+        "D10W bolus",
+        "hypoglycemia"
+      ]
+    ],
+    "o": "Diagnose diabetes, recognise and treat DKA, and work up and treat hypoglycemia.",
+    "a": "Analogy: insulin is the key that lets sugar into cells. No key (type 1) → sugar piles up in blood (polyuria, thirst) while cells starve and burn fat for ketones, making acid (DKA).",
+    "one": [
+      "*Diagnosis: symptoms + casual glucose ≥200, or fasting ≥126, or HbA1c ≥6.5%",
+      "*HbA1c = average glucose over the previous ~3 months",
+      "*DKA labs: hyperglycemia (>250), ketonemia, acidosis, hyperlipidemia; sodium is low, not high",
+      "*DKA treatment: slow fluids, IV insulin, potassium replacement; no routine bicarbonate; cerebral edema → mannitol",
+      "*Hypoglycemia = glucose <60 mg/dL; treat with D10W 2 mL/kg bolus then infusion; diagnosis and treatment go together",
+      "*Newborn with hypoglycemia + micropenis → think hypopituitarism",
+      "*Hypoglycemia within 4 h of feeding → hyperinsulinism or glycogenolysis disorder",
+      "*Needing glucose ~18 mg/kg/min for weeks → hyperinsulinism",
+      "Infant of diabetic mother: hypoglycemia, hypocalcemia, polycythemia, macrosomia; seizure + glucose 20 → D10W 2 mL/kg",
+      "Type 1 is autoimmune: screen yearly for thyroiditis and celiac disease",
+      "Diet: healthy, complex carbohydrates at most meals, avoid sugar and sweets",
+      "Fasting glucose target in management 90–130 mg/dL",
+      "Critical sample before treatment: glucose, insulin, GH, cortisol, ketones, lactate"
+    ],
+    "tr": [
+      "Tempting wrong answer: ‘casual glucose ≥140’ or ‘fasting ≥100’ as diagnostic. Casual ≥200, fasting ≥126.",
+      "Look-alike: DKA has hyponatremia (dilutional/loss), so ‘hypernatremia’ is the irrelevant finding."
+    ],
+    "cf": [
+      "🚩 No endocrinology lecture uploaded; sources are bank notes (⚠️).",
+      "🚩 The bank’s DKA lab-list questions vary (one version includes ‘hypernatremia’ in the all-five option). Notes say hyponatremia; answer with the stem’s wording."
+    ],
+    "ck": [
+      [
+        "Diagnostic casual glucose?",
+        "≥200 mg/dL with symptoms"
+      ],
+      [
+        "First step in a seizing IDM newborn, glucose 20?",
+        "D10W 2 mL/kg bolus"
+      ]
+    ],
+    "at": [
+      [
+        "Diabetic Ketoacidosis (DKA) Biochemistry Pathway",
+        "Absolute insulin deficiency → unrestrained lipolysis → β-hydroxybutyrate & acetoacetate ketoacidosis (pH <7.3, HCO₃ <15) + osmotic diuresis + hyponatremia.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ketoacidosis.svg?width=640",
+        "10-year-old with polyuria, weight loss, Kussmaul breathing, fruity breath, glucose 460 mg/dL, pH 7.12, and ketones (+). Why must fluids be replaced slowly over 48 h?"
+      ],
+      [
+        "Acanthosis Nigricans (Type 2 DM / Insulin Resistance)",
+        "Velvety hyperpigmented plaques on the posterior neck/axillae—hallmark skin marker of insulin resistance in obese adolescents with Type 2 DM.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Acanthosis_nigricans.jpg?width=640",
+        "Obese 14-year-old with velvety hyperpigmented skin on the back of the neck and fasting glucose 138 mg/dL. Name the skin finding & 1st-line medication."
+      ]
+    ],
+    "mc": [
+      [
+        "Insulin lack → DKA",
+        [
+          "Absolute insulin deficiency",
+          "Glucose can’t enter cells; liver makes more",
+          "Fat breakdown → ketones",
+          "Metabolic acidosis + osmotic diuresis",
+          "Dehydration, deep breathing, coma"
+        ],
+        0,
+        "Insulin infusion plus slow fluids reverses it."
+      ]
+    ],
+    "lk": [
+      [
+        "Diabetes diagnostic criteria",
+        [
+          "Test",
+          "Cutoff"
+        ],
+        [
+          [
+            "Fasting plasma glucose",
+            "≥126 mg/dL + symptoms"
+          ],
+          [
+            "Casual glucose",
+            "≥200 mg/dL + symptoms"
+          ],
+          [
+            "HbA1c",
+            "≥6.5%"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Casual glucose cutoff?",
+        "≥200 mg/dL + symptoms"
+      ],
+      [
+        "Fasting glucose cutoff?",
+        "≥126 mg/dL"
+      ],
+      [
+        "HbA1c shows?",
+        "Average glucose of ~3 months"
+      ],
+      [
+        "DKA labs?",
+        "↑glucose, ketones, acidosis, hyperlipidemia, low Na"
+      ],
+      [
+        "Hypoglycemia treatment?",
+        "D10W 2 mL/kg then infusion"
+      ],
+      [
+        "Associated autoimmunity to screen?",
+        "Thyroiditis, celiac disease"
+      ]
+    ],
+    "rp": [
+      "No lecture file; past-paper pattern: diagnostic cutoffs and DKA lab list.",
+      "polyuria · ketones · HbA1c · hyperinsulinism",
+      "🧠 Invented: 2-1-2: fasting 126, casual 200, bolus 2 mL/kg."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Diabetes mellitus in childhood & Diabetic ketoacidosis (DKA)\nDiabetes Mellitus Diagnosis\n• Fasting plasma glucose ≥126 mg/dL\n• Random/casual glucose ≥200 mg/dL + classic symptoms (polyuria, polydipsia, polyphagia, weight loss)\n• HbA1c ≥6.5% (reflects average blood glucose over previous ~3 months; management goal <7%)\n• Types: Type 1a (autoimmune β-cell destruction, HLA-DR3/DR4, ICA/GAD/IAA autoantibodies, low C-peptide; screen yearly for thyroiditis & celiac), Type 2 (obesity, acanthosis nigricans, ↑ C-peptide; Metformin 1st-line), MODY (autosomal dominant, non-autoimmune).\n\nDiabetic Ketoacidosis (DKA)\n• Triad: Hyperglycemia (>200-250 mg/dL) + Ketosis (ketonemia/ketonuria) + Metabolic acidosis (pH <7.3, HCO₃ <15 mmol/L).\n• Electrolytes: Hyponatremia (Corrected Na = Na + 1.6 × [(Glucose - 100)/100]), total body K⁺ depletion, hyperlipidemia; Kussmaul breathing, fruity acetone breath.\n• Treatment Principles:\n  1. Slow fluid resuscitation over 48 hrs (maintenance + deficit; start with 0.9% NaCl; add D5% when BG <250 mg/dL) to prevent cerebral edema.\n  2. IV regular insulin 0.1 U/kg/hr (0.05 U/kg/hr if <4 yrs) started AFTER 1 hr of fluids.\n  3. Add K⁺ (KCl + K phosphate) once urine output confirmed; NO routine bicarbonate (only if pH <6.9).\n• Cerebral Edema (0.5-1%, first 24 hrs): Headache, bradycardia, ↓ GCS, unequal pupils → elevate head, IV Mannitol (0.25-1 g/kg over 20 min) or 3% hypertonic saline."
+  },
+  "questions": [
+    {
+      "id": "q21",
+      "l": "dm",
+      "v": "Which statement about diabetes mellitus is INCORRECT?",
+      "o": [
+        "Early signs are polydipsia, polyuria, lethargy, weight loss",
+        "HbA1c indicates metabolic control",
+        "HbA1c reflects the average glucose of the previous 3 months",
+        "Symptoms + casual plasma glucose ≥140 mg/dL is diagnostic",
+        "Symptoms + fasting plasma glucose ≥126 mg/dL is diagnostic"
+      ],
+      "a": 3,
+      "r": [
+        "True.",
+        "True.",
+        "True.",
+        "Right: the casual cutoff is ≥200.",
+        "True."
+      ],
+      "g": "Diagnostic cutoffs",
+      "one": "Casual ≥200, fasting ≥126, HbA1c ≥6.5%.",
+      "src": "bank"
+    },
+    {
+      "id": "q22",
+      "l": "dm",
+      "v": "A newborn of a mother with uncontrolled diabetes weighs 4,500 g and has seizures; glucose is 20 mg/dL. What now?",
+      "o": [
+        "IV phenobarbital",
+        "Oral feeds and recheck in 30 min",
+        "Slow IV calcium gluconate",
+        "2 mL/kg 10% dextrose IV bolus",
+        "Start IV fluids at 6–8 mg/kg/min only"
+      ],
+      "a": 3,
+      "r": [
+        "Treat the cause: hypoglycemia.",
+        "Too slow for a seizing baby.",
+        "Hypocalcemia possible, but glucose first.",
+        "Right: bolus, then infusion.",
+        "Infusion alone is too slow to stop seizures."
+      ],
+      "g": "Symptomatic neonatal hypoglycemia",
+      "one": "Seizure + low glucose → D10W 2 mL/kg.",
+      "src": "bank"
+    },
+    {
+      "id": "q23",
+      "l": "dm",
+      "v": "A 2-week-old term baby has persistent hypoglycemia needing IV glucose 18 mg/kg/min. Most likely diagnosis?",
+      "o": [
+        "Hyperinsulinism",
+        "Septo-optic dysplasia",
+        "TORCH infection",
+        "Glycogen storage disease type 1",
+        "Cortisol deficiency"
+      ],
+      "a": 0,
+      "r": [
+        "Right: very high glucose requirement points to hyperinsulinism.",
+        "Hypopituitarism: usually lower requirement, micropenis.",
+        "Not typical.",
+        "Fasting hypoglycemia with hepatomegaly, lower rate.",
+        "Lower requirement."
+      ],
+      "g": "Glucose infusion rate clue",
+      "one": "GIR >12–15 mg/kg/min = hyperinsulinism.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b1",
+      "l": "dm",
+      "v": "What are the lab finding results in diabetic ketoacidosis?",
+      "o": [
+        "1,2,3,4,5",
+        "2,3,4",
+        "1,2,3,4 (Hyperglycemia, ketonemia, acidosis, hyperlipidemia)",
+        "1,2,3,5",
+        "1,2,3"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: '1,2,3,4,5' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: '2,3,4' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Correct (Diabetes): '1,2,3,4 (Hyperglycemia, ketonemia, acidosis, hyperlipidemia)' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia.",
+        "Incorrect here: '1,2,3,5' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: '1,2,3' applies to a different clinical situation or entity rather than this Diabetes criterion."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: 1,2,3,4 (Hyperglycemia, ketonemia, acidosis, hyperlipidemia).",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b2",
+      "l": "dm",
+      "v": "Which one is wrong considering Hypoglycemia?",
+      "o": [
+        "Hypoglycemia with micropenis in the newborn suggests hypopituitarism",
+        "Hypoglycemia occurs as a result of decrease in glucose production or increase in its use, or deterioration of both processes",
+        "Plasma glucose <60 mg/dL is defined as hypoglycemia",
+        "Apnea, tachypnea, cyanosis in a newborn should suggest hypoglycemia",
+        "If child has hypoglycemia within first 4 hours after feeding, hyperinsulinism and glycogenolysis disorder should be considered"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Hypoglycemia with micropenis in the newborn suggests hypopituitarism' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Correct (Diabetes): 'Hypoglycemia occurs as a result of decrease in glucose production or increase in its use, or deterioration of both processes' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia.",
+        "Incorrect here: 'Plasma glucose <60 mg/dL is defined as hypoglycemia' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Apnea, tachypnea, cyanosis in a newborn should suggest hypoglycemia' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'If child has hypoglycemia within first 4 hours after feeding, hyperinsulinism and glycogenolysis disorder should be considered' applies to a different clinical situation or entity rather than this Diabetes criterion."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: Hypoglycemia occurs as a result of decrease in glucose production or increase in its use, or deterioration of both processes.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b3",
+      "l": "dm",
+      "v": "Choose the wrong answer considering hypoglycemia?",
+      "o": [
+        "Normal plasma glucose in healthy children is 60-140 mg/dL",
+        "Presence of cataract in a child with hypoglycemia suggests hyperinsulinism",
+        "In hypoglycemia, diagnosis and treatment should be carried out together",
+        "For testing before administering glucose after vascular access is established, blood should be drawn",
+        "In event of hypoglycemia, urine tests should be taken"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Normal plasma glucose in healthy children is 60-140 mg/dL' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Presence of cataract in a child with hypoglycemia suggests hyperinsulinism' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'In hypoglycemia, diagnosis and treatment should be carried out together' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'For testing before administering glucose after vascular access is established, blood should be drawn' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Correct (Diabetes): 'In event of hypoglycemia, urine tests should be taken' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: In event of hypoglycemia, urine tests should be taken.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b4",
+      "l": "dm",
+      "v": "Which one is not correct for diabetes mellitus?",
+      "o": [
+        "Early signs and symptoms are polydipsia, polyuria, lethargy, weakness and weight loss",
+        "Type 1 Diabetes Mellitus is an autoimmune disease and for accompanied other autoimmune diseases such as Hashimoto thyroiditis and celiac disease should be screened yearly",
+        "Symptoms of diabetes + fasting plasma glucose ≥100 mg/dL are the diagnostic criteria of Type 1 Diabetes Mellitus",
+        "Symptoms of diabetes + casual plasma glucose ≥200 mg/dL are the diagnostic criteria of Type 1 Diabetes Mellitus",
+        "6.5% ≤ HbA1c is one of the diagnostic criteria of Diabetes Mellitus"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Early signs and symptoms are polydipsia, polyuria, lethargy, weakness and weight loss' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Type 1 Diabetes Mellitus is an autoimmune disease and for accompanied other autoimmune diseases such as Hashimoto thyroiditis and celiac disease should be screened yearly' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Symptoms of diabetes + fasting plasma glucose ≥100 mg/dL are the diagnostic criteria of Type 1 Diabetes Mellitus' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Symptoms of diabetes + casual plasma glucose ≥200 mg/dL are the diagnostic criteria of Type 1 Diabetes Mellitus' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Correct (Diabetes): '6.5% ≤ HbA1c is one of the diagnostic criteria of Diabetes Mellitus' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: 6.5% ≤ HbA1c is one of the diagnostic criteria of Diabetes Mellitus.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b5",
+      "l": "dm",
+      "v": "In regards to manifestation of Diabetic ketoacidosis, which laboratory finding is not relevant?",
+      "o": [
+        "Hypernatremia",
+        "Ketonemia",
+        "Acidosis",
+        "Hyperglycemia more than 250 mg/dL",
+        "Hyperlipidemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Diabetes): 'Hypernatremia' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia.",
+        "Incorrect here: 'Ketonemia' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Acidosis' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Hyperglycemia more than 250 mg/dL' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Hyperlipidemia' applies to a different clinical situation or entity rather than this Diabetes criterion."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: Hypernatremia.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b6",
+      "l": "dm",
+      "v": "A term baby with birth weight 3.8 kg is now 2 weeks old and has persistent hypoglycemia requiring continuous IV glucose at 18 mg/kg/minute. What is the probable diagnosis?",
+      "o": [
+        "Hyperinsulinism",
+        "Septo-optic dysplasia",
+        "TORCH infection",
+        "Glycogen storage disease type 1",
+        "Cortisol deficiency"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Hyperinsulinism' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Septo-optic dysplasia' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'TORCH infection' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Correct (Diabetes): 'Glycogen storage disease type 1' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia.",
+        "Incorrect here: 'Cortisol deficiency' applies to a different clinical situation or entity rather than this Diabetes criterion."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: Glycogen storage disease type 1.",
+      "src": "bank"
+    },
+    {
+      "id": "dm_b7",
+      "l": "dm",
+      "v": "Mark the incorrect answer for Diabetes Mellitus.",
+      "o": [
+        "Early signs and symptoms are polydipsia, polyuria, lethargy, weakness and weight loss",
+        "Fasting glucose target for diabetes management is 90-130 mg/dL",
+        "HbA1c reflects the average blood glucose during the previous 3 months",
+        "Symptoms of diabetes + casual plasma glucose ≥200 mg/dL are diagnostic criteria",
+        "Symptoms of diabetes + fasting plasma glucose ≥126 mg/dL are diagnostic criteria"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Diabetes): 'Early signs and symptoms are polydipsia, polyuria, lethargy, weakness and weight loss' matches the diagnostic/management criterion in Diabetes, DKA and hypoglycemia.",
+        "Incorrect here: 'Fasting glucose target for diabetes management is 90-130 mg/dL' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'HbA1c reflects the average blood glucose during the previous 3 months' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Symptoms of diabetes + casual plasma glucose ≥200 mg/dL are diagnostic criteria' applies to a different clinical situation or entity rather than this Diabetes criterion.",
+        "Incorrect here: 'Symptoms of diabetes + fasting plasma glucose ≥126 mg/dL are diagnostic criteria' applies to a different clinical situation or entity rather than this Diabetes criterion."
+      ],
+      "g": "Diabetes past-paper application",
+      "one": "Diabetes: Early signs and symptoms are polydipsia, polyuria, lethargy, weakness and weight loss.",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w15",
+      "l": "dm",
+      "q": "A 10-year-old girl presents with 3 weeks of polyuria, polydipsia, and 4 kg weight loss, now with deep rapid Kussmaul breathing, fruity breath, blood glucose 480 mg/dL, arterial pH 7.14, HCO₃ 9 mEq/L, serum Na 131 mEq/L, and 3+ ketonuria. (1) State the 3 diagnostic criteria for diabetes mellitus. (2) Calculate her corrected serum sodium and explain why sodium reads low. (3) Outline the 3 pillars of DKA fluid/insulin/potassium therapy. (4) What clinical signs warn of cerebral edema during DKA treatment and how is it treated?",
+      "a": "(1) Casual glucose ≥200 mg/dL + classic symptoms, fasting plasma glucose ≥126 mg/dL, or HbA1c ≥6.5%. (2) Corrected Na = 131 + 1.6 × [(480 − 100)/100] = 137.1 mEq/L (hyperglycemia draws intracellular water into plasma, causing dilutional hyponatremia). (3) 1. Slow isotonic fluid replacement over 48 h (0.9% NaCl initially; add D5% once BG <250 mg/dL), 2. Continuous IV regular insulin 0.1 U/kg/h started AFTER the 1st hour of fluids, 3. Potassium replacement once urine output is confirmed (avoid routine bicarbonate unless pH <6.9). (4) Severe headache, bradycardia, hypertension, falling GCS, or unequal pupils (first 24 h) → elevate head of bed and give IV Mannitol (0.25–1 g/kg) or 3% hypertonic saline."
+    }
+  ]
+}

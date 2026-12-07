@@ -1,0 +1,440 @@
+{
+  "lesson": {
+    "id": "rp",
+    "s": "immu",
+    "dr": "arzu",
+    "dn": 2,
+    "sn": "Recurrent LRTI",
+    "c": "#2b6fb0",
+    "see": [
+      [
+        "imm",
+        "Immunodeficiency"
+      ],
+      [
+        "cf",
+        "Cystic Fibrosis"
+      ],
+      [
+        "cap",
+        "CAP"
+      ]
+    ],
+    "n": "Recurrent lower respiratory tract infections",
+    "kn": [
+      [
+        "2 / 12 mo",
+        "Pneumonias",
+        "= recurrent"
+      ],
+      [
+        "3",
+        "Any time",
+        "CXR clears between"
+      ],
+      [
+        "≥3 mo",
+        "Persistent",
+        "symptoms or CXR"
+      ],
+      [
+        "80%",
+        "FB aspiration",
+        "under 3 y"
+      ],
+      [
+        "10%",
+        "Radiopaque",
+        "aspirated objects"
+      ],
+      [
+        "~60%",
+        "Kartagener",
+        "of pediatric PCD"
+      ]
+    ],
+    "o": "Define recurrent pneumonia and sort its causes: aspiration, anatomy, clearance defects, airway obstruction and immune deficiency.",
+    "a": "Analogy: a house that keeps flooding. Before blaming the rain (germs), check the plumbing: does food go down the wrong pipe, is a pipe malformed, can mucus be cleared, or is the security system missing?",
+    "one": [
+      "*Recurrent pneumonia: 2 episodes in 12 months, or 3 at any time, with radiologic clearing between",
+      "*Persistent/chronic pneumonia: symptoms or CXR findings for ≥3 months",
+      "*Causes: aspiration (FB, swallow dysfunction, GER, airway anomalies), congenital anomalies, clearance defects (CF, PCD, malacia), airway obstruction (asthma, nodes, mass), immune deficiency",
+      "*Foreign body: nuts commonest; 80% <3 y; ~2/3 boys; only 10% radiopaque; inspiratory film normal in 20%",
+      "*Do rigid bronchoscopy if FB history, even with a normal chest film",
+      "Exam: unilateral ↓ breath sounds (total obstruction) or unilateral wheeze (partial)",
+      "GER: aspiration pneumonia, wheeze, chronic cough, apnea; diagnose by pH monitoring/esophagogram; position, small feeds, prokinetics, acid suppression",
+      "TEF/esophageal atresia: ↑ oral secretions, NG tube won’t pass; surgery; H-type fistula needs contrast/endoscopy",
+      "Vascular ring: stridor, wheeze, dysphagia, neck hyperextension; barium esophagogram; surgery",
+      "PCD: autosomal recessive; Kartagener = situs inversus + chronic sinusitis + bronchiectasis; low nasal NO, ciliary EM (gold standard); chest physio, antibiotics, lobectomy if uncontrolled",
+      "Immune causes: antibody, cellular, combined, HIV, phagocyte, complement, sickle cell, post-splenectomy"
+    ],
+    "tr": [
+      "Tempting wrong answer: a normal chest film excludes foreign body. It does not; bronchoscopy is still needed with a history.",
+      "Look-alike: recurrent (clears between episodes) vs persistent (never clears for 3 months)."
+    ],
+    "cf": [
+      "🚩 Bank options vary (‘3 in one year’ vs ‘2 in one year’). The lecture: 2 in 12 months, or 3 ever with radiologic recovery."
+    ],
+    "ck": [
+      [
+        "Recurrent pneumonia definition?",
+        "2 in 12 months, or 3 ever with clearing between"
+      ],
+      [
+        "Kartagener triad?",
+        "Situs inversus, chronic sinusitis, bronchiectasis"
+      ]
+    ],
+    "at": [
+      [
+        "Bronchiectasis in Primary Ciliary Dyskinesia (CT)",
+        "Bronchial wall thickening and cylindrical airway dilatation due to defective mucociliary clearance.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Primary_ciliary_dyskinesia-1.jpg?width=640",
+        "Chest CT in a child with chronic otitis/sinusitis and recurrent lower respiratory infections since birth. Name the airway pathology."
+      ],
+      [
+        "Kartagener Triad: Situs Inversus Chest X-Ray",
+        "Dextrocardia (cardiac apex on right) + situs inversus + chronic sinusitis + bronchiectasis (~60% of pediatric PCD).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Situs_inversus_chest_Nevit.jpg?width=640",
+        "Chest X-ray showing the cardiac apex and gastric bubble on the RIGHT side in a child with chronic sinusitis and bronchiectasis. Name the syndrome."
+      ]
+    ],
+    "mc": [
+      [
+        "Why pneumonia keeps coming back",
+        [
+          "A defect in defence (aspiration, anatomy, clearance, immunity)",
+          "Organisms/secretions not cleared",
+          "Repeated infection",
+          "Bronchiectasis, atelectasis, clubbing",
+          "Find and fix the cause"
+        ],
+        0,
+        "Treat the underlying defect, not just each episode."
+      ]
+    ],
+    "lk": [
+      [
+        "Recurrent vs persistent",
+        [
+          "Type",
+          "Definition"
+        ],
+        [
+          [
+            "Recurrent",
+            "2 in 12 months or 3 ever, CXR clears"
+          ],
+          [
+            "Persistent",
+            "Symptoms or CXR ≥3 months"
+          ]
+        ]
+      ],
+      [
+        "Cause groups",
+        [
+          "Group",
+          "Examples"
+        ],
+        [
+          [
+            "Aspiration",
+            "FB, swallow dysfunction, GER, TEF"
+          ],
+          [
+            "Anatomy",
+            "Vascular ring, cleft, sequestration, CCAM"
+          ],
+          [
+            "Clearance",
+            "CF, PCD, tracheo/bronchomalacia, smoke"
+          ],
+          [
+            "Obstruction",
+            "Asthma, nodes, mass"
+          ],
+          [
+            "Immune",
+            "Antibody, cellular, phagocyte, complement, HIV"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Recurrent pneumonia?",
+        "2 in 12 months or 3 ever, with clearing"
+      ],
+      [
+        "Persistent pneumonia?",
+        "≥3 months"
+      ],
+      [
+        "% radiopaque FB?",
+        "10%"
+      ],
+      [
+        "FB age group?",
+        "80% under 3 y"
+      ],
+      [
+        "PCD inheritance?",
+        "Autosomal recessive"
+      ],
+      [
+        "Vascular ring posture?",
+        "Neck hyperextension"
+      ]
+    ],
+    "rp": [
+      "Dr Arzu’s slide: bronchoscopy is needed with a foreign-body history even if the chest film is normal (marked with exclamation marks).",
+      "bronchoscopy · Kartagener · vascular ring · PCD · aspiration",
+      "🧠 Invented: ABCDI = Aspiration, Bad anatomy, Clearance, Dead-end obstruction, Immune."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Recurrent pneumonia\nDefinition\n• Recurrent Pneumonia:\n  - ≥2 episodes in 1 year or ≥3 episodes ever (with radiological clearing between episodes)\n• Persistent Pneumonia:\n  - Symptoms and radiologic findings persist ≥3 months\n\nMajor Etiological Categories\n1. Aspiration Syndromes\n   - Foreign body aspiration: Most common in <3 years; sudden onset cough, wheeze, unilateral findings\n   - Swallowing dysfunction: GER, neuro disorders (CP, neuromuscular diseases)\n   - Airway anomalies: Laryngeal cleft, TEF\n2. Congenital Anomalies\n   - Airway: Pierre Robin, cleft palate, TEF\n   - Pulmonary: Bronchogenic cyst, sequestration, CCAM, hypoplasia\n   - CVS: Vascular ring, CHD (especially with L→R shunt)\n3. Impaired Airway Clearance\n   - Cystic Fibrosis: Chronic cough, failure to thrive, clubbing, steatorrhea\n   - Primary Ciliary Dyskinesia: Kartagener syndrome clinical triad (situs inversus, chronic sinusitis, bronchiectasis)\n   - Tracheomalacia/Bronchomalacia\n4. Immunodeficiencies\n   - Primary:\n     * Antibody defects: X-linked agammaglobulinemia, IgA/IgG subclass deficiency\n     * Cellular: DiGeorge\n     * Combined: SCID\n     * Phagocyte/Complement defects: CGD, Hyper-IgE, neutropenias\n   - Secondary: HIV, cancer, post-splenectomy, immunosuppressive drugs\n5. Airway Obstruction\n   - Asthma: Reversible, episodic wheezing\n   - Masses: Lymphadenopathy, tumors\n   - Secretions: Mucus plugging (CF, PCD)\n6. Environmental Factors\n   - Passive smoke exposure, overcrowding, organic dust/allergen exposure\n\nKey Diagnostic Clues by Condition\n• Foreign Body Aspiration: Hx: Choking episode, sudden cough/wheeze; Exam: Unilateral wheeze/decreased breath sounds; Imaging: Obstructive emphysema, atelectasis (many foreign bodies are radiolucent); Confirm: Rigid bronchoscopy (diagnostic and therapeutic)\n• GERD: Respiratory Manifestations: Recurrent pneumonia, cough, apnea, wheeze; Dx: Esophageal pH monitorization (gold standard), barium study, impedance testing; Tx: Positioning, acid suppression, prokinetics\n• Trachea-esophageal fistula (TEF): Clues: Excess oral secretions, regurgitation, nasogastric tube fails to pass; Dx: Contrast esophagography, endoscopy; Tx: Surgical repair\n• Vascular Ring: Clues: Stridor, recurrent infections, dysphagia, hyperextended neck; Dx: Barium swallow, bronchoscopy, angiography (gold standard); Tx: Surgical\n• Primary Ciliary Dyskinesia (PCD): Clues: Neonatal respiratory distress, chronic sinusitis/otitis, infertility, hearing loss; Kartagener Syndrome triad: Situs inversus - chronic sinusitis - bronchiectasis; Dx: Nasal biopsy & electron microscope examination of ciliary ultrastructures; Tx: Airway clearance, antibiotics, possible lobectomy\n\nApproach to a Child with Recurrent Pneumonia\n1. History: Age at onset, choking episodes, feeding issues, infections\n2. Physical Exam: Clubbing, growth, ENT findings, cardiac murmurs\n3. Basic Workup: Chest X-ray, CBC, immunoglobulin levels, Sweat chloride test\n4. Targeted Tests: Bronchoscopy (airway anomalies/foreign body), Barium studies (TEF/GER), CT chest (bronchiectasis/CF/PCD), Genetic testing"
+  },
+  "questions": [
+    {
+      "id": "q27",
+      "l": "rp",
+      "v": "Which describes recurrent pneumonia?",
+      "o": [
+        "3 episodes in one year",
+        "2 episodes in one year",
+        "1 episode in the last 6 months",
+        "5 episodes in a lifetime",
+        "4 episodes in a lifetime"
+      ],
+      "a": 1,
+      "r": [
+        "Not the lecture definition.",
+        "Right: 2 in 12 months (or 3 ever with clearing between).",
+        "Single episode.",
+        "Not specific.",
+        "Not specific."
+      ],
+      "g": "Definition cutoffs",
+      "one": "Recurrent = 2 in 12 months or 3 ever, with clearing.",
+      "src": "bank"
+    },
+    {
+      "id": "rp_b1",
+      "l": "rp",
+      "v": "Which of the following is the correct description about recurrent pneumonia?",
+      "o": [
+        "3 pneumonia episodes in one year",
+        "2 pneumonia episodes in one year",
+        "1 pneumonia episode in the last 6 months",
+        "5 pneumonia episodes in whole life",
+        "4 pneumonia episodes in whole life"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: '3 pneumonia episodes in one year' applies to a different clinical situation or entity rather than this Recurrent LRTI criterion.",
+        "Incorrect here: '2 pneumonia episodes in one year' applies to a different clinical situation or entity rather than this Recurrent LRTI criterion.",
+        "Correct (Recurrent LRTI): '1 pneumonia episode in the last 6 months' matches the diagnostic/management criterion in Recurrent lower respiratory tract infections.",
+        "Incorrect here: '5 pneumonia episodes in whole life' applies to a different clinical situation or entity rather than this Recurrent LRTI criterion.",
+        "Incorrect here: '4 pneumonia episodes in whole life' applies to a different clinical situation or entity rather than this Recurrent LRTI criterion."
+      ],
+      "g": "Recurrent LRTI past-paper application",
+      "one": "Recurrent LRTI: 1 pneumonia episode in the last 6 months.",
+      "src": "bank"
+    },
+    {
+      "id": "rp_m1",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), recurrent pneumonia definition?",
+      "o": [
+        "Mycoplasma, Chlamydophila",
+        "<92%",
+        "<92% (SpO₂: admit)",
+        "2 in 12 months, or 3 ever with clearing between",
+        "S. pneumo (Commonest: pyogenic agent)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Pneumonia (CAP) (Atypical agents), not Recurrent LRTI.",
+        "Incorrect: this applies to Pneumonia (CAP) (Admit SpO₂ cutoff), not Recurrent LRTI.",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for SpO₂), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (Recurrent pneumonia definition).",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for Commonest), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: Recurrent pneumonia definition",
+      "one": "Recurrent LRTI — Recurrent pneumonia definition: 2 in 12 months, or 3 ever with clearing between.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m2",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), kartagener triad?",
+      "o": [
+        "Situs inversus, chronic sinusitis, bronchiectasis",
+        ">15,000 (WBC: get a CXR)",
+        "30–50% (Mixed etiology)",
+        "Prenatal, birth, postnatal",
+        "Involve them; private time"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Recurrent LRTI (Kartagener triad).",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for WBC), not Recurrent LRTI.",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for Mixed etiology), not Recurrent LRTI.",
+        "Incorrect: this applies to History taking (Perinatal stages), not Recurrent LRTI.",
+        "Incorrect: this applies to History taking (Adolescent tip), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: Kartagener triad",
+      "one": "Recurrent LRTI — Kartagener triad: Situs inversus, chronic sinusitis, bronchiectasis.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m3",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), persistent pneumonia?",
+      "o": [
+        "Pedigree",
+        "Open-ended",
+        "≥3 months",
+        "CC (Own words: + duration)",
+        "Inspect, palpate, percuss, auscultate"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to History taking (Family history tool), not Recurrent LRTI.",
+        "Incorrect: this applies to History taking (First question style), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (Persistent pneumonia).",
+        "Incorrect: this applies to History taking (Key benchmark for Own words), not Recurrent LRTI.",
+        "Incorrect: this applies to Respiratory exam (Exam order), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: Persistent pneumonia",
+      "one": "Recurrent LRTI — Persistent pneumonia: ≥3 months.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m4",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), fB age group?",
+      "o": [
+        "3 (Perinatal stages: pre · birth · post)",
+        "Increased",
+        "Pleurisy",
+        "Pneumothorax, emphysema",
+        "80% under 3 y"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to History taking (Key benchmark for Perinatal stages), not Recurrent LRTI.",
+        "Incorrect: this applies to Respiratory exam (Fremitus in consolidation), not Recurrent LRTI.",
+        "Incorrect: this applies to Respiratory exam (Pleural rub), not Recurrent LRTI.",
+        "Incorrect: this applies to Respiratory exam (Hyperresonance causes), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (FB age group)."
+      ],
+      "g": "Recurrent LRTI: FB age group",
+      "one": "Recurrent LRTI — FB age group: 80% under 3 y.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m5",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), pCD inheritance?",
+      "o": [
+        "↑ AP diameter",
+        "Autosomal recessive",
+        "4 (Steps: inspect · palpate · percuss · auscultate)",
+        "Dull (Percussion: consolidation, effusion, fibrosis)",
+        "Autosomal recessive; long arm of chromosome 7 (CFTR)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Barrel chest), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (PCD inheritance).",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Steps), not Recurrent LRTI.",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Percussion), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (CF inheritance & chromosome), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: PCD inheritance",
+      "one": "Recurrent LRTI — PCD inheritance: Autosomal recessive.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m6",
+      "l": "rp",
+      "v": "In Recurrent lower respiratory tract infections (Recurrent LRTI), vascular ring posture?",
+      "o": [
+        "Hyper-res. (Percussion: pneumothorax, emphysema)",
+        "ΔF508",
+        "Meconium ileus",
+        "Neck hyperextension",
+        "35–40% fat; pancreatic enzymes before meals and snacks"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Percussion), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Most common CF mutation), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Classic newborn GI presentation of CF), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (Vascular ring posture).",
+        "Incorrect: this applies to Cystic Fibrosis (CF dietary fat target & enzyme timing), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: Vascular ring posture",
+      "one": "Recurrent LRTI — Vascular ring posture: Neck hyperextension.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m7",
+      "l": "rp",
+      "v": "What is the key threshold or parameter for Pneumonias in Recurrent LRTI?",
+      "o": [
+        "2 / 12 mo — = recurrent",
+        "Hyponatremic, hypochloremic metabolic alkalosis",
+        "Positive >60 mEq/L; borderline 40–60 mEq/L",
+        "1/2,000 (Incidence: European live births)",
+        "35–40% (Fat calories: high-energy diet)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Recurrent LRTI (What is the key threshold or parameter for Pneumonias in Recurrent LRTI).",
+        "Incorrect: this applies to Cystic Fibrosis (Electrolyte disturbance in CF sweat loss), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Sweat chloride positive vs borderline cutoffs), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Incidence), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Fat calories), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: What is the key threshold or parameter for Pneumonias in Recurrent LRTI",
+      "one": "Recurrent LRTI — What is the key threshold or parameter for Pneumonias in Recurrent LRTI: 2 / 12 mo — = recurrent.",
+      "src": "mat"
+    },
+    {
+      "id": "rp_m8",
+      "l": "rp",
+      "v": "What is the key threshold or parameter for Any time in Recurrent LRTI?",
+      "o": [
+        ">60 (Sweat Cl⁻: mEq/L positive (40–60 borderline))",
+        "A D E K (Vitamins: + pancreatic enzymes & NaCl)",
+        "3 — CXR clears between",
+        "Admit, <3 mo, fever >39, WBC >15k, complications",
+        "Pneumatocele, empyema, pneumothorax"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Sweat Cl⁻), not Recurrent LRTI.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Vitamins), not Recurrent LRTI.",
+        "Correct: directly matches Recurrent LRTI (What is the key threshold or parameter for Any time in Recurrent LRTI).",
+        "Incorrect: this applies to Pneumonia (CAP) (CXR triggers), not Recurrent LRTI.",
+        "Incorrect: this applies to Pneumonia (CAP) (Staph lung signs), not Recurrent LRTI."
+      ],
+      "g": "Recurrent LRTI: What is the key threshold or parameter for Any time in Recurrent LRTI",
+      "one": "Recurrent LRTI — What is the key threshold or parameter for Any time in Recurrent LRTI: 3 — CXR clears between.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w5",
+      "l": "rp",
+      "q": "A 3-year-old boy presents with high fever and cough for 2 days, bilateral lung crackles, SpO₂ 90%, and RR 60/min. (1) What is the most probable acute diagnosis? (2) Which laboratory tests help distinguish viral from bacterial pneumonia? (3) If his parents report this is his 3rd radiologically confirmed pneumonia in the past 12 months, list 4 differential diagnoses to investigate.",
+      "a": "(1) Severe acute bronchopneumonia. (2) CBC with differential (leukocytosis/neutrophilia vs. normal/lymphocytosis), CRP, ESR, procalcitonin, and blood culture (supportive, though clinical picture/CXR remain primary). (3) Foreign body aspiration (rigid bronchoscopy even if CXR is normal), cystic fibrosis (sweat chloride >60 mEq/L), primary ciliary dyskinesia / Kartagener syndrome, primary immunodeficiency (XLA, CVID, CGD), GERD/swallowing aspiration, or congenital airway/vascular ring anomaly."
+    }
+  ]
+}

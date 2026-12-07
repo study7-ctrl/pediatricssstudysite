@@ -1,0 +1,434 @@
+{
+  "lesson": {
+    "id": "nr",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 3,
+    "sn": "Resuscitation",
+    "c": "#7a46c9",
+    "see": [
+      [
+        "ne",
+        "Newborn exam"
+      ],
+      [
+        "rdn",
+        "RD in Newborn"
+      ]
+    ],
+    "n": "Neonatal resuscitation",
+    "kn": [
+      [
+        "~10%",
+        "Need help",
+        "to start breathing"
+      ],
+      [
+        "<100",
+        "HR → PPV",
+        "40–60 breaths/min"
+      ],
+      [
+        "<60",
+        "HR → compressions",
+        "3:1, 90 + 30/min"
+      ],
+      [
+        "0.01–0.03",
+        "Epinephrine",
+        "mg/kg IV, 1:10,000"
+      ],
+      [
+        "10",
+        "mL/kg",
+        "volume expansion"
+      ],
+      [
+        "85–95%",
+        "SpO₂ at 10 min",
+        "target"
+      ]
+    ],
+    "o": "Run the resuscitation ladder: which step at which heart rate.",
+    "a": "Analogy: an escalation ladder. Climb a rung only when the heart rate shows the lower rung failed. Most bradycardia is a lung problem, so fix ventilation first.",
+    "one": [
+      "*~10% of newborns need help to breathe; <1% need extensive resuscitation",
+      "*Routine care if ALL yes: term? clear fluid? breathing/crying? good tone",
+      "*Golden minute (~60 s): warm, clear airway if needed, dry, stimulate, sniffing position",
+      "*Apnea/gasping or HR <100 → PPV 40–60/min",
+      "*HR <60 → compressions + PPV, 3:1 (90 + 30/min), two thumbs, depth 1/3 AP diameter",
+      "*Still HR <60 after 30–60 s → epinephrine IV 0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000); ET 0.05–0.1 mg/kg",
+      "*Best sign of response: rising heart rate",
+      "Skin color is a poor SpO₂ guide; targets 60–65% at 1 min → 85–95% at 10 min",
+      "No routine suctioning: only for obstruction or when PPV needed",
+      "Volume 10 mL/kg isotonic crystalloid if blood loss suspected; slow in preterm (IVH)",
+      "MR SOPA: Mask, Reposition, Suction, Open mouth, Pressure up, Alternative airway",
+      "Don’t start with 100% O₂; titrate to SpO₂ (air if no blender)"
+    ],
+    "tr": [
+      "Tempting wrong answer: epinephrine before ventilation is effective.",
+      "Look-alike cut-offs: HR <100 → PPV; HR <60 → add compressions.",
+      "Acrocyanosis + normal SpO₂ = no intervention."
+    ],
+    "cf": [
+      "🚩 Lecture defines term as 38–42 wk (usual is 37–42). Know both.",
+      "🚩 Written case (HR 50 after PPV): check chest rise (MR SOPA) first, then compressions per lecture (HR <60)."
+    ],
+    "ck": [
+      [
+        "HR cut-off for compressions?",
+        "<60 bpm despite ventilation"
+      ],
+      [
+        "Compression:breath ratio and rate?",
+        "3:1; 90 compressions + 30 breaths/min"
+      ]
+    ],
+    "at": [
+      [
+        "Neonatal ‘Sniffing’ Airway Position",
+        "Neutral or slightly extended neck (‘sniffing dog’ position) opens the posterior pharynx without hyperextending or flexing the trachea.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237a46c9%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237a46c9%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237a46c9%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%237a46c9%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EAIRWAY%20ALIGNMENT%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%8C%AC%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ENeonatal%20%E2%80%98Sniffing%20Dog%E2%80%99%20Airway%20Position%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ENeutral/slightly%20extended%20neck%20during%20Golden%20Minute%20PPV%3C/text%3E%3C/svg%3E",
+        "Proper head/neck alignment during the Golden Minute before bag-mask PPV. Name this position & the 6 corrective PPV steps (MR SOPA)."
+      ],
+      [
+        "Two-Thumb Encircling Chest Compressions",
+        "Two thumbs on lower third of sternum, hands encircling thorax, 1/3 AP depth, 3:1 ratio (90 compressions + 30 breaths/min) when HR <60 bpm.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237a46c9%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237a46c9%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237a46c9%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%237a46c9%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ENEONATAL%20CPR%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%AB%80%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ETwo-Thumb%20Encircling%20Chest%20Compressions%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EHR%20%26lt%3B60%20bpm%20%C2%B7%203%3A1%20ratio%20%2890%20compressions%20%2B%2030%20breaths/min%29%3C/text%3E%3C/svg%3E",
+        "Resuscitation technique started when HR remains <60 bpm after 30 s of effective PPV. Name the method, ratio, and next drug if HR stays <60."
+      ]
+    ],
+    "mc": [
+      [
+        "The HR escalation ladder",
+        [
+          "Assess: term, clear, breathing, tone",
+          "Golden minute: warm, dry, stimulate, position",
+          "Apnea/gasping or HR <100 → PPV",
+          "HR <60 → compressions 3:1 + PPV",
+          "Still <60 after 30–60 s → epinephrine ± volume"
+        ],
+        2,
+        "Effective ventilation fixes most bradycardia. If HR won’t rise, run MR SOPA."
+      ]
+    ],
+    "lk": [
+      [
+        "Intervention triggers",
+        [
+          "Finding",
+          "Action"
+        ],
+        [
+          [
+            "Secretions",
+            "Suction"
+          ],
+          [
+            "Apnea / gasping",
+            "PPV"
+          ],
+          [
+            "Labored breathing / low SpO₂",
+            "O₂ or CPAP"
+          ],
+          [
+            "HR <100",
+            "PPV"
+          ],
+          [
+            "HR <60",
+            "Compressions + PPV"
+          ],
+          [
+            "Persistent HR <60",
+            "Epinephrine"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "% newborns needing breathing help?",
+        "~10% (<1% extensive)"
+      ],
+      [
+        "4 routine-care questions?",
+        "Term, clear fluid, breathing/crying, good tone"
+      ],
+      [
+        "PPV rate?",
+        "40–60 per min"
+      ],
+      [
+        "Compression ratio/rate?",
+        "3:1; 120 events/min (90 + 30)"
+      ],
+      [
+        "When to give epinephrine?",
+        "HR <60 after compressions + ventilation"
+      ],
+      [
+        "Epinephrine IV dose?",
+        "0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000)"
+      ],
+      [
+        "Volume expansion dose?",
+        "10 mL/kg isotonic crystalloid"
+      ],
+      [
+        "MR SOPA?",
+        "Mask, Reposition, Suction, Open mouth, Pressure, Alternative airway"
+      ]
+    ],
+    "rp": [
+      "Slide: most sensitive indicator of successful response = increased heart rate.",
+      "golden minute · sniffing · MR SOPA · 3:1 · acrocyanosis",
+      "🧠 Invented: HR 100 → Breathe; HR 60 → Beat; still 60 → Drug."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neonatal resuscitation ; cardiopulmonary resuscitation & emergency cardiovascular care\n1. Definitions & 2. Epidemiology\n• Newly born = at time of birth | Newborn = within hours | Neonate = first 30 days | Preterm = <37 wks | Term = 38-42 wks | Post-term = >42 wks.\n• 10% need help starting to breathe; <1% need extensive resuscitation.\n\n5. Initial Assessment & 6. The Golden Minute\n• Ask: Term gestation? Breathing/crying? Good tone? Clear amniotic fluid?\n• If YES → Routine care (Warmth, dry, skin-to-skin, assess).\n• If NO → First 60 seconds (Golden Minute): Warm, dry, stimulate, clear airway, position head (\"sniffing dog\" position), assess HR & respirations.\n\n7. PPV & 8. Targeted SpO₂ After Birth\n• PPV Indications: HR <100 bpm, apnea, gasping | Rate: 40-60 breaths/min | Start with room air, probe on right hand (pre-ductal).\n• Targeted SpO₂: 1 min (60-65%), 2 min (65-70%), 3 min (70-75%), 4 min (75-80%), 5 min (80-85%), 10 min (85-95%).\n\n9. HR-Based Intervention & 10. Chest Compressions\n• HR <100 bpm → Start PPV\n• HR <60 bpm after 30 sec PPV → Start chest compressions + PPV (Ratio 3:1; 120 events/min = 90 compressions + 30 ventilations; depth 1/3 AP diameter; two-thumb encircling hands)\n• Persistent HR <60 bpm → Epinephrine (IV: 0.01-0.03 mg/kg of 1:10,000; ET: 0.05-0.1 mg/kg)\n\n12. MR SOPA (When PPV Fails) & 13–16. Special Situations\n• M: Mask adjustment | R: Reposition airway | S: Suction mouth and nose | O: Open mouth | P: Pressure increase (5-10 cmH₂O increments, max PIP 40) | A: Alternative airway (ETT or LMA).\n• Volume expansion: 10 mL/kg isotonic crystalloid for shock/blood loss (caution in preterms: IVH risk).\n• Meconium-Stained Amniotic Fluid: Vigorous → routine care; Non-vigorous → standard resuscitation (no routine intubation/suction).\n• Apgar Score: 1 & 5 min; if <7 at 5 min → repeat every 5 min up to 20 min."
+  },
+  "questions": [
+    {
+      "id": "q5",
+      "l": "nr",
+      "v": "During newborn resuscitation, ventilation via ETT is adequate and compressions are running for HR <60. After 60 seconds HR has not risen. Next step?",
+      "o": [
+        "Start IV normal saline infusion",
+        "Stimulate newborn",
+        "Administer epinephrine",
+        "Discontinue chest compressions",
+        "Start dopamine infusion"
+      ],
+      "a": 2,
+      "r": [
+        "Volume is considered only for suspected blood loss, after epinephrine.",
+        "Stimulation comes in the first minute.",
+        "Right: HR <60 after 30–60 s of ventilation + compressions → epinephrine.",
+        "Stopping removes perfusion support.",
+        "Not in the lecture algorithm."
+      ],
+      "g": "Last rung of the ladder",
+      "one": "HR <60 despite compressions + PPV → epinephrine.",
+      "src": "bank"
+    },
+    {
+      "id": "q6",
+      "l": "nr",
+      "v": "A term newborn is gasping with HR 50. After PPV, HR is 55. Next step? (🚩 assumes chest rise is confirmed)",
+      "o": [
+        "Give IV adrenaline",
+        "Continue PPV and start chest compressions",
+        "Continue PPV only",
+        "Stop PPV, start compressions",
+        "Give adrenaline, compressions and PPV all at once"
+      ],
+      "a": 1,
+      "r": [
+        "Epinephrine only after compressions + ventilation.",
+        "Right: HR <60 → compressions with PPV.",
+        "HR <60 needs compressions added.",
+        "Compressions are given WITH ventilation, never instead.",
+        "Too early; sequential, not simultaneous."
+      ],
+      "g": "HR cut-offs 100 vs 60",
+      "one": "HR <60: PPV + compressions together.",
+      "src": "bank"
+    },
+    {
+      "id": "nr_b1",
+      "l": "nr",
+      "v": "During resuscitation of a newborn, you've established adequate ventilation with endotracheal tube and your colleague has begun chest compressions for heart rate under 60 bpm. Nevertheless, after 60 seconds, heart rate has not increased. Most appropriate next step?",
+      "o": [
+        "Start dopamine infusion",
+        "Start IV normal saline infusion",
+        "Discontinue chest compressions",
+        "Stimulate newborn",
+        "Administer epinephrine"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Resuscitation): 'Start dopamine infusion' matches the diagnostic/management criterion in Neonatal resuscitation.",
+        "Incorrect here: 'Start IV normal saline infusion' applies to a different clinical situation or entity rather than this Resuscitation criterion.",
+        "Incorrect here: 'Discontinue chest compressions' applies to a different clinical situation or entity rather than this Resuscitation criterion.",
+        "Incorrect here: 'Stimulate newborn' applies to a different clinical situation or entity rather than this Resuscitation criterion.",
+        "Incorrect here: 'Administer epinephrine' applies to a different clinical situation or entity rather than this Resuscitation criterion."
+      ],
+      "g": "Resuscitation past-paper application",
+      "one": "Resuscitation: Start dopamine infusion.",
+      "src": "bank"
+    },
+    {
+      "id": "nr_m1",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), hR cut-off for compressions?",
+      "o": [
+        "Cataract, retinoblastoma, coloboma",
+        "~3 months",
+        "<60 bpm despite ventilation",
+        "Cephalohematoma",
+        "120–130 (Normal HR: bpm; >160 persistent = investigate)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Red reflex absent: think), not Resuscitation.",
+        "Incorrect: this applies to Newborn exam (Moro reflex disappears), not Resuscitation.",
+        "Correct: directly matches Resuscitation (HR cut-off for compressions).",
+        "Incorrect: this applies to Newborn exam (Which scalp swelling does NOT cross sutures), not Resuscitation.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for Normal HR), not Resuscitation."
+      ],
+      "g": "Resuscitation: HR cut-off for compressions",
+      "one": "Resuscitation — HR cut-off for compressions: <60 bpm despite ventilation.",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m2",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), compression:breath ratio and rate?",
+      "o": [
+        "Glaucoma until proven otherwise",
+        "3 mo (Moro lasts: incomplete = neuro defect)",
+        "2 + 1 (Cord vessels: arteries + vein)",
+        "Staph. epidermidis (+ Pseudomonas, Klebsiella)",
+        "3:1; 90 compressions + 30 breaths/min"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Cloudy cornea means), not Resuscitation.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for Moro lasts), not Resuscitation.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for Cord vessels), not Resuscitation.",
+        "Incorrect: this applies to Neonatal sepsis (Top nosocomial pathogen), not Resuscitation.",
+        "Correct: directly matches Resuscitation (Compression:breath ratio and rate)."
+      ],
+      "g": "Resuscitation: Compression:breath ratio and rate",
+      "one": "Resuscitation — Compression:breath ratio and rate: 3:1; 90 compressions + 30 breaths/min.",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m3",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), % newborns needing breathing help?",
+      "o": [
+        "Early: birth–day 6; Late: ≥7 days",
+        "~10% (<1% extensive)",
+        "Neutropenia (and I:T ratio >0.2)",
+        "≥2 weeks Gram+; ≥3 weeks Gram−",
+        "2 weeks Gram+; 3 weeks Gram−"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Early vs late-onset cutoff), not Resuscitation.",
+        "Correct: directly matches Resuscitation (% newborns needing breathing help).",
+        "Incorrect: this applies to Neonatal sepsis (Best hematologic predictor of sepsis), not Resuscitation.",
+        "Incorrect: this applies to Neonatal sepsis (Gram+ vs Gram− meningitis duration), not Resuscitation.",
+        "Incorrect: this applies to Neonatal sepsis (Minimum meningitis antibiotic duration), not Resuscitation."
+      ],
+      "g": "Resuscitation: % newborns needing breathing help",
+      "one": "Resuscitation — % newborns needing breathing help: ~10% (<1% extensive).",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m4",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), 4 routine-care questions?",
+      "o": [
+        "≥18 hours",
+        "0–6 d (Early-onset: vertical; respiratory)",
+        "I:T >0.2 (Neutrophil ratio: strong sepsis clue)",
+        "Term, clear fluid, breathing/crying, good tone",
+        "Lecithin (Type II pneumocytes)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (PROM risk cutoff), not Resuscitation.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Early-onset), not Resuscitation.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Neutrophil ratio), not Resuscitation.",
+        "Correct: directly matches Resuscitation (4 routine-care questions).",
+        "Incorrect: this applies to RD in Newborn (Main phospholipid in surfactant), not Resuscitation."
+      ],
+      "g": "Resuscitation: 4 routine-care questions",
+      "one": "Resuscitation — 4 routine-care questions: Term, clear fluid, breathing/crying, good tone.",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m5",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), pPV rate?",
+      "o": [
+        "40–60 per min",
+        "Amp+Gent (Empiric Rx: or Amp + Cefotaxime)",
+        "Antenatal steroids",
+        "Elective C-section without labor",
+        "Inhaled nitric oxide (iNO), sildenafil"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Resuscitation (PPV rate).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Empiric Rx), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (Key prevention for preterm RDS), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (TTN biggest delivery risk factor), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (PPHN specific vasodilators), not Resuscitation."
+      ],
+      "g": "Resuscitation: PPV rate",
+      "one": "Resuscitation — PPV rate: 40–60 per min.",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m6",
+      "l": "nr",
+      "v": "In Neonatal resuscitation (Resuscitation), compression ratio/rate?",
+      "o": [
+        "Check-valve obstruction + surfactant inactivation + PPHN",
+        "Antenatal corticosteroids",
+        "3:1; 120 events/min (90 + 30)",
+        "12 h (TTN: improves rapidly)",
+        "iNO (PPHN Rx: pulmonary vasodilator)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (MAS mechanism), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (Which drug before birth prevents RDS), not Resuscitation.",
+        "Correct: directly matches Resuscitation (Compression ratio/rate).",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for TTN), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for PPHN Rx), not Resuscitation."
+      ],
+      "g": "Resuscitation: Compression ratio/rate",
+      "one": "Resuscitation — Compression ratio/rate: 3:1; 120 events/min (90 + 30).",
+      "src": "mat"
+    },
+    {
+      "id": "nr_m7",
+      "l": "nr",
+      "v": "When to give epinephrine?",
+      "o": [
+        "1–3 d (RDS peak: then diuretic phase)",
+        "Pre–Post (SpO₂ gap: R→L ductal shunt)",
+        "420–460 nm (blue light)",
+        "Basal ganglia (athetosis, upward gaze palsy, SNHL)",
+        "HR <60 after compressions + ventilation"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (Key benchmark for RDS peak), not Resuscitation.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for SpO₂ gap), not Resuscitation.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Phototherapy light wavelength), not Resuscitation.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Chronically affected brain area in kernicterus), not Resuscitation.",
+        "Correct: directly matches Resuscitation (When to give epinephrine)."
+      ],
+      "g": "Resuscitation: When to give epinephrine",
+      "one": "Resuscitation — When to give epinephrine: HR <60 after compressions + ventilation.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w4",
+      "l": "nr",
+      "q": "A 32+5 week preterm newborn is apneic and limp at birth despite drying and stimulation. After 30 seconds of effective face-mask PPV, there are no spontaneous respirations and HR is 50/min. (1) What is your immediate next step? (2) After another 30 seconds, HR remains 50/min: what medication and dose do you administer? (3) Once HR recovers to 120/min, the baby develops grunting and retractions: list 4 causes of respiratory distress in preterm infants.",
+      "a": "(1) Verify ventilation effectiveness (MR SOPA), consider endotracheal intubation, and immediately begin coordinated chest compressions + PPV at a 3:1 ratio (90 compressions + 30 breaths/min = 120 events/min, two-thumb encircling technique, 1/3 AP depth) with 100% O₂. (2) IV Epinephrine 0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000 solution) via umbilical venous catheter (or 0.05–0.1 mg/kg via ETT); evaluate for hypovolemia (10 mL/kg saline) or pneumothorax. (3) Respiratory distress syndrome (surfactant deficiency), transient tachypnea of the newborn (TTN), early-onset neonatal pneumonia/sepsis (GBS/E. coli), pneumothorax, PDA/CHD, or pulmonary hemorrhage."
+    }
+  ]
+}

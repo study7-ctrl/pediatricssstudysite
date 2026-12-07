@@ -1,0 +1,422 @@
+{
+  "lesson": {
+    "id": "imm",
+    "s": "fun",
+    "dr": "bank",
+    "dn": 1,
+    "sn": "Immunodeficiency",
+    "c": "#7a3fb5",
+    "src": "⚠️ supplemental",
+    "n": "Primary immunodeficiency",
+    "kn": [
+      [
+        "≥2",
+        "Pneumonias",
+        "per year = red flag"
+      ],
+      [
+        "≥2",
+        "Serious sinus infections",
+        "per year"
+      ],
+      [
+        "5–6 mo",
+        "B-cell onset",
+        "maternal IgG wanes"
+      ],
+      [
+        "IVIG",
+        "XLA and CVID",
+        "replacement"
+      ],
+      [
+        "No live",
+        "SCID / immunodeficiency",
+        "vaccines"
+      ],
+      [
+        "1 mo",
+        "Cord not off",
+        "think LAD-1"
+      ]
+    ],
+    "o": "Spot the red flags, tell B-cell from T-cell from phagocyte defects, and match each disease to its treatment.",
+    "a": "Analogy: the immune system is a security team. B cells make guards (antibodies), T cells are commanders, phagocytes are cleanup crew, complement is the alarm. Whoever is missing decides which burglars get in.",
+    "see": [
+      [
+        "rp",
+        "Recurrent LRTI"
+      ],
+      [
+        "ns",
+        "Nephrotic (infections)"
+      ]
+    ],
+    "one": [
+      "*Lecture classification (Dr Arzu, recurrent pneumonia): antibody defects (XLA, IgG-subclass, selective IgA) · cellular (DiGeorge, cartilage-hair hypoplasia) · combined · acquired (HIV, malignancy, immunosuppressants) · phagocyte (cyclic/congenital neutropenia, hyper-IgE, CGD) · complement · sickle cell · post-splenectomy^",
+      "*Red flags: ≥2 pneumonias/yr, ≥2 serious sinus infections/yr, failure to thrive, deep abscesses, thrush after age 1, IV antibiotics needed, family history",
+      "*B-cell defects: sinopulmonary infections with encapsulated bacteria, starting after 5–6 months",
+      "*T-cell defects: viral, fungal, mycobacterial infections, earlier onset, fatal reactions to live vaccines/BCG",
+      "*B-cell diseases: XLA (Bruton), CVID, IgA deficiency, IgG-subclass deficiency, transient hypogammaglobulinemia. DiGeorge is NOT B-cell",
+      "*XLA and CVID: treat with IVIG",
+      "*SCID: T + B loss, severe infections, FTT, diarrhea, candidiasis; stem-cell transplant; live vaccines contraindicated",
+      "Live vaccines must not be given to immunosuppressed children^",
+      "DiGeorge: 22q11.2, heart defect, thymic hypoplasia, hypocalcemia",
+      "Wiskott-Aldrich: X-linked; eczema, thrombocytopenia, infections",
+      "IgA deficiency: commonest primary immunodeficiency; may react to IgA-containing blood products",
+      "Delayed cord separation → leukocyte adhesion deficiency (CD18)",
+      "CGD: NADPH oxidase defect, catalase-positive infections; NBT/DHR test",
+      "Lab work-up: Ig levels, IgG subclasses, CD19/CD20, neutrophil count, specific antibody titers"
+    ],
+    "tr": [
+      "Tempting wrong answer: DiGeorge as a B-cell disease. It is a thymus/T-cell defect.",
+      "Look-alike: recurrent UTIs alone are not an immunodeficiency sign; sinopulmonary infections are."
+    ],
+    "cf": [
+      "🚩 Dr Arzu’s recurrent-pneumonia lecture covers only the classification of defects (✅). Red flags, treatments and disease details are from bank notes (⚠️)."
+    ],
+    "ck": [
+      [
+        "Why do B-cell diseases start at 5–6 months?",
+        "Maternal IgG wanes"
+      ],
+      [
+        "Which disease is NOT B-cell?",
+        "DiGeorge (T-cell)"
+      ]
+    ],
+    "at": [
+      [
+        "Wiskott-Aldrich Syndrome (Eczema + Thrombocytopenia)",
+        "X-linked recessive triad of severe eczema, micro-thrombocytopenia (petechiae/bleeding), and recurrent infections; treated with stem-cell transplant.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237a3fb5%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237a3fb5%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237a3fb5%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%237a3fb5%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EPRIMARY%20IMMUNODEFICIENCY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A7%AC%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EWiskott-Aldrich%20Syndrome%20Triad%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EX-linked%20%C2%B7%20Severe%20eczema%20%2B%20micro-thrombocytopenia%20%2B%20infections%3C/text%3E%3C/svg%3E",
+        "6-month-old boy with severe refractory eczema, petechiae (platelets 22,000), and recurrent sinopulmonary infections. Name the syndrome & definitive treatment."
+      ],
+      [
+        "Delayed Umbilical Cord Separation (>1 mo) — LAD-1",
+        "Leukocyte adhesion deficiency type 1 (CD18 defect): umbilical cord still attached at 4 weeks, marked leukocytosis, omphalitis without pus, and poor wound healing.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237a3fb5%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237a3fb5%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237a3fb5%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%237a3fb5%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EPHAGOCYTE%20DEFECT%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%BA%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EDelayed%20Cord%20Separation%20%28%26gt%3B4%20Wk%29%20%E2%80%94%20LAD-1%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ECD18%20integrin%20defect%20%C2%B7%20Marked%20leukocytosis%20without%20pus%3C/text%3E%3C/svg%3E",
+        "4-week-old term infant whose umbilical cord stump has still not separated despite no infection, accompanied by WBC 42,000/mm³. Name the defect."
+      ]
+    ],
+    "mc": [
+      [
+        "Why a B-cell defect appears at 5–6 months",
+        [
+          "Maternal IgG crosses the placenta",
+          "It protects the newborn",
+          "Maternal IgG wanes at 5–6 months",
+          "Baby cannot make its own antibody",
+          "Recurrent sinopulmonary infections"
+        ],
+        3,
+        "IVIG replaces the missing antibody."
+      ]
+    ],
+    "lk": [
+      [
+        "Which arm is missing?",
+        [
+          "Defect",
+          "Infections",
+          "Examples",
+          "Treatment"
+        ],
+        [
+          [
+            "B-cell",
+            "Sinopulmonary, encapsulated bacteria, after 5–6 mo",
+            "XLA, CVID, IgA def.",
+            "IVIG"
+          ],
+          [
+            "T-cell / combined",
+            "Viral, fungal, TB; early; live-vaccine reactions",
+            "DiGeorge, SCID, WAS",
+            "Transplant"
+          ],
+          [
+            "Phagocyte",
+            "Bacterial/fungal, abscesses, late cord",
+            "CGD, LAD, Kostmann",
+            "Antibiotics, IFN-γ, G-CSF"
+          ],
+          [
+            "Complement",
+            "Neisseria (C5–C9)",
+            "C deficiencies",
+            "Vaccines, prophylaxis"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Red-flag pneumonias?",
+        "≥2 in one year"
+      ],
+      [
+        "B-cell onset and why?",
+        "After 5–6 months; maternal IgG wanes"
+      ],
+      [
+        "T-cell infections?",
+        "Viral, fungal, mycobacterial; fatal live-vaccine reactions"
+      ],
+      [
+        "XLA / CVID treatment?",
+        "IVIG"
+      ],
+      [
+        "Not a B-cell disease?",
+        "DiGeorge"
+      ],
+      [
+        "Late cord separation?",
+        "LAD-1 (CD18)"
+      ]
+    ],
+    "rp": [
+      "No lecture file for this lesson, so I can’t report professor emphasis. Past-paper pattern: B vs T classification, red flags, treatment matching.",
+      "XLA · CVID · SCID · DiGeorge · CGD · LAD · IVIG",
+      "🧠 Invented: B = Bacteria in lungs and sinuses; T = Troublesome viruses, fungi, TB."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Immune deficiency\n1. Definition & 2. Clinical Red Flags (10 Warning Signs)\n• Primary (PID): Genetic/congenital (XLA, SCID) | Secondary: Acquired (HIV, chemotherapy, malnutrition).\n• Red Flags: ≥8 new ear infections/yr, ≥2 serious sinus infections/yr, ≥2 months on antibiotics with little effect, ≥2 pneumonias/yr, failure to thrive, recurrent deep skin/organ abscesses, persistent thrush >1 yr, need for IV antibiotics, ≥2 deep-seated infections, family history of PID.\n\n3–5. Infection Patterns, Exam Clues & Age of Onset\n• B-cell or complement deficiency: Encapsulated bacteria (S. pneumo, H. flu), Giardia; onset >6 months (maternal IgG wanes); no tonsils/lymph nodes (XLA).\n• T-cell dysfunction: Viruses (CMV, HSV, VZV), fungi, PCP, mycobacteria, chronic thrush, fatal live-vaccine reactions; onset 0-6 months (SCID, DiGeorge).\n• Late complement (C5-C9): Neisseria infections.\n• Eczema + thrombocytopenia: Wiskott-Aldrich | Telangiectasia + ataxia: Ataxia-telangiectasia | Delayed cord separation: LAD-1 (CD18).\n\n7. Categorizing PIDs & 8. Management\n• Antibody Deficiency (B-cell): XLA (Bruton, Btk def, boys, absent CD19 B-cells), CVID (>2 yrs, ↓ IgG/IgA/IgM, normal B-cell count), IgA Deficiency (<10 mg/dL, commonest PID) → Rx: IVIG, prophylactic antibiotics.\n• T-cell/Combined: SCID (absent T-cells → HSCT, avoid live vaccines), DiGeorge (22q11.2, thymic aplasia, hypocalcemia, CHD).\n• Phagocytic Defects: CGD (catalase-positive abscesses, abnormal DHR/NBT → Abx, antifungals, IFN-γ, HSCT), LAD (delayed cord separation)."
+  },
+  "questions": [
+    {
+      "id": "q14",
+      "l": "imm",
+      "v": "Which of the following is NOT a B-cell immune deficiency disease?",
+      "o": [
+        "Common variable immune deficiency",
+        "Transient hypogammaglobulinemia",
+        "IgG subclass deficiency",
+        "DiGeorge syndrome",
+        "Bruton disease"
+      ],
+      "a": 3,
+      "r": [
+        "Antibody failure, B-cell.",
+        "Temporary low antibody, B-cell.",
+        "Antibody subclass defect, B-cell.",
+        "Right: thymic hypoplasia, T-cell defect.",
+        "XLA: absent B cells."
+      ],
+      "g": "B vs T classification",
+      "one": "DiGeorge = T-cell (22q11.2).",
+      "src": "bank"
+    },
+    {
+      "id": "q15",
+      "l": "imm",
+      "v": "Which immune deficiency is correctly matched to its treatment?",
+      "o": [
+        "Selective IgA deficiency: bone marrow transplant",
+        "Wiskott-Aldrich: treat infections as needed",
+        "CVID: systemic steroids",
+        "X-linked agammaglobulinemia: IVIG",
+        "DiGeorge: thyroid transplant"
+      ],
+      "a": 3,
+      "r": [
+        "IgA deficiency is mostly supportive.",
+        "WAS needs stem-cell transplant.",
+        "CVID needs IVIG.",
+        "Right: replace the missing antibody.",
+        "DiGeorge: calcium, cardiac surgery, thymus."
+      ],
+      "g": "Treatment matching",
+      "one": "XLA/CVID → IVIG; SCID/WAS → transplant.",
+      "src": "bank"
+    },
+    {
+      "id": "q16",
+      "l": "imm",
+      "v": "A 4-week-old, term, breastfed, healthy infant still has an intact umbilical cord. Which diagnosis should you worry about?",
+      "o": [
+        "Wiskott-Aldrich syndrome",
+        "X-linked agammaglobulinemia",
+        "Leukocyte adhesion deficiency 1",
+        "Chronic granulomatous disease",
+        "SCID"
+      ],
+      "a": 2,
+      "r": [
+        "Eczema, low platelets; cord normal.",
+        "Infections start after 5–6 months.",
+        "Right: CD18 defect delays cord separation.",
+        "Catalase-positive infections, cord normal.",
+        "Early severe infections, cord normal."
+      ],
+      "g": "Clue-to-disease matching",
+      "one": "Late cord separation = LAD-1.",
+      "src": "bank"
+    },
+    {
+      "id": "imm_b1",
+      "l": "imm",
+      "v": "A 4-week old, ex 39-week infant born via SVD with no prenatal risk factors, discharged at 2 days, solely breastfeeding. At one-month well child visit, umbilical cord has not fallen off and appears intact. Based on this finding, what diagnosis are you concerned for?",
+      "o": [
+        "Wiskott-Aldrich syndrome",
+        "X-linked Agammaglobulinemia",
+        "Leukocyte adhesion deficiency 1",
+        "Chronic Granulomatous Disease",
+        "Severe Combined Immunodeficiency (SCID)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Wiskott-Aldrich syndrome' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Correct (Immunodeficiency): 'X-linked Agammaglobulinemia' matches the diagnostic/management criterion in Primary immunodeficiency.",
+        "Incorrect here: 'Leukocyte adhesion deficiency 1' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'Chronic Granulomatous Disease' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'Severe Combined Immunodeficiency (SCID)' applies to a different clinical situation or entity rather than this Immunodeficiency criterion."
+      ],
+      "g": "Immunodeficiency past-paper application",
+      "one": "Immunodeficiency: X-linked Agammaglobulinemia.",
+      "src": "bank"
+    },
+    {
+      "id": "imm_b2",
+      "l": "imm",
+      "v": "Which one of the following is not a sign for probable immune deficiency disease?",
+      "o": [
+        "Family history of primary immune deficiency",
+        "Unexpected complications and manifestations during infection",
+        "Recurrent urinary tract infections",
+        "Infections with unexpected or low-virulent microorganisms",
+        "Recurrent severe and persistent sino-pulmonary infections"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Family history of primary immune deficiency' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Correct (Immunodeficiency): 'Unexpected complications and manifestations during infection' matches the diagnostic/management criterion in Primary immunodeficiency.",
+        "Incorrect here: 'Recurrent urinary tract infections' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'Infections with unexpected or low-virulent microorganisms' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'Recurrent severe and persistent sino-pulmonary infections' applies to a different clinical situation or entity rather than this Immunodeficiency criterion."
+      ],
+      "g": "Immunodeficiency past-paper application",
+      "one": "Immunodeficiency: Unexpected complications and manifestations during infection.",
+      "src": "bank"
+    },
+    {
+      "id": "imm_b3",
+      "l": "imm",
+      "v": "Which one of the following is not a B-cell immune deficiency disease?",
+      "o": [
+        "Common variable immune deficiency",
+        "Transient Hypogammaglobulinemia",
+        "IgG subclass deficiency",
+        "Di-George Syndrome",
+        "Bruton's disease"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Common variable immune deficiency' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'Transient Hypogammaglobulinemia' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'IgG subclass deficiency' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Correct (Immunodeficiency): 'Di-George Syndrome' matches the diagnostic/management criterion in Primary immunodeficiency.",
+        "Incorrect here: 'Bruton's disease' applies to a different clinical situation or entity rather than this Immunodeficiency criterion."
+      ],
+      "g": "Immunodeficiency past-paper application",
+      "one": "Immunodeficiency: Di-George Syndrome.",
+      "src": "bank"
+    },
+    {
+      "id": "imm_b4",
+      "l": "imm",
+      "v": "Which of the following immune deficiencies is correctly matched to its treatment?",
+      "o": [
+        "Selective IgA deficiency: bone marrow transplant",
+        "Wiskott-Aldrich syndrome: treat infections as needed",
+        "CVID: systemic steroids",
+        "X-linked agammaglobulinemia: IVIG",
+        "DiGeorge syndrome: thyroid transplant"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Selective IgA deficiency: bone marrow transplant' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Correct (Immunodeficiency): 'Wiskott-Aldrich syndrome: treat infections as needed' matches the diagnostic/management criterion in Primary immunodeficiency.",
+        "Incorrect here: 'CVID: systemic steroids' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'X-linked agammaglobulinemia: IVIG' applies to a different clinical situation or entity rather than this Immunodeficiency criterion.",
+        "Incorrect here: 'DiGeorge syndrome: thyroid transplant' applies to a different clinical situation or entity rather than this Immunodeficiency criterion."
+      ],
+      "g": "Immunodeficiency past-paper application",
+      "one": "Immunodeficiency: Wiskott-Aldrich syndrome: treat infections as needed.",
+      "src": "bank"
+    },
+    {
+      "id": "imm_m1",
+      "l": "imm",
+      "v": "Why do B-cell diseases start at 5–6 months?",
+      "o": [
+        "Serum sickness, SLE, PSGN, HSP",
+        "Epinephrine IM, 0.01 mg/kg",
+        "0.01 (mg/kg: max 0.5 mg, thigh)",
+        "Type I (IgE: anaphylaxis)",
+        "Maternal IgG wanes"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Anaphylaxis (Type III examples), not Immunodeficiency.",
+        "Incorrect: this applies to Anaphylaxis (First drug and route), not Immunodeficiency.",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for mg/kg), not Immunodeficiency.",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for IgE), not Immunodeficiency.",
+        "Correct: directly matches Immunodeficiency (Why do B-cell diseases start at 5–6 months)."
+      ],
+      "g": "Immunodeficiency: Why do B-cell diseases start at 5–6 months",
+      "one": "Immunodeficiency — Why do B-cell diseases start at 5–6 months: Maternal IgG wanes.",
+      "src": "mat"
+    },
+    {
+      "id": "imm_m2",
+      "l": "imm",
+      "v": "Which disease is NOT B-cell?",
+      "o": [
+        "≥2 (Organ systems: clinical diagnosis)",
+        "DiGeorge (T-cell)",
+        "Type III (Immune complex: serum sickness, PSGN)",
+        "Mild illness, antibiotics, allergy, prematurity, malnutrition",
+        "Anterolateral thigh"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for Organ systems), not Immunodeficiency.",
+        "Correct: directly matches Immunodeficiency (Which disease is NOT B-cell).",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for Immune complex), not Immunodeficiency.",
+        "Incorrect: this applies to Vaccinations (Not contraindications), not Immunodeficiency.",
+        "Incorrect: this applies to Vaccinations (Needle site infants), not Immunodeficiency."
+      ],
+      "g": "Immunodeficiency: Which disease is NOT B-cell",
+      "one": "Immunodeficiency — Which disease is NOT B-cell: DiGeorge (T-cell).",
+      "src": "mat"
+    },
+    {
+      "id": "imm_m3",
+      "l": "imm",
+      "v": "In Primary immunodeficiency (Immunodeficiency), red-flag pneumonias?",
+      "o": [
+        "Within 96–120 h",
+        "Same day or ≥4 weeks",
+        "4 wk (Live vaccines: if not same day)",
+        "≥2 in one year",
+        "2 cm (Between sites: same limb)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Vaccinations (Post-exposure varicella), not Immunodeficiency.",
+        "Incorrect: this applies to Vaccinations (Live vaccine spacing), not Immunodeficiency.",
+        "Incorrect: this applies to Vaccinations (Key benchmark for Live vaccines), not Immunodeficiency.",
+        "Correct: directly matches Immunodeficiency (Red-flag pneumonias).",
+        "Incorrect: this applies to Vaccinations (Key benchmark for Between sites), not Immunodeficiency."
+      ],
+      "g": "Immunodeficiency: Red-flag pneumonias",
+      "one": "Immunodeficiency — Red-flag pneumonias: ≥2 in one year.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

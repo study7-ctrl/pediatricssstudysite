@@ -1,0 +1,460 @@
+{
+  "lesson": {
+    "id": "vasc",
+    "s": "rheum",
+    "dr": "mustafa",
+    "dn": 6,
+    "sn": "Vasculitis",
+    "c": "#b52b5b",
+    "see": [
+      [
+        "cvi",
+        "CV Infections (Kawasaki)"
+      ],
+      [
+        "nn",
+        "Nephritic (PSGN)"
+      ],
+      [
+        "htn",
+        "Hypertension"
+      ]
+    ],
+    "n": "Vasculitis in Children",
+    "kn": [
+      [
+        "CHCC 2012",
+        "Vessel-size system",
+        "large · medium · small · variable"
+      ],
+      [
+        "<50 y / >50 y",
+        "Takayasu vs GCA",
+        "granulomatous large-vessel"
+      ],
+      [
+        ">10 mmHg",
+        "Takayasu BP",
+        "limb systolic gap + pulse deficit"
+      ],
+      [
+        "No GN / ANCA−",
+        "Childhood PAN",
+        "medium arteries (vs MPA)"
+      ],
+      [
+        "≥5 d + 4/5",
+        "Kawasaki disease",
+        "IVIG 2 g/kg + aspirin"
+      ],
+      [
+        "c-PR3 / p-MPO",
+        "ANCA specificity",
+        "GPA = c-PR3 · MPA/EGPA = p-MPO"
+      ]
+    ],
+    "o": "Classify childhood vasculitis using 2012 CHCC & EULAR/PRINTO/PRES criteria, and diagnose & manage Takayasu, PAN, Kawasaki, ANCA vasculitis (GPA/MPA/EGPA), HSP, and Behçet disease.",
+    "a": "Analogy: vasculitis is vessel-wall inflammation + necrosis sorted by pipe caliber (CHCC 2012): Large pipes (Takayasu <50 y = pulseless aorta/branches), Medium pipes (PAN = bifurcating aneurysms WITHOUT GN or ANCA; Kawasaki = coronary aneurysms), Small pipes (ANCA pauci-immune GPA/MPA/EGPA vs. Immune-complex IgA/HSP), and Variable pipes of all sizes (Behçet disease).",
+    "one": [
+      "*Vasculitis = vessel-wall inflammation + necrosis causing stenosis, occlusion, aneurysm, or rupture; classified by 2012 Chapel Hill Consensus Conference (CHCC) & EULAR/PRINTO/PRES (Ankara 2008) criteria",
+      "*Large-Vessel Vasculitis (LVV): Takayasu arteritis (TAK, onset <50 y) vs Giant Cell Arteritis (GCA, >50 y, temporal/carotid). Pediatric TAK criteria: mandatory angiographic aorta/branch stenosis, occlusion, or aneurysm + ≥1 of: pulse deficit/claudication, >10 mmHg limb systolic BP difference, bruits, HTN (>95th %), or ESR >20 / ↑CRP; Rx = steroids + AZA/MMF/MTX/cyclophosphamide + revascularization",
+      "*Medium-Vessel Vasculitis (MVV): Childhood PAN & Kawasaki disease. Childhood PAN = necrotizing arteritis (circular fibrinoid necrosis) of medium/small arteries WITHOUT glomerulonephritis and ANCA-NEGATIVE (distinguishing PAN from MPA); mandatory biopsy or angiographic aneurysm/occlusion + ≥1 of skin (livedo reticularis, tender nodules, infarcts), myalgia, HTN, peripheral neuropathy, or renal vascular involvement; Rx = high-dose steroids + cyclophosphamide induction → maintenance",
+      "*Kawasaki Disease (KD): fever ≥5 days + ≥4/5 principal criteria: (1) Bilateral non-purulent bulbar conjunctivitis, (2) Oral/lip changes (red fissured lips, strawberry tongue), (3) Polymorphous non-vesicular truncal rash, (4) Extremity changes (palmar/plantar erythema, indurative edema, convalescent periungual desquamation), (5) Acute cervical LAP (>1.5 cm, usually unilateral)",
+      "*Incomplete KD protocol: fever ≥5 d + 2–3 criteria (or infant ≥7 d fever) → check CRP/ESR; if CRP ≥3.0 mg/dL and/or ESR ≥40 mm/h, check ≥3 supplemental labs (anemia, platelets ≥450k after day 7, albumin ≤3.0, ↑ALT, WBC ≥15k, urine WBC ≥10/hpf) or positive echo (LAD/RCA Z-score ≥2.5 or aneurysm)",
+      "*KD Treatment: IVIG 2 g/kg over 10–12 h + Aspirin (30–50 mg/kg/d acute anti-inflammatory → 3–5 mg/kg/d antiplatelet); IVIG-resistant → 2nd IVIG 2 g/kg, corticosteroids, infliximab (5 mg/kg), or anakinra",
+      "*Small-Vessel ANCA-Associated Vasculitis (pauci-immune crescentic GN): GPA (Wegener) = c-ANCA (anti-PR3) + necrotizing granulomas + URT/saddle nose/subglottic stenosis + pulmonary nodules/hemorrhage + GN (induction: cyclophosphamide 2 mg/kg/d + prednisolone; maintenance: azathioprine); MPA = p-ANCA (anti-MPO) + necrotizing GN + pulmonary capillaritis WITHOUT granulomas; EGPA (Churg-Strauss) = p-ANCA (anti-MPO) + asthma + eosinophilia >10% + extravascular eosinophilic granulomas",
+      "*Immune-Complex Small-Vessel Vasculitis: IgA vasculitis (Henoch-Schönlein purpura — palpable purpura on lower limbs/buttocks without thrombocytopenia + abdominal pain, arthritis/arthralgia, IgA₁ biopsy, or nephritis; 1% ESRD); Cryoglobulinemic vasculitis (HCV); Anti-C1q hypocomplementemic urticarial vasculitis",
+      "*Variable-Vessel Vasculitis (arteries & veins of ALL sizes): Behçet disease (Silk Road) = recurrent oral ulcers (≥3×/yr) + ≥2 of: recurrent genital ulcers, uveitis/retinal vasculitis, skin lesions (erythema nodosum, pseudofolliculitis), or positive pathergy test (read at 24–48 h); Cogan syndrome (interstitial keratitis + sensorineural hearing loss + aortitis)"
+    ],
+    "tr": [
+      "Tempting wrong answer: diagnosing Polyarteritis Nodosa (PAN) when a child has ANCA positivity or necrotizing glomerulonephritis. Per CHCC 2012, PAN has NO glomerulonephritis and is ANCA-NEGATIVE—necrotizing GN + MPO-ANCA classifies the child as Microscopic Polyangiitis (MPA)!",
+      "Look-alike: Takayasu arteritis (onset <50 y, aorta/subclavian/renal) vs. Giant cell arteritis (onset >50 y, temporal/carotid arteries)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What two features separate Childhood PAN from Microscopic Polyangiitis (MPA)?",
+        "PAN has NO glomerulonephritis and is ANCA-negative (renal disease is from medium-vessel renal arteritis), whereas MPA has necrotizing GN and p-ANCA (MPO)"
+      ],
+      [
+        "What are the diagnostic criteria for Behçet Disease, and when is the pathergy test read?",
+        "Recurrent oral ulcers (≥3×/yr) + ≥2 of genital ulcers, ocular lesions (uveitis), skin lesions, or positive pathergy test (read by physician at 24–48 h)"
+      ]
+    ],
+    "at": [
+      [
+        "Henoch-Schönlein Purpura (Palpable Purpura)",
+        "WIMG(\"Henoch-Schonlein_purpura.jpg\")",
+        "6-year-old boy with non-thrombocytopenic palpable purpura on the lower legs and buttocks, arthralgia, and colicky abdominal pain. Name the dominant immunoglobulin & EULAR/PRINTO/PRES criteria."
+      ],
+      [
+        "Kawasaki Disease Principal Criteria & Incomplete Algorithm",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b52b5b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b52b5b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMEDIUM-VESSEL%20VASCULITIS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%20font-size%3D%2224%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EKawasaki%20Disease%3A%20Fever%20%E2%89%A55%20d%20%2B%204/5%20Criteria%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EConjunctivitis%20%C2%B7%20Oral/Strawberry%20tongue%20%C2%B7%20Rash%20%C2%B7%20Extremity%20edema/peeling%20%C2%B7%20Cervical%20LAP%20%26gt%3B1.5%20cm%3C/text%3E%3C/svg%3E",
+        "Child with 6 days of fever, strawberry tongue, cracked lips, bilateral non-purulent conjunctivitis, and palmar erythema. Name the 1st-line IVIG dose & coronary Z-score cutoff for incomplete KD."
+      ],
+      [
+        "ANCA-Associated Vasculitis: GPA vs. MPA vs. EGPA",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b52b5b%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b52b5b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b52b5b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ESMALL-VESSEL%20VASCULITIS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%AC%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EANCA%20Small-Vessel%20Vasculitis%20Differentiation%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EGPA%3A%20c-ANCA%20%28PR3%29%20%2B%20granulomas%20%C2%B7%20MPA%3A%20p-ANCA%20%28MPO%29%2C%20no%20granulomas%20%C2%B7%20EGPA%3A%20p-ANCA%20%2B%20asthma%20%2B%20eosinophilia%20%26gt%3B10%25%3C/text%3E%3C/svg%3E",
+        "Adolescent with chronic hemorrhagic sinusitis, saddle-nose deformity, cavitary lung nodules, and pauci-immune crescentic GN. Name the ANCA pattern, target antigen & induction therapy."
+      ]
+    ],
+    "mc": [
+      [
+        "2012 CHCC Vasculitis Classification by Vessel Size",
+        [
+          "Large Vessel (<50 y): Takayasu arteritis (aorta & major branches; >10 mmHg limb BP gap)",
+          "Medium Vessel: PAN (fibrinoid necrosis, no GN, ANCA−) & Kawasaki (coronary aneurysms)",
+          "Small Vessel (ANCA+): GPA (c-PR3, granulomas), MPA (p-MPO, no granulomas), EGPA (p-MPO, asthma/eosinophils)",
+          "Small Vessel (Immune Complex): IgA vasculitis / HSP, Cryoglobulinemic, Anti-C1q urticarial",
+          "Variable Vessel (All sizes, arteries & veins): Behçet disease (oral + ≥2 criteria) & Cogan syndrome"
+        ],
+        1,
+        "Always check ANCA status and whether kidney injury is medium-vessel ischemia (PAN) vs. glomerular capillaritis (MPA/GPA/HSP)."
+      ]
+    ],
+    "lk": [
+      [
+        "CHCC 2012 & EULAR/PRINTO/PRES Childhood Vasculitides",
+        [
+          "Syndrome",
+          "Vessel Size",
+          "Key Pathology / Serology",
+          "Hallmark Clinical Clues"
+        ],
+        [
+          [
+            "Takayasu Arteritis",
+            "Large (aorta/branches)",
+            "Granulomatous panarteritis; ANCA−",
+            "Age <50 y, pulse deficit, >10 mmHg limb BP gap, bruits"
+          ],
+          [
+            "Polyarteritis Nodosa (PAN)",
+            "Medium & small arteries",
+            "Circular fibrinoid necrosis; NO GN; ANCA−",
+            "Livedo reticularis, tender nodules, mononeuritis, visceral aneurysms"
+          ],
+          [
+            "Kawasaki Disease",
+            "Medium & small arteries",
+            "Mucocutaneous lymph node arteritis",
+            "Fever ≥5 d + 4/5 CRASH; coronary aneurysms; IVIG 2 g/kg + ASA"
+          ],
+          [
+            "Wegener (GPA)",
+            "Small (pauci-immune)",
+            "Necrotizing granulomas; c-ANCA (PR3)",
+            "Sinusitis, saddle nose, subglottic stenosis, lung cavities, GN"
+          ],
+          [
+            "Microscopic Polyangiitis",
+            "Small (pauci-immune)",
+            "Necrotizing vasculitis, NO granulomas; p-ANCA (MPO)",
+            "Necrotizing GN + pulmonary capillaritis (no sinus/granuloma)"
+          ],
+          [
+            "Churg-Strauss (EGPA)",
+            "Small (pauci-immune)",
+            "Extravascular eosinophilic granulomas; p-ANCA (MPO)",
+            "Refractory asthma, blood eosinophils >10%, neuropathy"
+          ],
+          [
+            "IgA Vasculitis (HSP)",
+            "Small (immune complex)",
+            "Leukocytoclastic vasculitis + IgA₁ deposits",
+            "Palpable purpura (legs/buttocks), arthritis, GI pain, nephritis"
+          ],
+          [
+            "Behçet Disease",
+            "Variable (arteries & veins)",
+            "All vessel sizes; pathergy+ (24–48 h)",
+            "Recurrent oral ulcers (≥3/yr) + ≥2 of genital, eye, skin, pathergy"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "How does Takayasu arteritis differ from Giant Cell Arteritis?",
+        "Takayasu onset is <50 years (GCA >50 years); histology is identical"
+      ],
+      [
+        "Mandatory criterion + 5 minor criteria for pediatric Takayasu?",
+        "Angiographic aorta/branch abnormality + ≥1 of pulse deficit/claudication, >10 mmHg limb BP gap, bruits, HTN, ↑ESR/CRP"
+      ],
+      [
+        "Two key features separating PAN from Microscopic Polyangiitis?",
+        "PAN has NO glomerulonephritis and is ANCA-negative"
+      ],
+      [
+        "Kawasaki disease diagnostic fever duration & criteria count?",
+        "Fever ≥5 days + ≥4/5 principal criteria (or day 4 if ≥4 criteria + hand/foot swelling)"
+      ],
+      [
+        "First-line Kawasaki therapy & IVIG-resistant alternatives?",
+        "IVIG 2 g/kg (over 10–12 h) + Aspirin; resistant → 2nd IVIG, steroids, infliximab, or anakinra"
+      ],
+      [
+        "ANCA pattern & antigen for GPA vs. MPA & EGPA?",
+        "GPA = c-ANCA (PR3); MPA & EGPA = p-ANCA (MPO)"
+      ],
+      [
+        "Only vasculitis affecting arteries and veins of ALL sizes?",
+        "Behçet disease (and SLE); diagnosed by oral ulcers + ≥2 of genital, ocular, skin, or pathergy+"
+      ],
+      [
+        "When is the Behçet pathergy test read?",
+        "Within 24 hours, maximizing at 48 hours (1–2 mm papule/pustule with erythematous halo)"
+      ]
+    ],
+    "rp": [
+      "Slides stress: CHCC 2012 vessel sizes, Takayasu vs GCA (<50 vs >50 y), PAN (no GN, ANCA−) vs MPA (GN, MPO-ANCA+), Incomplete KD CRP/ESR/Echo protocol, and Behçet criteria.",
+      "CHCC 2012 · Takayasu <50 y · PAN ANCA− · Incomplete KD · c-PR3 vs p-MPO · Behçet pathergy",
+      "🧠 Invented: PAN = Purely Arterial, Negative ANCA (no GN); Behçet = Big & Small vessels (all sizes)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Vasculitis in children (2012 CHCC & EULAR/PRINTO/PRES)\n• Vessel-size groups: Large (Takayasu <50 y, GCA >50 y), Medium (Childhood PAN, Cutaneous PAN, Kawasaki), Small ANCA-associated (GPA c-PR3, MPA p-MPO, EGPA p-MPO + asthma/eosinophilia >10%), Small immune-complex (IgA vasculitis/HSP, cryoglobulinemic, anti-C1q), Variable (Behçet disease, Cogan syndrome).\n• Key distinctions: Childhood PAN has NO glomerulonephritis and is ANCA-negative (vs. MPA which has necrotizing GN & MPO-ANCA+); Takayasu has >10 mmHg limb systolic BP gap/pulse deficit; Kawasaki = fever ≥5 d + ≥4/5 criteria (IVIG 2 g/kg + aspirin); Behçet = oral ulcers (≥3×/yr) + ≥2 criteria (pathergy read at 24–48 h)."
+  },
+  "questions": [
+    {
+      "id": "q79",
+      "l": "vasc",
+      "v": "A 6-year-old boy develops palpable purpura over his buttocks and lower legs, swollen ankles, colicky abdominal pain, and microscopic hematuria 10 days after an upper respiratory infection. Which statement about corticosteroid therapy is TRUE?",
+      "o": [
+        "Prednisone permanently prevents the development of chronic renal disease",
+        "Prednisone relieves severe abdominal and joint pain, but does NOT prevent renal disease",
+        "Corticosteroids are strictly contraindicated in all cases of HSP",
+        "A single dose cures the disease with zero chance of recurrence",
+        "No blood pressure or urinalysis follow-up is needed once the rash fades"
+      ],
+      "a": 1,
+      "r": [
+        "Steroids do not prevent HSP nephritis.",
+        "Right: prednisone (1 mg/kg/d × 1–2 wk) eases severe GI/joint pain, but serial BP and urinalysis monitoring for 6 months is mandatory.",
+        "Steroids are used for severe GI pain, intussusception, or severe nephritis.",
+        "30% of children relapse within 4–6 months.",
+        "Serial BP and urinalysis monitoring is required for 6 months."
+      ],
+      "g": "HSP management & 6-month renal follow-up",
+      "one": "HSP = IgA₁ small-vessel vasculitis; prednisone relieves GI pain, follow BP/urine for 6 mo.",
+      "src": "bank"
+    },
+    {
+      "id": "q80",
+      "l": "vasc",
+      "v": "A 14-year-old girl presents with refractory sinusitis, saddle-nose deformity, hemoptysis with cavitary lung nodules on chest CT, and crescentic glomerulonephritis. Which antibody is most strongly associated with this vasculitis?",
+      "o": [
+        "c-ANCA (anti-proteinase 3 / PR3)",
+        "p-ANCA (anti-myeloperoxidase / MPO)",
+        "IgA₁ anti-endothelial complexes",
+        "Anti-double-stranded DNA (dsDNA)",
+        "Anti-glomerular basement membrane (anti-GBM)"
+      ],
+      "a": 0,
+      "r": [
+        "Right: Wegener granulomatosis (GPA) is a necrotizing granulomatous small-vessel vasculitis strongly associated with c-ANCA (anti-PR3, ~90%).",
+        "p-ANCA (anti-MPO) is seen in microscopic polyangiitis and Churg-Strauss syndrome.",
+        "Seen in Henoch-Schönlein purpura.",
+        "Seen in systemic lupus erythematosus.",
+        "Seen in Goodpasture disease (no granulomatous sinusitis/saddle nose)."
+      ],
+      "g": "ANCA-associated vasculitis serology",
+      "one": "Wegener (GPA) = c-ANCA (anti-PR3) + granulomas + saddle nose + lung/kidney.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b1",
+      "l": "vasc",
+      "v": "A 4-year-old boy has fever raising to 39°C for 5 days. On examination: red swollen tongue, maculopapular rash on trunk, red dry cracked lips, non-purulent conjunctivitis and unilateral cervical lymphadenopathy. Other organ systems normal. Cardiac evaluation planned to screen for coronary aneurysms. What is the diagnosis and correct treatment?",
+      "o": [
+        "Bacterial Tonsillitis - Amoxicillin clavulanate",
+        "Kawasaki disease - intravenous immunoglobulin",
+        "Wegener Granulomatosis - Cyclophosphamide",
+        "Henoch Schönlein Purpura - Ibuprofen",
+        "Takayasu arteritis - Mycophenolate mofetil"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Bacterial Tonsillitis - Amoxicillin clavulanate' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Kawasaki disease - intravenous immunoglobulin' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Wegener Granulomatosis - Cyclophosphamide' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Henoch Schönlein Purpura - Ibuprofen' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'Takayasu arteritis - Mycophenolate mofetil' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Henoch Schönlein Purpura - Ibuprofen.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b2",
+      "l": "vasc",
+      "v": "A 5-year-old boy had fever and sore throat 2 weeks ago, developed periorbital edema, oliguria, dark colored urine and hypertension in last 3 days. ASO titer high (734 IU/ml) and C3 level low (25 mg/dl). Hospitalized and given furosemide with fluid and sodium restriction. What is the diagnosis?",
+      "o": [
+        "Wegener granulomatosis",
+        "Acute streptococcal glomerulonephritis",
+        "IgA nephropathy",
+        "Membranoproliferative glomerulonephritis",
+        "Henoch Schoenlein purpura"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Wegener granulomatosis' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Acute streptococcal glomerulonephritis' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'IgA nephropathy' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Membranoproliferative glomerulonephritis' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Henoch Schoenlein purpura' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Acute streptococcal glomerulonephritis.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b3",
+      "l": "vasc",
+      "v": "Which of the followings is not associated with vasculitis?",
+      "o": [
+        "Elevation of acute phase reactants",
+        "Leukocytosis",
+        "High erythrocyte sedimentation rate",
+        "Polycythemia",
+        "High CRP level"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Elevation of acute phase reactants' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Leukocytosis' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'High erythrocyte sedimentation rate' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Polycythemia' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'High CRP level' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Leukocytosis.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b4",
+      "l": "vasc",
+      "v": "A 5-year-old male has periorbital and pretibial edema for 3 weeks. No fever, cough, diarrhea, rash, weight loss, arthralgia, jaundice or dark colored urine. On examination: weight 19 kg, height 110 cm, BP 100/60 mmHg, no hepatomegaly, but has ascites. Urine analysis: color yellow, turbidity not clear, pH 6.5, density 1015, glucose negative, nitrite negative, blood negative, protein 300mg/dl, microscopy 4-5 leucocytes, 4-5 erythrocytes. Most possible diagnosis?",
+      "o": [
+        "Acute poststreptococcal glomerulonephritis",
+        "Minimal change disease",
+        "Chronic liver disease",
+        "Henoch Schönlein Vasculitis",
+        "Celiac disease"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Acute poststreptococcal glomerulonephritis' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Minimal change disease' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Chronic liver disease' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'Henoch Schönlein Vasculitis' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Celiac disease' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Chronic liver disease.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b5",
+      "l": "vasc",
+      "v": "Four-year-old girl developed red non-itching purpuric rash on hands, feet dorsum, gluteus and pretibial region. She also has abdominal pain and occult blood in stool is positive while complete blood count is normal. What is the diagnosis?",
+      "o": [
+        "Henoch Schönlein vasculitis",
+        "Polyarteritis nodosa",
+        "Kawasaki disease",
+        "Systemic lupus erythematosus",
+        "Idiopathic thrombocytopenic purpura"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vasculitis): 'Henoch Schönlein vasculitis' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'Polyarteritis nodosa' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Kawasaki disease' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Systemic lupus erythematosus' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Idiopathic thrombocytopenic purpura' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Henoch Schönlein vasculitis.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b6",
+      "l": "vasc",
+      "v": "Colchicine is used primarily in the following disease?",
+      "o": [
+        "Polyarteritis nodosa",
+        "Familial Mediterranean Fever",
+        "Goodpasture Syndrome",
+        "Microscopic polyangiitis",
+        "Takayasu arteritis"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Polyarteritis nodosa' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Familial Mediterranean Fever' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Goodpasture Syndrome' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Microscopic polyangiitis' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Takayasu arteritis' matches the diagnostic/management criterion in Vasculitis in Children."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Takayasu arteritis.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b7",
+      "l": "vasc",
+      "v": "Which of the following is not associated with vasculitis?",
+      "o": [
+        "Elevation of acute phase reactants",
+        "Leukocytosis",
+        "High erythrocyte sedimentation rate",
+        "Polycythemia",
+        "High CRP level"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Elevation of acute phase reactants' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Correct (Vasculitis): 'Leukocytosis' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'High erythrocyte sedimentation rate' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Polycythemia' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'High CRP level' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Leukocytosis.",
+      "src": "bank"
+    },
+    {
+      "id": "vasc_b8",
+      "l": "vasc",
+      "v": "Which of the following is not a sign of Henoch-Schönlein vasculitis?",
+      "o": [
+        "Hematuria",
+        "Rectal bleeding",
+        "IgA nephropathy",
+        "Rash",
+        "Thrombocytopenia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Vasculitis): 'Hematuria' matches the diagnostic/management criterion in Vasculitis in Children.",
+        "Incorrect here: 'Rectal bleeding' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'IgA nephropathy' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Rash' applies to a different clinical situation or entity rather than this Vasculitis criterion.",
+        "Incorrect here: 'Thrombocytopenia' applies to a different clinical situation or entity rather than this Vasculitis criterion."
+      ],
+      "g": "Vasculitis past-paper application",
+      "one": "Vasculitis: Hematuria.",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w10",
+      "l": "vasc",
+      "q": "A 4-year-old boy has had persistent fever (39.5 °C) for 6 days unresponsive to antipyretics, bilateral non-purulent bulbar conjunctivitis, cracked erythematous lips with a strawberry tongue, a polymorphous truncal rash, swollen erythematous hands/feet, and a 2 cm unilateral cervical lymph node. (1) What is the diagnosis and which vessel size does it affect under CHCC 2012? (2) What is the most feared complication? (3) Outline first-line treatment and options if fever persists after initial therapy. (4) How does Polyarteritis Nodosa (PAN) differ serologically and renally from Microscopic Polyangiitis (MPA)?",
+      "a": "(1) Classical Kawasaki Disease; medium-vessel vasculitis (CHCC 2012). (2) Coronary artery aneurysms (and myocardial infarction/thrombosis). (3) Single infusion of IVIG 2 g/kg over 10–12 hours + Aspirin (30–50 mg/kg/day anti-inflammatory in acute phase, then 3–5 mg/kg/day antiplatelet); if IVIG-resistant, give a 2nd dose of IVIG 2 g/kg, corticosteroids, or infliximab (5 mg/kg). (4) Childhood PAN is ANCA-negative and causes renal ischemia via medium-vessel arteritis WITHOUT glomerulonephritis, whereas MPA is p-ANCA (anti-MPO) positive and causes necrotizing pauci-immune glomerulonephritis."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "lesson": {
+    "id": "ge",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 3,
+    "sn": "Gastroenteritis",
+    "c": "#2a9d5c",
+    "see": [
+      [
+        "fv",
+        "Fever"
+      ]
+    ],
+    "n": "Acute gastroenteritis",
+    "kn": [
+      [
+        "245",
+        "ORS mOsm/L",
+        "low osmolality"
+      ],
+      [
+        "75",
+        "ORS Na",
+        "mmol/L"
+      ],
+      [
+        "10–14",
+        "Zinc",
+        "days"
+      ],
+      [
+        "20",
+        "mL/kg",
+        "isotonic bolus in shock"
+      ],
+      [
+        ">6",
+        "Stools/day",
+        "admit"
+      ],
+      [
+        ">38.5",
+        "Fever °C",
+        "admit"
+      ]
+    ],
+    "o": "Manage AGE: rehydrate, feed, zinc, and avoid harmful drugs.",
+    "a": "Analogy: a leaky pipe. The virus or toxin makes the gut leak water and salt. ORS refills with salt + sugar together, zinc repairs the lining, feeding keeps it healthy.",
+    "one": [
+      "*Watery diarrhea: ≥3 loose stools/24 h; dysentery = blood/mucus; persistent ≥14 d",
+      "*Rotavirus = commonest viral cause",
+      "*First line: low-osmolality ORS (245 mOsm/L, Na 75 mmol/L) + zinc 10–14 d + keep feeding ± probiotics (S. boulardii)",
+      "*Do NOT use antimotility drugs, absorbents, or routine antibiotics",
+      "*Antibiotics only for dysentery (shigellosis) and cholera",
+      "Juice, soda, tea: wrong osmolality, low sodium",
+      "Ondansetron 0.2 mg/kg single sublingual dose helps vomiting",
+      "Admit: severe dehydration, dysentery, T >38.5°C, >6 stools/day, >48 h",
+      "Stool culture: bloody + fecal leukocytes, HUS outbreak, immunosuppressed",
+      "EHEC (O157:H7): HUS in 6–8%; avoid antibiotics",
+      "Shock: 20 mL/kg isotonic bolus; deficit = % × kg × 10 ⚠️~",
+      "Correct Na ≤12 mEq/L per 24 h ⚠️~"
+    ],
+    "tr": [
+      "Tempting wrong answer: antibiotics + antiemetics + antimotility “to stop it.” It’s the lecture’s DON’T-USE list.",
+      "Look-alike: watery (small bowel, no RBC/WBC) vs dysentery (large bowel, RBC/WBC, tenesmus).",
+      "Vomiting within 6 h of food = preformed toxin (S. aureus, B. cereus)."
+    ],
+    "cf": [
+      "🚩 Antibiotics in EHEC: avoid because they increase HUS risk."
+    ],
+    "ck": [
+      [
+        "ORS osmolarity and sodium?",
+        "245 mOsm/L; Na 75 mmol/L"
+      ],
+      [
+        "Zinc duration?",
+        "10–14 days"
+      ]
+    ],
+    "at": [
+      [
+        "Rotavirus Electron Micrograph",
+        "Wheel-shaped double-stranded RNA virus—the #1 cause of severe acute watery diarrhea in infants and young children.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rotavirus_EM.jpg?width=640",
+        "Electron micrograph of the #1 viral cause of acute watery infant gastroenteritis. Name the virus & the 3 pillars of first-line therapy."
+      ]
+    ],
+    "mc": [
+      [
+        "Rotavirus → dehydration",
+        [
+          "Virus infects villus-tip enterocytes",
+          "Villus shortening, loss of absorptive surface (+ NSP4 enterotoxin)",
+          "Malabsorption + secretion → watery stool",
+          "Water/Na loss → dehydration",
+          "Hypovolemia/shock if severe"
+        ],
+        3,
+        "ORS replaces water and Na, zinc shortens illness, feeding continues."
+      ]
+    ],
+    "lk": [
+      [
+        "Small vs large bowel pathogens",
+        [
+          "Small bowel (watery)",
+          "Large bowel (dysentery)"
+        ],
+        [
+          [
+            "ETEC, EPEC, V. cholerae, viruses, Giardia",
+            "Shigella, Salmonella, Campylobacter, Yersinia, EIEC/EHEC, E. histolytica"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Define watery diarrhea",
+        "≥3 watery stools/24 h"
+      ],
+      [
+        "Persistent diarrhea?",
+        "≥14 days"
+      ],
+      [
+        "Commonest viral cause?",
+        "Rotavirus"
+      ],
+      [
+        "WHO ORS osmolarity?",
+        "245 mOsm/L"
+      ],
+      [
+        "Zinc duration?",
+        "10–14 days"
+      ],
+      [
+        "Drugs to avoid?",
+        "Antimotility, absorbents, routine antibiotics"
+      ],
+      [
+        "Antibiotics indicated for?",
+        "Dysentery (shigellosis), cholera"
+      ],
+      [
+        "Admission criteria?",
+        "Severe dehydration, dysentery, T >38.5, >6 stools/day, >48 h"
+      ]
+    ],
+    "rp": [
+      "Slide “DON’T USE!”: antibiotics, absorbers, antimotility drugs (harmful <5 y, may be fatal in babies). Slides only.",
+      "ORS · zinc · keep feeding · tenesmus · rotavirus",
+      "🧠 Invented: O-Z-F = ORS, Zinc, Feed."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nAcute Gastroenteritis (AGE) in Children\n1. Definitions & Etiology\n• Watery diarrhea: ≥3 loose/watery stools in 24 h; Dysentery: visible blood & mucus; Persistent diarrhea: ≥14 days\n• Commonest viral cause: Rotavirus (invades villus-tip enterocytes + NSP4 enterotoxin)\n• Bacterial invasive causes: Shigella (seizures), Salmonella, Campylobacter (GBS), Yersinia, EHEC O157:H7 (HUS in 6–8%)\n\n2. First-Line Management\n• Low-osmolality WHO ORS (245 mOsm/L, Na 75 mmol/L)\n• Oral Zinc for 10–14 days + continued age-appropriate feeding + probiotics (S. boulardii)\n• Single-dose sublingual Ondansetron (0.2 mg/kg) if persistent vomiting blocks ORT\n\n3. What to AVOID & Admission Criteria\n• NEVER use antimotility agents (loperamide), adsorbents, or routine antibiotics (avoid antibiotics in EHEC — increases HUS risk)\n• Antibiotics indicated ONLY for dysentery (shigellosis) and cholera\n• Admit: severe dehydration/shock (20 mL/kg isotonic saline bolus), dysentery, fever >38.5 °C, >6 stools/day, >48 h"
+  },
+  "questions": [
+    {
+      "id": "q7",
+      "l": "ge",
+      "v": "A child has acute watery gastroenteritis. Most appropriate basic treatment?",
+      "o": [
+        "Low-osmolality ORS, probiotic, zinc",
+        "High-osmolality ORS, probiotic, zinc",
+        "Antibiotics, antimotility drugs, antiemetics",
+        "Antiemetics, antibiotics, probiotics",
+        "High-osmolality ORS, antibiotics, probiotic"
+      ],
+      "a": 0,
+      "r": [
+        "Right: WHO low-osmolality ORS + zinc + probiotics.",
+        "High osmolality worsens osmotic losses.",
+        "All three are on the avoid list.",
+        "Antibiotics and antiemetics not routine.",
+        "High osmolality and routine antibiotics are wrong."
+      ],
+      "g": "ORS osmolality + the avoid list",
+      "one": "ORS (low osmolality) + zinc + keep feeding.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_b1",
+      "l": "ge",
+      "v": "An unimmunized 6-year-old boy presents with a rash. Which of the following favors a diagnosis of measles?",
+      "o": [
+        "Retroauricular lymphadenitis",
+        "Macular rash on neck that has spread down to trunk",
+        "Maculopapular rash that includes hands and feet",
+        "Lacy, reticular rash over trunk and extremities",
+        "Vesicular rash with interspersed crusted lesions"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Gastroenteritis): 'Retroauricular lymphadenitis' matches the diagnostic/management criterion in Acute gastroenteritis.",
+        "Incorrect here: 'Macular rash on neck that has spread down to trunk' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Maculopapular rash that includes hands and feet' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Lacy, reticular rash over trunk and extremities' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Vesicular rash with interspersed crusted lesions' applies to a different clinical situation or entity rather than this Gastroenteritis criterion."
+      ],
+      "g": "Gastroenteritis past-paper application",
+      "one": "Gastroenteritis: Retroauricular lymphadenitis.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_b2",
+      "l": "ge",
+      "v": "Diagnostic and staging work-up for central nervous system tumors consists of:",
+      "o": [
+        "Contrast enhanced MRI of cranium",
+        "Contrast enhanced MRI of entire spinal axis",
+        "Histopathological study of surgical material of tumor",
+        "Cerebrospinal fluid cytology in some CNS tumors",
+        "All of the above procedures"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Gastroenteritis): 'Contrast enhanced MRI of cranium' matches the diagnostic/management criterion in Acute gastroenteritis.",
+        "Incorrect here: 'Contrast enhanced MRI of entire spinal axis' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Histopathological study of surgical material of tumor' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Cerebrospinal fluid cytology in some CNS tumors' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'All of the above procedures' applies to a different clinical situation or entity rather than this Gastroenteritis criterion."
+      ],
+      "g": "Gastroenteritis past-paper application",
+      "one": "Gastroenteritis: Contrast enhanced MRI of cranium.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_b3",
+      "l": "ge",
+      "v": "What is the most appropriate basic treatment approach in acute gastroenteritis?",
+      "o": [
+        "Low-osmolality oral rehydration, probiotic, zinc",
+        "High-osmolality oral rehydration, probiotic, zinc",
+        "Antibiotics, antimotility drugs, antiemetics",
+        "Antiemetics, antibiotics, probiotics",
+        "High-osmolality oral rehydration, antibiotics, probiotic"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Gastroenteritis): 'Low-osmolality oral rehydration, probiotic, zinc' matches the diagnostic/management criterion in Acute gastroenteritis.",
+        "Incorrect here: 'High-osmolality oral rehydration, probiotic, zinc' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Antibiotics, antimotility drugs, antiemetics' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Antiemetics, antibiotics, probiotics' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'High-osmolality oral rehydration, antibiotics, probiotic' applies to a different clinical situation or entity rather than this Gastroenteritis criterion."
+      ],
+      "g": "Gastroenteritis past-paper application",
+      "one": "Gastroenteritis: Low-osmolality oral rehydration, probiotic, zinc.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_b4",
+      "l": "ge",
+      "v": "In a premature newborn born at 28 gestational weeks, vomiting, bloody diarrhea and distension occurred in abdomen on 10th day of life. Pneumatosis intestinalis sign found on X-ray. Which of the following should be considered first?",
+      "o": [
+        "Ulcerative colitis",
+        "Hirschsprung disease",
+        "Anal atresia",
+        "Necrotizing enterocolitis",
+        "Invagination"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Gastroenteritis): 'Ulcerative colitis' matches the diagnostic/management criterion in Acute gastroenteritis.",
+        "Incorrect here: 'Hirschsprung disease' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Anal atresia' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Necrotizing enterocolitis' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Invagination' applies to a different clinical situation or entity rather than this Gastroenteritis criterion."
+      ],
+      "g": "Gastroenteritis past-paper application",
+      "one": "Gastroenteritis: Ulcerative colitis.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_b5",
+      "l": "ge",
+      "v": "Which one of the following is not a common clinical symptom or finding of childhood brain tumors?",
+      "o": [
+        "Gait disturbances",
+        "Lymphadenopathy",
+        "Headache",
+        "Vomiting",
+        "Visual disturbances"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Gastroenteritis): 'Gait disturbances' matches the diagnostic/management criterion in Acute gastroenteritis.",
+        "Incorrect here: 'Lymphadenopathy' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Headache' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Vomiting' applies to a different clinical situation or entity rather than this Gastroenteritis criterion.",
+        "Incorrect here: 'Visual disturbances' applies to a different clinical situation or entity rather than this Gastroenteritis criterion."
+      ],
+      "g": "Gastroenteritis past-paper application",
+      "one": "Gastroenteritis: Gait disturbances.",
+      "src": "bank"
+    },
+    {
+      "id": "ge_m1",
+      "l": "ge",
+      "v": "In Acute gastroenteritis (Gastroenteritis), oRS osmolarity and sodium?",
+      "o": [
+        "245 mOsm/L; Na 75 mmol/L",
+        "≥126 (Fasting glucose: mg/dL + symptoms)",
+        "~3 mo (HbA1c reflects: average glucose)",
+        "GBS, E. coli, Listeria",
+        "7–13%"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Gastroenteritis (ORS osmolarity and sodium).",
+        "Incorrect: this applies to Diabetes (Key benchmark for Fasting glucose), not Gastroenteritis.",
+        "Incorrect: this applies to Diabetes (Key benchmark for HbA1c reflects), not Gastroenteritis.",
+        "Incorrect: this applies to Fever (Newborn sepsis agents), not Gastroenteritis.",
+        "Incorrect: this applies to Fever (Occult bacteremia in newborn), not Gastroenteritis."
+      ],
+      "g": "Gastroenteritis: ORS osmolarity and sodium",
+      "one": "Gastroenteritis — ORS osmolarity and sodium: 245 mOsm/L; Na 75 mmol/L.",
+      "src": "mat"
+    },
+    {
+      "id": "ge_m2",
+      "l": "ge",
+      "v": "In Acute gastroenteritis (Gastroenteritis), zinc duration?",
+      "o": [
+        "10–15 mg/kg q4–6 h",
+        "CBC, urine, CXR",
+        "10–14 days",
+        "Reye syndrome",
+        ">39 °C (3–36 mo: CBC, urine, CXR)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Fever (Paracetamol dose), not Gastroenteritis.",
+        "Incorrect: this applies to Fever (3–36 mo well, >39 °C), not Gastroenteritis.",
+        "Correct: directly matches Gastroenteritis (Zinc duration).",
+        "Incorrect: this applies to Fever (Why not aspirin), not Gastroenteritis.",
+        "Incorrect: this applies to Fever (Key benchmark for 3–36 mo), not Gastroenteritis."
+      ],
+      "g": "Gastroenteritis: Zinc duration",
+      "one": "Gastroenteritis — Zinc duration: 10–14 days.",
+      "src": "mat"
+    },
+    {
+      "id": "ge_m3",
+      "l": "ge",
+      "v": "Regarding Acute gastroenteritis (Gastroenteritis), Define watery diarrhea?",
+      "o": [
+        "Amp+Gent (0–1 mo: hospitalise, cultures, LP)",
+        "10–15 (Paracetamol: mg/kg q4–6 h)",
+        "Rhinovirus",
+        "S. pneumoniae, H. influenzae, M. catarrhalis",
+        "≥3 watery stools/24 h"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Fever (Key benchmark for 0–1 mo), not Gastroenteritis.",
+        "Incorrect: this applies to Fever (Key benchmark for Paracetamol), not Gastroenteritis.",
+        "Incorrect: this applies to URTI (Commonest cold virus), not Gastroenteritis.",
+        "Incorrect: this applies to URTI (Otitis bugs), not Gastroenteritis.",
+        "Correct: directly matches Gastroenteritis (Define watery diarrhea)."
+      ],
+      "g": "Gastroenteritis: Define watery diarrhea",
+      "one": "Gastroenteritis — Define watery diarrhea: ≥3 watery stools/24 h.",
+      "src": "mat"
+    },
+    {
+      "id": "ge_m4",
+      "l": "ge",
+      "v": "In Acute gastroenteritis (Gastroenteritis), persistent diarrhea?",
+      "o": [
+        "Most common 5–15 y (>4 y)",
+        "≥14 days",
+        "H. influenzae type b",
+        "Drooling, dysphagia, distress",
+        ">10 d (Sinusitis: or worse day 5–7)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to URTI (GAS age), not Gastroenteritis.",
+        "Correct: directly matches Gastroenteritis (Persistent diarrhea).",
+        "Incorrect: this applies to URTI (Epiglottitis agent), not Gastroenteritis.",
+        "Incorrect: this applies to URTI (Epiglottitis triad), not Gastroenteritis.",
+        "Incorrect: this applies to URTI (Key benchmark for Sinusitis), not Gastroenteritis."
+      ],
+      "g": "Gastroenteritis: Persistent diarrhea",
+      "one": "Gastroenteritis — Persistent diarrhea: ≥14 days.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w2",
+      "l": "ge",
+      "q": "A 3-year-old girl presents to the ED with watery diarrhea 10×/day for 2 days, no urine output for 10 hours, lethargy, decreased skin turgor, sunken eyes, HR 150/min, RR 30/min, and BP 65/30 mmHg. Pre-illness weight was 15 kg; current weight is 13 kg. Labs: Na 141, K 4.1, Cl 100, Urea 40, Cr 1.0. (1) Classify dehydration by serum sodium and by % weight loss. (2) Classify this child's dehydration. (3) Outline the immediate first-line treatment approach.",
+      "a": "(1) By Na: hyponatremic (<130 mEq/L), isonatremic (130–150 mEq/L), hypernatremic (>150 mEq/L). By weight loss: mild (3–5%), moderate (5–10%), severe (>10–15%). (2) Weight loss = (15 − 13)/15 = 13.3%, Na 141 → Severe isonatremic dehydration with hypovolemic shock. (3) Secure ABCs + rapid IV isotonic saline (0.9% NaCl) bolus 20 mL/kg over 20 min (repeat up to 2–3× until perfusion/BP restores), then replace remaining deficit + Holliday-Segar maintenance over 24 h + oral zinc for 10–14 days."
+    }
+  ]
+}

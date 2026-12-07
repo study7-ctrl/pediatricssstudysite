@@ -1,0 +1,435 @@
+{
+  "lesson": {
+    "id": "cvi",
+    "s": "card",
+    "dr": "zeynep",
+    "dn": 4,
+    "sn": "CV Infections",
+    "c": "#a81d4a",
+    "see": [
+      [
+        "uri",
+        "URTI"
+      ],
+      [
+        "nn",
+        "Nephritic (PSGN)"
+      ]
+    ],
+    "n": "Cardiovascular Infections (Myocarditis, Pericarditis, IE, Kawasaki)",
+    "kn": [
+      [
+        "75%",
+        "Neonate mortality",
+        "acute myocarditis"
+      ],
+      [
+        "90%",
+        "IE pathogens",
+        "S. viridans, Enteroc., S. aureus"
+      ],
+      [
+        "4–6 wk",
+        "IV antibiotics",
+        "infective endocarditis"
+      ],
+      [
+        "50 mg/kg",
+        "Amoxicillin",
+        "IE prophylaxis 1 h pre-op"
+      ],
+      [
+        "≥5 d",
+        "Kawasaki fever",
+        "+ 4/5 clinical criteria"
+      ],
+      [
+        "2 g/kg",
+        "IVIG",
+        "Kawasaki (+ aspirin)"
+      ]
+    ],
+    "o": "Diagnose and manage Myocarditis, Pericarditis/Tamponade, Infective Endocarditis (Duke criteria & prophylaxis), and Kawasaki Disease.",
+    "a": "Analogy: the heart has three layers that can get inflamed—the muscle (myocarditis → weak pump/CHF), the wrapper (pericarditis → fluid squeezes the heart = tamponade), and the inner lining/valves (endocarditis → vegetations shooting clots).",
+    "one": [
+      "*Myocarditis: viral commonest (Adenovirus, Coxsackie B, echovirus); cell-mediated immune damage; signs of CHF, gallop, tachycardia, hepatomegaly; ECG = low QRS voltage, ST-T changes, ↑QT; echo = ↓LV function; neonate mortality 75%; Rx = CHF support, caution with digoxin",
+      "*Pericarditis: viral commonest; bacterial/TB = purulent; chest pain relieved by leaning forward, friction rub, pulsus paradoxus (>10 mmHg drop on inspiration); CXR = water-bottle heart; Echo = gold standard; Tamponade → emergency pericardiocentesis; DIGITALIS CONTRAINDICATED in tamponade",
+      "*Infective Endocarditis (IE): needs damaged endothelium + bacteremia; ALL CHD predispose EXCEPT secundum ASD",
+      "*IE pathogens (90%): S. viridans (dental), Enterococcus (GU/GI), S. aureus (prosthetic valves / IVDU); Candida (long-term Abx/steroids)",
+      "*IE exam: heart murmur (100%), prolonged fever, splenomegaly, petechiae, Osler nodes (painful, immune), Janeway lesions (painless, palms/soles), splinter hemorrhages, Roth spots",
+      "*Duke Criteria: Definite = 2 major OR 1 major + 3 minor OR 5 minor. Major: (1) Positive blood cultures, (2) Echo evidence (oscillating vegetation, abscess, new regurgitation). Minor: predisposition, fever >38, vascular, micro, echo",
+      "*IE treatment: 4–6 blood cultures in 24–48 h, then 4–6 weeks IV Abx (Strep: Pen G + Gent; Enteroc: Amp + Gent; Staph: Oxacillin + Gent; MRSA: Vancomycin)",
+      "*IE prophylaxis: Amoxicillin 50 mg/kg PO 1 h before dental/URT procedures (penicillin allergy: clindamycin 20 mg/kg); NOT needed for secundum ASD",
+      "*Kawasaki Disease (<5 y): fever ≥5 d + 4/5 (polymorphous rash, bilateral non-purulent conjunctivitis, unilateral cervical LAP >1.5 cm, strawberry tongue/cracked lips, hand/foot edema-peeling)",
+      "*Kawasaki #1 complication: coronary artery aneurysm; Rx = IVIG (2 g/kg) + aspirin (salicylates) + echo follow-up"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving endocarditis prophylaxis for secundum ASD. Secundum ASD is the classic exception that does NOT need IE prophylaxis!",
+      "Look-alike: Osler nodes are PAINFUL (Ouch = Osler); Janeway lesions are PAINLESS on palms/soles."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which CHD does NOT need IE prophylaxis?",
+        "Secundum atrial septal defect (ASD)"
+      ],
+      [
+        "Drug contraindicated in cardiac tamponade?",
+        "Digitalis (digoxin)"
+      ]
+    ],
+    "at": [
+      [
+        "Kawasaki Strawberry Tongue",
+        "Red, swollen tongue with cracked lips + fever ≥5 d + conjunctivitis + rash + unilateral LAP → IVIG + aspirin.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Strep_throat_with_white_strawberry_tongue.jpg?width=640",
+        "3-year-old with 6 days of fever, red cracked lips, strawberry tongue, conjunctivitis, and cervical LAP. Name the #1 complication & treatment."
+      ],
+      [
+        "Osler Nodes (Infective Endocarditis)",
+        "Painful, tender erythematous nodules on the pads of fingers/toes caused by immune-complex deposition (‘Ouch = Osler’).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Osler_Nodules_Hand.jpg?width=640",
+        "Painful, tender red-purple nodules on the finger pads in a child with VSD, prolonged fever, and a new murmur. Name the lesion vs. painless palmar macules."
+      ],
+      [
+        "Janeway Lesions (Infective Endocarditis)",
+        "Painless hemorrhagic/erythematous macules on the palms and soles caused by septic microemboli.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Janeway_lesion.JPG?width=640",
+        "Painless hemorrhagic macules on the palms and soles in infective endocarditis. Name the lesion & the CHD lesion that does NOT require IE prophylaxis."
+      ],
+      [
+        "Pericardial Effusion (‘Water-Bottle’ Heart)",
+        "Enlarged globular cardiac silhouette on CXR; low QRS voltage + ST elevation on ECG; Echocardiography is the gold standard; NO digitalis in tamponade.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Massivepericarialeffusion.png?width=640",
+        "Globular ‘water-bottle’ cardiomegaly on CXR in a child with chest pain relieved by leaning forward and pulsus paradoxus. Name the contraindicated drug in tamponade."
+      ]
+    ],
+    "mc": [
+      [
+        "Endothelial Damage → Infective Endocarditis",
+        [
+          "Turbulent jet (CHD/valve defect, NOT secundum ASD) damages endothelium",
+          "Sterile fibrin-platelet thrombus forms",
+          "Transient bacteremia (dental/GU/GI) seeds the clot",
+          "Infected vegetation grows → valve destruction & septic emboli",
+          "Duke criteria + 4–6 weeks IV antibiotics"
+        ],
+        2,
+        "Amoxicillin 50 mg/kg PO 1 h before high-risk dental procedures blocks seeding."
+      ]
+    ],
+    "lk": [
+      [
+        "Myocarditis vs Pericarditis vs Endocarditis",
+        [
+          "Feature",
+          "Myocarditis",
+          "Pericarditis",
+          "Endocarditis"
+        ],
+        [
+          [
+            "Layer",
+            "Myocardium",
+            "Pericardial sac",
+            "Endocardium / valves"
+          ],
+          [
+            "Key sign",
+            "Gallop, CHF",
+            "Friction rub, pulsus paradoxus, leans forward",
+            "Fever + murmur (100%), Osler/Janeway"
+          ],
+          [
+            "Key test",
+            "Echo (↓LV), ↑Troponin",
+            "Echo (effusion), water-bottle CXR",
+            "Blood cultures (4–6) + Echo (vegetation)"
+          ],
+          [
+            "Key rule",
+            "Caution with digoxin",
+            "Pericardiocentesis; NO digitalis in tamponade",
+            "4–6 wk IV Abx; no prophylaxis in secundum ASD"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Top viral causes of myocarditis?",
+        "Adenovirus, Coxsackie B, echoviruses"
+      ],
+      [
+        "Pericarditis chest pain relief?",
+        "Leaning forward"
+      ],
+      [
+        "Pulsus paradoxus definition?",
+        "Systolic BP drop >10 mmHg on inspiration"
+      ],
+      [
+        "Contraindicated drug in tamponade?",
+        "Digitalis"
+      ],
+      [
+        "CHD that does NOT predispose to IE?",
+        "Secundum ASD"
+      ],
+      [
+        "IE 3 commonest pathogens (90%)?",
+        "S. viridans, Enterococcus, S. aureus"
+      ],
+      [
+        "Duke clinical definite criteria?",
+        "2 major, OR 1 major + 3 minor, OR 5 minor"
+      ],
+      [
+        "Kawasaki #1 complication & Rx?",
+        "Coronary artery aneurysm; IVIG + aspirin"
+      ]
+    ],
+    "rp": [
+      "Slides stress: secundum ASD exception, digitalis contraindicated in tamponade, Osler vs Janeway, and coronary aneurysm in Kawasaki.",
+      "water-bottle · pulsus paradoxus · Duke · secundum ASD · coronary aneurysm",
+      "🧠 Invented: Ouch = Osler (painful); CRASH & BURN = Kawasaki."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nCardiovascular Infections (Myocarditis, Pericarditis, IE, Kawasaki)\n1. Myocarditis & Pericarditis\n• Myocarditis: Adenovirus & Coxsackie B commonest; CHF, gallop, low QRS voltage, ↑ troponin; neonate mortality 75%; caution with digoxin\n• Pericarditis: chest pain relieved by leaning forward, friction rub, pulsus paradoxus (>10 mmHg inspiratory SBP drop), ‘water-bottle’ heart on CXR; Echo = gold standard; Tamponade → pericardiocentesis (DIGITALIS CONTRAINDICATED)\n\n2. Infective Endocarditis (IE)\n• All CHD predispose EXCEPT secundum ASD (no prophylaxis needed)\n• 90% pathogens: S. viridans (dental), Enterococcus (GI/GU), S. aureus (prosthetic/IVDU)\n• Signs: murmur (100%), fever, splenomegaly, Osler nodes (painful), Janeway lesions (painless palms/soles), Roth spots\n• Duke Criteria (2 Major, or 1 Major + 3 Minor, or 5 Minor); 4–6 wk IV Abx; Prophylaxis = Amoxicillin 50 mg/kg PO 1 h pre-procedure\n\n3. Kawasaki Disease (<5 y)\n• Fever ≥5 days + 4/5 CRASH criteria (Conjunctivitis, Rash, Adenopathy unilateral >1.5 cm, Strawberry tongue/cracked lips, Hand/foot edema-desquamation)\n• #1 complication: coronary artery aneurysm; Rx = IVIG 2 g/kg + Aspirin"
+  },
+  "questions": [
+    {
+      "id": "q59",
+      "l": "cvi",
+      "v": "A 4-year-old boy has 5 days of fever (39°C), red swollen tongue, trunk rash, cracked lips, non-purulent conjunctivitis, and unilateral cervical lymphadenopathy. Diagnosis and treatment?",
+      "o": [
+        "Bacterial tonsillitis — Amoxicillin-clavulanate",
+        "Kawasaki disease — Intravenous immunoglobulin (IVIG)",
+        "Wegener granulomatosis — Cyclophosphamide",
+        "Henoch-Schönlein purpura — Ibuprofen",
+        "Takayasu arteritis — Mycophenolate"
+      ],
+      "a": 1,
+      "r": [
+        "Does not cause conjunctivitis or cracked lips.",
+        "Right: ≥5 d fever + 4/5 criteria → IVIG (2 g/kg) + aspirin to prevent coronary aneurysms.",
+        "c-ANCA vasculitis (sinus/lung/kidney).",
+        "Purpura on buttocks/legs, arthritis, abdominal pain.",
+        "Large-vessel arteritis (pulseless disease)."
+      ],
+      "g": "Kawasaki criteria & treatment",
+      "one": "Kawasaki (≥5 d fever + 4/5 CRASH) → IVIG + aspirin.",
+      "src": "bank"
+    },
+    {
+      "id": "q60",
+      "l": "cvi",
+      "v": "Which statement about congenital heart disease & endocarditis is WRONG?",
+      "o": [
+        "Pulmonary blood flow is increased in VSD",
+        "Renal hypoperfusion may occur in coarctation of aorta",
+        "Small restrictive VSDs may be observed clinically",
+        "Surgery is contraindicated in Eisenmenger syndrome",
+        "Prophylaxis for endocarditis is necessary in secundum ASD"
+      ],
+      "a": 4,
+      "r": [
+        "True (L→R shunt).",
+        "True.",
+        "True.",
+        "True (irreversible pulmonary hypertension).",
+        "Right (WRONG): secundum ASD is the classic CHD that does NOT require IE prophylaxis."
+      ],
+      "g": "IE prophylaxis exceptions",
+      "one": "All CHD predispose to IE EXCEPT secundum ASD.",
+      "src": "bank"
+    },
+    {
+      "id": "cvi_m1",
+      "l": "cvi",
+      "v": "Which CHD does NOT need IE prophylaxis?",
+      "o": [
+        "ECG (Rhythm tool: axis, hypertrophy, blocks)",
+        "Secundum atrial septal defect (ASD)",
+        "Central <95% (check tongue); peripheral >95%",
+        "Knee-chest position",
+        "Himalayan P waves (RAE), WPW, AF"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Rhythm tool), not CV Infections.",
+        "Correct: directly matches CV Infections (Which CHD does NOT need IE prophylaxis).",
+        "Incorrect: this applies to Cyanotic CHD (Central vs peripheral cyanosis SpO₂), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (First physical maneuver in a TOF tet spell), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Ebstein anomaly classic ECG findings), not CV Infections."
+      ],
+      "g": "CV Infections: Which CHD does NOT need IE prophylaxis",
+      "one": "CV Infections — Which CHD does NOT need IE prophylaxis: Secundum atrial septal defect (ASD).",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m2",
+      "l": "cvi",
+      "v": "In Cardiovascular Infections (Myocarditis, Pericarditis, IE, Kawasaki) (CV Infections), drug contraindicated in cardiac tamponade?",
+      "o": [
+        "Egg-shaped heart + ↑ lung markings; Jatene arterial switch",
+        "VSD, overriding/dextroposed aorta, RVOT obstruction (pulmonary stenosis), and RVH",
+        "<95% (Central SpO₂: tongue/mucosa (>95% = peripheral))",
+        "Digitalis (digoxin)",
+        "0.1 mg/kg (IV Propranolol: tet spell (2 mg/kg/d PO))"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (TGA classic CXR & corrective surgery), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (What are the 4 components of Tetralogy of Fallot), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Central SpO₂), not CV Infections.",
+        "Correct: directly matches CV Infections (Drug contraindicated in cardiac tamponade).",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for IV Propranolol), not CV Infections."
+      ],
+      "g": "CV Infections: Drug contraindicated in cardiac tamponade",
+      "one": "CV Infections — Drug contraindicated in cardiac tamponade: Digitalis (digoxin).",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m3",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for Neonate mortality in CV Infections?",
+      "o": [
+        "75% — acute myocarditis",
+        "4 (TOF defects: VSD · PS · RVH · overriding Ao)",
+        "PGE₁ (Duct-dependent: keeps PDA open)",
+        "Transthoracic, transesophageal, and fetal",
+        "Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for Neonate mortality in CV Infections).",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for TOF defects), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Duct-dependent), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (3 types of echocardiography), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (Name the 3 echocardiography modalities shown in lecture.), not CV Infections."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for Neonate mortality in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for Neonate mortality in CV Infections: 75% — acute myocarditis.",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m4",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for IE pathogens in CV Infections?",
+      "o": [
+        "Diagnostic and interventional",
+        "3 (Core domains: CHD · acquired · arrhythmias)",
+        "90% — S. viridans, Enteroc., S. aureus",
+        "PA CXR (Teleradiography: heart size & lung flow)",
+        "≥5 g/dL"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Intro to Peds Card (Two roles of cardiac angiography), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Core domains), not CV Infections.",
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for IE pathogens in CV Infections).",
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Teleradiography), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Reduced Hb threshold for cyanosis), not CV Infections."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for IE pathogens in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for IE pathogens in CV Infections: 90% — S. viridans, Enteroc., S. aureus.",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m5",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for IV antibiotics in CV Infections?",
+      "o": [
+        "ECG (Rhythm tool: axis, hypertrophy, blocks)",
+        "Central <95% (check tongue); peripheral >95%",
+        "Knee-chest position",
+        "Himalayan P waves (RAE), WPW, AF",
+        "4–6 wk — infective endocarditis"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Rhythm tool), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Central vs peripheral cyanosis SpO₂), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (First physical maneuver in a TOF tet spell), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Ebstein anomaly classic ECG findings), not CV Infections.",
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for IV antibiotics in CV Infections)."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for IV antibiotics in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for IV antibiotics in CV Infections: 4–6 wk — infective endocarditis.",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m6",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for Amoxicillin in CV Infections?",
+      "o": [
+        "Egg-shaped heart + ↑ lung markings; Jatene arterial switch",
+        "50 mg/kg — IE prophylaxis 1 h pre-op",
+        "VSD, overriding/dextroposed aorta, RVOT obstruction (pulmonary stenosis), and RVH",
+        "<95% (Central SpO₂: tongue/mucosa (>95% = peripheral))",
+        "0.1 mg/kg (IV Propranolol: tet spell (2 mg/kg/d PO))"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (TGA classic CXR & corrective surgery), not CV Infections.",
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for Amoxicillin in CV Infections).",
+        "Incorrect: this applies to Cyanotic CHD (What are the 4 components of Tetralogy of Fallot), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Central SpO₂), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for IV Propranolol), not CV Infections."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for Amoxicillin in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for Amoxicillin in CV Infections: 50 mg/kg — IE prophylaxis 1 h pre-op.",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m7",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for Kawasaki fever in CV Infections?",
+      "o": [
+        "4 (TOF defects: VSD · PS · RVH · overriding Ao)",
+        "PGE₁ (Duct-dependent: keeps PDA open)",
+        "Transthoracic, transesophageal, and fetal",
+        "≥5 d — + 4/5 clinical criteria",
+        "Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for TOF defects), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Duct-dependent), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (3 types of echocardiography), not CV Infections.",
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for Kawasaki fever in CV Infections).",
+        "Incorrect: this applies to Intro to Peds Card (Name the 3 echocardiography modalities shown in lecture.), not CV Infections."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for Kawasaki fever in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for Kawasaki fever in CV Infections: ≥5 d — + 4/5 clinical criteria.",
+      "src": "mat"
+    },
+    {
+      "id": "cvi_m8",
+      "l": "cvi",
+      "v": "What is the key threshold or parameter for IVIG in CV Infections?",
+      "o": [
+        "2 g/kg — Kawasaki (+ aspirin)",
+        "Diagnostic and interventional",
+        "3 (Core domains: CHD · acquired · arrhythmias)",
+        "PA CXR (Teleradiography: heart size & lung flow)",
+        "≥5 g/dL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches CV Infections (What is the key threshold or parameter for IVIG in CV Infections).",
+        "Incorrect: this applies to Intro to Peds Card (Two roles of cardiac angiography), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Core domains), not CV Infections.",
+        "Incorrect: this applies to Intro to Peds Card (Key benchmark for Teleradiography), not CV Infections.",
+        "Incorrect: this applies to Cyanotic CHD (Reduced Hb threshold for cyanosis), not CV Infections."
+      ],
+      "g": "CV Infections: What is the key threshold or parameter for IVIG in CV Infections",
+      "one": "CV Infections — What is the key threshold or parameter for IVIG in CV Infections: 2 g/kg — Kawasaki (+ aspirin).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

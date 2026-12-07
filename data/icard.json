@@ -1,0 +1,359 @@
+{
+  "lesson": {
+    "id": "icard",
+    "s": "card",
+    "dr": "selman",
+    "dn": 1,
+    "sn": "Intro to Peds Card",
+    "c": "#c21f5b",
+    "see": [
+      [
+        "cchd",
+        "Cyanotic CHD"
+      ],
+      [
+        "cvi",
+        "CV Infections"
+      ]
+    ],
+    "n": "Introduction to Pediatric Cardiology",
+    "kn": [
+      [
+        "3",
+        "Core domains",
+        "CHD · acquired · arrhythmias"
+      ],
+      [
+        "Fetal",
+        "Echo starts",
+        "in utero diagnosis"
+      ],
+      [
+        "TTE / TEE",
+        "Echo modes",
+        "transthoracic & transesophageal"
+      ],
+      [
+        "PA CXR",
+        "Teleradiography",
+        "heart size & lung flow"
+      ],
+      [
+        "ECG",
+        "Rhythm tool",
+        "axis, hypertrophy, blocks"
+      ],
+      [
+        "Cath lab",
+        "Angiography",
+        "diagnostic & interventional"
+      ]
+    ],
+    "o": "Outline the scope of pediatric cardiology and the core diagnostic and interventional tools from fetal life through childhood.",
+    "a": "Analogy: pediatric cardiology is a full-service heart workshop that starts inspecting before birth (fetal echo), listens at the door (inspection + exam), checks the wiring (ECG) and silhouette (PA chest X-ray), and repairs pipes with catheters or surgery.",
+    "one": [
+      "*Pediatric cardiology covers diagnosis, treatment, and follow-up of: (1) Congenital heart diseases (from the fetal period), (2) Acquired heart diseases, and (3) Rhythm abnormalities",
+      "*Physical exam begins the moment the patient enters the room with INSPECTION (cyanosis, respiratory effort, clubbing, dysmorphism)",
+      "*First-line bedside tools: thorough anamnesis, physical examination, PA chest X-ray (teleradiography), and Electrocardiography (ECG)",
+      "*Echocardiography is the cornerstone imaging tool: Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography",
+      "*Cross-sectional imaging: Cardiac CT and Cardiac MRI (ideal for aortic arch, coarctation, coronaries, and complex vascular anatomy)",
+      "*Cardiac Catheterization / Angiography: both Diagnostic (hemodynamics, pressures, shunts) and Interventional (balloon valvuloplasty, septostomy, device closures)"
+    ],
+    "tr": [
+      "Tempting wrong answer: thinking physical examination starts with auscultation. Prof. Selman’s slide specifically notes: ‘PE begins when the patient gets in the room with inspection.’"
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "When does the cardiac physical exam begin?",
+        "The moment the patient walks into the room (with inspection)"
+      ],
+      [
+        "Name the 3 echocardiography modalities shown in lecture.",
+        "Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography"
+      ]
+    ],
+    "at": [
+      [
+        "Transthoracic Echocardiography (TTE) Four-Chamber View",
+        "Cornerstone non-invasive diagnostic tool in pediatric cardiology alongside TEE and Fetal echocardiography.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c21f5b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c21f5b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23c21f5b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23c21f5b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECARDIAC%20IMAGING%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EEchocardiography%3A%20TTE%20%C2%B7%20TEE%20%C2%B7%20Fetal%20Echo%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ECornerstone%20non-invasive%20imaging%20in%20pediatric%20cardiology%3C/text%3E%3C/svg%3E",
+        "Primary non-invasive imaging modality used to evaluate congenital and acquired pediatric heart disease (available as TTE, TEE, and Fetal). Name it & the 5 Ts of cyanotic CHD."
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric Cardiology Work-Up Pathway",
+        [
+          "Anamnesis + Inspection as child enters the room",
+          "PA Chest X-ray (teleradiography) + 12-lead ECG",
+          "Echocardiography (TTE / TEE / Fetal) confirms anatomy",
+          "Cardiac CT or MRI for complex arch/coronary anatomy",
+          "Diagnostic or Interventional Catheterization / Surgery"
+        ],
+        2,
+        "Non-invasive TTE/Fetal echo answers most structural questions before invasive angiography."
+      ]
+    ],
+    "cd": [
+      [
+        "3 main pillars of pediatric cardiology?",
+        "Congenital heart disease, acquired heart disease, rhythm abnormalities"
+      ],
+      [
+        "When does the cardiac physical exam start?",
+        "When the patient enters the room (inspection)"
+      ],
+      [
+        "3 types of echocardiography?",
+        "Transthoracic, transesophageal, and fetal"
+      ],
+      [
+        "Two roles of cardiac angiography?",
+        "Diagnostic and interventional"
+      ]
+    ],
+    "rp": [
+      "Slides emphasize the workflow from inspection and PA CXR/ECG to TTE/TEE/Fetal echo and interventional cath.",
+      "teleradiography · TTE · TEE · fetal echo · interventional angiography",
+      "🧠 Invented: Look → Listen → X-ray/ECG → Echo → Cath."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Intro to pediatric cardiology\n• A subspecialty of pediatrics that involves the diagnosis, treatment, and follow-up of:\n  - Congenital heart diseases (CHD)\n  - Acquired heart diseases\n  - Rhythm abnormalities\n• Covers from fetal period through adolescence\n\nDiagnostic Tools in Pediatric Cardiology\n1. History (Anamnesis)\n2. Physical Examination (PE) – starts the moment the child enters the room (inspection!)\n3. Radiology: PA Chest X-ray - Teleradiography\n4. Electrocardiography (ECG)\n5. Echocardiography: Transthoracic (TTE) - Transesophageal (TEE) - Fetal\n6. Advanced Imaging: MRI - CT\n7. Angiography (diagnostic and interventional)\n\nCore Topics in Pediatric Cardiology\n1. Congenital Heart Diseases (CHD):\n   - I: Left-to-right shunts: ASD - VSD - PDA - AVSD\n   - II: Obstructive Lesions: Pulmonary stenosis - Aortic stenosis - Coarctation of the aorta\n   - III: Cyanotic CHD: TOF - TGA - Tricuspid atresia - TAPVR - Truncus arteriosus\n2. Acquired Heart Diseases:\n   - I: Acute Rheumatic Fever (ARF): JONES criteria (major/minor) - Risk of rheumatic heart disease\n   - II: Cardiac Infections: Myocarditis - Pericarditis - Infective endocarditis - Kawasaki disease\n3. Heart Failure in Children: Etiologies (CHD, myocarditis, arrhythmias); Signs (tachypnea, hepatomegaly, feeding difficulty); Management (diuretics, inotropes, afterload reduction)\n4. Rhythm Abnormalities: Bradycardia (AV block), Tachyarrhythmias (SVT, WPW); ECG & Holter monitoring\n5. Approach to a Cyanotic Newborn: 5 Ts (TOF, TGA, Truncus arteriosus, TAPVR, Tricuspid atresia), Hyperoxia test, Urgent echocardiography"
+  },
+  "questions": [
+    {
+      "id": "q61",
+      "l": "icard",
+      "v": "In pediatric cardiology, when does the physical examination begin?",
+      "o": [
+        "With auscultation of the second heart sound",
+        "With palpation of the femoral pulses",
+        "When the patient enters the room, with inspection",
+        "After obtaining a PA chest X-ray",
+        "After measuring four-limb blood pressures"
+      ],
+      "a": 2,
+      "r": [
+        "Auscultation comes later.",
+        "Palpation follows inspection.",
+        "Right: Prof. Selman’s slide highlights that PE begins with inspection the moment the child enters the room.",
+        "Imaging follows clinical exam.",
+        "Part of the exam, not the first step."
+      ],
+      "g": "Pediatric cardiac exam sequence",
+      "one": "Cardiac PE starts with inspection as the patient walks in.",
+      "src": "bank"
+    },
+    {
+      "id": "icard_b1",
+      "l": "icard",
+      "v": "Which tool is not main for pediatric cardiology?",
+      "o": [
+        "ECG",
+        "Teleradiograph",
+        "Positron emission tomography",
+        "Cardiac MRI",
+        "Echocardiography"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Intro to Peds Card): 'ECG' matches the diagnostic/management criterion in Introduction to Pediatric Cardiology.",
+        "Incorrect here: 'Teleradiograph' applies to a different clinical situation or entity rather than this Intro to Peds Card criterion.",
+        "Incorrect here: 'Positron emission tomography' applies to a different clinical situation or entity rather than this Intro to Peds Card criterion.",
+        "Incorrect here: 'Cardiac MRI' applies to a different clinical situation or entity rather than this Intro to Peds Card criterion.",
+        "Incorrect here: 'Echocardiography' applies to a different clinical situation or entity rather than this Intro to Peds Card criterion."
+      ],
+      "g": "Intro to Peds Card past-paper application",
+      "one": "Intro to Peds Card: ECG.",
+      "src": "bank"
+    },
+    {
+      "id": "icard_m1",
+      "l": "icard",
+      "v": "When does the cardiac physical exam begin?",
+      "o": [
+        "<95% (Central SpO₂: tongue/mucosa (>95% = peripheral))",
+        "0.1 mg/kg (IV Propranolol: tet spell (2 mg/kg/d PO))",
+        "Leaning forward",
+        "Secundum ASD",
+        "The moment the patient walks into the room (with inspection)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Central SpO₂), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for IV Propranolol), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Pericarditis chest pain relief), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (CHD that does NOT predispose to IE), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (When does the cardiac physical exam begin)."
+      ],
+      "g": "Intro to Peds Card: When does the cardiac physical exam begin",
+      "one": "Intro to Peds Card — When does the cardiac physical exam begin: The moment the patient walks into the room (with inspection).",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m2",
+      "l": "icard",
+      "v": "Regarding Introduction to Pediatric Cardiology (Intro to Peds Card), Name the 3 echocardiography modalities shown in lecture?",
+      "o": [
+        "Systolic BP drop >10 mmHg on inspiration",
+        "Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography",
+        "S. viridans, Enterococcus, S. aureus",
+        "Secundum atrial septal defect (ASD)",
+        "90% (IE pathogens: S. viridans, Enteroc., S. aureus)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to CV Infections (Pulsus paradoxus definition), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (Name the 3 echocardiography modalities shown in lecture.).",
+        "Incorrect: this applies to CV Infections (IE 3 commonest pathogens (90%)), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Which CHD does NOT need IE prophylaxis), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for IE pathogens), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: Name the 3 echocardiography modalities shown in lecture.",
+      "one": "Intro to Peds Card — Name the 3 echocardiography modalities shown in lecture.: Transthoracic (TTE), Transesophageal (TEE), and Fetal echocardiography.",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m3",
+      "l": "icard",
+      "v": "In Introduction to Pediatric Cardiology (Intro to Peds Card), 3 main pillars of pediatric cardiology?",
+      "o": [
+        "Digitalis (digoxin)",
+        "4–6 wk (IV antibiotics: infective endocarditis)",
+        "2 g/kg (IVIG: Kawasaki (+ aspirin))",
+        "Congenital heart disease, acquired heart disease, rhythm abnormalities",
+        "Pulmonary phagocytic filter is bypassed"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to CV Infections (Drug contraindicated in cardiac tamponade), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for IV antibiotics), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for IVIG), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (3 main pillars of pediatric cardiology).",
+        "Incorrect: this applies to Cyanotic CHD (Why do R→L shunts cause brain abscess), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: 3 main pillars of pediatric cardiology",
+      "one": "Intro to Peds Card — 3 main pillars of pediatric cardiology: Congenital heart disease, acquired heart disease, rhythm abnormalities.",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m4",
+      "l": "icard",
+      "v": "When does the cardiac physical exam start?",
+      "o": [
+        "When the patient enters the room (inspection)",
+        "≥5 g/dL",
+        "VSD, overriding aorta, pulmonary stenosis (RVOTO), RVH",
+        "Tricuspid Atresia",
+        "4 (TOF defects: VSD · PS · RVH · overriding Ao)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Intro to Peds Card (When does the cardiac physical exam start).",
+        "Incorrect: this applies to Cyanotic CHD (Reduced Hb threshold for cyanosis), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (4 components of TOF), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (Cyanotic CHD with LAD + LVH on ECG), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for TOF defects), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: When does the cardiac physical exam start",
+      "one": "Intro to Peds Card — When does the cardiac physical exam start: When the patient enters the room (inspection).",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m5",
+      "l": "icard",
+      "v": "In Introduction to Pediatric Cardiology (Intro to Peds Card), 3 types of echocardiography?",
+      "o": [
+        "Himalayan P waves (RAE), WPW, AF",
+        "≥5 g/dL (Reduced Hb: clinically visible cyanosis)",
+        "Transthoracic, transesophageal, and fetal",
+        ">65% (Hct: polycythemia complication)",
+        "Adenovirus, Coxsackie B, echoviruses"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (Ebstein anomaly classic ECG findings), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Reduced Hb), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (3 types of echocardiography).",
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for Hct), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Top viral causes of myocarditis), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: 3 types of echocardiography",
+      "one": "Intro to Peds Card — 3 types of echocardiography: Transthoracic, transesophageal, and fetal.",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m6",
+      "l": "icard",
+      "v": "In Introduction to Pediatric Cardiology (Intro to Peds Card), two roles of cardiac angiography?",
+      "o": [
+        "0.1 mg/kg (IV Propranolol: tet spell (2 mg/kg/d PO))",
+        "Leaning forward",
+        "Secundum ASD",
+        "Coronary artery aneurysm; IVIG + aspirin",
+        "Diagnostic and interventional"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Cyanotic CHD (Key benchmark for IV Propranolol), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Pericarditis chest pain relief), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (CHD that does NOT predispose to IE), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Kawasaki #1 complication & Rx), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (Two roles of cardiac angiography)."
+      ],
+      "g": "Intro to Peds Card: Two roles of cardiac angiography",
+      "one": "Intro to Peds Card — Two roles of cardiac angiography: Diagnostic and interventional.",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m7",
+      "l": "icard",
+      "v": "What is the key threshold or parameter for Core domains in Intro to Peds Card?",
+      "o": [
+        "S. viridans, Enterococcus, S. aureus",
+        "3 — CHD · acquired · arrhythmias",
+        "Secundum atrial septal defect (ASD)",
+        "90% (IE pathogens: S. viridans, Enteroc., S. aureus)",
+        "≥5 d (Kawasaki fever: + 4/5 clinical criteria)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to CV Infections (IE 3 commonest pathogens (90%)), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (What is the key threshold or parameter for Core domains in Intro to Peds Card).",
+        "Incorrect: this applies to CV Infections (Which CHD does NOT need IE prophylaxis), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for IE pathogens), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for Kawasaki fever), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: What is the key threshold or parameter for Core domains in Intro to Peds Card",
+      "one": "Intro to Peds Card — What is the key threshold or parameter for Core domains in Intro to Peds Card: 3 — CHD · acquired · arrhythmias.",
+      "src": "mat"
+    },
+    {
+      "id": "icard_m8",
+      "l": "icard",
+      "v": "What is the key threshold or parameter for Echo starts in Intro to Peds Card?",
+      "o": [
+        "4–6 wk (IV antibiotics: infective endocarditis)",
+        "2 g/kg (IVIG: Kawasaki (+ aspirin))",
+        "Pulmonary phagocytic filter is bypassed",
+        "Fetal — in utero diagnosis",
+        "Egg-shaped heart + ↑ lung markings; Jatene arterial switch"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to CV Infections (Key benchmark for IV antibiotics), not Intro to Peds Card.",
+        "Incorrect: this applies to CV Infections (Key benchmark for IVIG), not Intro to Peds Card.",
+        "Incorrect: this applies to Cyanotic CHD (Why do R→L shunts cause brain abscess), not Intro to Peds Card.",
+        "Correct: directly matches Intro to Peds Card (What is the key threshold or parameter for Echo starts in Intro to Peds Card).",
+        "Incorrect: this applies to Cyanotic CHD (TGA classic CXR & corrective surgery), not Intro to Peds Card."
+      ],
+      "g": "Intro to Peds Card: What is the key threshold or parameter for Echo starts in Intro to Peds Card",
+      "one": "Intro to Peds Card — What is the key threshold or parameter for Echo starts in Intro to Peds Card: Fetal — in utero diagnosis.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

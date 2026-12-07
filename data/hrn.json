@@ -1,0 +1,423 @@
+{
+  "lesson": {
+    "id": "hrn",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 7,
+    "sn": "High Risk Newborn",
+    "c": "#8c3b9c",
+    "see": [
+      [
+        "ne",
+        "Newborn exam"
+      ],
+      [
+        "bil",
+        "Jaundice"
+      ],
+      [
+        "rdn",
+        "RD in Newborn"
+      ]
+    ],
+    "n": "High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops)",
+    "kn": [
+      [
+        "<2500 / <1500",
+        "LBW / VLBW",
+        "ELBW <1000 g"
+      ],
+      [
+        "<10th / >90th",
+        "SGA / LGA",
+        "Lubchenco chart"
+      ],
+      [
+        "40%",
+        "IDM hypoglycemia",
+        "blood glucose <35 mg/dL"
+      ],
+      [
+        "33–34 °C",
+        "Hypothermia Rx",
+        "72 h, start <6 h"
+      ],
+      [
+        "pH <7.00",
+        "Asphyxia",
+        "cord blood + Apgar <3 >5m"
+      ],
+      [
+        "10% / 90%",
+        "Hydrops",
+        "immune / non-immune"
+      ]
+    ],
+    "o": "Anticipate and manage the specific complications of preterm, post-term, SGA, LGA/IDM, twin, asphyxiated, and hydropic newborns.",
+    "a": "Analogy: every high-risk newborn comes with a predictable checklist of trouble. Preterms lack maturity (RDS, IVH, NEC, ROP); SGA babies starved in utero (hypoglycemia, polycythemia, hypothermia); IDM babies were overfed sugar (macrosomia, rebound hypoglycemia, hypertrophic heart).",
+    "one": [
+      "*Classifications: Preterm <37 wk, Term 37–41 6/7 wk, Post-term >42 wk; LBW <2500 g, VLBW <1500 g, ELBW <1000 g; SGA <10th, AGA 10–90th, LGA >90th (Lubchenco chart)",
+      "*Causes of neonatal mortality: prematurity, congenital malformations, perinatal asphyxia",
+      "*Preterm problems: RDS, apnea, PDA, IVH, NEC, ROP, hypothermia, hypoglycemia, sepsis",
+      "*Post-term (>42 wk) risks: macrosomia, birth trauma, perinatal asphyxia, meconium aspiration, perinatal mortality",
+      "*Symmetric IUGR (HC=Ht=Wt <10%): early intrinsic/fetal causes (genetics, TORCH). Asymmetric IUGR (HC/Ht spared > Wt): late uteroplacental insufficiency",
+      "*SGA problems: asphyxia, MAS, PPHN, hypothermia (↓ fat), hypoglycemia (↓ glycogen), hypocalcemia, polycythemia (↑ EPO), NEC; Barker hypothesis = adult Type 2 DM",
+      "*IDM (Infant of Diabetic Mother): macrosomia (fetal hyperinsulinemia), birth trauma (clavicle fracture, Erb palsy), congenital anomalies (TGA, VSD, neural tube), hypoglycemia (40%, <35 mg/dL), hypocalcemia/hypomagnesemia, RDS, hypertrophic cardiomyopathy, polycythemia, RVT",
+      "*Twin-to-Twin Transfusion Syndrome (TTTS, monochorionic): Hgb gap >5 g/dL; Donor = anemic, hypovolemic, LBW, oligohydramnios; Recipient = plethoric, polycythemic, larger, polyhydramnios, cardiomyopathy, hydrops",
+      "*Perinatal asphyxia: cord pH <7.00, Apgar <3 for >5 min, neonatal seizures/coma/hypotonia, multisystem dysfunction",
+      "*Therapeutic hypothermia criteria: GA >35 wk, Apgar <5 at 10 min, pH <7 / BD >15, Sarnat stage 2–3; start <6 h, cool to 33–34 °C for 72 h, rewarm 0.5 °C/h over 4 h",
+      "*Hydrops fetalis: fluid in ≥2 cavities; 10% immune (Rh) vs 90% non-immune (chromosomal, Parvovirus/TORCH, arrhythmia/SVT, alpha-thalassemia, chest mass); better prognosis in Parvovirus, chylothorax, SVT"
+    ],
+    "tr": [
+      "Tempting wrong answer: symmetric IUGR = placental insufficiency. Placental insufficiency happens late and spares the brain (asymmetric IUGR).",
+      "Look-alike: IDM babies have hypertrophic cardiomyopathy and polycythemia, NOT small heart or microsomia."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Therapeutic hypothermia temperature, duration & window?",
+        "33–34 °C for 72 hours, started within 6 hours of birth"
+      ],
+      [
+        "Symmetric vs Asymmetric IUGR cause?",
+        "Symmetric = early fetal/TORCH/genetic; Asymmetric = late placental insufficiency"
+      ]
+    ],
+    "at": [
+      [
+        "Twin-to-Twin Transfusion Syndrome (TTTS)",
+        "Monochorionic twins with Hgb gap >5 g/dL: pale, anemic, oligohydramniotic donor vs. plethoric, polycythemic, polyhydramniotic recipient.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Twin-to-twin_transfusion_syndrome.jpg?width=640",
+        "Monochorionic twins at birth showing one pale, small twin and one plethoric, large twin (Hgb difference >5 g/dL). Name the syndrome & donor vs. recipient complications."
+      ],
+      [
+        "Infant of Diabetic Mother (IDM) Macrosomia",
+        "Large, plethoric, cushingoid LGA newborn (>90th percentile) due to fetal hyperinsulinemia; high risk for hypoglycemia (<35 mg/dL), polycythemia, RVT, and HCM.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%238c3b9c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238c3b9c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%238c3b9c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%238c3b9c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EHIGH-RISK%20NEWBORN%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%91%B6%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EInfant%20of%20Diabetic%20Mother%20%28IDM%20%26gt%3B90th%20%25%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EFetal%20hyperinsulinemia%20%E2%86%92%20macrosomia%2C%20hypoglycemia%20%26lt%3B35%2C%20HCM%2C%20RVT%3C/text%3E%3C/svg%3E",
+        "4,600 g plethoric newborn of a mother with poorly controlled diabetes. Name the metabolic, hematologic, and cardiac risks."
+      ]
+    ],
+    "mc": [
+      [
+        "Maternal Diabetes → IDM Complications",
+        [
+          "Maternal hyperglycemia crosses placenta (maternal insulin does NOT)",
+          "Fetal pancreas hypersecretes insulin",
+          "Anabolic growth → macrosomia, organomegaly & delayed surfactant (RDS)",
+          "Umbilical cord clamped → glucose supply stops abruptly",
+          "Persistent high fetal insulin → severe early hypoglycemia (<35 mg/dL)"
+        ],
+        3,
+        "Check blood glucose immediately after birth; start early feeds or IV D10W."
+      ]
+    ],
+    "lk": [
+      [
+        "SGA vs IDM (LGA)",
+        [
+          "Feature",
+          "SGA (IUGR)",
+          "IDM (LGA)"
+        ],
+        [
+          [
+            "Main cause",
+            "Placental insuff. / TORCH",
+            "Maternal hyperglycemia → fetal hyperinsulinism"
+          ],
+          [
+            "Hypoglycemia mechanism",
+            "Low glycogen stores",
+            "Persistent hyperinsulinemia"
+          ],
+          [
+            "Heart",
+            "PPHN",
+            "Hypertrophic cardiomyopathy, TGA/VSD"
+          ],
+          [
+            "Shared risks",
+            "Polycythemia, hypocalcemia, asphyxia",
+            "Polycythemia, hypocalcemia, RVT, trauma"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "VLBW and ELBW cutoffs?",
+        "VLBW <1500 g; ELBW <1000 g"
+      ],
+      [
+        "Barker hypothesis links SGA to?",
+        "Adult Type 2 Diabetes Mellitus"
+      ],
+      [
+        "IDM hypoglycemia rate & cause?",
+        "40%; persistent fetal hyperinsulinemia"
+      ],
+      [
+        "TTTS Hgb difference?",
+        "More than 5 g/dL"
+      ],
+      [
+        "Perinatal asphyxia cord pH?",
+        "Less than 7.00"
+      ],
+      [
+        "Therapeutic hypothermia window & target?",
+        "Start <6 h; 33–34 °C for 72 h"
+      ],
+      [
+        "Non-immune hydrops %?",
+        "90% (vs 10% immune/Rh)"
+      ],
+      [
+        "Hydrops with better prognosis?",
+        "Parvovirus, chylothorax, SVT"
+      ]
+    ],
+    "rp": [
+      "Slides stress: Lubchenco classification, asymmetric vs symmetric IUGR, IDM complications, TTTS donor/recipient contrast, and 72 h cooling protocol.",
+      "Lubchenco · Barker · TTTS · Sarnat · 33–34 °C · hydrops",
+      "🧠 Invented: IDM = Insulin Drives Macrosomia (and drops sugar fast)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "High risk newborn\n1. Mortality Definitions & 3. Classifications\n• Stillbirth: ≥20 wks | Neonatal death: 0-28 days | Postneonatal: 29 days-1 yr | Perinatal: 20 wks gestation to 7 days post-birth.\n• Main causes of neonatal death: Prematurity, Congenital anomalies, Perinatal asphyxia.\n• Preterm <37 wks | Term 37-41+6 wks | Postterm ≥42 wks; LBW <2500 g, VLBW <1500 g, ELBW <1000 g; SGA <10th%, AGA 10-90th%, LGA >90th% (Lubchenco charts).\n\n4–6. Preterm, Postterm & IUGR\n• Preterm complications: RDS, apnea, PDA, IVH, NEC, ROP, hypoglycemia, hypocalcemia, infections.\n• Postterm (>42 wks): Macrosomia, birth trauma, meconium aspiration, perinatal asphyxia/mortality.\n• Symmetric IUGR (HC=Ht=Wt <10%): Early fetal insult (genetic, TORCH).\n• Asymmetric IUGR (HC=Ht > Wt): Brain sparing; late uteroplacental insufficiency (postterm, maternal HTN). Barker hypothesis = ↑ adult T2DM risk.\n\n7–8. LGA & Infant of Diabetic Mother (IDM)\n• IDM: Macrosomia (fetal hyperinsulinemia), anomalies (VSD, TGA, renal/CNS), hypoglycemia (<35 mg/dL), hypocalcemia, hypomagnesemia, RDS, hypertrophic cardiomyopathy (HCM), polycythemia → renal vein thrombosis (RVT).\n\n9–11. Multiple Gestation, Perinatal Asphyxia & Hydrops Fetalis\n• TTTS (Monochorionic twins, Hgb difference >5 g/dL): Donor (anemic, IUGR, oligohydramnios) vs Recipient (polycythemia, cardiomyopathy, polyhydramnios, hydrops).\n• Perinatal Asphyxia: pH <7.00, Apgar <3 >5 mins, multi-organ dysfunction. Therapeutic Hypothermia: start <6 hrs, GA ≥35 wks, pH <7, BD >15, Sarnat II-III; cool to 33-34°C for 72h, rewarm over 4h.\n• Hydrops Fetalis: Immune (Rh, 10%) vs Non-immune (90%: Turner, Trisomies, TORCH, anemia, arrhythmias); mortality 50%."
+  },
+  "questions": [
+    {
+      "id": "q57",
+      "l": "hrn",
+      "v": "Which of the following is commonly seen in infants of diabetic mothers (IDM)?",
+      "o": [
+        "Slow respiratory rate",
+        "Polycythemia",
+        "Renal artery thrombosis",
+        "Small heart size",
+        "Microsomia"
+      ],
+      "a": 1,
+      "r": [
+        "IDM babies have tachypnea (RDS).",
+        "Right: chronic fetal hypoxia stimulates EPO → polycythemia (also RVT, not RAT).",
+        "IDM causes renal VEIN thrombosis (hyperviscosity).",
+        "IDM causes hypertrophic cardiomyopathy (large heart).",
+        "IDM causes MACROSOMIA."
+      ],
+      "g": "IDM complications",
+      "one": "IDM: macrosomia, hypoglycemia, hypocalcemia, polycythemia, RVT, hypertrophic cardiomyopathy.",
+      "src": "bank"
+    },
+    {
+      "id": "hrn_b1",
+      "l": "hrn",
+      "v": "A 15-year-old girl with absent secondary sexual characteristics. Born SGA, normal intellect. Examination: short stature, broad chest with widely spaced nipples. Biochemical: normal GH, elevated FSH. Which of the following combination is true?",
+      "o": [
+        "Patau Syndrome - FISH analysis for chromosome 13",
+        "Turner Syndrome - Karyotype analysis",
+        "Turner Syndrome - Sequencing of X chromosome",
+        "Edward syndrome - Karyotype analysis",
+        "Down Syndrome - Karyotype analysis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (High Risk Newborn): 'Patau Syndrome - FISH analysis for chromosome 13' matches the diagnostic/management criterion in High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops).",
+        "Incorrect here: 'Turner Syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Turner Syndrome - Sequencing of X chromosome' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Edward syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Down Syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion."
+      ],
+      "g": "High Risk Newborn past-paper application",
+      "one": "High Risk Newborn: Patau Syndrome - FISH analysis for chromosome 13.",
+      "src": "bank"
+    },
+    {
+      "id": "hrn_b2",
+      "l": "hrn",
+      "v": "L.W., a 14-year-old girl, referred for absent secondary sexual characteristics. Born SGA, normal intellect. Examination normal except short stature, Tanner stage 1, broad chest with widely spaced nipples. Tests: normal GH, elevated FSH, abnormal karyotype. Treated with GH then estrogen/progesterone. Which one is not correct?",
+      "o": [
+        "The diagnosis is Turner Syndrome",
+        "Patients who inherit paternal X chromosome are more outgoing and have better social adaptation than those who inherit maternal X chromosome",
+        "X-chromosome monosomy is the only viable human monosomy (other than Y in males)",
+        "The chromosomal abnormality is often present in just some cells, known as TS with mosaicism",
+        "The Turner Syndrome karyotype is 46,XX"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (High Risk Newborn): 'The diagnosis is Turner Syndrome' matches the diagnostic/management criterion in High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops).",
+        "Incorrect here: 'Patients who inherit paternal X chromosome are more outgoing and have better social adaptation than those who inherit maternal X chromosome' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'X-chromosome monosomy is the only viable human monosomy (other than Y in males)' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'The chromosomal abnormality is often present in just some cells, known as TS with mosaicism' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'The Turner Syndrome karyotype is 46,XX' applies to a different clinical situation or entity rather than this High Risk Newborn criterion."
+      ],
+      "g": "High Risk Newborn past-paper application",
+      "one": "High Risk Newborn: The diagnosis is Turner Syndrome.",
+      "src": "bank"
+    },
+    {
+      "id": "hrn_b3",
+      "l": "hrn",
+      "v": "R.W., a 14-year-old girl, referred for absent secondary sexual characteristics. Born SGA, normal intellect. Examination normal except short stature and broad chest with widely spaced nipples. Biochemical: normal GH, elevated FSH. Which combination is true?",
+      "o": [
+        "Turner Syndrome - Sequencing of X chromosome",
+        "Down Syndrome - Karyotype analysis",
+        "Turner Syndrome - Karyotype analysis",
+        "Edward syndrome - Karyotype analysis",
+        "Patau syndrome - FISH analysis for chromosome 13"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (High Risk Newborn): 'Turner Syndrome - Sequencing of X chromosome' matches the diagnostic/management criterion in High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops).",
+        "Incorrect here: 'Down Syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Turner Syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Edward syndrome - Karyotype analysis' applies to a different clinical situation or entity rather than this High Risk Newborn criterion.",
+        "Incorrect here: 'Patau syndrome - FISH analysis for chromosome 13' applies to a different clinical situation or entity rather than this High Risk Newborn criterion."
+      ],
+      "g": "High Risk Newborn past-paper application",
+      "one": "High Risk Newborn: Turner Syndrome - Sequencing of X chromosome.",
+      "src": "bank"
+    },
+    {
+      "id": "hrn_m1",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), therapeutic hypothermia temperature, duration & window?",
+      "o": [
+        "10 mL/kg isotonic crystalloid",
+        "3:1; 90 compressions + 30 breaths/min",
+        "<60 (HR → compressions: 3:1, 90 + 30/min)",
+        "85–95% (SpO₂ at 10 min: target)",
+        "33–34 °C for 72 hours, started within 6 hours of birth"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Volume expansion dose), not High Risk Newborn.",
+        "Incorrect: this applies to Resuscitation (Compression:breath ratio and rate), not High Risk Newborn.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → compressions), not High Risk Newborn.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for SpO₂ at 10 min), not High Risk Newborn.",
+        "Correct: directly matches High Risk Newborn (Therapeutic hypothermia temperature, duration & window)."
+      ],
+      "g": "High Risk Newborn: Therapeutic hypothermia temperature, duration & window",
+      "one": "High Risk Newborn — Therapeutic hypothermia temperature, duration & window: 33–34 °C for 72 hours, started within 6 hours of birth.",
+      "src": "mat"
+    },
+    {
+      "id": "hrn_m2",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), symmetric vs Asymmetric IUGR cause?",
+      "o": [
+        "0.01–0.03 (Epinephrine: mg/kg IV, 1:10,000)",
+        "Symmetric = early fetal/TORCH/genetic; Asymmetric = late placental insufficiency",
+        "Early: birth–day 6; Late: ≥7 days",
+        "Neutropenia (and I:T ratio >0.2)",
+        "≥2 weeks Gram+; ≥3 weeks Gram−"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Key benchmark for Epinephrine), not High Risk Newborn.",
+        "Correct: directly matches High Risk Newborn (Symmetric vs Asymmetric IUGR cause).",
+        "Incorrect: this applies to Neonatal sepsis (Early vs late-onset cutoff), not High Risk Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Best hematologic predictor of sepsis), not High Risk Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Gram+ vs Gram− meningitis duration), not High Risk Newborn."
+      ],
+      "g": "High Risk Newborn: Symmetric vs Asymmetric IUGR cause",
+      "one": "High Risk Newborn — Symmetric vs Asymmetric IUGR cause: Symmetric = early fetal/TORCH/genetic; Asymmetric = late placental insufficiency.",
+      "src": "mat"
+    },
+    {
+      "id": "hrn_m3",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), vLBW and ELBW cutoffs?",
+      "o": [
+        "Procalcitonin (rises at 4 h)",
+        "≥18 hours",
+        "0–6 d (Early-onset: vertical; respiratory)",
+        "VLBW <1500 g; ELBW <1000 g",
+        "I:T >0.2 (Neutrophil ratio: strong sepsis clue)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Earlier biomarker: CRP or Procalcitonin), not High Risk Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (PROM risk cutoff), not High Risk Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Early-onset), not High Risk Newborn.",
+        "Correct: directly matches High Risk Newborn (VLBW and ELBW cutoffs).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Neutrophil ratio), not High Risk Newborn."
+      ],
+      "g": "High Risk Newborn: VLBW and ELBW cutoffs",
+      "one": "High Risk Newborn — VLBW and ELBW cutoffs: VLBW <1500 g; ELBW <1000 g.",
+      "src": "mat"
+    },
+    {
+      "id": "hrn_m4",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), barker hypothesis links SGA to?",
+      "o": [
+        "Adult Type 2 Diabetes Mellitus",
+        "≥7 d (Late-onset: nosocomial/horizontal)",
+        "Amp+Gent (Empiric Rx: or Amp + Cefotaxime)",
+        "Antenatal steroids",
+        "Elective C-section without labor"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches High Risk Newborn (Barker hypothesis links SGA to).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Late-onset), not High Risk Newborn.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Empiric Rx), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (Key prevention for preterm RDS), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (TTN biggest delivery risk factor), not High Risk Newborn."
+      ],
+      "g": "High Risk Newborn: Barker hypothesis links SGA to",
+      "one": "High Risk Newborn — Barker hypothesis links SGA to: Adult Type 2 Diabetes Mellitus.",
+      "src": "mat"
+    },
+    {
+      "id": "hrn_m5",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), iDM hypoglycemia rate & cause?",
+      "o": [
+        "Ground-glass + air bronchograms + low lung volume",
+        "Check-valve obstruction + surfactant inactivation + PPHN",
+        "40%; persistent fetal hyperinsulinemia",
+        "Antenatal corticosteroids",
+        "12 h (TTN: improves rapidly)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (RDS classic CXR), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (MAS mechanism), not High Risk Newborn.",
+        "Correct: directly matches High Risk Newborn (IDM hypoglycemia rate & cause).",
+        "Incorrect: this applies to RD in Newborn (Which drug before birth prevents RDS), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for TTN), not High Risk Newborn."
+      ],
+      "g": "High Risk Newborn: IDM hypoglycemia rate & cause",
+      "one": "High Risk Newborn — IDM hypoglycemia rate & cause: 40%; persistent fetal hyperinsulinemia.",
+      "src": "mat"
+    },
+    {
+      "id": "hrn_m6",
+      "l": "hrn",
+      "v": "In High Risk Newborn (Preterm, SGA, IDM, Asphyxia, Hydrops) (High Risk Newborn), tTTS Hgb difference?",
+      "o": [
+        "RDS: ground-glass + air bronchograms; TTN: perihilar streaking + fluid in fissures",
+        "1–3 d (RDS peak: then diuretic phase)",
+        "Pre–Post (SpO₂ gap: R→L ductal shunt)",
+        "420–460 nm (blue light)",
+        "More than 5 g/dL"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (Main chest X-ray sign in RDS vs TTN), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for RDS peak), not High Risk Newborn.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for SpO₂ gap), not High Risk Newborn.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Phototherapy light wavelength), not High Risk Newborn.",
+        "Correct: directly matches High Risk Newborn (TTTS Hgb difference)."
+      ],
+      "g": "High Risk Newborn: TTTS Hgb difference",
+      "one": "High Risk Newborn — TTTS Hgb difference: More than 5 g/dL.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

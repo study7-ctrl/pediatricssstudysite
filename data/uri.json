@@ -1,0 +1,433 @@
+{
+  "lesson": {
+    "id": "uri",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 2,
+    "sn": "URTI",
+    "c": "#c9a227",
+    "n": "Upper respiratory tract infections",
+    "see": [
+      [
+        "fv",
+        "Fever"
+      ],
+      [
+        "nn",
+        "Nephritic (PSGN)"
+      ]
+    ],
+    "kn": [
+      [
+        "~40%",
+        "Colds",
+        "rhinovirus"
+      ],
+      [
+        "10 d",
+        "Penicillin",
+        "for GAS"
+      ],
+      [
+        ">10 d",
+        "Sinusitis",
+        "or worse day 5–7"
+      ],
+      [
+        "6–13 mo",
+        "Otitis peak",
+        ""
+      ],
+      [
+        "3 D",
+        "Epiglottitis",
+        "drooling, dysphagia, distress"
+      ],
+      [
+        "Hib",
+        "Epiglottitis",
+        "agent"
+      ]
+    ],
+    "o": "Separate viral from streptococcal throat infection and know otitis, sinusitis and epiglottitis.",
+    "a": "Analogy: most sore throats are viral and self-limited. The one you must treat is GAS (to prevent rheumatic fever); the airway emergency is epiglottitis.",
+    "one": [
+      "*Common cold: rhinovirus ~40%, symptomatic; flu: paracetamol (never aspirin), oseltamivir within 48 h; vaccine from 6 mo",
+      "*Viral tonsillopharyngitis: mild, cough, runny nose, hoarseness, ulcers; <3 y almost always viral",
+      "*GAS: sudden, fever >38.5, exudate, painful nodes, NO cough/runny nose, >4 y; scarlet fever = strawberry tongue + sandpaper rash",
+      "*Diagnose GAS with rapid antigen test or throat culture (standard); ASO shows past infection",
+      "*Treat GAS with penicillin for 10 days (or single IM Benzathine Pen G: 600,000 U ≤27 kg, 1.2 MU >27 kg) to prevent rheumatic fever (if delayed beyond ~9 days), PSGN, abscesses",
+      "*Epiglottitis: Hib; drooling, dysphagia, distress, sits leaning forward, little cough; secure the airway; ceftriaxone/cefotaxime",
+      "Acute otitis media: peak 6–13 mo; S. pneumoniae, H. influenzae, M. catarrhalis; amoxicillin first (40–45 mg/kg/d; 80–90 if resistant risk)",
+      "Sinusitis: symptoms >10 d or worse day 5–7; amoxicillin",
+      "GAS carrier: positive culture without illness, low transmission, no complication risk",
+      "Late GAS complications: rheumatic fever, PSGN, reactive arthritis, PANDAS"
+    ],
+    "tr": [
+      "Tempting wrong answer: third-generation cephalosporin first-line for GAS. Penicillin is first choice.",
+      "Look-alike: cough + runny nose + hoarseness argue for viral, not GAS."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "First-line for GAS?",
+        "Penicillin, 10 days (or IM Benzathine Pen G)"
+      ],
+      [
+        "Epiglottitis triad?",
+        "Drooling, dysphagia, distress"
+      ]
+    ],
+    "at": [
+      [
+        "GAS Pharyngitis / Strawberry Tongue",
+        "Exudative pharyngitis + strawberry tongue (Scarlet fever). Diagnose with rapid strep/throat culture; treat with penicillin 10 days.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Strep_throat_with_white_strawberry_tongue.jpg?width=640",
+        "8-year-old with fever 39 °C, exudative tonsils, painful cervical nodes, NO cough, and a bright red tongue. Name the organism & 1st-line antibiotic."
+      ],
+      [
+        "Acute Otitis Media (Otoscopy)",
+        "Bulging, hyperemic/yellowish tympanic membrane with loss of landmarks and decreased mobility. First-line: Amoxicillin.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Acute_Otitis_Media_Stage_of_Resolution.jpg?width=640",
+        "Otoscopy in a 9-month-old infant with fever and ear tugging showing a bulging, erythematous tympanic membrane. Name the condition & top 3 bacteria."
+      ]
+    ],
+    "mc": [
+      [
+        "Viral URTI → Acute Otitis Media",
+        [
+          "Viral URTI causes nasopharyngeal mucosal edema",
+          "Eustachian tube (shorter & more horizontal in kids) becomes blocked",
+          "Negative middle-ear pressure & fluid accumulation",
+          "Bacterial superinfection (S. pneumoniae, H. influenzae, M. catarrhalis)",
+          "Bulging hyperemic tympanic membrane → Acute Otitis Media"
+        ],
+        3,
+        "Amoxicillin (40–45 mg/kg/d; 80–90 if resistant risk) clears bacterial AOM."
+      ],
+      [
+        "GAS Pharyngitis → Rheumatic Fever & PSGN",
+        [
+          "Untreated Group A beta-hemolytic streptococcal pharyngitis",
+          "Penicillin started within 9 days prevents Acute Rheumatic Fever",
+          "Molecular mimicry attacks heart/joints/brain → ARF",
+          "Immune complexes deposit in glomeruli → PSGN"
+        ],
+        1,
+        "10 days of oral penicillin (or single IM Benzathine Pen G) breaks the ARF chain."
+      ]
+    ],
+    "cd": [
+      [
+        "Commonest cold virus?",
+        "Rhinovirus"
+      ],
+      [
+        "GAS age?",
+        "Most common 5–15 y (>4 y)"
+      ],
+      [
+        "Oseltamivir window?",
+        "Within 48 h"
+      ],
+      [
+        "Otitis bugs?",
+        "S. pneumoniae, H. influenzae, M. catarrhalis"
+      ],
+      [
+        "Epiglottitis agent?",
+        "H. influenzae type b"
+      ],
+      [
+        "Sinusitis duration clue?",
+        "Symptoms >10 days or worse day 5–7"
+      ]
+    ],
+    "rp": [
+      "Slide stresses GAS and the ‘classical 3 D triad’ of epiglottitis.",
+      "rheumatic fever · exudate · drooling",
+      "🧠 Invented: no cough + exudate = Strep."
+    ],
+    "lk": [
+      [
+        "Viral vs streptococcal tonsillopharyngitis",
+        [
+          "Feature",
+          "Bacterial (GAS)",
+          "Viral"
+        ],
+        [
+          [
+            "Age",
+            ">4 y",
+            "Any"
+          ],
+          [
+            "Fever",
+            ">38.5 °C",
+            "<38 °C"
+          ],
+          [
+            "Painful nodes",
+            "Yes",
+            "Less"
+          ],
+          [
+            "Exudate",
+            "Frequent",
+            "Less"
+          ],
+          [
+            "Cough/runny nose",
+            "No",
+            "Usually"
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Upper respiratory tract infections\nII. Common Cold (Nezle)\n• Etiology: Rhinovirus (40%); Frequency: 4-8 episodes/year in children\n• Clinical Features: Nasal congestion, rhinorrhea, sneezing, sore throat, dry cough, low-grade fever, conjunctivitis, malaise, oropharyngeal erythema without exudate\n• Treatment: Symptomatic (Paracetamol, saline nasal drops)\n\nIII. Influenza (Flu)\n• Etiology: Influenza A, B, C; Incubation: 1-3 days\n• Symptoms: Fever, malaise, muscle pain\n• Treatment: Paracetamol (never give aspirin) - Antivirals: Oseltamivir/Zanamivir within 48 hrs\n• Prevention: Inactive vaccine from 6 months of age / Annual vaccination (2 doses if <9 yrs first time)\n\nVI. Group A Streptococcal (GAS) Tonsillopharyngitis\n• Viruses are almost the only reason <3 years. Bacterial (GAS) vs Viral: Age >4 yrs, fever >38.5°C, NO runny nose, NO cough, exudation more often, painful LAP frequently.\n• Clinical Clues: Sudden fever, sore throat, abdominal pain, vomiting, exudates, tender anterior cervical LAP\n• Scarlet Fever: Sandpaper rash, strawberry tongue, desquamation of palms/soles\n• Diagnosis: Throat culture = gold standard; Rapid antigen test for quick diagnosis; ASO for past infection\n• Complications: Early (Otitis, sinusitis, abscesses); Late (Acute rheumatic fever [ARF], PSGN, Sydenham chorea, PANDAS)\n• Management: Penicillin V or Amoxicillin (10 days) or single IM Benzathine Penicillin; Penicillin allergy: Azithromycin, Cephalosporins\n\nVIII. Acute Otitis Media (AOM)\n• Definition: liquid in middle ear + acute symptoms (fever, pain); Age peak: 6-13 months\n• Common Pathogens: 1. S. pneumoniae, 2. H. influenzae, 3. M. catarrhalis\n• Otoscopy: Bulging TM, reduced mobility, erythema, loss of landmarks, opacity, pus level\n• Management: First-line: Amoxicillin (40-45 mg/kg/day, or 80-90 mg/kg/day if resistance risk)\n\nAcute Bacterial Sinusitis\n• Clinical Diagnosis: >10 days of symptoms, or Worsening after 5-7 days of initial viral illness\n• Common Pathogens: S. pneumoniae, H. influenzae, M. catarrhalis, GABHS, S. aureus, Anaerobes\n• Treatment: 1st-line Amoxicillin (40-45 mg/kg/d; 80-90 mg/kg/d if resistance risk) for 10-28 days\n\nAcute Epiglottitis\n• Etiology: H. influenzae type b (HiB) historically most common\n• \"3 D's Triad\": Drooling + Dysphagia + Distress (sudden high fever, toxic appearance, stridor, hoarseness, child sits and bends forward, no/slight cough)\n• Lateral neck X-ray: \"Thumb sign\" (swollen epiglottis)\n• Treatment: ICU admission, secure airway (intubation readiness), Empiric IV antibiotics (Ceftriaxone or cefotaxime / Ampicillin-sulbactam)"
+  },
+  "questions": [
+    {
+      "id": "q40",
+      "l": "uri",
+      "v": "Which is a LATE complication of tonsillopharyngitis?",
+      "o": [
+        "Acute otitis media",
+        "Poststreptococcal glomerulonephritis",
+        "Acute pneumonia",
+        "Acute bronchiolitis",
+        "Acute sinusitis"
+      ],
+      "a": 1,
+      "r": [
+        "Early suppurative.",
+        "Right: non-suppurative late complication.",
+        "Early.",
+        "Not a GAS complication.",
+        "Early suppurative."
+      ],
+      "g": "Early vs late GAS complications",
+      "one": "Late: rheumatic fever, PSGN, reactive arthritis.",
+      "src": "bank"
+    },
+    {
+      "id": "q41",
+      "l": "uri",
+      "v": "A 10-year-old (30 kg) has 1 day of high fever, sore throat and a faint rash that faded. Exam: exudative tonsillitis only. Best first diagnosis and plan?",
+      "o": [
+        "Viral tonsillopharyngitis, CBC, amoxicillin",
+        "Kawasaki disease, CBC, CRP, steroid",
+        "Diphtheria, urinalysis, paracetamol",
+        "Tonsillar abscess, ASO, ibuprofen",
+        "Group A streptococcus: Strep A test, throat culture, benzathine penicillin IM"
+      ],
+      "a": 4,
+      "r": [
+        "Exudate points to GAS, not viral.",
+        "No 5-day fever or other criteria.",
+        "Pseudomembrane, unvaccinated.",
+        "No trismus or uvula deviation.",
+        "Right: school-age exudative tonsillitis → test and treat with penicillin."
+      ],
+      "g": "GAS recognition and treatment",
+      "one": "Exudate, no cough, age >4 y → test; penicillin 10 days.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b1",
+      "l": "uri",
+      "v": "Which of the following is not a late complication of streptococcal tonsillopharyngitis?",
+      "o": [
+        "Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS)",
+        "Reactive arthritis",
+        "Acute rheumatic fever",
+        "Poststreptococcal glomerulonephritis",
+        "Pneumonia"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS)' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Reactive arthritis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute rheumatic fever' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Correct (URTI): 'Poststreptococcal glomerulonephritis' matches the diagnostic/management criterion in Upper respiratory tract infections.",
+        "Incorrect here: 'Pneumonia' applies to a different clinical situation or entity rather than this URTI criterion."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: Poststreptococcal glomerulonephritis.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b2",
+      "l": "uri",
+      "v": "Which of the following is not true for group A beta-hemolytic streptococcal infection?",
+      "o": [
+        "The first choice in treatment is third generation cephalosporins",
+        "Penicillin resistance is high",
+        "No complications if untreated",
+        "It does not cause tonsillopharyngitis",
+        "All of the above"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'The first choice in treatment is third generation cephalosporins' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Penicillin resistance is high' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'No complications if untreated' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'It does not cause tonsillopharyngitis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Correct (URTI): 'All of the above' matches the diagnostic/management criterion in Upper respiratory tract infections."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: All of the above.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b3",
+      "l": "uri",
+      "v": "Treatment of the most common bacterial cause of pharyngitis is important because it will prevent:",
+      "o": [
+        "Bell's palsy",
+        "Acute rheumatic fever",
+        "Guillain-Barré syndrome",
+        "Glomerulonephritis",
+        "Stevens-Johnson syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Bell's palsy' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Correct (URTI): 'Acute rheumatic fever' matches the diagnostic/management criterion in Upper respiratory tract infections.",
+        "Incorrect here: 'Guillain-Barré syndrome' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Glomerulonephritis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Stevens-Johnson syndrome' applies to a different clinical situation or entity rather than this URTI criterion."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: Acute rheumatic fever.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b4",
+      "l": "uri",
+      "v": "Which is not a feature of bacterial tonsillopharyngitis?",
+      "o": [
+        "Exudative appearance is common in pharynx",
+        "Cough, runny nose is not usually seen",
+        "Most common under age of 3",
+        "Fever is mostly above 38.5°C",
+        "May be accompanied by painful cervical lymphadenopathy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (URTI): 'Exudative appearance is common in pharynx' matches the diagnostic/management criterion in Upper respiratory tract infections.",
+        "Incorrect here: 'Cough, runny nose is not usually seen' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Most common under age of 3' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Fever is mostly above 38.5°C' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'May be accompanied by painful cervical lymphadenopathy' applies to a different clinical situation or entity rather than this URTI criterion."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: Exudative appearance is common in pharynx.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b5",
+      "l": "uri",
+      "v": "Which of the following is a late complication of tonsillopharyngitis?",
+      "o": [
+        "Acute otitis media",
+        "Poststreptococcal glomerulonephritis",
+        "Acute pneumonia",
+        "Acute bronchiolitis",
+        "Acute sinusitis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (URTI): 'Acute otitis media' matches the diagnostic/management criterion in Upper respiratory tract infections.",
+        "Incorrect here: 'Poststreptococcal glomerulonephritis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute pneumonia' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute bronchiolitis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute sinusitis' applies to a different clinical situation or entity rather than this URTI criterion."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: Acute otitis media.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_b6",
+      "l": "uri",
+      "v": "Which one of the following is a late complication of streptococcal tonsillopharyngitis?",
+      "o": [
+        "Acute otitis media",
+        "Poststreptococcal glomerulonephritis",
+        "Acute Pneumonia",
+        "Acute Bronchiolitis",
+        "Acute Sinusitis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (URTI): 'Acute otitis media' matches the diagnostic/management criterion in Upper respiratory tract infections.",
+        "Incorrect here: 'Poststreptococcal glomerulonephritis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute Pneumonia' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute Bronchiolitis' applies to a different clinical situation or entity rather than this URTI criterion.",
+        "Incorrect here: 'Acute Sinusitis' applies to a different clinical situation or entity rather than this URTI criterion."
+      ],
+      "g": "URTI past-paper application",
+      "one": "URTI: Acute otitis media.",
+      "src": "bank"
+    },
+    {
+      "id": "uri_m1",
+      "l": "uri",
+      "v": "In Upper respiratory tract infections (URTI), first-line for GAS?",
+      "o": [
+        "≥126 mg/dL",
+        "D10W 2 mL/kg then infusion",
+        "Penicillin, 10 days (or IM Benzathine Pen G)",
+        "D10W 2 mL/kg bolus",
+        "≥6.5% (HbA1c: diagnostic)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Diabetes (Fasting glucose cutoff), not URTI.",
+        "Incorrect: this applies to Diabetes (Hypoglycemia treatment), not URTI.",
+        "Correct: directly matches URTI (First-line for GAS).",
+        "Incorrect: this applies to Diabetes (First step in a seizing IDM newborn, glucose 20), not URTI.",
+        "Incorrect: this applies to Diabetes (Key benchmark for HbA1c), not URTI."
+      ],
+      "g": "URTI: First-line for GAS",
+      "one": "URTI — First-line for GAS: Penicillin, 10 days (or IM Benzathine Pen G).",
+      "src": "mat"
+    },
+    {
+      "id": "uri_m2",
+      "l": "uri",
+      "v": "In Upper respiratory tract infections (URTI), epiglottitis triad?",
+      "o": [
+        "≥126 (Fasting glucose: mg/dL + symptoms)",
+        "~3 mo (HbA1c reflects: average glucose)",
+        "GBS, E. coli, Listeria",
+        "7–13%",
+        "Drooling, dysphagia, distress"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Diabetes (Key benchmark for Fasting glucose), not URTI.",
+        "Incorrect: this applies to Diabetes (Key benchmark for HbA1c reflects), not URTI.",
+        "Incorrect: this applies to Fever (Newborn sepsis agents), not URTI.",
+        "Incorrect: this applies to Fever (Occult bacteremia in newborn), not URTI.",
+        "Correct: directly matches URTI (Epiglottitis triad)."
+      ],
+      "g": "URTI: Epiglottitis triad",
+      "one": "URTI — Epiglottitis triad: Drooling, dysphagia, distress.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w6",
+      "l": "uri",
+      "q": "An 8-year-old boy was prescribed 10 days of oral antibiotics for Group A streptococcal pharyngitis, but his family stopped the drug on day 2 when his fever resolved. Two weeks later he develops a hot, swollen, painful left knee and a new 2/6 apical holosystolic murmur. (1) What is the diagnosis? (2) Name the diagnostic criteria and list the 5 major and 4 minor manifestations. (3) What combination confirms the diagnosis? (4) Which test proves recent streptococcal infection? (5) Outline treatment and long-term prophylaxis.",
+      "a": "(1) Acute Rheumatic Fever (ARF) with carditis. (2) Modified Jones Criteria — Major: Carditis, Migratory polyarthritis, Sydenham chorea, Erythema marginatum, Subcutaneous nodules. Minor: Fever, Arthralgia, Elevated ESR/CRP, Prolonged PR interval on ECG. (3) Evidence of preceding GAS infection + 2 Major OR 1 Major + 2 Minor criteria. (4) ASO titer (and/or anti-DNase B / Streptozyme). (5) Eradicate GAS (10-day penicillin or single IM Benzathine Penicillin G), anti-inflammatory therapy (corticosteroids for moderate/severe carditis; high-dose aspirin for arthritis), and secondary prophylaxis with IM Benzathine Penicillin G every 21–28 days (5 y or until age 21 without carditis; lifelong if persistent valvular disease)."
+    }
+  ]
+}

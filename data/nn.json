@@ -1,0 +1,400 @@
+{
+  "lesson": {
+    "id": "nn",
+    "s": "neph",
+    "dr": "mustafa",
+    "dn": 4,
+    "sn": "Nephritic",
+    "c": "#0e8a7d",
+    "n": "Nephritic syndrome (PSGN)",
+    "kn": [
+      [
+        "4–15",
+        "Age",
+        "years, boys 2:1"
+      ],
+      [
+        "7–15",
+        "Throat latent",
+        "days"
+      ],
+      [
+        "3–5",
+        "Skin latent",
+        "weeks"
+      ],
+      [
+        ">90%",
+        "Low C3",
+        "alternative pathway"
+      ],
+      [
+        "60–80%",
+        "Hypertension",
+        "of children"
+      ],
+      [
+        "~80%",
+        "Streptozyme +",
+        "anti-DNase B for skin"
+      ]
+    ],
+    "o": "Recognise post-streptococcal GN and explain why fluid overload drives it.",
+    "a": "Analogy: strep leaves immune clutter in the glomerular filter. The filter gets inflamed and clogged, GFR falls, the kidney holds salt and water → puffy, hypertensive, tea-colored urine.",
+    "one": [
+      "*Typical: age 4–15, tea-colored urine, face/leg edema, hypertension, moderate proteinuria",
+      "*Latent period: throat 7–15 d, skin 3–5 wk",
+      "*C3 low in >90% (alternative pathway); C4 usually normal",
+      "*Proof of strep: ASO (throat), anti-DNase B (skin), streptozyme ~80%, culture ~25%",
+      "*Treatment: fluid/salt restriction, loop diuretic, antihypertensives; penicillin for the infection",
+      "Gross hematuria in 1/3; HTN 60–80%; oliguria in under half",
+      "Biopsy if normal complement, low C3 >1 month, nephrotic picture, rising creatinine",
+      "Crescentic GN → pulse steroids",
+      "LM: endocapillary proliferation; IF: garland/starry sky; EM: subepithelial humps",
+      "Early prognosis excellent"
+    ],
+    "tr": [
+      "Nephritic picture + NORMAL complement → think IgA nephropathy, HSP, HUS, vasculitis, anti-GBM, not PSGN.",
+      "Tempting wrong answer: MPGN/lupus (also low C3). Strep history + short course points to PSGN; low C3 >1 month → biopsy."
+    ],
+    "cf": [
+      "🚩 Past MCQ (6-y girl, severe hematuria, RBC casts, NORMAL complement) lists PSGN as option A and gives no key. Per lecture, normal C3 argues against PSGN (IgA nephropathy is E)."
+    ],
+    "ck": [
+      [
+        "Which complement is low?",
+        "C3 (C4 usually normal)"
+      ],
+      [
+        "Strep test after skin infection?",
+        "Anti-DNase B"
+      ]
+    ],
+    "at": [
+      [
+        "Red Blood Cell (RBC) Cast in Urine",
+        "Pathognomonic for glomerular bleeding (acute nephritic syndrome / PSGN). Accompanied by dysmorphic RBCs and tea-colored urine.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Red_blood_cell_cast_in_urine_sediment.jpg?width=640",
+        "Urine microscopy in a 7-year-old with cola-colored urine, hypertension, and low C3 two weeks after pharyngitis. Name the urinary finding."
+      ],
+      [
+        "PSGN Electron Microscopy: Subepithelial Humps",
+        "LM: diffuse endocapillary proliferation. IF: ‘lumpy-bumpy’ / starry-sky IgG & C3. EM: dome-shaped electron-dense subepithelial humps.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Postinfectious_glomerulonephritis_-_EM.jpg?width=640",
+        "Electron micrograph showing dome-shaped electron-dense deposits on the epithelial side of the GBM. Name this classic ultrastructural finding."
+      ]
+    ],
+    "mc": [
+      [
+        "Strep → edema + hypertension",
+        [
+          "Strep infection (throat/skin)",
+          "Immune complexes + complement activation (C3 falls)",
+          "Glomerular inflammation → GFR falls",
+          "Distal Na + water retention (ENaC, angiotensin)",
+          "Edema + hypertension ± pulmonary congestion"
+        ],
+        3,
+        "Salt/water restriction + loop diuretic. Lecture summary: fluid overload is the core problem."
+      ]
+    ],
+    "lk": [
+      [
+        "Low vs normal C3 glomerulonephritis",
+        [
+          "Low C3",
+          "Normal C3"
+        ],
+        [
+          [
+            "PSGN, lupus nephritis, shunt nephritis, endocarditis, MPGN, cryoglobulinemia",
+            "IgA nephropathy, mesangioproliferative GN, HUS, HSP, vasculitis, anti-GBM"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Classic PSGN triad plus?",
+        "Hematuria, edema, hypertension (+ moderate proteinuria)"
+      ],
+      [
+        "Latent period after throat vs skin?",
+        "Throat 7–15 d; skin 3–5 wk"
+      ],
+      [
+        "Complement in PSGN?",
+        "C3 low (>90%), C4 normal"
+      ],
+      [
+        "Biopsy EM finding?",
+        "Subepithelial humps"
+      ],
+      [
+        "Biopsy IF pattern?",
+        "Garland / starry sky"
+      ],
+      [
+        "Core management?",
+        "Fluid + salt restriction, loop diuretic, treat HTN"
+      ],
+      [
+        "Normal-C3 nephritic causes?",
+        "IgA nephropathy, HSP, HUS, vasculitis, anti-GBM"
+      ],
+      [
+        "Crescentic GN treatment?",
+        "Pulse steroids"
+      ]
+    ],
+    "rp": [
+      "Slide summary: fluid overload is the primary problem in PSGN.",
+      "tea-colored urine · humps · garland · low C3 · anti-DNase B",
+      "🧠 Invented: TEA = Tea urine, Edema, Arterial pressure up."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Nephritic syndrome\nAcute Poststreptococcal Glomerulonephritis (APSGN):\n• A classic cause of acute nephritic syndrome in children, triggered by nephritogenic Group A β-hemolytic Streptococcus (GAS) infection (throat or skin).\n\nEpidemiology\n• Most common in children aged 5-12 years; Rare before age 3; More common in developing countries.\n• Post-pharyngitis (cold months) or post-pyoderma (warm months).\n\nPathogenesis\n• Immune complex-mediated glomerular injury.\n• ↓ C3 due to alternative complement pathway activation.\n• Key antigens: SPE B and NAPIr.\n• Mechanisms: Circulating immune complexes, In situ immune complex formation, Cross-reactivity (molecular mimicry).\n\nHistopathology\n• Light Microscopy: Enlarged glomeruli, mesangial proliferation, PMN infiltration.\n• Immunofluorescence: \"Lumpy-bumpy\" IgG and C3 deposits.\n• Electron Microscopy: Subepithelial humps (electron-dense deposits).\n\nClinical Features\n• Onset: 1-2 weeks post-pharyngitis or 3-6 weeks post-pyoderma.\n• Sudden gross hematuria (\"tea/cola-colored urine\").\n• Edema (especially periorbital), Hypertension, Oliguria, mild-moderate renal insufficiency.\n• Possible complications: Encephalopathy, seizures, pulmonary edema, heart failure.\n\nDiagnosis\n• Urinalysis: RBCs, RBC casts, mild proteinuria, leukocytes.\n• ↓ C3, normal/mild ↓ C4.\n• ↑ ASO titer (post-pharyngitis), ↑ anti-DNase B (post-skin infection), Streptozyme test.\n• Imaging if severe CNS or cardiac symptoms (MRI brain, CXR); Renal biopsy if atypical presentation (e.g., nephrotic syndrome, normal complement).\n\nDifferential Diagnosis, Treatment & Prognosis\n• Differential: SLE, IgA nephropathy, membranoproliferative GN, chronic GN, post-infectious GN from other organisms.\n• Treatment (Supportive): Antibiotics (10-day penicillin) to eradicate GAS, Fluid/salt restriction, IV furosemide for edema/hypertension, Antihypertensives (e.g., CCBs, ACEi), Dialysis if needed.\n• Prognosis: >95% recover fully; Hematuria may persist for 1-2 years; <2% may develop chronic kidney disease."
+  },
+  "questions": [
+    {
+      "id": "q2",
+      "l": "nn",
+      "v": "A 5-year-old boy had fever and sore throat 2 weeks ago. Now: periorbital edema, oliguria, dark urine, hypertension. ASO 734 IU/mL, C3 25 mg/dL. Diagnosis?",
+      "o": [
+        "Wegener granulomatosis",
+        "Acute streptococcal GN",
+        "IgA nephropathy",
+        "MPGN",
+        "Henoch-Schönlein purpura"
+      ],
+      "a": 1,
+      "r": [
+        "c-ANCA vasculitis, no strep link.",
+        "Right: latent period ~2 wk, nephritic picture, high ASO, low C3.",
+        "Hematuria within days of infection; C3 normal.",
+        "Low C3 but persists >1 month, no strep proof.",
+        "Purpura, abdominal pain, arthritis; C3 normal."
+      ],
+      "g": "Linking strep evidence + low C3 to PSGN",
+      "one": "Sore throat, then ~2 wk later nephritic syndrome + low C3 = PSGN.",
+      "src": "bank"
+    },
+    {
+      "id": "q3",
+      "l": "nn",
+      "v": "Which is NOT a cause of low serum C3?",
+      "o": [
+        "Lupus nephritis",
+        "Shunt nephritis",
+        "Subacute bacterial endocarditis",
+        "IgA nephropathy",
+        "Acute poststreptococcal GN"
+      ],
+      "a": 3,
+      "r": [
+        "Low C3 (lecture list).",
+        "Low C3 (classical pathway).",
+        "Low C3.",
+        "Right: IgA nephropathy has NORMAL complement.",
+        "Low C3 in >90%."
+      ],
+      "g": "Low vs normal complement lists",
+      "one": "Normal C3 nephritis: IgA, HSP, HUS, vasculitis, anti-GBM.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b1",
+      "l": "nn",
+      "v": "Most common reason of congenital primary hypothyroidism in newborn?",
+      "o": [
+        "Thyroid dysgenesis",
+        "Pituitary hypothyroidism",
+        "Hypothalamic hypothyroidism",
+        "Thyroid hormone synthesis defect",
+        "Autoimmune thyroiditis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Thyroid dysgenesis' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'Pituitary hypothyroidism' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Hypothalamic hypothyroidism' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Thyroid hormone synthesis defect' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Autoimmune thyroiditis' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Thyroid dysgenesis.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b2",
+      "l": "nn",
+      "v": "What are the reasons for temporary hypothyroidism? 1. Iodine deficiency 2. Mother's autoimmune thyroiditis 3. Mother's antithyroid drug use 4. Implementation of too much iodine to the newborn 5. Thyroid dysgenesis",
+      "o": [
+        "1,2,3,4,5",
+        "1,2,3,4",
+        "2,3,5",
+        "4,5",
+        "2,5"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): '1,2,3,4,5' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: '1,2,3,4' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '2,3,5' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '4,5' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '2,5' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: 1,2,3,4,5.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b3",
+      "l": "nn",
+      "v": "Which of the following is most frequently seen etiological reason for altered consciousness in infancy period?",
+      "o": [
+        "Hypocalcemia",
+        "Hypomagnesemia",
+        "Trauma",
+        "Metabolic disorders",
+        "Infections"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Hypocalcemia' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'Hypomagnesemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Trauma' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Metabolic disorders' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Infections' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Hypocalcemia.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b4",
+      "l": "nn",
+      "v": "A 22-month-old boy presents with pallor. He is an active toddler, no recent fatigue, increased sleeping, or exercise intolerance. No blood in diapers, no black or tarry stools. Picky eater, loves milk and drinks 36-48 ounces of whole milk daily. Physical examination: pale appearing, active toddler, mild tachycardia, grade II/VI systolic ejection murmur heard best over upper left sternal border. Laboratory: WBC 6,100, Hgb 6.2 g/dL, Hct 19.8%, Platelet 589,000, MCV 54 fL, RDW 21%, Reticulocyte count 1.8%. Lab reports microcytosis, hypochromia, mild anisocytosis, polychromasia. No basophilic stippling. What is the correct diagnosis?",
+      "o": [
+        "Iron deficiency anemia",
+        "B12 deficiency anemia",
+        "Folate deficiency anemia",
+        "Bone marrow deficiency",
+        "Hypothyroidism"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Iron deficiency anemia' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'B12 deficiency anemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Folate deficiency anemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Bone marrow deficiency' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Hypothyroidism' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Iron deficiency anemia.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b5",
+      "l": "nn",
+      "v": "A 24-hour-old 2.4 kg newborn develops respiratory distress. Born at 38 weeks. Pulse 136/min, RR 60/min, BP 60/30 mmHg. Examination shows scaphoid abdomen. Heart sounds heard in right hemithorax, lung sounds absent on left side. Umbilical artery blood gas on 60% oxygen: pH 7.30, pCO2 48 mmHg, pO2 52 mmHg. Nasogastric tube inserted. Chest X-ray shown. Most likely diagnosis?",
+      "o": [
+        "Kartagener's syndrome",
+        "Midgut volvulus",
+        "Diaphragmatic hernia",
+        "Pneumothorax",
+        "Situs inversus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Kartagener's syndrome' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'Midgut volvulus' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Diaphragmatic hernia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Pneumothorax' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Situs inversus' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Kartagener's syndrome.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b6",
+      "l": "nn",
+      "v": "A 22-month-old boy presents with pallor. Active toddler, no fatigue, no blood in diapers, picky eater, drinks 36-48 oz whole milk daily. Examination: pale, mild tachycardia, grade II/VI systolic ejection murmur upper left sternal border. Labs: WBC 6,100, Hgb 6.2 g/dL, Hct 19.8%, Platelet 589,000, MCV 54 fL, RDW 21%, Reticulocyte 1.8%. Microcytosis, hypochromia, mild anisocytosis, polychromasia. No basophilic stippling. Diagnosis?",
+      "o": [
+        "Iron deficiency anemia",
+        "B12 deficiency anemia",
+        "Folate deficiency anemia",
+        "Bone marrow deficiency",
+        "Hypothyroidism"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Iron deficiency anemia' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'B12 deficiency anemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Folate deficiency anemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Bone marrow deficiency' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Hypothyroidism' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Iron deficiency anemia.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b7",
+      "l": "nn",
+      "v": "Which of the following is not a reason of proximal renal tubular acidosis?",
+      "o": [
+        "Cystinosis",
+        "Lowe's syndrome",
+        "Galactosemia",
+        "Tyrosinemia",
+        "Bartter syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): 'Cystinosis' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: 'Lowe's syndrome' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Galactosemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Tyrosinemia' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: 'Bartter syndrome' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: Cystinosis.",
+      "src": "bank"
+    },
+    {
+      "id": "nn_b8",
+      "l": "nn",
+      "v": "What are the reasons for temporary hypothyroidism? Iodine deficiency Mother's autoimmune thyroiditis Mother's antithyroid drug use Implementation of too much iodine to the newborn Thyroid dysgenesis",
+      "o": [
+        "1,2,3,4,5",
+        "1,2,3,4",
+        "2,3,5",
+        "4,5",
+        "2,5"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Nephritic): '1,2,3,4,5' matches the diagnostic/management criterion in Nephritic syndrome (PSGN).",
+        "Incorrect here: '1,2,3,4' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '2,3,5' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '4,5' applies to a different clinical situation or entity rather than this Nephritic criterion.",
+        "Incorrect here: '2,5' applies to a different clinical situation or entity rather than this Nephritic criterion."
+      ],
+      "g": "Nephritic past-paper application",
+      "one": "Nephritic: 1,2,3,4,5.",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w8",
+      "l": "nn",
+      "q": "A 7-year-old boy develops tea-colored urine, periorbital edema, and headache 12 days after streptococcal pharyngitis. BP is 142/92 mmHg. Urinalysis shows dysmorphic RBCs and RBC casts; serum C3 is 22 mg/dL (low) and C4 is normal. (1) What is the diagnosis and underlying complement pathway activated? (2) What would light microscopy, immunofluorescence, and electron microscopy show? (3) What is the cornerstone of acute management? (4) List 3 indications for performing a renal biopsy in this child.",
+      "a": "(1) Acute Post-Streptococcal Glomerulonephritis (APSGN); activation of the alternative complement pathway (low C3, normal C4). (2) LM: diffuse endocapillary proliferation with neutrophil exudation; IF: coarse granular ('lumpy-bumpy' / starry-sky) IgG and C3 deposits; EM: subepithelial electron-dense 'humps'. (3) Fluid and sodium restriction, loop diuretics (furosemide) for volume overload/hypertension, antihypertensives if needed, and 10-day penicillin to eradicate GAS. (4) Normal serum C3 at presentation, persistent hypocomplementemia >1 month, nephrotic-range proteinuria, or rapidly rising serum creatinine (crescentic GN)."
+    }
+  ]
+}

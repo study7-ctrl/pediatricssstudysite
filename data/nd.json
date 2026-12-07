@@ -1,0 +1,369 @@
+{
+  "lesson": {
+    "id": "nd",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 2,
+    "sn": "Neuro development",
+    "c": "#5c8ad9",
+    "n": "Neurological development and intellectual disability",
+    "see": [
+      [
+        "nx",
+        "Neurological exam"
+      ]
+    ],
+    "kn": [
+      [
+        "2–3 mo",
+        "Social smile",
+        ""
+      ],
+      [
+        "6–7 mo",
+        "Sits alone",
+        ""
+      ],
+      [
+        "12–15 mo",
+        "Walks alone",
+        ""
+      ],
+      [
+        "36 mo",
+        "Begins to jump",
+        ""
+      ],
+      [
+        "<70",
+        "IQ",
+        "mean 100, SD 15"
+      ],
+      [
+        "<5 y",
+        "Global delay",
+        "≥2 domains"
+      ]
+    ],
+    "o": "Know motor, social and language milestones and define and work up developmental delay.",
+    "a": "Analogy: milestones are a staircase: head control, sit, crawl, stand, walk, jump. A missed step tells you which domain to investigate.",
+    "one": [
+      "*1 mo: watches faces; head lags until ~4 mo",
+      "*2–3 mo: social smile; 3–4 mo: reaches, grasps, brings to mouth",
+      "*5–6 mo: sits with support; 6–7 mo: sits alone, babbles; 7–9 mo: pincer, crawls",
+      "*10–12 mo: pulls up, cruises, pencil in fist; 12–15 mo: walks alone; 36 mo: begins to jump",
+      "*Intellectual disability: IQ <70 (mean 100, SD 15); 71–84 borderline; >85 normal; term used >5 y",
+      "*Global developmental delay: <5 y, significant delay in ≥2 domains",
+      "Tests: Wechsler (6–16 y), Stanford-Binet (2–6 y)",
+      "Causes: prenatal (infection, malformation), natal (prematurity, LBW <1500 g, anoxia), postnatal (CNS infection, hypoglycemia, jaundice, trauma), genetic",
+      "Work-up is selective: CK (boys), metabolic screen, thyroid, lead, karyotype/FISH, fragile X/Rett testing, imaging",
+      "Management: listen to parents, treat the cause, education, treat associated problems (seizures, strabismus, anemia, feeding)"
+    ],
+    "tr": [
+      "Tempting wrong answer: ‘child can jump’ is normal at 15 months. Jumping begins ~36 months; at 15 months a child walks and picks up small objects."
+    ],
+    "cf": [
+      "🚩 The bank question also lists ‘sit without support’ among 15-month skills; it is expected earlier (6–7 mo), so ‘can jump’ is the unexpected one."
+    ],
+    "ck": [
+      [
+        "IQ cutoff for intellectual disability?",
+        "<70"
+      ],
+      [
+        "When do children begin to jump?",
+        "~36 months"
+      ]
+    ],
+    "at": [
+      [
+        "Infant Gross Motor Staircase (6–7 mo Sit → 12–15 mo Walk)",
+        "Social smile at 2–3 mo, sits without support at 6–7 mo, crawls/pincer at 7–9 mo, walks independently at 12–15 mo, begins to jump at 36 mo.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%235c8ad9%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235c8ad9%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%235c8ad9%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%235c8ad9%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EDEVELOPMENT%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%9A%BC%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EPediatric%20Gross%20Motor%20Milestone%20Staircase%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3E2%E2%80%933%20mo%20Smile%20%C2%B7%206%E2%80%937%20mo%20Sit%20%C2%B7%2012%E2%80%9315%20mo%20Walk%20%C2%B7%2036%20mo%20Jump%3C/text%3E%3C/svg%3E",
+        "Milestone timeline check: at what age does a child sit alone, walk independently, and begin to jump?"
+      ]
+    ],
+    "mc": [
+      [
+        "Early Neuroplasticity & Sensitive Period",
+        [
+          "Prenatal, perinatal, postnatal insult or genetic defect",
+          "Early developmental delay in ≥2 domains (<5 y = Global Developmental Delay)",
+          "First 2 years = peak CNS plasticity (‘sensitive period’)",
+          "Early stimulation & targeted etiological therapy",
+          "Maximizes synaptic connections and long-term function"
+        ],
+        2,
+        "Intervene early during the first 2 years when CNS plasticity is highest."
+      ]
+    ],
+    "cd": [
+      [
+        "Social smile age?",
+        "2–3 months"
+      ],
+      [
+        "Sits alone?",
+        "6–7 months"
+      ],
+      [
+        "Walks alone?",
+        "12–15 months"
+      ],
+      [
+        "Global delay age?",
+        "<5 y, ≥2 domains"
+      ],
+      [
+        "IQ test 2–6 y?",
+        "Stanford-Binet"
+      ],
+      [
+        "Test for 6–16 y?",
+        "Wechsler"
+      ]
+    ],
+    "rp": [
+      "Slides stress that work-up depends on history and exam, not severity.",
+      "IQ <70 · global delay · milestones",
+      "🧠 Invented: Smile 2, Sit 6, Stand 12, Jump 36."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Normal neurologic development & developmental delay\n1. General Concepts & 2. Milestones by Age\n• Development = Nature (genes) + Nurture (environment).\n• 1 mo: Watches faces, head lag on pull to sit\n• 2-3 mo: Social smile, sustained social contact\n• 3-4 mo: Reaches/grabs, brings to mouth, lifts head/chest\n• 4-5 mo: No head lag on pull to sit | 5 mo: Lifts head in supine\n• 5-6 mo: Sits with support | 6-7 mo: Sits without support, babbles\n• 7-9 mo: Crawls, pulls to stand, picks small objects (pincer)\n• 10-12 mo: Cruises, walks with help, holds crayon in fist\n• 12-15 mo: Walks independently, plays simple ball games\n• 18-21 mo: Stacks cubes | 36 mo (3 yrs): Begins to jump\n\n3. Developmental Delay & 4. Causes\n• Global Developmental Delay (GDD): <5 years, delay in ≥2 domains.\n• Intellectual Disability: >5 years, IQ <70 (≥85 Normal // 71-84 Borderline // <70 Intellectual Disability).\n• Causes: Prenatal (infection, malformations, genetic syndromes like Fragile X, Rett), Perinatal (prematurity, LBW <1500g, asphyxia), Postnatal (CNS infections, trauma, metabolic, deprivation).\n\n5–7. Evaluation & Management\n• IQ Tools: <5 yrs: Stanford-Binet | 6-16 yrs: Wechsler IQ Test.\n• Investigations (individualized): Thyroid function, Lead level, CK (esp. boys), Metabolic panel, Karyotype/FISH/CGH microarray, Fragile X (FMR1), Rett (MECP2), MRI, bone age.\n• Management: Early stimulation (esp. first 2 yrs = sensitive period), family-centered rehab, treat comorbidities (seizures, strabismus, anemia)."
+  },
+  "questions": [
+    {
+      "id": "q44",
+      "l": "nd",
+      "v": "Which is NOT an expected developmental step for a 15-month-old?",
+      "o": [
+        "Can jump",
+        "Can pick up small objects",
+        "Can walk independently",
+        "Can hold a pencil or crayon",
+        "Can sit without support"
+      ],
+      "a": 0,
+      "r": [
+        "Right: jumping begins ~36 months.",
+        "Expected by 9 months.",
+        "Expected 12–15 months.",
+        "Expected by 12 months.",
+        "Expected by 6–7 months."
+      ],
+      "g": "Milestone ages",
+      "one": "Walk 12–15 mo, jump 36 mo.",
+      "src": "bank"
+    },
+    {
+      "id": "nd_b1",
+      "l": "nd",
+      "v": "Which milestone is unexpected for a 15-month-old child?",
+      "o": [
+        "Can walk independently",
+        "Can pick up small objects",
+        "Can sit without support",
+        "Can hold a pencil or crayon",
+        "Can jump"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neuro development): 'Can walk independently' matches the diagnostic/management criterion in Neurological development and intellectual disability.",
+        "Incorrect here: 'Can pick up small objects' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'Can sit without support' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'Can hold a pencil or crayon' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'Can jump' applies to a different clinical situation or entity rather than this Neuro development criterion."
+      ],
+      "g": "Neuro development past-paper application",
+      "one": "Neuro development: Can walk independently.",
+      "src": "bank"
+    },
+    {
+      "id": "nd_b2",
+      "l": "nd",
+      "v": "Which one is correct for developmental milestones?",
+      "o": [
+        "Visual preference to human face is observed at 6 months of age",
+        "Reaching and grasping objects starts at 6 months of age",
+        "Head may lag when pulled to sitting position in a baby in supine position up to 6 months of age",
+        "An infant can sit without support at 6-7 months",
+        "A child is expected to jump at 18 months of age"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neuro development): 'Visual preference to human face is observed at 6 months of age' matches the diagnostic/management criterion in Neurological development and intellectual disability.",
+        "Incorrect here: 'Reaching and grasping objects starts at 6 months of age' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'Head may lag when pulled to sitting position in a baby in supine position up to 6 months of age' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'An infant can sit without support at 6-7 months' applies to a different clinical situation or entity rather than this Neuro development criterion.",
+        "Incorrect here: 'A child is expected to jump at 18 months of age' applies to a different clinical situation or entity rather than this Neuro development criterion."
+      ],
+      "g": "Neuro development past-paper application",
+      "one": "Neuro development: Visual preference to human face is observed at 6 months of age.",
+      "src": "bank"
+    },
+    {
+      "id": "nd_m1",
+      "l": "nd",
+      "v": "When do children begin to jump?",
+      "o": [
+        "4 parts (Motor unit: horn · nerve · NMJ · muscle)",
+        "5k–35k (DMD CK: IU/L (very high))",
+        "≥2 unprovoked seizures >24 hours apart",
+        "Especially in children <12 months",
+        "~36 months"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Neuromuscular (Key benchmark for Motor unit), not Neuro development.",
+        "Incorrect: this applies to Neuromuscular (Key benchmark for DMD CK), not Neuro development.",
+        "Incorrect: this applies to Seizures (Definition of epilepsy), not Neuro development.",
+        "Incorrect: this applies to Seizures (When to consider LP in febrile seizure), not Neuro development.",
+        "Correct: directly matches Neuro development (When do children begin to jump)."
+      ],
+      "g": "Neuro development: When do children begin to jump",
+      "one": "Neuro development — When do children begin to jump: ~36 months.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m2",
+      "l": "nd",
+      "v": "In Neurological development and intellectual disability (Neuro development), social smile age?",
+      "o": [
+        "18–24 months (range 6 mo–6 y)",
+        "2–3 months",
+        "Benzodiazepine (lorazepam, diazepam, or IM midazolam)",
+        "IV Phenobarbital 20 mg/kg",
+        "53% (ED seizures: are febrile seizures)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Seizures (Peak age of febrile seizures), not Neuro development.",
+        "Correct: directly matches Neuro development (Social smile age).",
+        "Incorrect: this applies to Seizures (SE first-line therapy (5–20 min)), not Neuro development.",
+        "Incorrect: this applies to Seizures (First-line AED for neonatal seizures), not Neuro development.",
+        "Incorrect: this applies to Seizures (Key benchmark for ED seizures), not Neuro development."
+      ],
+      "g": "Neuro development: Social smile age",
+      "one": "Neuro development — Social smile age: 2–3 months.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m3",
+      "l": "nd",
+      "v": "What is the key threshold or parameter for Social smile in Neuro development?",
+      "o": [
+        "<15 min (Simple FS: generalized, 1×/24 h)",
+        "0.1 mg/kg (Lorazepam: first-line SE (IV))",
+        "Meningococcemia + large petechiae, septic shock, DIC, acute adrenal insufficiency",
+        "2–3 mo",
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Seizures (Key benchmark for Simple FS), not Neuro development.",
+        "Incorrect: this applies to Seizures (Key benchmark for Lorazepam), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (Waterhouse-Friderichsen syndrome features), not Neuro development.",
+        "Correct: directly matches Neuro development (What is the key threshold or parameter for Social smile in Neuro development).",
+        "Incorrect: this applies to CNS Infections (Empiric IV antibiotic for bacterial meningitis >3 months), not Neuro development."
+      ],
+      "g": "Neuro development: What is the key threshold or parameter for Social smile in Neuro development",
+      "one": "Neuro development — What is the key threshold or parameter for Social smile in Neuro development: 2–3 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m4",
+      "l": "nd",
+      "v": "What is the key threshold or parameter for Sits alone in Neuro development?",
+      "o": [
+        "6–7 mo",
+        "50% (Recurrence: if first FS <1 y)",
+        "↑ICP/coma, local skin infection, cardiopulmonary instability, severe thrombocytopenia",
+        "Enteroviruses (Coxsackie, ECHO, polio)",
+        "10–20% (Waterhouse-F.: meningococcal shock)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Neuro development (What is the key threshold or parameter for Sits alone in Neuro development).",
+        "Incorrect: this applies to Seizures (Key benchmark for Recurrence), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (4 contraindications to Lumbar Puncture), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (Commonest cause of viral (aseptic) meningitis), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Waterhouse-F.), not Neuro development."
+      ],
+      "g": "Neuro development: What is the key threshold or parameter for Sits alone in Neuro development",
+      "one": "Neuro development — What is the key threshold or parameter for Sits alone in Neuro development: 6–7 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m5",
+      "l": "nd",
+      "v": "What is the key threshold or parameter for Walks alone in Neuro development?",
+      "o": [
+        "6 mo–4 y; basal meningeal enhancement (80%) & tuberculomas",
+        "Vasogenic = corticosteroids; Cytotoxic = osmotic agents (mannitol / 3% saline)",
+        "12–15 mo",
+        "40% (Seizures: in bacterial meningitis)",
+        "Cushing (Brainstem triad: ↑BP · ↓HR · irregular RR)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Typical age & MRI finding of TB meningitis), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (How do you treat vasogenic vs. cytotoxic brain edema), not Neuro development.",
+        "Correct: directly matches Neuro development (What is the key threshold or parameter for Walks alone in Neuro development).",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Seizures), not Neuro development.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Brainstem triad), not Neuro development."
+      ],
+      "g": "Neuro development: What is the key threshold or parameter for Walks alone in Neuro development",
+      "one": "Neuro development — What is the key threshold or parameter for Walks alone in Neuro development: 12–15 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m6",
+      "l": "nd",
+      "v": "What is the key threshold or parameter for Begins to jump in Neuro development?",
+      "o": [
+        "6–8% (Herniation: delay LP if ↑ ICP)",
+        "Campylobacter jejuni (and Mycoplasma pneumoniae)",
+        "IVIG 0.4 g/kg/day ×5 days (steroids are NOT effective)",
+        "IV Methylprednisolone 20 mg/kg ×3–5 days + oral taper",
+        "36 mo"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Key benchmark for Herniation), not Neuro development.",
+        "Incorrect: this applies to Postinfectious CNS (Top bacterial trigger of Guillain-Barré Syndrome), not Neuro development.",
+        "Incorrect: this applies to Postinfectious CNS (First-line treatment of GBS (and steroid rule)), not Neuro development.",
+        "Incorrect: this applies to Postinfectious CNS (First-line treatment of ADEM), not Neuro development.",
+        "Correct: directly matches Neuro development (What is the key threshold or parameter for Begins to jump in Neuro development)."
+      ],
+      "g": "Neuro development: What is the key threshold or parameter for Begins to jump in Neuro development",
+      "one": "Neuro development — What is the key threshold or parameter for Begins to jump in Neuro development: 36 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "nd_m7",
+      "l": "nd",
+      "v": "What is the key threshold or parameter for IQ in Neuro development?",
+      "o": [
+        "Encephalopathy + multifocal CNS deficits",
+        "<70 — mean 100, SD 15",
+        "Acute gait ataxia + nystagmus without fever, meningismus, or seizures; spontaneous recovery",
+        "70% (Prodrome: URI/GI/vaccine 2–30 d prior)",
+        "Required (Encephalopathy: diagnoses ADEM (vs MS))"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Postinfectious CNS (Mandatory clinical feature for diagnosing ADEM), not Neuro development.",
+        "Correct: directly matches Neuro development (What is the key threshold or parameter for IQ in Neuro development).",
+        "Incorrect: this applies to Postinfectious CNS (Key clinical features of Acute Cerebellar Ataxia), not Neuro development.",
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for Prodrome), not Neuro development.",
+        "Incorrect: this applies to Postinfectious CNS (Key benchmark for Encephalopathy), not Neuro development."
+      ],
+      "g": "Neuro development: What is the key threshold or parameter for IQ in Neuro development",
+      "one": "Neuro development — What is the key threshold or parameter for IQ in Neuro development: <70 — mean 100, SD 15.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

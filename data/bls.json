@@ -1,0 +1,378 @@
+{
+  "lesson": {
+    "id": "bls",
+    "s": "emg",
+    "dr": "zeynep",
+    "dn": 1,
+    "sn": "Basic life support",
+    "c": "#cf3b3b",
+    "n": "Paediatric basic life support",
+    "see": [
+      [
+        "nr",
+        "Neonatal resuscitation"
+      ],
+      [
+        "rdc",
+        "RD in Children"
+      ]
+    ],
+    "kn": [
+      [
+        "30:2",
+        "Compressions : breaths",
+        "single rescuer"
+      ],
+      [
+        "⅓",
+        "Chest depth",
+        ""
+      ],
+      [
+        "~100/min",
+        "Rate",
+        "slide"
+      ],
+      [
+        "5",
+        "Initial breaths",
+        ""
+      ],
+      [
+        "1–8 y",
+        "Paediatric AED pads",
+        ""
+      ],
+      [
+        "4 J/kg",
+        "Shock",
+        "50–75 J"
+      ]
+    ],
+    "o": "Run paediatric BLS: airway, breathing, circulation, AED and choking.",
+    "a": "Analogy: A-B-C: open the door (airway), breathe through it, keep the pump going. Children usually arrest from low oxygen, so breaths matter.",
+    "one": [
+      "*Infant <1 y; child 1 y to puberty",
+      "*Start with 5 rescue breaths; look for signs of circulation (not agonal gasps)",
+      "*Compressions on lower sternum, depth ⅓ of chest, ~100/min; infant: 2 fingers (1 rescuer) or 2 thumbs encircling (2 rescuers); child: 1 or 2 hands",
+      "*Ratio 30:2 (1 rescuer) / 15:2 (2 rescuers)",
+      "*AED: >8 y adult pads; 1–8 y paediatric pads/settings (adult mode if none); <1 y only if the manufacturer allows; 4 J/kg",
+      "*Airway: head tilt/chin lift or jaw thrust; remove visible obstruction; up to 5 attempts at breaths",
+      "Choking: back blows ×5, then chest compressions (infant) or abdominal thrusts (>1 y)",
+      "Bag-mask: EC clamp",
+      "Recovery position when breathing"
+    ],
+    "tr": [
+      "Tempting wrong answer: AED helps asystole. AEDs treat shockable rhythms (VF/pulseless VT), not asystole."
+    ],
+    "cf": [
+      "🚩 Your slide shows 30:2 (single rescuer) and 15:2 (2 rescuers on the AHA flowchart). Know both."
+    ],
+    "ck": [
+      [
+        "Compression depth?",
+        "⅓ of chest"
+      ],
+      [
+        "Initial breaths?",
+        "5"
+      ]
+    ],
+    "at": [
+      [
+        "Infant Choking Back Blows & Chest Thrusts",
+        "In an infant <1 year with severe FBAO: 5 back blows followed by 5 chest thrusts (never abdominal thrusts or blind finger sweeps).",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23cf3b3b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23cf3b3b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23cf3b3b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23cf3b3b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EPEDIATRIC%20BLS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%86%98%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EInfant%20FBAO%3A%205%20Back%20Blows%20%2B%205%20Chest%20Thrusts%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EAge%20%26lt%3B1%20year%20%C2%B7%20Never%20perform%20abdominal%20thrusts%20or%20blind%20sweeps%3C/text%3E%3C/svg%3E",
+        "6-month-old infant choking on a piece of food with silent cough and cyanosis. Name the exact sequence of maneuvers."
+      ],
+      [
+        "Pediatric AED Pad Placement (1–8 Years)",
+        "Use pediatric dose-attenuating pads (4 J/kg) for ages 1–8 years; AEDs shock VF / pulseless VT, NOT asystole.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23cf3b3b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23cf3b3b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23cf3b3b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23cf3b3b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EDEFIBRILLATION%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%9A%A1%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EPediatric%20AED%20Pads%20%28Ages%201%E2%80%938%20y%20%C2%B7%204%20J/kg%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EShocks%20VF%20/%20pulseless%20VT%20only%20%E2%80%94%20NEVER%20shocks%20asystole%3C/text%3E%3C/svg%3E",
+        "Unresponsive 5-year-old in cardiac arrest with an AED attached. Which rhythms are shockable, and why does an AED NOT shock asystole?"
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric Hypoxic Arrest Cascade",
+        [
+          "Airway obstruction or respiratory failure",
+          "Hypoxia & hypercapnia",
+          "Progressive bradycardia",
+          "Immediate 5 rescue breaths + high-quality CPR (30:2 lone / 15:2 two rescuers)",
+          "Cardiac arrest (AED only for shockable VF/pVT, NOT asystole)"
+        ],
+        3,
+        "Children arrest from hypoxia first — early ventilation + compressions break the cascade."
+      ]
+    ],
+    "cd": [
+      [
+        "Child age range?",
+        "1 y to puberty"
+      ],
+      [
+        "Infant compression technique?",
+        "2 fingers / 2 thumbs encircling"
+      ],
+      [
+        "AED in <1 y?",
+        "Only if manufacturer says safe"
+      ],
+      [
+        "Choking infant?",
+        "5 back blows + 5 chest compressions"
+      ],
+      [
+        "Single-rescuer ratio?",
+        "30:2"
+      ],
+      [
+        "Agonal gasps?",
+        "Not normal breathing"
+      ]
+    ],
+    "rp": [
+      "Slide stresses that fear of doing harm stops many from resuscitating children.",
+      "30:2 · EC clamp · AED pads",
+      "🧠 Invented: 5 breaths, then 30:2."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nPediatric Basic Life Support (BLS)\n1. Core Sequence & Age Definitions\n• Infant: <1 year | Child: 1 year to onset of puberty\n• Pediatric arrest is most commonly hypoxic/asphyxial in origin → open airway and give 5 initial rescue breaths before starting chest compressions\n\n2. Chest Compressions & Ventilation\n• Depth: at least 1/3 of anterior-posterior chest diameter (~4 cm infant, ~5 cm child); Rate: 100–120/min\n• Infant technique: 2 fingers (1 rescuer) or 2-thumb encircling hands (2 rescuers)\n• Ratio: 30:2 (single rescuer) vs 15:2 (2 healthcare rescuers)\n\n3. AED & Foreign Body Airway Obstruction (Choking)\n• AED: treats shockable rhythms (VF / pulseless VT) — NOT asystole; 4 J/kg; pediatric attenuator pads for 1–8 years\n• Choking infant (<1 y): 5 back blows + 5 chest thrusts (no abdominal thrusts; no blind finger sweeps)\n• Choking child (>1 y): 5 back blows + 5 abdominal thrusts (Heimlich maneuver)"
+  },
+  "questions": [
+    {
+      "id": "q45",
+      "l": "bls",
+      "v": "Which statement about paediatric BLS is NOT correct?",
+      "o": [
+        "A lone rescuer gives 30 compressions with 2 breaths",
+        "Two rescuers give 15 compressions and 2 breaths",
+        "Check brachial and carotid pulses",
+        "An AED helps patients with asystole",
+        "Choking in a 10-year-old is treated with abdominal thrusts"
+      ],
+      "a": 3,
+      "r": [
+        "True (slide).",
+        "True (notes ⚠️).",
+        "True.",
+        "Right: AEDs treat shockable rhythms, not asystole.",
+        "True (>1 y)."
+      ],
+      "g": "AED rhythm indications",
+      "one": "AED = VF/pulseless VT, not asystole.",
+      "src": "bank"
+    },
+    {
+      "id": "bls_b1",
+      "l": "bls",
+      "v": "Which of the following is not correct about pediatric basic life support?",
+      "o": [
+        "If there are 2 rescuers, they should perform 15 chest compressions and 2 rescue breaths each",
+        "If the rescuer is alone, he/she should perform 30 chest compressions with 2 rescue breaths",
+        "Foreign body airway obstruction in 10-year-old patient is performed by Heimlich maneuver",
+        "Automatic external defibrillator (AED) is advantageous to patients with asystole",
+        "Pulses should be checked from brachial and carotid arteries"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'If there are 2 rescuers, they should perform 15 chest compressions and 2 rescue breaths each' applies to a different clinical situation or entity rather than this Basic life support criterion.",
+        "Incorrect here: 'If the rescuer is alone, he/she should perform 30 chest compressions with 2 rescue breaths' applies to a different clinical situation or entity rather than this Basic life support criterion.",
+        "Incorrect here: 'Foreign body airway obstruction in 10-year-old patient is performed by Heimlich maneuver' applies to a different clinical situation or entity rather than this Basic life support criterion.",
+        "Correct (Basic life support): 'Automatic external defibrillator (AED) is advantageous to patients with asystole' matches the diagnostic/management criterion in Paediatric basic life support.",
+        "Incorrect here: 'Pulses should be checked from brachial and carotid arteries' applies to a different clinical situation or entity rather than this Basic life support criterion."
+      ],
+      "g": "Basic life support past-paper application",
+      "one": "Basic life support: Automatic external defibrillator (AED) is advantageous to patients with asystole.",
+      "src": "bank"
+    },
+    {
+      "id": "bls_m1",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), compression depth?",
+      "o": [
+        "1 mg/kg/dose",
+        "4 (Categories: upper · lower · lung · CNS)",
+        "⅓ of chest",
+        "1 mg/kg (Methylpred.: acute distress)",
+        "Respiratory failure / arrest"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to RD in Children (Methylprednisolone acute dose), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for Categories), not Basic life support.",
+        "Correct: directly matches Basic life support (Compression depth).",
+        "Incorrect: this applies to RD in Children (Key benchmark for Methylpred.), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Leading cause of pediatric cardiac arrest), not Basic life support."
+      ],
+      "g": "Basic life support: Compression depth",
+      "one": "Basic life support — Compression depth: ⅓ of chest.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m2",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), child age range?",
+      "o": [
+        "90% (FBAO deaths: in children <5 y)",
+        "Parainfluenza; subglottic edema",
+        "Do NOT attempt to visualize airway; IV ceftriaxone",
+        "1 mg/kg/dose",
+        "1 y to puberty"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to RD in Children (Key benchmark for FBAO deaths), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Croup organism & site), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Epiglottitis golden rule), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Methylprednisolone acute dose), not Basic life support.",
+        "Correct: directly matches Basic life support (Child age range)."
+      ],
+      "g": "Basic life support: Child age range",
+      "one": "Basic life support — Child age range: 1 y to puberty.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m3",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), infant compression technique?",
+      "o": [
+        "<2 y (80% <1 y); RSV",
+        "2 fingers / 2 thumbs encircling",
+        "<1 y: 0.1 mg/kg; >1 y: 0.15 mg/kg (q20min ×3)",
+        "0.5 mL/kg (L-epinephrine: 1:1000 neb (max 5 mL))",
+        "90% (FBAO deaths: in children <5 y)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to RD in Children (Bronchiolitis age & organism), not Basic life support.",
+        "Correct: directly matches Basic life support (Infant compression technique).",
+        "Incorrect: this applies to RD in Children (ED nebulized salbutamol dose), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for L-epinephrine), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for FBAO deaths), not Basic life support."
+      ],
+      "g": "Basic life support: Infant compression technique",
+      "one": "Basic life support — Infant compression technique: 2 fingers / 2 thumbs encircling.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m4",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), aED in <1 y?",
+      "o": [
+        "0.15 mg/kg (Salbutamol: >1 y (<1 y: 0.1))",
+        "<2 y (Bronchiolitis: 80% <1 y (RSV))",
+        "Dexamethasone + nebulized epinephrine (observe ≥2 h)",
+        "Only if manufacturer says safe",
+        "<2 y (80% <1 y); RSV"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to RD in Children (Key benchmark for Salbutamol), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for Bronchiolitis), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Severe croup medications), not Basic life support.",
+        "Correct: directly matches Basic life support (AED in <1 y).",
+        "Incorrect: this applies to RD in Children (Bronchiolitis age & organism), not Basic life support."
+      ],
+      "g": "Basic life support: AED in <1 y",
+      "one": "Basic life support — AED in <1 y: Only if manufacturer says safe.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m5",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), choking infant?",
+      "o": [
+        "5 back blows + 5 chest compressions",
+        "Respiratory distress + sore throat + drooling",
+        "0.15 mg/kg/dose (q20min ×3 in ED)",
+        "At least 2 hours",
+        "0.15 mg/kg (Salbutamol: >1 y (<1 y: 0.1))"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Basic life support (Choking infant).",
+        "Incorrect: this applies to RD in Children (Epiglottitis clinical triad), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Salbutamol dose >1 y), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Observe how long after nebulized epinephrine in croup), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for Salbutamol), not Basic life support."
+      ],
+      "g": "Basic life support: Choking infant",
+      "one": "Basic life support — Choking infant: 5 back blows + 5 chest compressions.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m6",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), single-rescuer ratio?",
+      "o": [
+        "4 (Categories: upper · lower · lung · CNS)",
+        "1 mg/kg (Methylpred.: acute distress)",
+        "30:2",
+        "Respiratory failure / arrest",
+        "Respiratory distress + sore throat + drooling"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to RD in Children (Key benchmark for Categories), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for Methylpred.), not Basic life support.",
+        "Correct: directly matches Basic life support (Single-rescuer ratio).",
+        "Incorrect: this applies to RD in Children (Leading cause of pediatric cardiac arrest), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Epiglottitis clinical triad), not Basic life support."
+      ],
+      "g": "Basic life support: Single-rescuer ratio",
+      "one": "Basic life support — Single-rescuer ratio: 30:2.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m7",
+      "l": "bls",
+      "v": "In Paediatric basic life support (Basic life support), agonal gasps?",
+      "o": [
+        "Parainfluenza; subglottic edema",
+        "Do NOT attempt to visualize airway; IV ceftriaxone",
+        "1 mg/kg/dose",
+        "4 (Categories: upper · lower · lung · CNS)",
+        "Not normal breathing"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to RD in Children (Croup organism & site), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Epiglottitis golden rule), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Methylprednisolone acute dose), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for Categories), not Basic life support.",
+        "Correct: directly matches Basic life support (Agonal gasps)."
+      ],
+      "g": "Basic life support: Agonal gasps",
+      "one": "Basic life support — Agonal gasps: Not normal breathing.",
+      "src": "mat"
+    },
+    {
+      "id": "bls_m8",
+      "l": "bls",
+      "v": "What is the key threshold or parameter for Compressions : breaths in Basic life support?",
+      "o": [
+        "<1 y: 0.1 mg/kg; >1 y: 0.15 mg/kg (q20min ×3)",
+        "30:2 — single rescuer",
+        "0.5 mL/kg (L-epinephrine: 1:1000 neb (max 5 mL))",
+        "90% (FBAO deaths: in children <5 y)",
+        "Parainfluenza; subglottic edema"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to RD in Children (ED nebulized salbutamol dose), not Basic life support.",
+        "Correct: directly matches Basic life support (What is the key threshold or parameter for Compressions : breaths in Basic life support).",
+        "Incorrect: this applies to RD in Children (Key benchmark for L-epinephrine), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Key benchmark for FBAO deaths), not Basic life support.",
+        "Incorrect: this applies to RD in Children (Croup organism & site), not Basic life support."
+      ],
+      "g": "Basic life support: What is the key threshold or parameter for Compressions : breaths in Basic life support",
+      "one": "Basic life support — What is the key threshold or parameter for Compressions : breaths in Basic life support: 30:2 — single rescuer.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

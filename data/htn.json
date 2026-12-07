@@ -1,0 +1,454 @@
+{
+  "lesson": {
+    "id": "htn",
+    "s": "neph",
+    "dr": "mustafa",
+    "dn": 5,
+    "sn": "Hypertension",
+    "c": "#c0392b",
+    "see": [
+      [
+        "ckd",
+        "CKD"
+      ],
+      [
+        "aki",
+        "AKI"
+      ],
+      [
+        "nn",
+        "Nephritic (PSGN)"
+      ]
+    ],
+    "n": "Hypertension in Children",
+    "kn": [
+      [
+        "≥95th %",
+        "Hypertension",
+        "on ≥3 separate occasions"
+      ],
+      [
+        "90th–<95th",
+        "Pre-HTN / Elev.",
+        "or ≥120/80 mmHg"
+      ],
+      [
+        "≥40% / 80%",
+        "Cuff bladder",
+        "width / length of arm circ."
+      ],
+      [
+        "10–20%",
+        "Nocturnal dip",
+        "<10% = non-dipper (LVH)"
+      ],
+      [
+        "≥25% / >50%",
+        "ABPM BP load",
+        "HTN / high organ-damage risk"
+      ],
+      [
+        "≤25% / 1st h",
+        "HTN emergency",
+        "do not drop MAP <95th in 24–48 h"
+      ]
+    ],
+    "o": "Measure pediatric BP accurately, classify stages by age/sex/height percentiles, interpret ABPM dipping & BP load, identify age-specific secondary causes, and manage hypertensive emergencies safely.",
+    "a": "Analogy: pediatric BP is graded on a curve for age, sex, and height—and measured with a cuff whose bladder covers ≥40% of arm width (too big underestimates BP; too small overestimates it). Under age 10, suspect a hidden kidney or renal-artery cause before calling it primary HTN; in an emergency, lower BP slowly (≤25% in hour 1) so the brain doesn’t suffer a watershed stroke.",
+    "one": [
+      "*Definitions (based on ≥3 separate visits for age, sex, and height): Normal BP <90th percentile; Prehypertension / Elevated BP = 90th to <95th percentile OR ≥120/80 mmHg (whichever is lower); Hypertension = ≥95th percentile",
+      "*AAP 2017 Staging (1–13 y): Elevated = 90th–<95th or 120/80–<95th; Stage 1 = ≥95th to <95th+12 mmHg (or 130/80–139/89); Stage 2 = ≥95th+12 mmHg (or ≥140/90). Adolescents ≥13 y: Normal <120/<80, Elevated 120–129/<80, Stage 1 130/80–139/89, Stage 2 ≥140/90",
+      "*Proper cuff & auscultation: rest 3–5 min, right arm at heart level; bladder width ≥40% of mid-arm circumference, length 80–100% (width:length ≥1:2). Oversized cuff UNDERESTIMATES BP; undersized cuff OVERESTIMATES BP. Korotkoff K1 = SBP, K5 = DBP (use K4 if sounds persist to 0)",
+      "*ABPM & Chronobiology: Normal sleep BP drops 10–20% (Dipper); <10% drop = Non-dipper (CKD, DM, autonomic dysfunction → high LVH/organ damage risk). BP load ≥25% = hypertensive; >50% = high end-organ damage risk. White coat HTN (20–60% of clinic high BP) diagnosed by ABPM",
+      "*Etiologies by age: Neonates = renal artery/vein thrombosis (UAC), coarctation, congenital renal malformations, BPD; 0–6 y = renal parenchymal disease (commonest), fibromuscular dysplasia, coarctation; 6–10 y = renal parenchymal, RAS (always rule out renovascular disease <10 y before diagnosing essential HTN); Adolescents ≥11 y = primary/essential HTN (obesity/lifestyle)",
+      "*Exam clues: ↓ femoral pulses & upper-to-lower BP drop = Coarctation of aorta; epigastric/flank bruit = Renal artery stenosis; pallor/flushing/diaphoresis = Pheochromocytoma; hypokalemia + muscle weakness = Primary hyperaldosteronism / Liddle syndrome; moon facies/striae = Cushing",
+      "*Initial work-up (all confirmed HTN): BUN/Cr, electrolytes, urinalysis/culture, CBC, renal US, fasting lipids/glucose, Echocardiogram (LVH = main target-organ damage) & retinal exam",
+      "*Drug therapy indications: symptomatic HTN, secondary HTN, target-organ damage (LVH), diabetes (T1/T2), CKD, or persistent HTN despite lifestyle changes (start monotherapy: ACEi, ARB, CCB, or diuretic; ACEi/ARB contraindicated in pregnancy & bilateral RAS)",
+      "*Hypertensive Emergency (severe HTN + end-organ damage: encephalopathy, CHF, pulmonary edema, AKI, stroke): reduce BP by ≤25% in the 1st hour and keep MAP ≥95th percentile for 24–48 h (avoid rapid drop → cerebral/retinal ischemia); IV labetalol, nicardipine, esmolol, hydralazine, or nitroprusside"
+    ],
+    "tr": [
+      "Tempting wrong answer: using an oversized cuff and thinking it gives a falsely high reading, or dropping BP immediately to the 50th percentile in hypertensive encephalopathy. An oversized cuff UNDERESTIMATES BP; rapid BP reduction causes watershed cerebral/brainstem/retinal infarction!",
+      "Look-alike: ACE inhibitors are first-line in CKD/diabetic HTN, but are contraindicated in pregnancy and bilateral renal artery stenosis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the required bladder dimensions of a pediatric BP cuff, and what happens if the cuff is too large?",
+        "Width ≥40% and length 80–100% of mid-arm circumference; an oversized cuff underestimates true BP"
+      ],
+      [
+        "How fast should BP be lowered in a pediatric hypertensive emergency?",
+        "Reduce by no more than 25% in the first hour, and do not lower MAP below the 95th percentile within 24–48 hours"
+      ]
+    ],
+    "at": [
+      [
+        "24-Hour ABPM: Dipper vs. Non-Dipper & BP Load",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c0392b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c0392b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EAMBULATORY%20BP%20MONITORING%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%93%88%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3E24-Hour%20ABPM%3A%20Dipper%20vs.%20Non-Dipper%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ENormal%20sleep%20dip%2010%E2%80%9320%25%20%C2%B7%20Non-dipper%20%26lt%3B10%25%20%28CKD/DM%20%E2%86%92%20LVH%29%20%C2%B7%20BP%20load%20%E2%89%A525%25%20HTN%3C/text%3E%3C/svg%3E",
+        "Child with elevated clinic BP (>95th %) and normal 24-hour ABPM (<90th %, BP load <25%). Name the diagnosis & the high-risk nocturnal pattern seen in CKD."
+      ],
+      [
+        "Age-Stratified Causes of Pediatric Hypertension",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c0392b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c0392b%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ESECONDARY%20VS%20PRIMARY%20HTN%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%BA%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EPediatric%20Hypertension%20Etiology%20by%20Age%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ENeonate%3A%20UAC%20thrombosis/CoA%20%C2%B7%20%26lt%3B10%20y%3A%20Renal%20parenchymal/RAS%20%C2%B7%20%E2%89%A511%20y%3A%20Essential%20HTN%3C/text%3E%3C/svg%3E",
+        "6-year-old boy with Stage 2 HTN (BP 148/96 mmHg) and an epigastric/flank bruit. Which condition must be excluded before diagnosing essential hypertension <10 years?"
+      ]
+    ],
+    "mc": [
+      [
+        "Hypertensive Encephalopathy Controlled Reduction",
+        [
+          "Severe BP elevation (>99th % + 5 mmHg) + headache, vision loss, seizures, altered mental status",
+          "Cerebral autoregulation curve is shifted rightward",
+          "Rapid normalization drops perfusion below autoregulatory threshold → cortical/retinal infarct",
+          "Reduce BP by ≤25% in Hour 1; keep MAP ≥95th percentile over 24–48 hours"
+        ],
+        2,
+        "Use titratable IV agents (nicardipine, labetalol, esmolol) and avoid rapid drops."
+      ]
+    ],
+    "lk": [
+      [
+        "Pediatric BP Categories (1–13 y vs ≥13 y)",
+        [
+          "Category",
+          "Children 1–13 Years",
+          "Adolescents ≥13 Years"
+        ],
+        [
+          [
+            "Normal BP",
+            "<90th percentile",
+            "<120 / <80 mmHg"
+          ],
+          [
+            "Elevated / Pre-HTN",
+            "≥90th to <95th % or 120/80 to <95th %",
+            "120/<80 to 129/<80 mmHg"
+          ],
+          [
+            "Stage 1 HTN",
+            "≥95th to <95th + 12 mmHg (or 130/80–139/89)",
+            "130/80 to 139/89 mmHg"
+          ],
+          [
+            "Stage 2 HTN",
+            "≥95th + 12 mmHg (or ≥140/90 mmHg)",
+            "≥140 / ≥90 mmHg"
+          ]
+        ]
+      ],
+      [
+        "Secondary HTN Exam Clues",
+        [
+          "Physical Finding",
+          "Suspected Etiology"
+        ],
+        [
+          [
+            "↓ Femoral pulses, upper > lower BP",
+            "Coarctation of the aorta"
+          ],
+          [
+            "Epigastric or flank bruit",
+            "Renal artery stenosis (FMD, Takayasu)"
+          ],
+          [
+            "Pallor, flushing, diaphoresis, tachycardia",
+            "Pheochromocytoma"
+          ],
+          [
+            "Moon facies, truncal obesity, violaceous striae",
+            "Cushing syndrome / exogenous steroids"
+          ],
+          [
+            "Café-au-lait spots / Elfin facies",
+            "Neurofibromatosis type 1 / Williams syndrome"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Definition of pediatric hypertension?",
+        "Average SBP and/or DBP ≥95th percentile for age, sex, and height on ≥3 occasions"
+      ],
+      [
+        "Correct BP cuff bladder width & length?",
+        "Width ≥40% and length 80–100% of mid-upper arm circumference"
+      ],
+      [
+        "Effect of an oversized BP cuff?",
+        "Underestimates true systolic and diastolic BP"
+      ],
+      [
+        "Normal nocturnal BP dipping vs. non-dipper?",
+        "Normal dip = 10–20%; Non-dipper = <10% (high LVH/organ-damage risk)"
+      ],
+      [
+        "ABPM BP load thresholds?",
+        "≥25% = hypertensive; >50% = high risk of end-organ damage"
+      ],
+      [
+        "Condition to rule out in all hypertensive children <10 y?",
+        "Renovascular disease (renal artery stenosis)"
+      ],
+      [
+        "First-line outpatient antihypertensive classes in children?",
+        "ACE inhibitors, ARBs, Calcium channel blockers, Diuretics"
+      ],
+      [
+        "First-hour BP reduction target in hypertensive emergency?",
+        "Reduce by ≤25% in 1st hour; keep MAP ≥95th percentile for 24–48 h"
+      ]
+    ],
+    "rp": [
+      "Slides stress: cuff bladder ≥40% width, ≥3 separate readings for diagnosis, ABPM for white-coat HTN & non-dipper BP load, rule out renovascular HTN <10 y, and ≤25% 1st-hour drop in hypertensive encephalopathy.",
+      "≥95th % (≥3×) · cuff ≥40% · ABPM BP load · non-dipper · ≤25% 1st hour",
+      "🧠 Invented: 40-80 Cuff, 10-20 Dip, 25-50 Load, ≤25% Emergency Drop."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Hypertension in children\n1. Definitions & Staging\n• Normal BP: <90th percentile; Elevated/Pre-HTN: 90th to <95th percentile or ≥120/80 mmHg; Hypertension: ≥95th percentile on ≥3 separate occasions for age, sex, and height.\n• Measurement: right arm at heart level after 3–5 min rest; cuff bladder width ≥40% of mid-arm circumference, length 80–100% (width:length ≥1:2). Oversized cuff UNDERESTIMATES BP; undersized cuff overestimates BP.\n• ABPM: normal nocturnal dip = 10–20%; <10% = non-dipper (CKD/DM → LVH risk). BP load ≥25% = HTN; >50% = high risk of target-organ damage. White coat HTN (20–60% of clinic elevations) confirmed by ABPM.\n• Age etiologies & emergency rule: rule out renovascular/renal causes <10 y; adolescents ≥11 y often essential HTN. In hypertensive emergency, reduce BP by ≤25% in 1st hour and do NOT drop MAP <95th percentile within 24–48 h."
+  },
+  "questions": [
+    {
+      "id": "htn_b1",
+      "l": "htn",
+      "v": "A 15-month-old girl presents to outpatient clinic on winter afternoon with fever, shortness of breath, and wheezing. Chest X-ray revealed hyperinflated lungs with peribronchial cuffing without consolidation. What would be likely diagnosis?",
+      "o": [
+        "Viral pneumonia",
+        "Croup",
+        "Chlamydia pneumonia",
+        "Epiglottitis",
+        "Pneumococcus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Hypertension): 'Viral pneumonia' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Croup' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Chlamydia pneumonia' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Epiglottitis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Pneumococcus' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Viral pneumonia.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b2",
+      "l": "htn",
+      "v": "Which is typical finding of coarctation of aorta?",
+      "o": [
+        "Murmur on mesocardiac focus",
+        "Asymmetry on chest",
+        "Tachycardia",
+        "Low arterial tension",
+        "Absence of femoral pulsus"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Murmur on mesocardiac focus' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Asymmetry on chest' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Tachycardia' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Correct (Hypertension): 'Low arterial tension' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Absence of femoral pulsus' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Low arterial tension.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b3",
+      "l": "htn",
+      "v": "A 5-year-old female with general edema, hypertension, anemia, hematuria and proteinuria. Her serum complement levels are normal. Diagnosis?",
+      "o": [
+        "PSGN",
+        "MPGN",
+        "FSGS",
+        "Minimal Change Disease",
+        "Pyelonephritis"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'PSGN' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'MPGN' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'FSGS' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Correct (Hypertension): 'Minimal Change Disease' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Pyelonephritis' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Minimal Change Disease.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b4",
+      "l": "htn",
+      "v": "A 6-year-old boy has edema, hematuria, severe proteinuria, hyperlipidemia, hypertension and moderate azotemia. His serum complement level is normal. What is your diagnosis?",
+      "o": [
+        "Minimal change disease",
+        "Post streptococcic acute glomerulonephritis",
+        "Shunt nephritis",
+        "Focal segmental glomerulosclerosis",
+        "Cryoglobulinemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Hypertension): 'Minimal change disease' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Post streptococcic acute glomerulonephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Shunt nephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Focal segmental glomerulosclerosis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Cryoglobulinemia' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Minimal change disease.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b5",
+      "l": "htn",
+      "v": "Which is the most common cause of hypertension in neonatal period?",
+      "o": [
+        "Coarctation of aorta",
+        "Bronchopulmonary dysplasia",
+        "Intraventricular bleeding",
+        "Renal artery thrombosis",
+        "Congenital renal anomalies"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Coarctation of aorta' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Bronchopulmonary dysplasia' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Intraventricular bleeding' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Correct (Hypertension): 'Renal artery thrombosis' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Congenital renal anomalies' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Renal artery thrombosis.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b6",
+      "l": "htn",
+      "v": "Which of the followings is the most common reason of hypertension in adolescent?",
+      "o": [
+        "Essential (idiopathic)",
+        "Aortic coarctation",
+        "Renal failure",
+        "Takayasu disease",
+        "Hyperthyroidism"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Hypertension): 'Essential (idiopathic)' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Aortic coarctation' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Renal failure' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Takayasu disease' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Hyperthyroidism' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Essential (idiopathic).",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b7",
+      "l": "htn",
+      "v": "Six-year-old boy has edema, hematuria, severe proteinuria, hyperlipidemia, hypertension and moderate azotemia. His serum complement level is normal. What is your diagnosis?",
+      "o": [
+        "Post streptococcic acute glomerulonephritis",
+        "Minimal change disease",
+        "Shunt nephritis",
+        "Focal segmental glomerulosclerosis",
+        "Cryoglobulinemia"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Post streptococcic acute glomerulonephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Correct (Hypertension): 'Minimal change disease' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Shunt nephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Focal segmental glomerulosclerosis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Cryoglobulinemia' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Minimal change disease.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b8",
+      "l": "htn",
+      "v": "A 15-month-old girl presents with fever, shortness of breath, and wheezing. Chest X-ray revealed hyperinflated lungs with peribronchial cuffing without consolidation. Likely diagnosis?",
+      "o": [
+        "Viral pneumonia",
+        "Croup",
+        "Chlamydia pneumonia",
+        "Epiglottitis",
+        "Pneumococcus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Hypertension): 'Viral pneumonia' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Croup' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Chlamydia pneumonia' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Epiglottitis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Pneumococcus' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Viral pneumonia.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b9",
+      "l": "htn",
+      "v": "Six-year-old girl with complaints of darkness of urine colour and swelling of eyelids. On examination periorbital and pretibial edema, hypertension. Laboratory: mild proteinuria, severe hematuria and abundant red blood cell casts. In addition to azotemia, serum complement levels normal. Diagnosis?",
+      "o": [
+        "Post streptococcal acute glomerulonephritis",
+        "Lupus nephritis",
+        "Shunt nephritis",
+        "Membranoproliferative glomerulonephritis",
+        "IgA nephropathy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Hypertension): 'Post streptococcal acute glomerulonephritis' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Lupus nephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Shunt nephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Membranoproliferative glomerulonephritis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'IgA nephropathy' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Post streptococcal acute glomerulonephritis.",
+      "src": "bank"
+    },
+    {
+      "id": "htn_b10",
+      "l": "htn",
+      "v": "Most common congenital heart defect seen in Down syndrome is:",
+      "o": [
+        "Atrial septal defect",
+        "Aortic stenosis",
+        "Coarctation of aorta",
+        "Atrioventricular septal defect",
+        "Pulmonary hypertension"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Atrial septal defect' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Aortic stenosis' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Correct (Hypertension): 'Coarctation of aorta' matches the diagnostic/management criterion in Hypertension in Children.",
+        "Incorrect here: 'Atrioventricular septal defect' applies to a different clinical situation or entity rather than this Hypertension criterion.",
+        "Incorrect here: 'Pulmonary hypertension' applies to a different clinical situation or entity rather than this Hypertension criterion."
+      ],
+      "g": "Hypertension past-paper application",
+      "one": "Hypertension: Coarctation of aorta.",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w9",
+      "l": "htn",
+      "q": "A 14-year-old boy presents with severe headache, blurred vision, and a generalized tonic-clonic seizure. BP is 196/128 mmHg (well above the 99th percentile + 5 mmHg). (1) Distinguish hypertensive urgency from hypertensive emergency. (2) What is the exact blood pressure reduction target during the first hour and over the first 24–48 hours, and why must rapid normalization be avoided? (3) Name 3 appropriate IV antihypertensive agents. (4) If a 5-year-old child had persistent Stage 2 HTN instead, which etiology must be excluded before diagnosing essential hypertension?",
+      "a": "(1) Hypertensive emergency is severe BP elevation WITH acute end-organ damage (hypertensive encephalopathy, CHF, pulmonary edema, AKI, stroke), whereas hypertensive urgency has severe BP elevation WITHOUT acute target-organ damage. (2) Reduce BP by no more than 25% in the first hour, and do NOT lower Mean Arterial Pressure (MAP) below the 95th percentile within 24–48 hours; overly rapid reduction drops pressure below the shifted cerebral autoregulatory threshold, causing watershed cortical, brainstem, or retinal infarction. (3) IV Nicardipine, IV Labetalol, IV Esmolol, IV Hydralazine, or Sodium nitroprusside. (4) Renovascular hypertension / renal artery stenosis (and renal parenchymal disease) must always be ruled out in children <10 years old."
+    }
+  ]
+}

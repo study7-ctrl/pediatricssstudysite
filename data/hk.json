@@ -1,0 +1,367 @@
+{
+  "lesson": {
+    "id": "hk",
+    "s": "fun",
+    "dr": "mustafa",
+    "dn": 2,
+    "sn": "Healthy kids check",
+    "c": "#e0803c",
+    "n": "Healthy kids check and newborn screening",
+    "kn": [
+      [
+        "20–30",
+        "g/day",
+        "weight gain, 0–6 mo"
+      ],
+      [
+        "×2 ×3 ×4",
+        "Birth weight",
+        "5 mo · 12 mo · 24 mo"
+      ],
+      [
+        "75",
+        "cm at 1 y",
+        "birth ~50 cm"
+      ],
+      [
+        "33–35",
+        "Head circ.",
+        "cm at birth"
+      ],
+      [
+        "48–72 h",
+        "Heel-prick",
+        "after feeds start"
+      ],
+      [
+        "<2 / >4",
+        "Phe mg/dL",
+        "normal / refer"
+      ]
+    ],
+    "o": "Know growth norms, follow-up timing, and the newborn screening programme.",
+    "a": "Analogy: well-child visits are routine car services: measure the same dials each time and plot them on the chart.",
+    "one": [
+      "*Visits: birth + 48 h, 1 mo, monthly 2–12 mo, every 3–6 mo at 1–3 y, yearly after 4 y",
+      "*Weight: +20–30 g/day first 6 mo; doubles at 5 mo, triples 12 mo, quadruples 24 mo",
+      "*Height: ~50 cm at birth, ~75 cm at 1 y; +10–12 cm in year 2, 7 cm/yr 2–4, 5–6 cm/yr 4–12",
+      "*Head circumference: 33–35 cm at birth, +2 cm/mo first 3 mo, ~40.5 cm at 3 mo, ~46 cm at 12 mo",
+      "*Türkiye screen: congenital hypothyroidism, PKU, biotinidase deficiency, CF, CAH, SMA; Guthrie heel-prick card; sample 48–72 h after feeds start; <24 h gives false-negative PKU/biotinidase and false-positive hypothyroidism; repeat in 1–2 wk if early",
+      "PKU: AR, PAH deficiency; Phe <2 normal, 2–4 repeat, >4 refer; low-Phe diet",
+      "Biotinidase deficiency: lifelong biotin 5–20 mg/day",
+      "DDH: Ortolani/Barlow 0–3 mo; limited abduction >3 mo; US <4 mo, X-ray >6 mo",
+      "Hearing: OAE all newborns, repeat at 2 mo then ABR; again ~4 y. Vision: red reflex newborn; acuity from 3 y",
+      "Developmental screen: Denver II before 6 y"
+    ],
+    "tr": [
+      "Tempting wrong answer: taking the PKU sample in the first 24 hours. It must be ≥48 h after feeding starts."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "PKU Phe >4 mg/dL means?",
+        "Refer to metabolism"
+      ],
+      [
+        "Newborn blood sample timing?",
+        "48–72 h, after feeding starts"
+      ]
+    ],
+    "at": [
+      [
+        "Guthrie Newborn Heel-Prick Card",
+        "Collect at 48–72 h after protein feeds begin on medial/lateral plantar heel; screens for PKU, congenital hypothyroidism, biotinidase deficiency, CF, CAH, and SMA.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e0803c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0803c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e0803c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e0803c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ENEWBORN%20SCREENING%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%B8%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EGuthrie%20Heel-Prick%20Filter%20Card%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3ECollect%20at%2048%E2%80%9372%20h%20after%20protein%20feeds%20begin%20%282.0%E2%80%932.4%20mm%20lancet%29%3C/text%3E%3C/svg%3E",
+        "Newborn heel-prick filter paper screening at 48–72 hours of life. Name the 6 diseases screened in Turkey/TRNC and why sampling <24 h fails."
+      ],
+      [
+        "Developmental Dysplasia of the Hip (Ortolani/Barlow)",
+        "Ortolani & Barlow maneuvers screen in infants 0–3 mo; confirm with Hip Ultrasound <4 months and Pelvis X-ray >6 months.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e0803c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0803c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23e0803c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23e0803c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EORTHOPEDIC%20SCREEN%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A6%B4%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EDDH%20Screening%3A%20Ortolani%20%26amp%3B%20Barlow%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EHip%20US%20%26lt%3B4%20months%20%C2%B7%20Pelvis%20X-ray%20%26gt%3B6%20months%20%28ossification%29%3C/text%3E%3C/svg%3E",
+        "2-month-old infant with asymmetric thigh folds and a positive Ortolani clunk. Which imaging test is preferred at this age (<4 mo vs >6 mo)?"
+      ]
+    ],
+    "mc": [
+      [
+        "PKU metabolic block",
+        [
+          "Dietary Phenylalanine (Phe) ingested",
+          "PAH enzyme deficiency blocks conversion to Tyrosine",
+          "Phe accumulates → phenylpyruvate & neurotoxic metabolites",
+          "Neurotoxicity → intellectual disability, motor delay, light hair/skin",
+          "Caught early on 48–72 h Guthrie screen"
+        ],
+        1,
+        "Low-phenylalanine diet (and BH4 in select cases) prevents brain damage completely."
+      ]
+    ],
+    "cd": [
+      [
+        "Weight doubles when?",
+        "5 months"
+      ],
+      [
+        "Height at 1 y?",
+        "~75 cm"
+      ],
+      [
+        "Head circumference at birth?",
+        "33–35 cm"
+      ],
+      [
+        "Guthrie screens?",
+        "PKU, biotinidase, CF, CAH (+ TSH, SMA)"
+      ],
+      [
+        "Hearing screen?",
+        "OAE; repeat at 2 mo, then ABR"
+      ],
+      [
+        "DDH imaging?",
+        "US <4 mo, X-ray >6 mo"
+      ]
+    ],
+    "rp": [
+      "Slides stress the sampling technique and timing errors (false results).",
+      "Guthrie · OAE · red reflex · Ortolani",
+      "🧠 Invented: Double at 5, triple at 12, quad at 24."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Healthy child follow-up\n1. Purpose of Healthy Child Follow-Up\n• Prevent diseases, disabilities, mortality, and morbidity\n• Support families\n• Monitor growth, development, and nutrition\n• Perform immunizations, screenings, physical exams, and lab tests\n\n2. Growth Monitoring\nKey Parameters: Weight, height, head circumference measured and plotted on growth curves\nWeight Gain:\n• 0-6 months: 20-30 g/day\n• 6-12 months: 15-20 g/day\n• 12-24 months: 50 g/week\n• Milestones:\n  - 2x BW at 5 months\n  - 3x BW at 12 months\n  - 4x BW at 24 months\nHeight:\n• Birth: ~50 cm\n• 1-2 years: +10-12 cm/year\n• 2-4 years: +7 cm/year\n• 4-12 years: +5-6 cm/year\n• Milestones:\n  - 1 year: ~75 cm\n  - 4 years: 2x birth height\n  - 13 years: 3x birth height\nHead Circumference:\n• Birth: 33-35 cm\n• 0-3 mo: +2 cm/mo\n• 3-6 mo: +1 cm/mo\n• 12 mo: ~46 cm\n\n3. Developmental Screening\n• Use age-appropriate questions\n• Tools: Denver II test (for 0-6 years)\n• Assesses personal-social, fine motor, gross motor, language\n\n4. Physical Exam Screenings\n• Growth interruption\n• Vision (Allen/Snellen, red reflex, corneal reflex, strabismus)\n• Teeth and oral health\n• Abuse signs\n\n5. Newborn Screening (Turkey)\nDiseases:\n• Phenylketonuria (1993) characterized by severe motor-mental retardation\n• Hypothyroidism (2007) TSH & T4\n• Biotinidase deficiency (2008) screening by colorimetric test\n• Cystic fibrosis (2015) IRT - Sweat test\n• Congenital adrenal hyperplasia (2017)\n• Spinal muscular atrophy (2022)\nSampling:\n• Blood after 48-72h and after feeding\n• Early sampling can give false results\n• Use Guthrie cards (5 spots filled, one-sided absorption)\n• Heel should keep warm and under the level of heart; cleaned by 70% isopropyl alcohol and left to dry; plantar face punctured at medial or lateral side by sterile lancet (2.0-2.4 mm)\n\n6. Key Conditions & Screening\n• Iron deficiency anemia: Check Hb at 9-12 mo; Prophylaxis: 1-2 mg/kg/day from 4 months (term), 2 months (preterm)\n• Vitamin D: 400 IU/day after birth, up to 1-2 years\n• Developmental dysplasia of the hip (DDH): Physical exam at every visit (Ortolani/Barlow), US <4 mo, X-ray >6 mo\n• Congenital heart disease: Auscultation, femoral pulses, pulse oximetry\n• UTIs: Screen at 5 years and adolescence\n• Hypertension: Start BP screening from age 3 [>95 percentile]\n• Hyperlipidemia: Check lipid profile in at-risk children\n• Hearing Screening: All newborns: otoacoustic emission (OAE), if failed → repeat → ABR; High-risk infants require both OAE + Auditory brainstem response (ABR)\n• Vision Screening: Newborn: red reflex; 2-6 months: object fixation; 3-5 years: acuity testing; Periodically until adolescence"
+  },
+  "questions": [
+    {
+      "id": "hk_m1",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), pKU Phe >4 mg/dL means?",
+      "o": [
+        "Refer to metabolism",
+        "None before 1 year",
+        "Absolute contraindication",
+        "End of 6th month",
+        "<1 y (No honey: botulism)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Healthy kids check (PKU Phe >4 mg/dL means).",
+        "Incorrect: this applies to Nutrition (Honey rule), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Galactosemia and BF), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (When start solids), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Key benchmark for No honey), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: PKU Phe >4 mg/dL means",
+      "one": "Healthy kids check — PKU Phe >4 mg/dL means: Refer to metabolism.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m2",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), newborn blood sample timing?",
+      "o": [
+        "6 mo (Exclusive BF: then weaning)",
+        "6–9 (Feeds/day: week 1)",
+        "48–72 h, after feeding starts",
+        "Viral, fungal, mycobacterial; fatal live-vaccine reactions",
+        "LAD-1 (CD18)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Nutrition (Key benchmark for Exclusive BF), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Key benchmark for Feeds/day), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (Newborn blood sample timing).",
+        "Incorrect: this applies to Immunodeficiency (T-cell infections), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Late cord separation), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: Newborn blood sample timing",
+      "one": "Healthy kids check — Newborn blood sample timing: 48–72 h, after feeding starts.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m3",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), weight doubles when?",
+      "o": [
+        "IVIG",
+        "Maternal IgG wanes",
+        "≥2 (Serious sinus infections: per year)",
+        "No live (SCID / immunodeficiency: vaccines)",
+        "5 months"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Immunodeficiency (XLA / CVID treatment), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Why do B-cell diseases start at 5–6 months), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for Serious sinus infections), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for SCID / immunodeficiency), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (Weight doubles when)."
+      ],
+      "g": "Healthy kids check: Weight doubles when",
+      "one": "Healthy kids check — Weight doubles when: 5 months.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m4",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), height at 1 y?",
+      "o": [
+        "5–6 mo (B-cell onset: maternal IgG wanes)",
+        "~75 cm",
+        "1 mo (Cord not off: think LAD-1)",
+        "Type I, IgE",
+        "Contact dermatitis, PPD, graft rejection"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for B-cell onset), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (Height at 1 y).",
+        "Incorrect: this applies to Immunodeficiency (Key benchmark for Cord not off), not Healthy kids check.",
+        "Incorrect: this applies to Anaphylaxis (Which hypersensitivity is anaphylaxis), not Healthy kids check.",
+        "Incorrect: this applies to Anaphylaxis (Type IV examples), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: Height at 1 y",
+      "one": "Healthy kids check — Height at 1 y: ~75 cm.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m5",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), head circumference at birth?",
+      "o": [
+        "Serum sickness, SLE, PSGN, HSP",
+        "Epinephrine IM, 0.01 mg/kg",
+        "0.01 (mg/kg: max 0.5 mg, thigh)",
+        "33–35 cm",
+        "Type I (IgE: anaphylaxis)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Anaphylaxis (Type III examples), not Healthy kids check.",
+        "Incorrect: this applies to Anaphylaxis (First drug and route), not Healthy kids check.",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for mg/kg), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (Head circumference at birth).",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for IgE), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: Head circumference at birth",
+      "one": "Healthy kids check — Head circumference at birth: 33–35 cm.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m6",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), guthrie screens?",
+      "o": [
+        "PKU, biotinidase, CF, CAH (+ TSH, SMA)",
+        "≥2 (Organ systems: clinical diagnosis)",
+        "Type III (Immune complex: serum sickness, PSGN)",
+        "Mild illness, antibiotics, allergy, prematurity, malnutrition",
+        "Anterolateral thigh"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Healthy kids check (Guthrie screens).",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for Organ systems), not Healthy kids check.",
+        "Incorrect: this applies to Anaphylaxis (Key benchmark for Immune complex), not Healthy kids check.",
+        "Incorrect: this applies to Vaccinations (Not contraindications), not Healthy kids check.",
+        "Incorrect: this applies to Vaccinations (Needle site infants), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: Guthrie screens",
+      "one": "Healthy kids check — Guthrie screens: PKU, biotinidase, CF, CAH (+ TSH, SMA).",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m7",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), hearing screen?",
+      "o": [
+        "Within 96–120 h",
+        "Same day or ≥4 weeks",
+        "OAE; repeat at 2 mo, then ABR",
+        "4 wk (Live vaccines: if not same day)",
+        "2 cm (Between sites: same limb)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Vaccinations (Post-exposure varicella), not Healthy kids check.",
+        "Incorrect: this applies to Vaccinations (Live vaccine spacing), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (Hearing screen).",
+        "Incorrect: this applies to Vaccinations (Key benchmark for Live vaccines), not Healthy kids check.",
+        "Incorrect: this applies to Vaccinations (Key benchmark for Between sites), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: Hearing screen",
+      "one": "Healthy kids check — Hearing screen: OAE; repeat at 2 mo, then ABR.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m8",
+      "l": "hk",
+      "v": "In Healthy kids check and newborn screening (Healthy kids check), dDH imaging?",
+      "o": [
+        "4 wk (After measles: before BCG)",
+        "<38.5 °C (Mild illness: not a contraindication)",
+        "3.5 vs 1 g/100 mL",
+        "Not suitable",
+        "US <4 mo, X-ray >6 mo"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Vaccinations (Key benchmark for After measles), not Healthy kids check.",
+        "Incorrect: this applies to Vaccinations (Key benchmark for Mild illness), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Cow milk protein vs human), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Cow/goat milk before 1 y), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (DDH imaging)."
+      ],
+      "g": "Healthy kids check: DDH imaging",
+      "one": "Healthy kids check — DDH imaging: US <4 mo, X-ray >6 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m9",
+      "l": "hk",
+      "v": "What is the key threshold or parameter for g/day in Healthy kids check?",
+      "o": [
+        "One at a time, gradually",
+        "20–30 — weight gain, 0–6 mo",
+        "150 mL/kg/day",
+        "150 (mL/kg/day: formula)",
+        "≥2 in one year"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Nutrition (One new food how often), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (What is the key threshold or parameter for g/day in Healthy kids check).",
+        "Incorrect: this applies to Nutrition (Formula volume rule), not Healthy kids check.",
+        "Incorrect: this applies to Nutrition (Key benchmark for mL/kg/day), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Red-flag pneumonias), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: What is the key threshold or parameter for g/day in Healthy kids check",
+      "one": "Healthy kids check — What is the key threshold or parameter for g/day in Healthy kids check: 20–30 — weight gain, 0–6 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "hk_m10",
+      "l": "hk",
+      "v": "What is the key threshold or parameter for Birth weight in Healthy kids check?",
+      "o": [
+        "<1 y (No honey: botulism)",
+        "After 5–6 months; maternal IgG wanes",
+        "DiGeorge",
+        "×2 ×3 ×4 — 5 mo · 12 mo · 24 mo",
+        "DiGeorge (T-cell)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Nutrition (Key benchmark for No honey), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (B-cell onset and why), not Healthy kids check.",
+        "Incorrect: this applies to Immunodeficiency (Not a B-cell disease), not Healthy kids check.",
+        "Correct: directly matches Healthy kids check (What is the key threshold or parameter for Birth weight in Healthy kids check).",
+        "Incorrect: this applies to Immunodeficiency (Which disease is NOT B-cell), not Healthy kids check."
+      ],
+      "g": "Healthy kids check: What is the key threshold or parameter for Birth weight in Healthy kids check",
+      "one": "Healthy kids check — What is the key threshold or parameter for Birth weight in Healthy kids check: ×2 ×3 ×4 — 5 mo · 12 mo · 24 mo.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,404 @@
+{
+  "lesson": {
+    "id": "pe",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 1,
+    "sn": "Pediatric exam",
+    "c": "#d1495b",
+    "see": [
+      [
+        "ne",
+        "Newborn exam"
+      ]
+    ],
+    "n": "Pediatric physical examination",
+    "kn": [
+      [
+        "2/3",
+        "Cuff bladder",
+        "of arm circumference"
+      ],
+      [
+        "<7 y",
+        "Apical pulse",
+        "count 1 minute"
+      ],
+      [
+        "18 mo",
+        "Anterior fontanel",
+        "closes"
+      ],
+      [
+        "0–4 mo",
+        "Posterior fontanel",
+        "closes"
+      ],
+      [
+        ">5–6 y",
+        "Oral temperature",
+        "from this age"
+      ],
+      [
+        "HEADSS",
+        "Adolescent",
+        "interview"
+      ]
+    ],
+    "o": "Adapt the exam to the child’s age and read vitals, fontanels and growth correctly.",
+    "a": "Analogy: approach a child like a shy cat. Quiet things first (heart, lungs), the scary parts (ears, throat) last, and let the child set the pace.",
+    "one": [
+      "*Start without instruments, touch painful areas last, let the child choose the order",
+      "*Infant: on parent’s lap, diaper on, talk softly, heart/lungs first, ears/throat last",
+      "*Preschool: explain, let them play with equipment; school-age: privacy and choice of parent present",
+      "*Adolescent: ask permission, private time, HEADSS (home, education, alcohol/drugs, sexual activity, suicide)",
+      "*Temperature: axillary most useful, tympanic most common, oral >5–6 y; rectal contraindicated with anal surgery, diarrhea or rectal irritation",
+      "*Pulse: apical in children <7 y, count 1 full minute; rises with crying, fever, pain",
+      "Respiratory rate: count 1 minute at rest; infants use abdominal muscles",
+      "BP: cuff bladder covers 2/3 of arm circumference; crying falsifies; use age percentiles",
+      "Fontanels: anterior closes 18 mo, posterior 0–4 mo; sunken = dehydration; bulging = ↑ICP",
+      "Growth: weight, height (infant lying), head circumference over eyebrows and occiput",
+      "Eyes: red reflex; hips: Ortolani and Barlow; spine: C-shaped in newborn, S-shaped later"
+    ],
+    "tr": [
+      "Tempting wrong answer: sunken fontanel = ↑ICP. Sunken = dehydration; bulging = ↑ICP.",
+      "Look-alike: infants use an apical pulse; the oral route is only for >5–6 y."
+    ],
+    "cf": [
+      "🚩 Bank notes say the frontal fontanel closes at 9–18 months; the lecture says anterior closes at 18 months. Know both."
+    ],
+    "ck": [
+      [
+        "Posterior fontanel closes?",
+        "0–4 months"
+      ],
+      [
+        "Cuff bladder width?",
+        "2/3 of arm circumference"
+      ]
+    ],
+    "at": [
+      [
+        "Infant Cranial Fontanelles (Anterior vs Posterior)",
+        "Anterior fontanelle closes around 18 months; posterior closes by 0–4 months. Sunken = dehydration; bulging = ↑ICP.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d1495b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23d1495b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23d1495b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23d1495b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECRANIAL%20EXAM%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%91%B6%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EAnterior%20vs.%20Posterior%20Fontanelles%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EPosterior%20closes%200%E2%80%934%20mo%20%C2%B7%20Anterior%20closes%20~18%20mo%3C/text%3E%3C/svg%3E",
+        "Newborn skull sutures and soft spots. When do the anterior and posterior fontanelles normally close, and what does a sunken vs. bulging fontanelle mean?"
+      ],
+      [
+        "Infant Recumbent Length Measurement",
+        "Measure lying down with legs fully extended under age 2 years; head circumference is measured over the eyebrows and occipital prominence.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d1495b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23d1495b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23d1495b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23d1495b%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EGROWTH%20ANTHROPOMETRY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%93%8F%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ERecumbent%20Length%20vs.%20Standing%20Height%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EMeasure%20lying%20down%20%26lt%3B2%20years%20%C2%B7%20Standing%20up%20%E2%89%A52%20years%3C/text%3E%3C/svg%3E",
+        "Measuring stature in a 10-month-old infant vs. a 4-year-old child. How does positioning differ by age?"
+      ]
+    ],
+    "mc": [
+      [
+        "Why exam order matters",
+        [
+          "Child sees instruments or is touched painfully",
+          "Fear and crying",
+          "↑ HR, RR, BP, temperature",
+          "Unreliable vitals",
+          "So count RR first and leave painful/scary steps last"
+        ],
+        2,
+        "Calm child first, measure before upsetting."
+      ]
+    ],
+    "lk": [
+      [
+        "Temperature routes",
+        [
+          "Route",
+          "Note"
+        ],
+        [
+          [
+            "Axillary",
+            "Most useful"
+          ],
+          [
+            "Tympanic",
+            "Most common"
+          ],
+          [
+            "Oral",
+            ">5–6 y"
+          ],
+          [
+            "Rectal",
+            "Avoid with anal surgery, diarrhea, rectal irritation"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Posterior fontanel closure?",
+        "0–4 months"
+      ],
+      [
+        "Anterior fontanel closure?",
+        "18 months"
+      ],
+      [
+        "Sunken fontanel?",
+        "Dehydration"
+      ],
+      [
+        "Bulging fontanel?",
+        "↑ ICP"
+      ],
+      [
+        "Pulse in <7 y?",
+        "Apical, 1 full minute"
+      ],
+      [
+        "HEADSS stands for?",
+        "Home, Education, Alcohol/drugs, Sexual activity, Suicide"
+      ]
+    ],
+    "rp": [
+      "Slides only: infant exam on the lap, ears and throat last; adolescents get private time (HEADSS).",
+      "HEADSS · apical pulse · 2/3 cuff · fontanels",
+      "🧠 Invented: ‘Quiet before Scary’."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Pediatric Physical examination\nGeneral Principles\n• Diagnosis = History + Physical exam\n• Start with non-invasive steps; Save painful/distressing parts for last\n• Involve parents appropriately (age-dependent)\n\nAge-specific Tips\n• Infants: Examine on parent's lap, Leave diaper on, Start with heart/lungs, Do ears/throat last, Talk softly\n• Preschoolers: Use play therapy, Allow handling of instruments, Call by name, Use parent's lap if uncooperative, Explain everything simply\n• School-Age: Offer choice of parent presence, Emphasize privacy, Explain procedures, Be straightforward with genital exam\n• Adolescents: Ask permission before examining, Offer private time without parents, Use HEADSS screening (Home, Education, Alcohol, Drugs, Sexuality/Suicide), Respect privacy\n\nGrowth Measurements\n• Weight, Height, Head Circumference\n• Infant height: lying down, legs extended | Older child: standing, heels/back against wall\n• Head circumference: from eyebrows to occipital prominence\n\nVital Signs\n• Temperature: Axillary: most useful // Tympanic: most common // Oral: ≥5-6 years. Rectal contraindicated in diarrhea, anal surgery, or irritation\n• Pulse: Apical pulse under 7 years / Count for full 60 seconds\n• Respiratory Rate: Count for 1 minute, Do while resting/asleep // Infants breathe with abdomen\n• Blood Pressure: Cuff: 2/3 arm width, encircle 100% of arm; Crying = false high reading; Use age-based percentiles\n\nSystem-Specific Exam\n• Techniques: Inspection (visual), Palpation (fingertips), Percussion (air: tympanic, solid: dull, normal lung: resonance), Auscultation (stethoscope)\n• General Appearance, Skin (jaundice, cyanosis, pallor, turgor, edema), Hair & Nails (capillary refill), Lymph Nodes\n• Head & Fontanelles: Anterior closes ~18 months; Posterior closes by 0-4 months; Sunken = dehydration; Bulging = ↑ICP\n• Eyes (Red reflex, strabismus), Ears, Nose, Mouth/Throat (teeth eruption)\n• Chest (heart/lungs first in infants), Heart, Abdomen (Inspect, auscultate, palpate), Genitalia (palpate testes)\n• Musculoskeletal: Ortolani & Barlow for hip dysplasia; Spine: Newborn C-shaped, Older children S-shaped"
+  },
+  "questions": [
+    {
+      "id": "pe_b1",
+      "l": "pe",
+      "v": "A newborn baby evaluated with complaints of poor feeding, fever and projectile vomiting. She had bulging fontanelle on examination. Cerebrospinal fluid evaluation revealed high protein level, low glucose level. Which option is most probable agent of infection?",
+      "o": [
+        "Neisseria meningitidis",
+        "Streptococcus pneumoniae",
+        "H. influenzae",
+        "Escherichia coli",
+        "Epstein Barr Virus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Pediatric exam): 'Neisseria meningitidis' matches the diagnostic/management criterion in Pediatric physical examination.",
+        "Incorrect here: 'Streptococcus pneumoniae' applies to a different clinical situation or entity rather than this Pediatric exam criterion.",
+        "Incorrect here: 'H. influenzae' applies to a different clinical situation or entity rather than this Pediatric exam criterion.",
+        "Incorrect here: 'Escherichia coli' applies to a different clinical situation or entity rather than this Pediatric exam criterion.",
+        "Incorrect here: 'Epstein Barr Virus' applies to a different clinical situation or entity rather than this Pediatric exam criterion."
+      ],
+      "g": "Pediatric exam past-paper application",
+      "one": "Pediatric exam: Neisseria meningitidis.",
+      "src": "bank"
+    },
+    {
+      "id": "pe_m1",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), posterior fontanel closes?",
+      "o": [
+        "C5–C6",
+        "0–4 months",
+        "Distress, bowel sounds in chest, scaphoid abdomen",
+        "<10th / >90th (SGA / LGA: percentile)",
+        "4 mo (ATNR lasts: fencing posture)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Erb palsy roots), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Posterior fontanel closes).",
+        "Incorrect: this applies to Newborn exam (Diaphragmatic hernia exam), not Pediatric exam.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for SGA / LGA), not Pediatric exam.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for ATNR lasts), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Posterior fontanel closes",
+      "one": "Pediatric exam — Posterior fontanel closes: 0–4 months.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m2",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), cuff bladder width?",
+      "o": [
+        "120–130 (Normal HR: bpm; >160 persistent = investigate)",
+        "C5–C6 (Erb palsy: shoulder abduction/rotation)",
+        "Term, clear fluid, breathing/crying, good tone",
+        "2/3 of arm circumference",
+        "HR <60 after compressions + ventilation"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Newborn exam (Key benchmark for Normal HR), not Pediatric exam.",
+        "Incorrect: this applies to Newborn exam (Key benchmark for Erb palsy), not Pediatric exam.",
+        "Incorrect: this applies to Resuscitation (4 routine-care questions), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Cuff bladder width).",
+        "Incorrect: this applies to Resuscitation (When to give epinephrine), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Cuff bladder width",
+      "one": "Pediatric exam — Cuff bladder width: 2/3 of arm circumference.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m3",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), posterior fontanel closure?",
+      "o": [
+        "0–4 months",
+        "40–60 per min",
+        "0.01–0.03 mg/kg (0.1–0.3 mL/kg of 1:10,000)",
+        "<60 bpm despite ventilation",
+        "<100 (HR → PPV: 40–60 breaths/min)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Pediatric exam (Posterior fontanel closure).",
+        "Incorrect: this applies to Resuscitation (PPV rate), not Pediatric exam.",
+        "Incorrect: this applies to Resuscitation (Epinephrine IV dose), not Pediatric exam.",
+        "Incorrect: this applies to Resuscitation (HR cut-off for compressions), not Pediatric exam.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → PPV), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Posterior fontanel closure",
+      "one": "Pediatric exam — Posterior fontanel closure: 0–4 months.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m4",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), anterior fontanel closure?",
+      "o": [
+        "3:1; 90 compressions + 30 breaths/min",
+        "<60 (HR → compressions: 3:1, 90 + 30/min)",
+        "18 months",
+        "85–95% (SpO₂ at 10 min: target)",
+        "Staph. epidermidis (+ Pseudomonas, Klebsiella)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Resuscitation (Compression:breath ratio and rate), not Pediatric exam.",
+        "Incorrect: this applies to Resuscitation (Key benchmark for HR → compressions), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Anterior fontanel closure).",
+        "Incorrect: this applies to Resuscitation (Key benchmark for SpO₂ at 10 min), not Pediatric exam.",
+        "Incorrect: this applies to Neonatal sepsis (Top nosocomial pathogen), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Anterior fontanel closure",
+      "one": "Pediatric exam — Anterior fontanel closure: 18 months.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m5",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), sunken fontanel?",
+      "o": [
+        "Early: birth–day 6; Late: ≥7 days",
+        "Neutropenia (and I:T ratio >0.2)",
+        "≥2 weeks Gram+; ≥3 weeks Gram−",
+        "2 weeks Gram+; 3 weeks Gram−",
+        "Dehydration"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Early vs late-onset cutoff), not Pediatric exam.",
+        "Incorrect: this applies to Neonatal sepsis (Best hematologic predictor of sepsis), not Pediatric exam.",
+        "Incorrect: this applies to Neonatal sepsis (Gram+ vs Gram− meningitis duration), not Pediatric exam.",
+        "Incorrect: this applies to Neonatal sepsis (Minimum meningitis antibiotic duration), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Sunken fontanel)."
+      ],
+      "g": "Pediatric exam: Sunken fontanel",
+      "one": "Pediatric exam — Sunken fontanel: Dehydration.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m6",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), bulging fontanel?",
+      "o": [
+        "≥18 hours",
+        "↑ ICP",
+        "0–6 d (Early-onset: vertical; respiratory)",
+        "I:T >0.2 (Neutrophil ratio: strong sepsis clue)",
+        "Lecithin (Type II pneumocytes)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (PROM risk cutoff), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Bulging fontanel).",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Early-onset), not Pediatric exam.",
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Neutrophil ratio), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Main phospholipid in surfactant), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Bulging fontanel",
+      "one": "Pediatric exam — Bulging fontanel: ↑ ICP.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m7",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), pulse in <7 y?",
+      "o": [
+        "Amp+Gent (Empiric Rx: or Amp + Cefotaxime)",
+        "Antenatal steroids",
+        "Elective C-section without labor",
+        "Apical, 1 full minute",
+        "Inhaled nitric oxide (iNO), sildenafil"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Neonatal sepsis (Key benchmark for Empiric Rx), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Key prevention for preterm RDS), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (TTN biggest delivery risk factor), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (Pulse in <7 y).",
+        "Incorrect: this applies to RD in Newborn (PPHN specific vasodilators), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: Pulse in <7 y",
+      "one": "Pediatric exam — Pulse in <7 y: Apical, 1 full minute.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m8",
+      "l": "pe",
+      "v": "In Pediatric physical examination (Pediatric exam), hEADSS stands for?",
+      "o": [
+        "Home, Education, Alcohol/drugs, Sexual activity, Suicide",
+        "Check-valve obstruction + surfactant inactivation + PPHN",
+        "Antenatal corticosteroids",
+        "12 h (TTN: improves rapidly)",
+        "iNO (PPHN Rx: pulmonary vasodilator)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Pediatric exam (HEADSS stands for).",
+        "Incorrect: this applies to RD in Newborn (MAS mechanism), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Which drug before birth prevents RDS), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for TTN), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for PPHN Rx), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: HEADSS stands for",
+      "one": "Pediatric exam — HEADSS stands for: Home, Education, Alcohol/drugs, Sexual activity, Suicide.",
+      "src": "mat"
+    },
+    {
+      "id": "pe_m9",
+      "l": "pe",
+      "v": "What is the key threshold or parameter for Cuff bladder in Pediatric exam?",
+      "o": [
+        "1–3 d (RDS peak: then diuretic phase)",
+        "Pre–Post (SpO₂ gap: R→L ductal shunt)",
+        "2/3 — of arm circumference",
+        "420–460 nm (blue light)",
+        "Basal ganglia (athetosis, upward gaze palsy, SNHL)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to RD in Newborn (Key benchmark for RDS peak), not Pediatric exam.",
+        "Incorrect: this applies to RD in Newborn (Key benchmark for SpO₂ gap), not Pediatric exam.",
+        "Correct: directly matches Pediatric exam (What is the key threshold or parameter for Cuff bladder in Pediatric exam).",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Phototherapy light wavelength), not Pediatric exam.",
+        "Incorrect: this applies to Jaundice (Bilirubin) (Chronically affected brain area in kernicterus), not Pediatric exam."
+      ],
+      "g": "Pediatric exam: What is the key threshold or parameter for Cuff bladder in Pediatric exam",
+      "one": "Pediatric exam — What is the key threshold or parameter for Cuff bladder in Pediatric exam: 2/3 — of arm circumference.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

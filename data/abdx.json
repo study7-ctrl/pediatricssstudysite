@@ -1,0 +1,422 @@
+{
+  "lesson": {
+    "id": "abdx",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 1,
+    "sn": "Abdominal Exam",
+    "c": "#c0392b",
+    "see": [
+      [
+        "abp",
+        "Abdominal Pain"
+      ],
+      [
+        "vom",
+        "Vomiting Child"
+      ]
+    ],
+    "n": "Abdominal & Anorectal Examination",
+    "kn": [
+      [
+        "4 Steps",
+        "Exam order",
+        "inspect · auscultate · percuss · palpate"
+      ],
+      [
+        "15–20 s",
+        "Auscultate",
+        "each region (bowel 10–30 s)"
+      ],
+      [
+        "≤2 cm",
+        "Liver edge",
+        "normal ONLY under age 2 y"
+      ],
+      [
+        "4th–6th",
+        "ICS upper",
+        "liver border (midclavicular)"
+      ],
+      [
+        "Traube",
+        "Dullness",
+        "signals mild splenomegaly"
+      ],
+      [
+        "Lateral",
+        "Anal fissure",
+        "IBD · TB · syphilis · HIV"
+      ]
+    ],
+    "o": "Perform the pediatric abdominal and anorectal exam in the proper sequence and interpret classic inspection, percussion, palpation, and perianal signs.",
+    "a": "Analogy: examine the belly like a detective entering a quiet room—look first (still = peritonitis, writhing = colic), listen BEFORE you touch (so palpation doesn’t fake bowel sounds), tap for air vs. fluid/organs, and gently palpate toward the painful spot last.",
+    "one": [
+      "*Order of abdominal exam: Inspection → Auscultation → Percussion → Palpation (always auscultate BEFORE palpating or percussing so bowel motility is not altered)",
+      "*Positioning: supine with small pillows under head and knees (flexed knees relax abdominal wall muscles), exposed from breasts to symphysis pubis, empty bladder, stand on patient’s right side",
+      "*Abdominal regions: 4 quadrants intersecting at umbilicus, or 9 regions divided by 2 midclavicular lines + subcostal (upper) + transtubercular (lower) horizontal lines",
+      "*General posture clues: lying perfectly still with thighs/knees flexed = peritoneal inflammation / peritonitis; restless & writhing = colic / intestinal obstruction",
+      "*Contour clues: rounded = normal in infants/toddlers; scaphoid = thin patients or congenital diaphragmatic hernia; irregular = mass/volvulus/hernia; Prune-Belly syndrome = absent abdominal muscles + undescended testes + dilated ureters/calyces + clubfoot (boys)",
+      "*Inspection signs: Cullen sign = bluish-gray periumbilical discoloration (hemoperitoneum / acute pancreatitis); Grey Turner sign = bluish flank ecchymosis (severe hemorrhagic pancreatitis); visible peristaltic waves after feeding = pyloric stenosis; spider naevi (SVC distribution) & caput medusae = portal hypertension / cirrhosis; diastasis recti = upper midline bulge when sitting up, clinically benign",
+      "*Auscultation: listen in every region ≥15–20 s (normal bowel sounds every 10–30 s); absent = ileus/peritonitis/shock; hyperactive with high-pitched tinkles/rushes = enteritis or mechanical obstruction; check renal, iliac, and femoral bruits",
+      "*Percussion: tympanic = GI gas (predominant); loss of RUQ liver dullness = pneumoperitoneum (free air); upper liver border = 4th–6th ICS on right midclavicular line (percuss down from nipple); lower border = percuss up from right iliac crest; Traube space dullness (left lower anterior rib cage) = mild splenomegaly; fluid wave / shifting dullness = ascites",
+      "*Palpation: warm hands, work TOWARD the painful area last; superficial (tone/tenderness) then deep; liver edge up to 2 cm below RCM is normal ONLY until age 2 years (palpable liver >2 cm or after age 2 is pathological); spleen is normally non-palpable; RLQ appendicitis signs = McBurney point, Rovsing, Psoas, Obturator; RUQ = Murphy sign",
+      "*Anorectal & Digital Rectal Exam: inspect anal location, fissures, fistulae, skin tags, prolapse, imperforate anus/stenosis, perianal cellulitis/abscess; anterior & posterior fissures are commonest (constipation), whereas LATERAL anal fissures point to IBD (Crohn), TB, syphilis, herpes, HIV/AIDS, leukemia, or carcinoma"
+    ],
+    "tr": [
+      "Tempting wrong answer: palpating before auscultating, or calling a 1.5 cm palpable liver edge in a 1-year-old hepatomegaly. A liver edge ≤2 cm is normal up to age 2; palpation/percussion before auscultation alters bowel sounds.",
+      "Look-alike: Cullen sign (periumbilical bruise) vs Grey Turner sign (flank bruise) — both indicate retroperitoneal/intra-abdominal hemorrhage in severe acute pancreatitis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Why must auscultation come before percussion and palpation in the abdominal exam?",
+        "Touching or percussing the abdomen stimulates peristalsis and can create false bowel sounds"
+      ],
+      [
+        "Up to what age is a palpable liver edge ≤2 cm considered normal?",
+        "Until 2 years of age (after age 2, any palpable liver is pathological)"
+      ]
+    ],
+    "at": [
+      [
+        "Cullen Sign & Grey Turner Sign",
+        "Cullen sign = bluish-gray discoloration around the umbilicus (hemoperitoneum); Grey Turner sign = bluish ecchymosis on the flank (severe hemorrhagic pancreatitis).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Grey_Turner's_sign.jpg?width=640",
+        "Bluish-purple ecchymosis appearing on the flank (and/or around the umbilicus) in severe acute pancreatitis. Name both eponymous signs."
+      ],
+      [
+        "Normal Abdominal Ultrasound Reference",
+        "Homogeneous liver echogenicity, non-dilated biliary tree, normal spleen and kidneys without hydronephrosis or free fluid.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Abdominal_Ultrasound_Full_Exam_53.jpg?width=640",
+        "Standard abdominal ultrasound reference view. What percussion finding over Traube space indicates mild splenomegaly?"
+      ]
+    ],
+    "mc": [
+      [
+        "Systematic 4-Step Abdominal Examination",
+        [
+          "1. Inspection (eye only): contour, posture (still vs writhing), veins, peristalsis, Cullen/Grey Turner",
+          "2. Auscultation (before touching!): ≥15–20 s per region for bowel sounds & vascular bruits",
+          "3. Percussion: tympany vs dullness, liver borders (4th–6th ICS), Traube space, shifting dullness",
+          "4. Palpation (warm hands, painful quadrant LAST): superficial → deep, rebound, Murphy/McBurney/Psoas/Obturator"
+        ],
+        1,
+        "Never skip ahead to palpation before listening—especially in crying or guarding children."
+      ]
+    ],
+    "lk": [
+      [
+        "Abdominal Inspection & Percussion Signs",
+        [
+          "Sign / Finding",
+          "Location / Elicitation",
+          "Clinical Meaning"
+        ],
+        [
+          [
+            "Cullen sign",
+            "Bluish discoloration around umbilicus",
+            "Hemoperitoneum / acute pancreatitis"
+          ],
+          [
+            "Grey Turner sign",
+            "Bluish ecchymosis on flank",
+            "Severe hemorrhagic pancreatitis"
+          ],
+          [
+            "Loss of RUQ liver dullness",
+            "Percussion over right upper quadrant",
+            "Free intraperitoneal air (perforation)"
+          ],
+          [
+            "Dullness in Traube space",
+            "Left lower anterior rib cage",
+            "Mild splenomegaly"
+          ],
+          [
+            "Lateral anal fissure",
+            "Lateral anal verge (vs anterior/posterior)",
+            "IBD (Crohn), TB, syphilis, HSV, HIV, leukemia"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Correct order of the abdominal examination?",
+        "Inspection → Auscultation → Percussion → Palpation"
+      ],
+      [
+        "Posture of a child with peritonitis vs intestinal colic?",
+        "Peritonitis = lies perfectly still (knees flexed); Colic = restless, writhing"
+      ],
+      [
+        "Cullen sign vs Grey Turner sign?",
+        "Cullen = periumbilical bluish discoloration; Grey Turner = flank ecchymosis"
+      ],
+      [
+        "Normal intercostal level of the upper liver border?",
+        "4th–6th intercostal space (right midclavicular line)"
+      ],
+      [
+        "What does dullness in Traube space indicate?",
+        "Mild splenomegaly"
+      ],
+      [
+        "Until what age is a liver edge ≤2 cm below RCM normal?",
+        "Until 2 years of age"
+      ],
+      [
+        "Prune-Belly syndrome triad?",
+        "Absent abdominal wall muscles, undescended testes, urinary tract anomalies (dilated ureters/calyces)"
+      ],
+      [
+        "Diseases to suspect when an anal fissure is LATERAL?",
+        "IBD (Crohn), TB, syphilis, herpes, HIV/AIDS, leukemia, carcinoma"
+      ]
+    ],
+    "rp": [
+      "Slides stress: Inspection → Auscultation → Percussion → Palpation order, liver ≤2 cm normal only <2 y, Traube space dullness = mild splenomegaly, and lateral anal fissures = IBD/TB/syphilis/HIV.",
+      "I-A-P-P · Cullen · Grey Turner · Traube space · liver ≤2 cm <2 y · lateral fissure",
+      "🧠 Invented: I Always Percuss & Palpate last (Inspect → Auscultate → Percuss → Palpate)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Abdominal & anorectal examination\nGENERAL PRINCIPLES\n• Always examine head-to-toe: systemic signs (e.g. jaundice, rash, respiratory findings) can guide the differential.\n• Position: Supine, knees flexed, abdomen exposed from chest to pubis. Ensure an empty bladder.\n\nABDOMINAL EXAMINATION SEQUENCE\n1. Inspection\n• Contour: Flat (normal), Rounded (infants or obesity), Scaphoid (e.g. diaphragmatic hernia), Distended (obstruction, mass).\n• Skin: Scars, striae, rashes, prominent veins (portal HTN), ecchymosis (trauma, hemorrhagic pancreatitis).\n  - Cullen's sign: bluish umbilicus (pancreatitis, hemoperitoneum)\n  - Grey-Turner's sign: flank bruising (hemorrhagic pancreatitis)\n• Umbilicus: Check for bulges (hernia), signs of omphalitis (umbilicus inflammation)\n• Pediatric Red Flags:\n  - Prune-Belly Syndrome: absent abdominal muscles, undescended testes\n  - Visible peristalsis: e.g. pyloric stenosis post-feed\n\n2. Auscultation\n• Before palpation/percussion\n• Normal sounds: 10-30 sec intervals\n• Absent: ileus, peritonitis\n• Hyperactive: enteritis, obstruction (rushes/high-pitched tinkles)\n• Bruits: over renal, iliac, femoral arteries (vascular pathology)\n\n3. Percussion\n• Tympanic: gas-filled bowel\n• Dull: solid organs or fluid\n• Liver span: Start from below (iliac crest up), then from nipple down; dullness indicates liver edge (normal if ≤2 cm below costal margin in infants)\n• Traube's space: dullness = possible splenomegaly\n• Ascites: shifting dullness, fluid wave (limited in obese)\n\n4. Palpation\n• Superficial: tone, tenderness | Deep: masses, organomegaly\n• Signs: Rebound tenderness (peritonitis), Guarding (voluntary/involuntary), Rigidity (peritoneal irritation)\n\nQUADRANT-BASED PALPATION\n• RUQ: Liver (should not be >2 cm palpable in kids >2 y/o); Murphy's sign (cholecystitis)\n• LUQ: Spleen (not normally palpable; assess via Traube's space)\n• RLQ: Appendix area: McBurney's point, Rovsing's, Psoas, Obturator signs\n• LLQ: Sigmoid and descending colon\n• Special Signs: Diastasis Recti (benign bulge in upper abdomen - no clinical significance)\n• Abdominal Girth: Measure at umbilicus - monitor distension (e.g. ascites, mass)\n\nANORECTAL EXAMINATION\n• Inspection: Anal atresia, stenosis; Fissures (painful, usually posterior); Fistulas, tags (consider Crohn's, TB, STIs if atypical/lateral location); Perianal cellulitis, abscess\n• Digital Rectal Exam: Tone (sphincter strength), Masses (polyps, stool), Pain/tenderness (infection, fissure), Incontinence (neuro or structural issue)"
+  },
+  "questions": [
+    {
+      "id": "abdx1",
+      "l": "abdx",
+      "v": "In what exact sequence must the pediatric abdominal examination be performed, and why?",
+      "o": [
+        "Inspection → Palpation → Percussion → Auscultation",
+        "Inspection → Auscultation → Percussion → Palpation",
+        "Palpation → Percussion → Auscultation → Inspection",
+        "Auscultation → Palpation → Inspection → Percussion",
+        "Percussion → Inspection → Auscultation → Palpation"
+      ],
+      "a": 1,
+      "r": [
+        "Palpation before auscultation alters bowel motility.",
+        "Right: Inspection → Auscultation → Percussion → Palpation prevents palpation/percussion from stimulating false bowel sounds or guarding.",
+        "Palpating first causes pain and distorts bowel sounds.",
+        "Inspection always comes first.",
+        "Inspection always comes first."
+      ],
+      "g": "Abdominal examination sequence",
+      "one": "Always Inspect → Auscultate → Percuss → Palpate (listen before touching).",
+      "src": "bank"
+    },
+    {
+      "id": "abdx2",
+      "l": "abdx",
+      "v": "On anorectal examination, an anal fissure is discovered in a LATERAL position rather than anterior or posterior. Which underlying condition should be strongly suspected?",
+      "o": [
+        "Simple functional constipation only",
+        "Inflammatory bowel disease (Crohn disease), tuberculosis, syphilis, or HIV",
+        "Benign diastasis recti",
+        "Physiologic infant regurgitation",
+        "Prune-Belly syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "Simple constipation causes anterior or posterior midline fissures.",
+        "Right: lateral anal fissures are atypical and point to Crohn disease (IBD), TB, syphilis, herpes, HIV/AIDS, leukemia, or carcinoma.",
+        "Upper midline rectus fascia separation.",
+        "Benign GER in infants.",
+        "Congenital absence of abdominal wall muscles."
+      ],
+      "g": "Anorectal exam red flags",
+      "one": "Midline (anterior/posterior) fissure = constipation; LATERAL fissure = IBD, TB, syphilis, HIV.",
+      "src": "bank"
+    },
+    {
+      "id": "abdx_m1",
+      "l": "abdx",
+      "v": "Why must auscultation come before percussion and palpation in the abdominal exam?",
+      "o": [
+        "1–1.5 mo (Pyloric stenosis: olive sign + projectile)",
+        "Touching or percussing the abdomen stimulates peristalsis and can create false bowel sounds",
+        "≥3 / yr (Cyclic vomiting: Rome IV (≥2 in 6 mo))",
+        "Approximately 2 hours after eating",
+        "IBS pain persists after constipation resolves; constipation pain resolves"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Pyloric stenosis), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (Why must auscultation come before percussion and palpation in the abdominal exam).",
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Cyclic vomiting), not Abdominal Exam.",
+        "Incorrect: this applies to Abdominal Pain (Timing of abdominal pain in lactase deficiency), not Abdominal Exam.",
+        "Incorrect: this applies to Abdominal Pain (Key Rome IV difference between IBS and functional constipation), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Why must auscultation come before percussion and palpation in the abdominal exam",
+      "one": "Abdominal Exam — Why must auscultation come before percussion and palpation in the abdominal exam: Touching or percussing the abdomen stimulates peristalsis and can create false bowel sounds.",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m2",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), up to what age is a palpable liver edge ≤2 cm considered normal?",
+      "o": [
+        "Back = pancreatitis; Groin = renal colic",
+        "Intussusception, incarcerated hernia, Hirschsprung disease",
+        "‘Coiled spring’ (target/doughnut) sign",
+        "Until 2 years of age (after age 2, any palpable liver is pathological)",
+        "2 h (Post-meal pain: lactase deficiency)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Pain radiating to the back vs groin), not Abdominal Exam.",
+        "Incorrect: this applies to Abdominal Pain (Serious surgical emergencies in 2 mo–2 y age group), not Abdominal Exam.",
+        "Incorrect: this applies to Abdominal Pain (Classic ultrasound appearance of intussusception), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (Up to what age is a palpable liver edge ≤2 cm considered normal).",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Post-meal pain), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Up to what age is a palpable liver edge ≤2 cm considered normal",
+      "one": "Abdominal Exam — Up to what age is a palpable liver edge ≤2 cm considered normal: Until 2 years of age (after age 2, any palpable liver is pathological).",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m3",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), correct order of the abdominal examination?",
+      "o": [
+        "Inspection → Auscultation → Percussion → Palpation",
+        "5–10% (Organic rate: 90–95% functional)",
+        "Back / Groin (Radiation: pancreatitis / renal colic)",
+        "Terminal ileum",
+        "HLA Class II (DQ2 / DQ8)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Abdominal Exam (Correct order of the abdominal examination).",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Organic rate), not Abdominal Exam.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Radiation), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (Where are Vitamin B12 and bile acids absorbed), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (HLA association in Celiac Disease), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Correct order of the abdominal examination",
+      "one": "Abdominal Exam — Correct order of the abdominal examination: Inspection → Auscultation → Percussion → Palpation.",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m4",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), posture of a child with peritonitis vs intestinal colic?",
+      "o": [
+        "Stool pH <5.5 and positive reducing substances (+ H₂ breath test)",
+        "Short stature, refractory iron-deficiency anemia, enamel defects, aphthous stomatitis, dermatitis herpetiformis",
+        "Peritonitis = lies perfectly still (knees flexed); Colic = restless, writhing",
+        "Lifelong strict gluten-free diet",
+        "4 Steps (Absorption: digestion · micelle · uptake · transport)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Malabsorption (Stool findings in carbohydrate malabsorption), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (3 atypical extraintestinal manifestations of Celiac Disease), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (Posture of a child with peritonitis vs intestinal colic).",
+        "Incorrect: this applies to Malabsorption (Mainstay treatment of Celiac Disease), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Absorption), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Posture of a child with peritonitis vs intestinal colic",
+      "one": "Abdominal Exam — Posture of a child with peritonitis vs intestinal colic: Peritonitis = lies perfectly still (knees flexed); Colic = restless, writhing.",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m5",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), cullen sign vs Grey Turner sign?",
+      "o": [
+        "Stool pH <5.5 (+ reducing substances) and Hydrogen (H₂) breath test",
+        "pH <5.5 (Stool pH: + reducing substance = CHO malabs.)",
+        "tTG-IgA (Celiac screen: + EMA (check total IgA!))",
+        "<12.5 cm (<125 mm) malnutrition; <11.5 cm (<115 mm) severe",
+        "Cullen = periumbilical bluish discoloration; Grey Turner = flank ecchymosis"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Malabsorption (What stool pH and breath test confirm carbohydrate malabsorption), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Stool pH), not Abdominal Exam.",
+        "Incorrect: this applies to Malabsorption (Key benchmark for Celiac screen), not Abdominal Exam.",
+        "Incorrect: this applies to Malnutrition (MUAC cutoffs for malnutrition and severe malnutrition (1–5 y)), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (Cullen sign vs Grey Turner sign)."
+      ],
+      "g": "Abdominal Exam: Cullen sign vs Grey Turner sign",
+      "one": "Abdominal Exam — Cullen sign vs Grey Turner sign: Cullen = periumbilical bluish discoloration; Grey Turner = flank ecchymosis.",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m6",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), normal intercostal level of the upper liver border?",
+      "o": [
+        "3 Triad (Celiac biopsy: villous atrophy · crypt hyp. · ↑IEL)",
+        "4th–6th intercostal space (right midclavicular line)",
+        "Gomez = Weight-for-age (acute); Waterlow = Height-for-age (chronic)",
+        "Do NOT give iron in Week 1 (stabilisation); start in Week 2+ when gaining weight",
+        "Hypophosphatemia, hypokalemia, and hypomagnesemia (plus thiamine deficiency)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Malabsorption (Key benchmark for Celiac biopsy), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (Normal intercostal level of the upper liver border).",
+        "Incorrect: this applies to Malnutrition (Gomez vs Waterlow indices), not Abdominal Exam.",
+        "Incorrect: this applies to Malnutrition (Rule for iron supplementation in severe malnutrition), not Abdominal Exam.",
+        "Incorrect: this applies to Malnutrition (What are the hallmark electrolyte drops in Refeeding Syndrome), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Normal intercostal level of the upper liver border",
+      "one": "Abdominal Exam — Normal intercostal level of the upper liver border: 4th–6th intercostal space (right midclavicular line).",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m7",
+      "l": "abdx",
+      "v": "What does dullness in Traube space indicate?",
+      "o": [
+        "Phosphate, Potassium, and Magnesium (alongside thiamine deficiency)",
+        "<2 y / ≥2 y (Height measure: lying (<2 y) / standing (≥2 y))",
+        "<85% (Waterlow heavy: height-for-age (chronic))",
+        "Mild splenomegaly",
+        "3 wk–12 mo, ≥2×/day for ≥3 wk, healthy growth, no alarm signs"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Malnutrition (Electrolytes that drop in Refeeding Syndrome), not Abdominal Exam.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Height measure), not Abdominal Exam.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Waterlow heavy), not Abdominal Exam.",
+        "Correct: directly matches Abdominal Exam (What does dullness in Traube space indicate).",
+        "Incorrect: this applies to Vomiting Child (Rome IV criteria for infant regurgitation), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: What does dullness in Traube space indicate",
+      "one": "Abdominal Exam — What does dullness in Traube space indicate: Mild splenomegaly.",
+      "src": "mat"
+    },
+    {
+      "id": "abdx_m8",
+      "l": "abdx",
+      "v": "In Abdominal & Anorectal Examination (Abdominal Exam), until what age is a liver edge ≤2 cm below RCM normal?",
+      "o": [
+        "Until 2 years of age",
+        "NO Iron (Week 1 rule: add iron ONLY in rehabilitation)",
+        "Obstruction distal to the 2nd part of the duodenum",
+        "Increased intracranial pressure (check fundus + neuroimaging)",
+        "≥3 episodes/year and ≥2 in 6 months (≥1 wk apart, <1 wk duration)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Abdominal Exam (Until what age is a liver edge ≤2 cm below RCM normal).",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Week 1 rule), not Abdominal Exam.",
+        "Incorrect: this applies to Vomiting Child (What does bilious (yellow-green) vomiting indicate), not Abdominal Exam.",
+        "Incorrect: this applies to Vomiting Child (Morning vomiting without nausea points to), not Abdominal Exam.",
+        "Incorrect: this applies to Vomiting Child (Rome IV Cyclic Vomiting frequency criteria), not Abdominal Exam."
+      ],
+      "g": "Abdominal Exam: Until what age is a liver edge ≤2 cm below RCM normal",
+      "one": "Abdominal Exam — Until what age is a liver edge ≤2 cm below RCM normal: Until 2 years of age.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,427 @@
+{
+  "lesson": {
+    "id": "malab",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 4,
+    "sn": "Malabsorption",
+    "c": "#8e44ad",
+    "see": [
+      [
+        "abp",
+        "Abdominal Pain"
+      ],
+      [
+        "malnu",
+        "Malnutrition"
+      ],
+      [
+        "cf",
+        "Cystic Fibrosis"
+      ]
+    ],
+    "n": "Malabsorption & Celiac Disease",
+    "kn": [
+      [
+        "4 Steps",
+        "Absorption",
+        "digestion · micelle · uptake · transport"
+      ],
+      [
+        "pH <5.5",
+        "Stool pH",
+        "+ reducing substance = CHO malabs."
+      ],
+      [
+        "H₂ Breath",
+        "100% reliable",
+        "carbohydrate malabsorption"
+      ],
+      [
+        "α₁-AT",
+        "Stool marker",
+        "protein-losing enteropathy"
+      ],
+      [
+        "tTG-IgA",
+        "Celiac screen",
+        "+ EMA (check total IgA!)"
+      ],
+      [
+        "3 Triad",
+        "Celiac biopsy",
+        "villous atrophy · crypt hyp. · ↑IEL"
+      ]
+    ],
+    "o": "Classify malabsorption across the 4 digestive/absorptive stages, match stool onset to etiology, and diagnose Carbohydrate Malabsorption, Protein-Losing Enteropathy, and Celiac Disease.",
+    "a": "Analogy: nutrient absorption is a 4-station assembly line: (1) Chop it up (pancreatic enzymes), (2) Wrap fats in soap bubbles (bile acid micelles), (3) Pull through the wall (enterocyte brush border), (4) Ship out (chylomicrons/lymphatics & portal vein). A breakdown at any station leaves unabsorbed food in the stool.",
+    "one": [
+      "*Classic triad of malabsorption: chronic diarrhea, growth failure, and abdominal distension (plus muscle wasting)",
+      "*Regional absorption map: Duodenum/proximal jejunum = Iron, Folate, CHO, Proteins, Fat; Terminal ileum = Vitamin B12 and Bile Acids",
+      "*4-step pathway: (1) Intraluminal digestion (CF, Shwachman-Diamond, enterokinase/lipase deficiency) → (2) Micellar solubilization (biliary atresia, cholestasis, ileal resection, bacterial overgrowth, cholestyramine) → (3) Mucosal absorption (Celiac, CMPA, Giardia, IBD, post-enteritis) → (4) Intracellular/post-enterocyte transport (Abetalipoproteinemia, intestinal lymphangiectasia)",
+      "*Onset-to-stool diagnostic clues: Fatty stools from birth = CF / Shwachman-Diamond; Watery stool from birth = congenital chloride diarrhea; Watery after 1st feed = congenital lactase or glucose-galactose malabsorption; Watery 24–48 h after cow’s milk = CMPA; Watery after sucrose = sucrase-isomaltase deficiency; Bulky pale stools after wheat/flour = Celiac disease; Persistent watery stool after AGE = post-enteritis secondary lactase deficiency",
+      "*Carbohydrate malabsorption: watery explosive diarrhea, bloating, gas; stool pH <5.5, positive reducing substances (Clinitest), 100% reliable Hydrogen (H₂) breath test; Rx = remove offending sugar",
+      "*Protein-losing enteropathy (PLE): GI protein loss → hypoproteinemia & edema (intestinal lymphangiectasia, mucosal disease); diagnosed by elevated stool alpha-1 antitrypsin",
+      "*Celiac Disease: lifelong HLA-DQ2/DQ8 (Class II) immune enteropathy triggered by gluten (wheat, barley, rye)",
+      "*Typical vs Atypical Celiac: Typical (<2 y) = chronic diarrhea/constipation, abdominal distension, muscle wasting, FTT, hypotonia, anorexia; Atypical (older kids) = short stature, iron-deficiency anemia, recurrent aphthous stomatitis, dental enamel defects, ↑transaminases, dermatitis herpetiformis, osteopenia",
+      "*Celiac associations: Type 1 DM, Selective IgA deficiency, Down syndrome, Turner syndrome, autoimmune thyroiditis",
+      "*Celiac diagnosis & Rx: Tissue transglutaminase (tTG-IgA), Anti-endomysial (EMA), Anti-gliadin (IgG if IgA deficient); small bowel biopsy = villous atrophy + crypt hyperplasia + increased intraepithelial lymphocytes (IEL); Treatment = lifelong strict gluten-free diet"
+    ],
+    "tr": [
+      "Tempting wrong answer: relying only on IgA-tTG in a child with selective IgA deficiency (which is strongly associated with Celiac disease!). Always check total serum IgA or IgG-based antibodies (tTG-IgG / DGP-IgG).",
+      "Look-alike: Pancreatic/bile malabsorption causes oily/fatty steatorrhea from birth; Carbohydrate malabsorption causes acidic watery diarrhea (stool pH <5.5, reducing substances +)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What stool pH and breath test confirm carbohydrate malabsorption?",
+        "Stool pH <5.5 (+ reducing substances) and Hydrogen (H₂) breath test"
+      ],
+      [
+        "What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease?",
+        "Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL)"
+      ]
+    ],
+    "at": [
+      [
+        "Celiac Disease Duodenal Biopsy Triad",
+        "Blunted/flat villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL)—reverses completely on a lifelong gluten-free diet.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Villous_atrophy_duodenum.jpg?width=640",
+        "Duodenal histology in a toddler with pale bulky stools after wheat introduction showing flattened villi and deep crypts. Name the 3 biopsy hallmarks."
+      ],
+      [
+        "Severe Malabsorption & Kwashiorkor Habitus",
+        "Edema, muscle wasting, abdominal distension, and growth failure from chronic nutrient and protein malabsorption.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kwashiorkor_6903.jpg?width=640",
+        "Child with chronic malabsorption showing marked abdominal distension, peripheral edema, and limb muscle wasting. Name the stool marker used to confirm Protein-Losing Enteropathy."
+      ]
+    ],
+    "mc": [
+      [
+        "The 4-Stage Nutrient Absorption Assembly Line",
+        [
+          "1. Intraluminal digestion (pancreatic lipase/protease/amylase → CF, Shwachman)",
+          "2. Micellar solubilization (liver bile acids → biliary atresia, ileal resection)",
+          "3. Mucosal uptake (brush border & villi → Celiac, lactase def., Giardia)",
+          "4. Intracellular & lymphatic transport (abetalipoproteinemia, lymphangiectasia)"
+        ],
+        2,
+        "Match the stool type (oily fat vs. acidic watery vs. protein loss) to pinpoint which station failed."
+      ]
+    ],
+    "lk": [
+      [
+        "Stool Onset & Food Trigger Clues",
+        [
+          "Clinical Trigger & Stool",
+          "Suspected Diagnosis"
+        ],
+        [
+          [
+            "Fatty oily stools from birth",
+            "Cystic fibrosis or Shwachman-Diamond syndrome"
+          ],
+          [
+            "Watery diarrhea from birth / 1st feed",
+            "Congenital chloride diarrhea / congenital lactase or glucose-galactose malabs."
+          ],
+          [
+            "Watery stool 24–48 h after cow’s milk",
+            "Cow’s milk protein allergy / intolerance"
+          ],
+          [
+            "Bulky pale stools after introducing wheat",
+            "Celiac disease"
+          ],
+          [
+            "Persistent watery stool after acute GE",
+            "Post-enteritis syndrome (secondary lactase deficiency)"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Where are Vitamin B12 and bile acids absorbed?",
+        "Terminal ileum"
+      ],
+      [
+        "Stool findings in carbohydrate malabsorption?",
+        "Stool pH <5.5 and positive reducing substances (+ H₂ breath test)"
+      ],
+      [
+        "Stool test used to diagnose protein-losing enteropathy?",
+        "Stool alpha-1 antitrypsin"
+      ],
+      [
+        "HLA association in Celiac Disease?",
+        "HLA Class II (DQ2 / DQ8)"
+      ],
+      [
+        "3 atypical extraintestinal manifestations of Celiac Disease?",
+        "Short stature, refractory iron-deficiency anemia, enamel defects, aphthous stomatitis, dermatitis herpetiformis"
+      ],
+      [
+        "4 conditions associated with Celiac Disease?",
+        "Type 1 diabetes, selective IgA deficiency, Down syndrome, Turner syndrome"
+      ],
+      [
+        "3 biopsy hallmarks of Celiac Disease?",
+        "Villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes (IEL)"
+      ],
+      [
+        "Mainstay treatment of Celiac Disease?",
+        "Lifelong strict gluten-free diet"
+      ]
+    ],
+    "rp": [
+      "Slides stress: 4-step absorption pathway, onset-to-food clues, stool pH <5.5, stool α₁-antitrypsin, and Celiac typical/atypical signs & biopsy.",
+      "4 steps · pH <5.5 · H₂ breath · α₁-antitrypsin · tTG-IgA · villous atrophy",
+      "🧠 Invented: Celiac Biopsy = V-C-I (Villous atrophy, Crypt hyperplasia, IELs ↑)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Chronic diarrhea & malabsorption syndromes\n1. Definitions\n• Diarrhea: >250 g/day (if >10 kg) OR >20 g/kg/day (<10 kg)\n• Types 6-7 on Bristol stool chart\n• Chronic Diarrhea: >4 weeks duration | Persistent Diarrhea: >2 weeks\n\n2. Signs of Malabsorption & 3. Requirements for Normal Absorption\n• Chronic diarrhea, Failure to thrive, Abdominal distension, Nutritional deficiencies (edema, hair changes, pallor).\n• Requirements: Sufficient bowel length, normal motility, pancreatic & bile secretions, intact mucosa, normal lymphatic/venous drainage.\n\n4. Pathophysiologic Classification of Malabsorption\n1. Intraluminal digestion issues: Pancreatic insufficiency (CF, Shwachman-Diamond syndrome), Enterokinase/lipase deficiency, Zollinger-Ellison syndrome, Pearson syndrome.\n2. Micellar formation issues: Bile acid deficiency (liver disease, cholestasis), Bacterial overgrowth, ileal resection, Drugs (cholestyramine, neomycin).\n3. Mucosal disease: Celiac disease, IBD, cow's milk allergy, Giardiasis, tropical sprue, Autoimmune enteropathy, immunodeficiency.\n4. Specific nutrient malabsorption: CHO (lactase, sucrase-isomaltase, glucose/galactose), AA (cystinuria, Hartnup), Minerals (Zn: acrodermatitis enteropathica, Cu: Menkes), Vitamins (B12, folate).\n• Intracellular defect: Abetalipoproteinemia | Post-enterocyte transport defects: Intestinal lymphangiectasia, CHF | Endocrine: Addison, diabetes, VIPomas | Other: Toddler's diarrhea.\n\n5. Stool Timing / Possible Cause\n• Fatty stool from birth: CF, Shwachman-Diamond\n• Watery from birth: Congenital chloride diarrhea\n• After first feeding: Glucose-galactose / lactase deficiency\n• After cow's milk: Cow's milk protein allergy\n• After sucrose formula: Sucrase-isomaltase deficiency\n• After wheat: Celiac disease\n• After gastroenteritis: Secondary lactase deficiency\n• Emotional stress: Toddler's diarrhea\n\n6. Physical Exam Clues & 7. Important Lab Tests\n• Growth retardation, Distension, Clubbing (IBD, CF), Edema (protein loss), Hair/skin changes (Zn, protein def.), Pallor/bleeding.\n• Stool analysis: fat (steatocrit), pH <5.5, reducing substances, sugar chromatography; CBC, iron, folate, albumin, Zn, Ca, P, ALP; Sweat test (CF); Immunoglobulins (IgA def.); Celiac serology (TTG-IgA, EMA); Small bowel biopsy.\n\n8. Celiac Disease\n• Inherited disease, HLA-DQ2/8.\n• Typical: Diarrhea, failure to thrive, distension, hypotonia. Atypical: Anemia, short stature, dental enamel defects, dermatitis herpetiformis.\n• Associations: Type 1 DM, IgA def., Down, Turner.\n• Diagnosis: Tissue transglutaminase IgA (TTG-IgA) + biopsy (villous atrophy, crypt hyperplasia, increased IELs).\n• Treatment: Lifelong gluten-free diet.\n\n9. Carbohydrate Malabsorption & 10. Protein-Losing Enteropathy\n• CHO Malabsorption: Watery diarrhea, bloating; Stool pH <5.5, reducing substances positive, Breath H₂ test; Eliminate sugar.\n• Protein-Losing Enteropathy: Hypoproteinemia + Edema (stool α₁-antitrypsin); Etiology: Intestinal lymphangiectasia, mucosal damage."
+  },
+  "questions": [
+    {
+      "id": "q71",
+      "l": "malab",
+      "v": "A 14-month-old child develops chronic pale, bulky, foul-smelling stools, abdominal distension, and poor weight gain several months after wheat cereals were introduced. Which small-bowel biopsy triad confirms the diagnosis?",
+      "o": [
+        "Subepithelial humps, foot-process effacement, linear IgG",
+        "Villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes",
+        "Transmural granulomas, skip lesions, cobblestoning",
+        "Crypt abscesses confined to the rectal mucosa",
+        "Absent ganglion cells in the myenteric plexus"
+      ],
+      "a": 1,
+      "r": [
+        "Seen in glomerulonephritis / minimal change disease.",
+        "Right: Celiac disease shows villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL).",
+        "Seen in Crohn disease.",
+        "Seen in ulcerative colitis.",
+        "Seen in Hirschsprung disease."
+      ],
+      "g": "Celiac disease biopsy hallmarks",
+      "one": "Celiac disease = gluten trigger + tTG-IgA + villous atrophy, crypt hyperplasia, ↑IELs.",
+      "src": "bank"
+    },
+    {
+      "id": "q72",
+      "l": "malab",
+      "v": "Which combination of stool findings confirms carbohydrate malabsorption (such as lactase deficiency)?",
+      "o": [
+        "Stool pH >7.5 and positive alpha-1 antitrypsin",
+        "Stool pH <5.5 and positive reducing substances",
+        "Negative reducing substances and elevated sweat chloride",
+        "Macroscopic blood with negative hydrogen breath test",
+        "Elevated fecal elastase and alkaline stool"
+      ],
+      "a": 1,
+      "r": [
+        "Alkaline stool is not typical; α₁-antitrypsin diagnoses protein-losing enteropathy.",
+        "Right: unabsorbed sugars ferment into organic acids (stool pH <5.5) and test positive for reducing substances (+ 100% reliable H₂ breath test).",
+        "Sweat chloride diagnoses cystic fibrosis.",
+        "Hydrogen breath test is positive in carbohydrate malabsorption.",
+        "Fecal elastase tests pancreatic exocrine function."
+      ],
+      "g": "Carbohydrate malabsorption lab diagnosis",
+      "one": "Carbohydrate malabsorption = stool pH <5.5 + reducing substances (+) + H₂ breath test (+).",
+      "src": "bank"
+    },
+    {
+      "id": "malab_b1",
+      "l": "malab",
+      "v": "Which of the following statements about celiac disease is not correct?",
+      "o": [
+        "Growth and developmental delay are one of the atypical findings of the disease",
+        "Thyroid hormone levels should be evaluated in patients who are diagnosed with celiac disease",
+        "Anti-gliadin IgA level should be checked as a screening test",
+        "Definitive diagnosis is made based on endoscopy and histopathological evaluation of biopsies taken from bulbus and duodenum",
+        "Gluten-free diet is the only therapeutic option in celiac disease"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Growth and developmental delay are one of the atypical findings of the disease' applies to a different clinical situation or entity rather than this Malabsorption criterion.",
+        "Incorrect here: 'Thyroid hormone levels should be evaluated in patients who are diagnosed with celiac disease' applies to a different clinical situation or entity rather than this Malabsorption criterion.",
+        "Incorrect here: 'Anti-gliadin IgA level should be checked as a screening test' applies to a different clinical situation or entity rather than this Malabsorption criterion.",
+        "Correct (Malabsorption): 'Definitive diagnosis is made based on endoscopy and histopathological evaluation of biopsies taken from bulbus and duodenum' matches the diagnostic/management criterion in Malabsorption & Celiac Disease.",
+        "Incorrect here: 'Gluten-free diet is the only therapeutic option in celiac disease' applies to a different clinical situation or entity rather than this Malabsorption criterion."
+      ],
+      "g": "Malabsorption past-paper application",
+      "one": "Malabsorption: Definitive diagnosis is made based on endoscopy and histopathological evaluation of biopsies taken from bulbus and duodenum.",
+      "src": "bank"
+    },
+    {
+      "id": "malab_m1",
+      "l": "malab",
+      "v": "What stool pH and breath test confirm carbohydrate malabsorption?",
+      "o": [
+        "Stool pH <5.5 (+ reducing substances) and Hydrogen (H₂) breath test",
+        "3 wk–12 mo (Regurgitation: ≥2×/day for ≥3 wk, thriving)",
+        "Morning (No nausea: ↑ ICP (check fundus))",
+        "At least 2 months",
+        "Asking the child to jump and give a high-five"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Malabsorption (What stool pH and breath test confirm carbohydrate malabsorption).",
+        "Incorrect: this applies to Vomiting Child (Key benchmark for Regurgitation), not Malabsorption.",
+        "Incorrect: this applies to Vomiting Child (Key benchmark for No nausea), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Duration defining chronic abdominal pain), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Bedside playful test for peritoneal rebound tenderness), not Malabsorption."
+      ],
+      "g": "Malabsorption: What stool pH and breath test confirm carbohydrate malabsorption",
+      "one": "Malabsorption — What stool pH and breath test confirm carbohydrate malabsorption: Stool pH <5.5 (+ reducing substances) and Hydrogen (H₂) breath test.",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m2",
+      "l": "malab",
+      "v": "What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease?",
+      "o": [
+        "Approximately 2 hours after eating",
+        "IBS pain persists after constipation resolves; constipation pain resolves",
+        "Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL)",
+        "If pain resolves after constipation is treated, it is Functional Constipation; if pain persists, it is IBS",
+        "≥2 mo (Chronic pain: definition (≥4 d/mo Rome IV))"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Timing of abdominal pain in lactase deficiency), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Key Rome IV difference between IBS and functional constipation), not Malabsorption.",
+        "Correct: directly matches Malabsorption (What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease).",
+        "Incorrect: this applies to Abdominal Pain (How do you distinguish IBS from Functional Constipation when a child has infrequent stools and abdominal pain), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Chronic pain), not Malabsorption."
+      ],
+      "g": "Malabsorption: What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease",
+      "one": "Malabsorption — What are the 3 classic histopathological findings on small bowel biopsy in Celiac Disease: Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL).",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m3",
+      "l": "malab",
+      "v": "Where are Vitamin B12 and bile acids absorbed?",
+      "o": [
+        "‘Coiled spring’ (target/doughnut) sign",
+        "2 h (Post-meal pain: lactase deficiency)",
+        "Coiled spring (US sign: intussusception)",
+        "Gomez = Weight-for-age (acute); Waterlow = Height-for-age (chronic)",
+        "Terminal ileum"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Abdominal Pain (Classic ultrasound appearance of intussusception), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for Post-meal pain), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Pain (Key benchmark for US sign), not Malabsorption.",
+        "Incorrect: this applies to Malnutrition (Gomez vs Waterlow indices), not Malabsorption.",
+        "Correct: directly matches Malabsorption (Where are Vitamin B12 and bile acids absorbed)."
+      ],
+      "g": "Malabsorption: Where are Vitamin B12 and bile acids absorbed",
+      "one": "Malabsorption — Where are Vitamin B12 and bile acids absorbed: Terminal ileum.",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m4",
+      "l": "malab",
+      "v": "In Malabsorption & Celiac Disease (Malabsorption), stool findings in carbohydrate malabsorption?",
+      "o": [
+        "Lying down under 2 years; standing up at ≥2 years",
+        "Stool pH <5.5 and positive reducing substances (+ H₂ breath test)",
+        "Kwashiorkor = 60–80% WFA + edema; Marasmus = <60% WFA without edema",
+        "Phosphate, Potassium, and Magnesium (alongside thiamine deficiency)",
+        "<2 y / ≥2 y (Height measure: lying (<2 y) / standing (≥2 y))"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Malnutrition (How is height measured under age 2 vs ≥2 years), not Malabsorption.",
+        "Correct: directly matches Malabsorption (Stool findings in carbohydrate malabsorption).",
+        "Incorrect: this applies to Malnutrition (Wellcome classification of Kwashiorkor vs Marasmus), not Malabsorption.",
+        "Incorrect: this applies to Malnutrition (Electrolytes that drop in Refeeding Syndrome), not Malabsorption.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Height measure), not Malabsorption."
+      ],
+      "g": "Malabsorption: Stool findings in carbohydrate malabsorption",
+      "one": "Malabsorption — Stool findings in carbohydrate malabsorption: Stool pH <5.5 and positive reducing substances (+ H₂ breath test).",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m5",
+      "l": "malab",
+      "v": "In Malabsorption & Celiac Disease (Malabsorption), stool test used to diagnose protein-losing enteropathy?",
+      "o": [
+        "Only in the Rehabilitation phase (Week 2+) once appetite returns and weight gain begins—NEVER in Week 1",
+        "<11.5 cm (MUAC severe: <12.5 cm malnutrition (1–5 y))",
+        "NO Iron (Week 1 rule: add iron ONLY in rehabilitation)",
+        "Stool alpha-1 antitrypsin",
+        "Peritonitis = lies perfectly still (knees flexed); Colic = restless, writhing"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Malnutrition (When do you start iron in a child with severe acute malnutrition), not Malabsorption.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for MUAC severe), not Malabsorption.",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Week 1 rule), not Malabsorption.",
+        "Correct: directly matches Malabsorption (Stool test used to diagnose protein-losing enteropathy).",
+        "Incorrect: this applies to Abdominal Exam (Posture of a child with peritonitis vs intestinal colic), not Malabsorption."
+      ],
+      "g": "Malabsorption: Stool test used to diagnose protein-losing enteropathy",
+      "one": "Malabsorption — Stool test used to diagnose protein-losing enteropathy: Stool alpha-1 antitrypsin.",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m6",
+      "l": "malab",
+      "v": "In Malabsorption & Celiac Disease (Malabsorption), hLA association in Celiac Disease?",
+      "o": [
+        "HLA Class II (DQ2 / DQ8)",
+        "↓ P, K, Mg (Refeeding: + thiamine deficiency & edema)",
+        "Cullen = periumbilical bluish discoloration; Grey Turner = flank ecchymosis",
+        "Until 2 years of age",
+        "Touching or percussing the abdomen stimulates peristalsis and can create false bowel sounds"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Malabsorption (HLA association in Celiac Disease).",
+        "Incorrect: this applies to Malnutrition (Key benchmark for Refeeding), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Exam (Cullen sign vs Grey Turner sign), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Exam (Until what age is a liver edge ≤2 cm below RCM normal), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Exam (Why must auscultation come before percussion and palpation in the abdominal exam), not Malabsorption."
+      ],
+      "g": "Malabsorption: HLA association in Celiac Disease",
+      "one": "Malabsorption — HLA association in Celiac Disease: HLA Class II (DQ2 / DQ8).",
+      "src": "mat"
+    },
+    {
+      "id": "malab_m7",
+      "l": "malab",
+      "v": "In Malabsorption & Celiac Disease (Malabsorption), 3 atypical extraintestinal manifestations of Celiac Disease?",
+      "o": [
+        "Absent abdominal wall muscles, undescended testes, urinary tract anomalies (dilated ureters/calyces)",
+        "Until 2 years of age (after age 2, any palpable liver is pathological)",
+        "Short stature, refractory iron-deficiency anemia, enamel defects, aphthous stomatitis, dermatitis herpetiformis",
+        "≤2 cm (Liver edge: normal ONLY under age 2 y)",
+        "Lateral (Anal fissure: IBD · TB · syphilis · HIV)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Abdominal Exam (Prune-Belly syndrome triad), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Exam (Up to what age is a palpable liver edge ≤2 cm considered normal), not Malabsorption.",
+        "Correct: directly matches Malabsorption (3 atypical extraintestinal manifestations of Celiac Disease).",
+        "Incorrect: this applies to Abdominal Exam (Key benchmark for Liver edge), not Malabsorption.",
+        "Incorrect: this applies to Abdominal Exam (Key benchmark for Anal fissure), not Malabsorption."
+      ],
+      "g": "Malabsorption: 3 atypical extraintestinal manifestations of Celiac Disease",
+      "one": "Malabsorption — 3 atypical extraintestinal manifestations of Celiac Disease: Short stature, refractory iron-deficiency anemia, enamel defects, aphthous stomatitis, dermatitis herpetiformis.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w14",
+      "l": "malab",
+      "q": "An 18-month-old toddler presents with chronic bulky pale foul-smelling stools, progressive abdominal distension, muscle wasting, and weight drop from the 50th to the 5th percentile starting 3 months after wheat cereal was introduced. (1) What is the most likely diagnosis and its HLA association? (2) Which serological antibodies and small-bowel biopsy findings confirm it? (3) List 4 associated autoimmune/chromosomal conditions. (4) How do stool pH and breath testing diagnose carbohydrate malabsorption instead?",
+      "a": "(1) Celiac disease (gluten-sensitive enteropathy); strongly associated with HLA Class II (DQ2 / DQ8). (2) Positive IgA tissue transglutaminase (tTG-IgA) and anti-endomysial antibodies (EMA) — always check total serum IgA to exclude selective IgA deficiency — plus duodenal biopsy showing villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (IEL). (3) Type 1 diabetes mellitus, selective IgA deficiency, Down syndrome, and Turner syndrome. (4) Carbohydrate malabsorption produces acidic watery stools with stool pH <5.5, positive reducing substances, and a positive Hydrogen (H₂) breath test."
+    }
+  ]
+}

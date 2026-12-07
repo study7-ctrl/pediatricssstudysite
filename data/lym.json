@@ -1,0 +1,431 @@
+{
+  "lesson": {
+    "id": "lym",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 4,
+    "sn": "Lymphomas",
+    "c": "#8e24aa",
+    "see": [
+      [
+        "fv",
+        "Fever"
+      ],
+      [
+        "abp",
+        "Abdominal Pain"
+      ],
+      [
+        "imm",
+        "Immunodeficiency"
+      ]
+    ],
+    "n": "Pediatric Lymphomas (Hodgkin & Non-Hodgkin)",
+    "kn": [
+      [
+        ">98%",
+        "HL 5-yr survival",
+        "15–19 y #1 cancer"
+      ],
+      [
+        "Reed-Sternberg",
+        "cHL giant cell",
+        "lacunar (nodular scl.)"
+      ],
+      [
+        "Popcorn cell",
+        "NLPHL variant",
+        "L&amp;H · 5–10% of HL"
+      ],
+      [
+        "t(8;14)",
+        "Burkitt c-MYC",
+        "fastest human tumor"
+      ],
+      [
+        "60–80%",
+        "Sporadic BL site",
+        "abdomen (25% ileocaecal)"
+      ],
+      [
+        "St. Jude I–IV",
+        "NHL staging",
+        "BM >25% = leukemia"
+      ]
+    ],
+    "o": "Differentiate Hodgkin (cHL & NLPHL) from Non-Hodgkin lymphomas (Burkitt, Lymphoblastic, ALCL, DLBCL, PTLD), apply Ann Arbor & St. Jude staging, and master diagnostic & tumor-lysis precautions.",
+    "a": "Analogy: Hodgkin lymphoma is like a slow-burning alarm in neck/supraclavicular nodes with rare Reed-Sternberg (or ‘popcorn’ in NLPHL) cells inside a busy reactive crowd; Burkitt lymphoma is the fastest-growing cell sprint driven by c-MYC translocation (often in the belly or jaw) where starting chemo too fast without urate oxidase triggers tumor lysis!",
+    "one": [
+      "*Hodgkin Lymphoma (HL): ~1,100 cases/yr <20 y (6% of childhood cancer); #1 malignancy in ages 15–19 y; >98% 5-year survival, with late treatment effects driving long-term mortality",
+      "*HL cells: multinucleated Hodgkin/Reed-Sternberg (H/RS) giant cells or lymphocytic/histiocytic (‘popcorn’) variants (~1% of cells) arising from germinal center B cells lacking immunoglobulin synthesis",
+      "*cHL subtypes (4): (1) Lymphocyte-rich (good prognosis), (2) Mixed cellularity (linked to EBV & male/adult HIV/AIDS), (3) Nodular sclerosis (#1 in adolescents 77% & young adults 72% vs 44% young kids; collagen bands + lacunar cells), (4) Lymphocyte-depleted (rare, confused with ALCL, disseminated, poor prognosis, childhood AIDS)",
+      "*NLPHL (5–10% of HL): good prognosis, modified RS (‘popcorn’) cells",
+      "*HL clinical features: ~80% present with painless, rubbery cervical or supraclavicular LAP; anterior mediastinal mass in ~75% of adolescents vs 35% of young kids; B symptoms (26–38%: unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, drenching night sweats — pruritus alone is NOT a B symptom); AIHA, ITP, nephrotic syndrome, VZV",
+      "*HL work-up & staging: EXCISIONAL biopsy (not needle aspiration); CBC (neutrophilia, lymphopenia, eosinophilia, monocytosis), ↑ESR, ↑ferritin; PET = staging gold standard; BM aspiration ONLY if B symptoms or Stage III/IV; Gallium-67 for residual mediastinal mass. Ann Arbor: I = 1 node/extranodal site; II = ≥2 same side of diaphragm; III = both sides; IV = diffuse extranodal (BM, liver, lung)",
+      "*HL chemotherapy: OEPA (low risk) / OEPA + COPDac (intermediate/high risk) in Europe; ABVE-PC in COG",
+      "*Non-Hodgkin Lymphoma (NHL): MORE common than HL in childhood, rare <3 y, male predominance, high risk in congenital/acquired immunodeficiency; WHO classes: Mature B-cell (Burkitt 30%, DLBCL 5%), Lymphoblastic (T-cell 15%, B-cell 5%), ALCL (5%), PTLD",
+      "*Burkitt Lymphoma (BL): fastest-growing human tumor, male 4:1; c-MYC translocation t(8;14) [rarely t(8;22), t(2;8)] = diagnostic GOLD STANDARD. Endemic = EBV + malaria (P. falciparum TLR9/AID), jaw/periorbital (3–7 y), 15% paraplegia; Sporadic = abdomen 60–80% (25% ileocaecal intussusception/mass), BM >25% blasts = Burkitt leukemia",
+      "*BL & NHL work-up/staging: excisional biopsy or accessible fluid (prefer over FNA); FBC/smear, ESR, U&Es, LFTs, PT/PTT/D-dimers, LDH, urate, EBV, CXR BEFORE anesthesia, PET, bilateral BM & CSF. St. Jude/Murphy: I = single tumor/node (excluding abdomen & mediastinum); II = single site + regional nodes, ≥2 same side, or completely resected primary GI tumor; III = both sides, ALL intrathoracic/mediastinal, ALL extensive/unresectable intra-abdominal, ALL paraspinal/epidural; IV = initial BM (>5% to <25% blasts for BL) and/or CNS (any malignant CSF cell except LBL)",
+      "*T-cell Lymphoblastic Lymphoma (LBL): anterior mediastinal mass + #1 cause of Superior Vena Cava (SVC) syndrome in children; t(1;14), t(10;14), t(7;14)",
+      "*NHL therapy & Tumor Lysis: cyclophosphamide, prednisolone, vincristine induction + intensive B-cell chemo; high risk of acute Tumor Lysis Syndrome (hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia) → prevent/treat with hydration & urate oxidase (rasburicase); stage III/IV worse if LDH >2× ULN, poor induction response, or CNS disease at presentation (5-yr EFS 84% vs >98% stage I/II)"
+    ],
+    "tr": [
+      "Tempting wrong answer: diagnosing lymphoma by fine-needle aspiration (FNA) or calling pruritus alone a ‘B symptom’. Definitive diagnosis requires an EXCISIONAL biopsy (not needle aspiration), and B symptoms are ONLY unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, and drenching night sweats.",
+      "Look-alike: St. Jude Stage III NHL includes ALL mediastinal/intrathoracic and extensive/unresectable intra-abdominal disease (whereas Stage I explicitly excludes abdomen and mediastinum)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What is the cytogenetic gold standard for diagnosing Burkitt Lymphoma, and what are its 3 clinical variants?",
+        "c-MYC rearrangement/translocation — classically t(8;14) (or t(8;22), t(2;8)); variants = Endemic, Sporadic, and Immunodeficiency-related"
+      ],
+      [
+        "Which pediatric NHL is the #1 cause of Superior Vena Cava (SVC) syndrome, and what drug prevents tumor lysis?",
+        "T-cell Lymphoblastic Lymphoma (anterior mediastinal mass); hydration + urate oxidase (rasburicase) prevents/treats Tumor Lysis Syndrome"
+      ]
+    ],
+    "at": [
+      [
+        "Hodgkin vs. Non-Hodgkin Subtype Distribution",
+        "Classic HL (35%), NLPHL (‘popcorn’ cell, 5%), Lymphoblastic (T 15%, B 5%), Burkitt (30%), DLBCL (5%), ALCL (5%).",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%238e24aa%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238e24aa%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%238e24aa%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%238e24aa%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EPEDIATRIC%20LYMPHOMAS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%AC%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EHL%20vs.%20NHL%20Pediatric%20Subtypes%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EBurkitt%20%2830%25%2C%20t%288%3B14%29%20c-MYC%29%20%C2%B7%20T-LBL%20%2815%25%2C%20SVC%29%20%C2%B7%20cHL%20%28Reed-Sternberg%29%3C/text%3E%3C/svg%3E",
+        "16-year-old with a painless rubbery supraclavicular mass, night sweats, and >10% weight loss in 6 months. Name the diagnostic biopsy type, staging gold standard & B symptoms."
+      ],
+      [
+        "Endemic Burkitt Lymphoma (Jaw Swelling & EBV/Malaria)",
+        "Rapidly enlarging jaw/periorbital mass (peak 3–7 y) driven by c-MYC translocation with EBV + Plasmodium falciparum cofactors.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%238e24aa%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238e24aa%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%238e24aa%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%238e24aa%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EBURKITT%20LYMPHOMA%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%BA%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EEndemic%20vs.%20Sporadic%20Burkitt%20Lymphoma%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EEndemic%3A%20Jaw/orbit%20%28EBV%20%2B%20Malaria%29%20%C2%B7%20Sporadic%3A%20Abdomen%2060%E2%80%9380%25%20%C2%B7%20t%288%3B14%29%3C/text%3E%3C/svg%3E",
+        "5-year-old child with rapid unilateral jaw swelling vs. 6-year-old with RLQ/ileocaecal mass & intussusception. Name the translocation, cofactors & metabolic lysis drug."
+      ]
+    ],
+    "mc": [
+      [
+        "Burkitt Lymphoma Cofactors & Tumor Lysis",
+        [
+          "Chronic B-cell stimulation (HIV, EBV, or P. falciparum malaria in endemic zones)",
+          "Activation of AID & c-MYC translocation t(8;14) [or t(8;22), t(2;8)]",
+          "Rapid tumor proliferation (fastest-growing human tumor) in jaw/orbit or abdomen (60–80%)",
+          "Chemo induction → rapid cell lysis → hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia",
+          "Hydration + Urate Oxidase (rasburicase) prevent acute urate nephropathy & lysis crisis"
+        ],
+        2,
+        "Always obtain CXR prior to anesthesia and start hydration + urate oxidase around induction."
+      ]
+    ],
+    "lk": [
+      [
+        "Hodgkin vs. Non-Hodgkin Lymphoma (Pediatrics)",
+        [
+          "Feature",
+          "Hodgkin Lymphoma (HL)",
+          "Non-Hodgkin Lymphoma (NHL)"
+        ],
+        [
+          [
+            "Peak / Age",
+            "#1 cancer in 15–19 y; >98% 5-yr survival",
+            "More common overall; rare <3 y; male predominance"
+          ],
+          [
+            "Key Cell / Genetics",
+            "Reed-Sternberg / lacunar (cHL); ‘popcorn’ (NLPHL)",
+            "Mature B (Burkitt t(8;14) c-MYC, DLBCL); T-LBL t(1;14)/t(10;14)/t(7;14); ALCL"
+          ],
+          [
+            "Common Site",
+            "~80% painless cervical/supraclavicular LAP; mediastinum",
+            "Sporadic BL: abdomen (60–80%, ileocaecal); Endemic: jaw/orbit; T-LBL: anterior mediastinum (SVC)"
+          ],
+          [
+            "Staging & Rx",
+            "PET gold standard; Ann Arbor I–IV + A/B; OEPA/COPDAC or ABVE-PC",
+            "St. Jude/Murphy I–IV; BM/CSF; cyclophosphamide/prednisolone/vincristine + urate oxidase"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "5-year survival of childhood HL & #1 age group?",
+        "Exceeds 98%; #1 malignancy in adolescents 15–19 years"
+      ],
+      [
+        "4 subtypes of Classical Hodgkin Lymphoma?",
+        "Lymphocyte-rich, mixed cellularity, nodular sclerosis (lacunar cells), lymphocyte-depleted"
+      ],
+      [
+        "Exact B symptoms of Hodgkin Lymphoma?",
+        "Unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, drenching night sweats (NOT pruritus alone)"
+      ],
+      [
+        "Diagnostic biopsy rule & staging gold standard for HL?",
+        "Excisional biopsy (not needle aspiration); PET scan is staging gold standard"
+      ],
+      [
+        "Burkitt lymphoma translocation & diagnostic gold standard?",
+        "c-MYC rearrangement — t(8;14) (or t(8;22), t(2;8)); cytogenetic c-MYC rearrangement"
+      ],
+      [
+        "Primary site of Sporadic vs. Endemic Burkitt lymphoma?",
+        "Sporadic: Abdomen (60–80%, 25% ileocaecal); Endemic: Jaw / periorbital (EBV + malaria)"
+      ],
+      [
+        "Childhood NHL most common cause of SVC syndrome?",
+        "T-cell Lymphoblastic Lymphoma (anterior mediastinal mass)"
+      ],
+      [
+        "Key metabolic complication of rapid NHL therapy & drug?",
+        "Tumor lysis syndrome (hyperuricemia, ↑K, ↑P, ↓Ca); prevented/treated with urate oxidase + hydration"
+      ]
+    ],
+    "rp": [
+      "Slides stress: HL >98% survival & B symptoms (no pruritus alone), excisional biopsy + PET, Burkitt c-MYC t(8;14) endemic vs sporadic, T-LBL mediastinum/SVC, and urate oxidase for tumor lysis.",
+      "Reed-Sternberg · popcorn · B symptoms · t(8;14) c-MYC · St. Jude · urate oxidase",
+      "🧠 Invented: Burkitt = 8-14 MYC & Urate Oxidase; HL = Reed-Sternberg & 3 B-symptoms (No Itch)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Pediatric lymphomas (Dr. Neşe Akcan Özlük)\n1. Hodgkin Lymphoma (HL)\n• ~1,100 cases/yr <20 y (6% of childhood cancer); #1 malignancy in ages 15–19 y; >98% 5-year survival (late effects drive long-term mortality).\n• Hodgkin/Reed-Sternberg (H/RS) giant cells or lymphocytic/histiocytic (‘popcorn’) variants (~1% of cells) from germinal center B cells lacking immunoglobulin synthesis.\n• Classical HL (cHL) subtypes: (1) Lymphocyte-rich (good prognosis), (2) Mixed cellularity (EBV-linked, male/AIDS link), (3) Nodular sclerosis (#1 in adolescents 77% & young adults 72% vs 44% young kids; collagen bands + lacunar cells), (4) Lymphocyte-depleted (rare, confused with ALCL, disseminated, poor prognosis, childhood AIDS).\n• NLPHL: 5–10% of HL, good prognosis, modified RS (‘popcorn’) cells.\n• ~80% present with painless rubbery cervical/supraclavicular LAP; mediastinal mass in ~75% adolescents vs 35% young kids; B symptoms (26–38%: unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, drenching night sweats — pruritus alone is NOT a B symptom).\n• EXCISIONAL biopsy (not needle aspiration); PET = staging gold standard; BM aspiration ONLY if B symptoms or Stage III/IV; Gallium-67 for residual mediastinal mass. Regimens: OEPA / OEPA+COPDAC or ABVE-PC.\n\n2. Non-Hodgkin Lymphoma (NHL) & Burkitt Lymphoma\n• More common than HL in childhood, rare <3 y, male predominance, high risk in congenital/acquired immunodeficiency.\n• WHO groups: Mature B-cell (Burkitt 30%, DLBCL 5%), Lymphoblastic (T-cell 15%, B-cell 5%), ALCL (5%), PTLD.\n• Burkitt Lymphoma (BL): fastest-growing human tumor, male 4:1; c-MYC translocation t(8;14) [rarely t(8;22), t(2;8)] = diagnostic gold standard.\n  - Endemic BL: EBV + malaria (P. falciparum TLR9/AID), jaw/periorbital mass (3–7 y), 15% paraplegia.\n  - Sporadic BL: abdomen 60–80% (25% ileocaecal mass/intussusception), BM >25% blasts = Burkitt leukemia.\n• T-cell LBL: anterior mediastinal mass, #1 cause of Superior Vena Cava (SVC) syndrome in children; t(1;14), t(10;14), t(7;14).\n• St. Jude/Murphy staging; CXR before anesthesia; cyclophosphamide, prednisolone, vincristine + intensive B-cell therapy; urate oxidase (rasburicase) + hydration prevent/treat Tumor Lysis Syndrome."
+  },
+  "questions": [
+    {
+      "id": "lym_b1",
+      "l": "lym",
+      "v": "Which one of the following is NOT true for childhood lymphomas?",
+      "o": [
+        "The pathognomonic cell of Hodgkin's disease is Reed-Sternberg or variant giant cells",
+        "Cytogenetic evidence of c-myc rearrangement is the gold standard for diagnosis of Hodgkin lymphoma",
+        "80% patients come with painless, rubbery like, cervical or supraclavicular lymphadenopathy in Hodgkin lymphoma",
+        "Central nervous system is rarely involved in Hodgkin lymphoma",
+        "The most common site of presentation in sporadic Burkitt's lymphoma is abdomen (60-80%)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'The pathognomonic cell of Hodgkin's disease is Reed-Sternberg or variant giant cells' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: 'Cytogenetic evidence of c-myc rearrangement is the gold standard for diagnosis of Hodgkin lymphoma' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: '80% patients come with painless, rubbery like, cervical or supraclavicular lymphadenopathy in Hodgkin lymphoma' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Correct (Lymphomas): 'Central nervous system is rarely involved in Hodgkin lymphoma' matches the diagnostic/management criterion in Pediatric Lymphomas (Hodgkin & Non-Hodgkin).",
+        "Incorrect here: 'The most common site of presentation in sporadic Burkitt's lymphoma is abdomen (60-80%)' applies to a different clinical situation or entity rather than this Lymphomas criterion."
+      ],
+      "g": "Lymphomas past-paper application",
+      "one": "Lymphomas: Central nervous system is rarely involved in Hodgkin lymphoma.",
+      "src": "bank"
+    },
+    {
+      "id": "lym_b2",
+      "l": "lym",
+      "v": "Which of the following is NOT a characteristic feature of childhood lymphomas?",
+      "o": [
+        "Lymphomas are second most common cancer, accounting for 25% of all malignancies of children in Turkey",
+        "Epidemiologic variation exists according to age, sex, race and geographical region",
+        "Etiologic risk factors in Non-Hodgkin's Lymphoma include Epstein-Barr virus, radiation, and immun deficiency diseases",
+        "Childhood Non-Hodgkin's Lymphomas are all rapidly growing neoplasms with very high growth fractions and short doubling times",
+        "Childhood Lymphomas have poor response to chemotherapy, and they usually treated with surgery"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Lymphomas are second most common cancer, accounting for 25% of all malignancies of children in Turkey' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Correct (Lymphomas): 'Epidemiologic variation exists according to age, sex, race and geographical region' matches the diagnostic/management criterion in Pediatric Lymphomas (Hodgkin & Non-Hodgkin).",
+        "Incorrect here: 'Etiologic risk factors in Non-Hodgkin's Lymphoma include Epstein-Barr virus, radiation, and immun deficiency diseases' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: 'Childhood Non-Hodgkin's Lymphomas are all rapidly growing neoplasms with very high growth fractions and short doubling times' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: 'Childhood Lymphomas have poor response to chemotherapy, and they usually treated with surgery' applies to a different clinical situation or entity rather than this Lymphomas criterion."
+      ],
+      "g": "Lymphomas past-paper application",
+      "one": "Lymphomas: Epidemiologic variation exists according to age, sex, race and geographical region.",
+      "src": "bank"
+    },
+    {
+      "id": "lym_b3",
+      "l": "lym",
+      "v": "Which of the following is NOT necessary for diagnosis and clinical staging of Hodgkin's Disease?",
+      "o": [
+        "Lymph node biopsy",
+        "Serum and urine catecholamines",
+        "PET-CT",
+        "Bone-marrow biopsy",
+        "Complete blood count, erythrocyte sedimentation rate, serum beta-2 microglobulin levels, serum soluble IL-2 receptor levels"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Lymph node biopsy' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Correct (Lymphomas): 'Serum and urine catecholamines' matches the diagnostic/management criterion in Pediatric Lymphomas (Hodgkin & Non-Hodgkin).",
+        "Incorrect here: 'PET-CT' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: 'Bone-marrow biopsy' applies to a different clinical situation or entity rather than this Lymphomas criterion.",
+        "Incorrect here: 'Complete blood count, erythrocyte sedimentation rate, serum beta-2 microglobulin levels, serum soluble IL-2 receptor levels' applies to a different clinical situation or entity rather than this Lymphomas criterion."
+      ],
+      "g": "Lymphomas past-paper application",
+      "one": "Lymphomas: Serum and urine catecholamines.",
+      "src": "bank"
+    },
+    {
+      "id": "lym_m1",
+      "l": "lym",
+      "v": "What is the cytogenetic gold standard for diagnosing Burkitt Lymphoma, and what are its 3 clinical variants?",
+      "o": [
+        "↑glucose, ketones, acidosis, hyperlipidemia, low Na",
+        "Abnormal kidney structure/function ≥3 months, or GFR <60",
+        "<15 mL/min/1.73 m² (or dialysis)",
+        "c-MYC rearrangement/translocation — classically t(8;14) (or t(8;22), t(2;8)); variants = Endemic, Sporadic, and Immunodeficiency-related",
+        "k × height (cm) / creatinine"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Diabetes (DKA labs), not Lymphomas.",
+        "Incorrect: this applies to CKD (CKD definition), not Lymphomas.",
+        "Incorrect: this applies to CKD (Stage 5 GFR), not Lymphomas.",
+        "Correct: directly matches Lymphomas (What is the cytogenetic gold standard for diagnosing Burkitt Lymphoma, and what are its 3 clinical variants).",
+        "Incorrect: this applies to CKD (Schwartz bedside eGFR), not Lymphomas."
+      ],
+      "g": "Lymphomas: What is the cytogenetic gold standard for diagnosing Burkitt Lymphoma, and what are its 3 clinical variants",
+      "one": "Lymphomas — What is the cytogenetic gold standard for diagnosing Burkitt Lymphoma, and what are its 3 clinical variants: c-MYC rearrangement/translocation — classically t(8;14) (or t(8;22), t(2;8)); variants = Endemic, Sporadic, and Immunodeficiency-related.",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m2",
+      "l": "lym",
+      "v": "Which pediatric NHL is the #1 cause of Superior Vena Cava (SVC) syndrome, and what drug prevents tumor lysis?",
+      "o": [
+        "T-cell Lymphoblastic Lymphoma (anterior mediastinal mass); hydration + urate oxidase (rasburicase) prevents/treats Tumor Lysis Syndrome",
+        "Amp+Gent (0–1 mo: hospitalise, cultures, LP)",
+        "S. pneumoniae, H. influenzae, M. catarrhalis",
+        "Penicillin, 10 days (or IM Benzathine Pen G)",
+        "3 D (Epiglottitis: drooling, dysphagia, distress)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Lymphomas (Which pediatric NHL is the #1 cause of Superior Vena Cava (SVC) syndrome, and what drug prevents tumor lysis).",
+        "Incorrect: this applies to Fever (Key benchmark for 0–1 mo), not Lymphomas.",
+        "Incorrect: this applies to URTI (Otitis bugs), not Lymphomas.",
+        "Incorrect: this applies to URTI (First-line for GAS), not Lymphomas.",
+        "Incorrect: this applies to URTI (Key benchmark for Epiglottitis), not Lymphomas."
+      ],
+      "g": "Lymphomas: Which pediatric NHL is the #1 cause of Superior Vena Cava (SVC) syndrome, and what drug prevents tumor lysis",
+      "one": "Lymphomas — Which pediatric NHL is the #1 cause of Superior Vena Cava (SVC) syndrome, and what drug prevents tumor lysis: T-cell Lymphoblastic Lymphoma (anterior mediastinal mass); hydration + urate oxidase (rasburicase) prevents/treats Tumor Lysis Syndrome.",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m3",
+      "l": "lym",
+      "v": "In Pediatric Lymphomas (Hodgkin & Non-Hodgkin) (Lymphomas), 5-year survival of childhood HL & #1 age group?",
+      "o": [
+        "5–10 (Ibuprofen: mg/kg q6–8 h, >6 mo)",
+        "Most common 5–15 y (>4 y)",
+        "Exceeds 98%; #1 malignancy in adolescents 15–19 years",
+        "H. influenzae type b",
+        "Drooling, dysphagia, distress"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Fever (Key benchmark for Ibuprofen), not Lymphomas.",
+        "Incorrect: this applies to URTI (GAS age), not Lymphomas.",
+        "Correct: directly matches Lymphomas (5-year survival of childhood HL & #1 age group).",
+        "Incorrect: this applies to URTI (Epiglottitis agent), not Lymphomas.",
+        "Incorrect: this applies to URTI (Epiglottitis triad), not Lymphomas."
+      ],
+      "g": "Lymphomas: 5-year survival of childhood HL & #1 age group",
+      "one": "Lymphomas — 5-year survival of childhood HL & #1 age group: Exceeds 98%; #1 malignancy in adolescents 15–19 years.",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m4",
+      "l": "lym",
+      "v": "In Pediatric Lymphomas (Hodgkin & Non-Hodgkin) (Lymphomas), 4 subtypes of Classical Hodgkin Lymphoma?",
+      "o": [
+        "Symptoms >10 days or worse day 5–7",
+        "~40% (Colds: rhinovirus)",
+        "6–13 mo (Otitis peak)",
+        "≥3 watery stools/24 h",
+        "Lymphocyte-rich, mixed cellularity, nodular sclerosis (lacunar cells), lymphocyte-depleted"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to URTI (Sinusitis duration clue), not Lymphomas.",
+        "Incorrect: this applies to URTI (Key benchmark for Colds), not Lymphomas.",
+        "Incorrect: this applies to URTI (Key benchmark for Otitis peak), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (Define watery diarrhea), not Lymphomas.",
+        "Correct: directly matches Lymphomas (4 subtypes of Classical Hodgkin Lymphoma)."
+      ],
+      "g": "Lymphomas: 4 subtypes of Classical Hodgkin Lymphoma",
+      "one": "Lymphomas — 4 subtypes of Classical Hodgkin Lymphoma: Lymphocyte-rich, mixed cellularity, nodular sclerosis (lacunar cells), lymphocyte-depleted.",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m5",
+      "l": "lym",
+      "v": "In Pediatric Lymphomas (Hodgkin & Non-Hodgkin) (Lymphomas), exact B symptoms of Hodgkin Lymphoma?",
+      "o": [
+        "3 D (Epiglottitis: drooling, dysphagia, distress)",
+        "Unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, drenching night sweats (NOT pruritus alone)",
+        "Severe dehydration, dysentery, T >38.5, >6 stools/day, >48 h",
+        "245 (ORS mOsm/L: low osmolality)",
+        "20 (mL/kg: isotonic bolus in shock)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to URTI (Key benchmark for Epiglottitis), not Lymphomas.",
+        "Correct: directly matches Lymphomas (Exact B symptoms of Hodgkin Lymphoma).",
+        "Incorrect: this applies to Gastroenteritis (Admission criteria), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for ORS mOsm/L), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for mL/kg), not Lymphomas."
+      ],
+      "g": "Lymphomas: Exact B symptoms of Hodgkin Lymphoma",
+      "one": "Lymphomas — Exact B symptoms of Hodgkin Lymphoma: Unexplained weight loss >10% in 6 mo, unexplained fever >38 °C, drenching night sweats (NOT pruritus alone).",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m6",
+      "l": "lym",
+      "v": "In Pediatric Lymphomas (Hodgkin & Non-Hodgkin) (Lymphomas), diagnostic biopsy rule & staging gold standard for HL?",
+      "o": [
+        "Antimotility, absorbents, routine antibiotics",
+        "245 mOsm/L; Na 75 mmol/L",
+        "75 (ORS Na: mmol/L)",
+        "Excisional biopsy (not needle aspiration); PET scan is staging gold standard",
+        ">6 (Stools/day: admit)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Gastroenteritis (Drugs to avoid), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (ORS osmolarity and sodium), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for ORS Na), not Lymphomas.",
+        "Correct: directly matches Lymphomas (Diagnostic biopsy rule & staging gold standard for HL).",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for Stools/day), not Lymphomas."
+      ],
+      "g": "Lymphomas: Diagnostic biopsy rule & staging gold standard for HL",
+      "one": "Lymphomas — Diagnostic biopsy rule & staging gold standard for HL: Excisional biopsy (not needle aspiration); PET scan is staging gold standard.",
+      "src": "mat"
+    },
+    {
+      "id": "lym_m7",
+      "l": "lym",
+      "v": "In Pediatric Lymphomas (Hodgkin & Non-Hodgkin) (Lymphomas), burkitt lymphoma translocation & diagnostic gold standard?",
+      "o": [
+        "c-MYC rearrangement — t(8;14) (or t(8;22), t(2;8)); cytogenetic c-MYC rearrangement",
+        "10–14 (Zinc: days)",
+        ">38.5 (Fever °C: admit)",
+        "Girls <8, boys <9",
+        "GnRH analog (leuprolide/triptorelin)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Lymphomas (Burkitt lymphoma translocation & diagnostic gold standard).",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for Zinc), not Lymphomas.",
+        "Incorrect: this applies to Gastroenteritis (Key benchmark for Fever °C), not Lymphomas.",
+        "Incorrect: this applies to Puberty (Precocious cutoffs), not Lymphomas.",
+        "Incorrect: this applies to Puberty (Central PP treatment), not Lymphomas."
+      ],
+      "g": "Lymphomas: Burkitt lymphoma translocation & diagnostic gold standard",
+      "one": "Lymphomas — Burkitt lymphoma translocation & diagnostic gold standard: c-MYC rearrangement — t(8;14) (or t(8;22), t(2;8)); cytogenetic c-MYC rearrangement.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w11",
+      "l": "lym",
+      "q": "A 16-year-old boy presents with a painless, rubbery 3 cm supraclavicular lymph node, drenching night sweats, unexplained fever >38 °C, and >10% weight loss over 6 months. (1) Which constitutional symptoms qualify as 'B symptoms', and does pruritus alone count? (2) Which biopsy type is required for diagnosis and what is the staging gold standard? (3) For a 6-year-old with Burkitt lymphoma, what is the cytogenetic hallmark and which drug prevents tumor lysis?",
+      "a": "(1) Unexplained weight loss >10% in 6 months, unexplained fever >38 °C, and drenching night sweats (pruritus alone is NOT a B symptom). (2) Excisional biopsy (not needle aspiration); FDG-PET scan is the staging gold standard. (3) c-MYC translocation t(8;14) [or t(8;22), t(2;8)]; urate oxidase (rasburicase) + hydration prevent/treat Tumor Lysis Syndrome."
+    }
+  ]
+}

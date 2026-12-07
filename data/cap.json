@@ -1,0 +1,462 @@
+{
+  "lesson": {
+    "id": "cap",
+    "s": "immu",
+    "dr": "arzu",
+    "dn": 3,
+    "sn": "Pneumonia (CAP)",
+    "c": "#1f6fa8",
+    "n": "Community-acquired pneumonia",
+    "see": [
+      [
+        "rx",
+        "Respiratory exam"
+      ],
+      [
+        "cf",
+        "Cystic Fibrosis"
+      ],
+      [
+        "rp",
+        "Recurrent LRTI"
+      ]
+    ],
+    "kn": [
+      [
+        "<3 mo",
+        "Admit",
+        "always"
+      ],
+      [
+        "<92%",
+        "SpO₂",
+        "admit"
+      ],
+      [
+        ">15,000",
+        "WBC",
+        "get a CXR"
+      ],
+      [
+        "−10",
+        "RR if febrile",
+        "WHO rule"
+      ],
+      [
+        "S. pneumo",
+        "Commonest",
+        "pyogenic agent"
+      ],
+      [
+        "30–50%",
+        "Mixed etiology",
+        ""
+      ]
+    ],
+    "o": "Classify pneumonia, choose when to image and admit, and tell typical from atypical.",
+    "a": "Analogy: three families of invaders by age. Newborns meet gut bacteria, toddlers meet viruses first, school-age children meet S. pneumoniae and Mycoplasma.",
+    "one": [
+      "*CAP = pneumonia in a child not hospitalised in the last 2 weeks",
+      "*WHO Tachypnea cutoffs: <2 mo ≥60 · 3–11 mo ≥50 · 1–5 y ≥40 · >5 y ≥30 breaths/min (subtract 10 if febrile)",
+      "*Agents: newborn GBS, gram-negatives, Listeria; 2–59 mo viruses (RSV), S. pneumoniae, H. influenzae; 5–9 y S. pneumoniae, M./C. pneumoniae; >10 y M./C. pneumoniae",
+      "*S. pneumoniae = commonest pyogenic agent in all childhood; 30–50% are mixed",
+      "*CXR if: admission, <3 mo, unexplained fever >39 °C, WBC >15,000, complication, persistent/recurrent",
+      "*Admit: <3 mo, SpO₂ <92%, severe/very severe, worse in 48 h, multilobar, atelectasis, abscess/pneumatocele, effusion, chronic disease, social",
+      "*Empiric antibiotics (lecture): 0–2 mo admit (Amp+aminoglycoside+erythromycin or Cefotaxime+Amp); 3–59 mo ambulatory Amoxicillin (80–100 mg/kg/d) / inpatient Amp-sulbactam or Cefuroxime / very severe Ceftriaxone; >5 y Amoxicillin ± Macrolide / inpatient Pen G or Amp ± Macrolide / very severe Ceftriaxone + Macrolide",
+      "Typical: toxic, fast onset, high fever, wet cough, lobar consolidation. Atypical: insidious, subfebrile, dry cough, headache, myalgia; macrolides",
+      "Viral: runny nose, wheeze, hyperaeration, perihilar infiltrates",
+      "Blood culture only if hospitalised (≤10% positive); sputum >10 y; tuberculin test with TB contact or no response",
+      "S. aureus: pneumatocele, pneumothorax, empyema"
+    ],
+    "tr": [
+      "Tempting wrong answer: ‘WBC/CRP/ESR prove bacterial pneumonia.’ They support it but do not decide it.",
+      "Look-alike: typical (toxic, lobar) vs atypical (insidious, dry cough, extrapulmonary)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Admit SpO₂ cutoff?",
+        "<92%"
+      ],
+      [
+        "Commonest bacterial agent?",
+        "S. pneumoniae"
+      ]
+    ],
+    "at": [
+      [
+        "Lobar (Pneumococcal) Pneumonia on CXR",
+        "Dense right middle lobe consolidation with air bronchograms; typical acute bacterial CAP presentation.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/X-ray_of_lobar_pneumonia.jpg?width=640",
+        "Chest X-ray of a toxic febrile 4-year-old with wet cough showing dense right-sided consolidation with air bronchograms. Name the pattern & #1 bacterium."
+      ],
+      [
+        "Pneumothorax Complicating Bacterial Pneumonia",
+        "Pleural air space devoid of lung markings—classic complication of S. aureus necrotizing pneumonia.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232d8fcf%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232d8fcf%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%232d8fcf%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%232d8fcf%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECHEST%20RADIOLOGY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%AB%81%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ETension%20Pneumothorax%20on%20Chest%20X-Ray%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EHyperlucency%2C%20absent%20lung%20markings%2C%20contralateral%20tracheal%20shift%3C/text%3E%3C/svg%3E",
+        "Sudden respiratory deterioration in a child with necrotizing pneumonia; CXR shows a collapsed lung border and absent peripheral markings. Name the complication & organism."
+      ]
+    ],
+    "mc": [
+      [
+        "Community-Acquired Pneumonia cascade",
+        [
+          "Viral URTI impairs mucociliary clearance",
+          "Nasopharyngeal colonization inhaled into alveoli",
+          "Alveolar inflammation & exudate",
+          "V/Q mismatch → tachypnea, retractions, crackles",
+          "SpO₂ <92%, age <3 mo, or severe distress → Hospitalize, O₂ & IV antibiotics"
+        ],
+        4,
+        "Recognise admission triggers early and start empiric age-appropriate antibiotics."
+      ]
+    ],
+    "cd": [
+      [
+        "CAP definition?",
+        "Not hospitalised in last 2 weeks"
+      ],
+      [
+        "WHO tachypnea cutoffs?",
+        "<2m ≥60, 3–11m ≥50, 1–5y ≥40, >5y ≥30"
+      ],
+      [
+        "CXR triggers?",
+        "Admit, <3 mo, fever >39, WBC >15k, complications"
+      ],
+      [
+        "Atypical agents?",
+        "Mycoplasma, Chlamydophila"
+      ],
+      [
+        "Mixed etiology?",
+        "30–50%"
+      ],
+      [
+        "Staph lung signs?",
+        "Pneumatocele, empyema, pneumothorax"
+      ]
+    ],
+    "rp": [
+      "Slides only: the hospitalisation criteria, WHO RR table, and age-agent/antibiotic table.",
+      "S. pneumoniae · atypical · tachypnea · RSV",
+      "🧠 Invented: Little = viruses, Middle = Strep, Teens = Mycoplasma."
+    ],
+    "lk": [
+      [
+        "Typical vs atypical",
+        [
+          "Feature",
+          "Typical",
+          "Atypical"
+        ],
+        [
+          [
+            "Onset",
+            "Hours–days",
+            "Insidious"
+          ],
+          [
+            "Appearance",
+            "Toxic",
+            "Good"
+          ],
+          [
+            "Fever",
+            "High",
+            "Low-grade"
+          ],
+          [
+            "Cough",
+            "Wet",
+            "Dry"
+          ],
+          [
+            "Extrapulmonary",
+            "Rare",
+            "Common"
+          ],
+          [
+            "Drug",
+            "Amoxicillin / Beta-lactam",
+            "Macrolide"
+          ]
+        ]
+      ],
+      [
+        "WHO Tachypnea Cutoffs",
+        [
+          "Age",
+          "Normal RR",
+          "Tachypnea"
+        ],
+        [
+          [
+            "<2 mo",
+            "40–60",
+            "≥60"
+          ],
+          [
+            "3–11 mo",
+            "25–40",
+            "≥50"
+          ],
+          [
+            "1–5 y",
+            "20–30",
+            "≥40"
+          ],
+          [
+            ">5 y",
+            "15–25",
+            "≥30"
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Community acquired pneumonia in childhood\nDefinition: Pneumonia acquired outside hospital settings or in individuals not hospitalized within the last 2 weeks.\n\nEpidemiology & Risk Factors\n• 150 million cases annually in <5 yrs; LRI = 20% of under-5 mortality; Pneumonia = 90% of these.\n• Risk Factors: Cold weather, crowding, environmental tobacco smoke, low socioeconomic status, prematurity, chronic illness (asthma, CF, CHD, immunodeficiencies).\n\nPathophysiology & Etiology by Age\n• Often follows upper respiratory infection; Inhalation (most common) - Hematogenous spread (rare).\n• Viruses most common in <5 yrs; S. pneumoniae = most common bacterial cause across all ages.\n• Newborn: Group B streptococci, Gram negative bacteria (E. coli, K. pneumoniae), L. monocytogenes, S. aureus, C. trachomatis, viruses (CMV, HSV), anaerobic bacteria.\n• 2-59 months: Viruses (RSV, influenza, parainfluenza, adenovirus), S. pneumoniae, H. influenzae, S. aureus, Group A streptococci (GAS), mycobacteria, B. pertussis.\n• 5-9 years: S. pneumoniae, M. pneumoniae, C. pneumoniae, S. aureus, GAS, viruses, mycobacteria.\n• >10 years: M. pneumoniae, C. pneumoniae, S. pneumoniae.\n\nWHO Tachypnea Cutoffs (RR/min)\n• <2 months: Normal 40-60 | Tachypnea ≥60\n• 3-11 months: Normal 25-40 | Tachypnea ≥50\n• 1-5 years: Normal 20-30 | Tachypnea ≥40\n• >5 years: Normal 15-25 | Tachypnea ≥30\n\nTypical vs. Atypical vs. Viral Pneumonia\n• Typical (S. pneumoniae, H. influenzae): Toxic appearance, fast onset (hours/days), high fever, wet cough, rales/bronchial sounds, lobar consolidation + air bronchogram.\n• Atypical (M. pneumoniae, C. pneumoniae): Good appearance, insidious onset (days/weeks), subfebrile, dry cough, headache, throat pain, myalgia, extrapulmonary involvement, interstitial infiltrates / hilar LAP.\n• Viruses: Good appearance, variable onset, subfebrile, runny nose, dry cough, wheezing, conjunctivitis, peribronchial infiltration, hyperaeration, atelectasis.\n• S. aureus: Pneumatoceles, empyema.\n\nDiagnostic Approach\n• Clinical diagnosis is key.\n• CXR if: <3 months old, Fever >39°C of unknown origin, WBC >15,000/mm³, Suspected complications.\n• Blood culture: Hospitalized patients; PPD/TST: If TB contact or non-response to antibiotics.\n\nClassification by Clinical Severity & Hospitalization Criteria\n• Pneumonia: Tachypnea only | Severe: Tachypnea + retractions/grunting | Very severe: Cyanosis, apnea, lethargy, dehydration, shock.\n• Criteria for Hospitalization: <3 months, O₂ saturation <92%, Severe/very severe CAP, Poor response after 48 hrs, Multi-lobar involvement, complications (abscess, pleural effusion), Chronic diseases or social issues.\n\nManagement\n• 2-59 months: Ambulatory (Amoxicillin) - Hospital (Ampicillin + Gentamicin or Cefotaxime)\n• >5 years: Ambulatory (Amoxicillin or Macrolide if atypical) - Hospital (Ceftriaxone + Macrolide)\n• High-dose amoxicillin effective despite penicillin resistance; avoid routine treatment for M. pneumoniae unless clinically indicated."
+  },
+  "questions": [
+    {
+      "id": "q36",
+      "l": "cap",
+      "v": "A 10-month-old has 3 days of cough, expiratory wheeze, RR 65, flaring, retractions, SpO₂ 92%. Nasal aspirate positive for RSV and Streptococcus pneumoniae. Sweat chloride 30 mEq/L, no family atopy. Diagnosis?",
+      "o": [
+        "Non-allergic asthma",
+        "Bronchopulmonary dysplasia",
+        "Bronchopneumonia",
+        "Foreign body aspiration",
+        "Cystic fibrosis"
+      ],
+      "a": 2,
+      "r": [
+        "No atopy; febrile first episode.",
+        "Needs prematurity history.",
+        "Right: fever, hypoxia, crackles, mixed viral–bacterial infection.",
+        "No choking history.",
+        "Sweat chloride normal."
+      ],
+      "g": "Mixed-etiology pneumonia in infants",
+      "one": "Infant + fever + crackles + RSV and Strep = bronchopneumonia.",
+      "src": "bank"
+    },
+    {
+      "id": "q37",
+      "l": "cap",
+      "v": "A 15-month-old has fever, shortness of breath and wheeze in winter. Chest X-ray: hyperinflation with peribronchial cuffing, no consolidation. Likely diagnosis?",
+      "o": [
+        "Viral pneumonia",
+        "Croup",
+        "Chlamydia pneumonia",
+        "Epiglottitis",
+        "Pneumococcus"
+      ],
+      "a": 0,
+      "r": [
+        "Right: hyperaeration + perihilar changes without consolidation.",
+        "Barking cough, steeple sign.",
+        "Afebrile, staccato cough.",
+        "Drooling, toxic.",
+        "Lobar consolidation."
+      ],
+      "g": "X-ray pattern by etiology",
+      "one": "Hyperinflation + cuffing = viral; lobar consolidation = pneumococcus.",
+      "src": "bank"
+    },
+    {
+      "id": "cap_m1",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), admit SpO₂ cutoff?",
+      "o": [
+        "3 (Any time: CXR clears between)",
+        "<92%",
+        "10% (Radiopaque: aspirated objects)",
+        "Site, onset, character, radiation, relieving/worsening factors, time course, severity",
+        "Generic name, dose, frequency, duration, OTC, allergy"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Any time), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (Admit SpO₂ cutoff).",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Radiopaque), not Pneumonia (CAP).",
+        "Incorrect: this applies to History taking (HPC per-symptom list), not Pneumonia (CAP).",
+        "Incorrect: this applies to History taking (Drug history rule), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): Admit SpO₂ cutoff",
+      "one": "Pneumonia (CAP) — Admit SpO₂ cutoff: <92%.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m2",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), commonest bacterial agent?",
+      "o": [
+        "Prenatal, birth, postnatal",
+        "Involve them; private time",
+        "Open (Questions: avoid leading ones)",
+        "S. pneumoniae",
+        "Pedigree (Family history: draw it)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to History taking (Perinatal stages), not Pneumonia (CAP).",
+        "Incorrect: this applies to History taking (Adolescent tip), not Pneumonia (CAP).",
+        "Incorrect: this applies to History taking (Key benchmark for Questions), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (Commonest bacterial agent).",
+        "Incorrect: this applies to History taking (Key benchmark for Family history), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): Commonest bacterial agent",
+      "one": "Pneumonia (CAP) — Commonest bacterial agent: S. pneumoniae.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m3",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), cAP definition?",
+      "o": [
+        "Not hospitalised in last 2 weeks",
+        "CC (Own words: + duration)",
+        "Inspect, palpate, percuss, auscultate",
+        "Bronchiectasis",
+        "Fibrosis, consolidation, effusion, mass"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Pneumonia (CAP) (CAP definition).",
+        "Incorrect: this applies to History taking (Key benchmark for Own words), not Pneumonia (CAP).",
+        "Incorrect: this applies to Respiratory exam (Exam order), not Pneumonia (CAP).",
+        "Incorrect: this applies to Respiratory exam (Coarse crackles), not Pneumonia (CAP).",
+        "Incorrect: this applies to Respiratory exam (Dull percussion causes), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): CAP definition",
+      "one": "Pneumonia (CAP) — CAP definition: Not hospitalised in last 2 weeks.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m4",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), wHO tachypnea cutoffs?",
+      "o": [
+        "Pleurisy",
+        "Pneumothorax, emphysema",
+        "<2m ≥60, 3–11m ≥50, 1–5y ≥40, >5y ≥30",
+        "↑ (Fremitus: in consolidation)",
+        "Rub (Pleural: pleurisy)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Pleural rub), not Pneumonia (CAP).",
+        "Incorrect: this applies to Respiratory exam (Hyperresonance causes), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (WHO tachypnea cutoffs).",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Fremitus), not Pneumonia (CAP).",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Pleural), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): WHO tachypnea cutoffs",
+      "one": "Pneumonia (CAP) — WHO tachypnea cutoffs: <2m ≥60, 3–11m ≥50, 1–5y ≥40, >5y ≥30.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m5",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), cXR triggers?",
+      "o": [
+        "Dull (Percussion: consolidation, effusion, fibrosis)",
+        "Autosomal recessive; long arm of chromosome 7 (CFTR)",
+        "Elevated serum immunoreactive trypsinogen (IRT)",
+        "Congenital absence of vas deferens (obstructive azoospermia)",
+        "Admit, <3 mo, fever >39, WBC >15k, complications"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Percussion), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (CF inheritance & chromosome), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (Newborn screening marker for CF), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (Cause of male infertility in CF), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (CXR triggers)."
+      ],
+      "g": "Pneumonia (CAP): CXR triggers",
+      "one": "Pneumonia (CAP) — CXR triggers: Admit, <3 mo, fever >39, WBC >15k, complications.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m6",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), atypical agents?",
+      "o": [
+        "Meconium ileus",
+        "Mycoplasma, Chlamydophila",
+        "35–40% fat; pancreatic enzymes before meals and snacks",
+        "Chr 7q (CFTR gene: AR · ΔF508 commonest)",
+        "IRT (Newborn screen: immunoreactive trypsinogen)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Classic newborn GI presentation of CF), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (Atypical agents).",
+        "Incorrect: this applies to Cystic Fibrosis (CF dietary fat target & enzyme timing), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for CFTR gene), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Newborn screen), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): Atypical agents",
+      "one": "Pneumonia (CAP) — Atypical agents: Mycoplasma, Chlamydophila.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m7",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), mixed etiology?",
+      "o": [
+        "1/2,000 (Incidence: European live births)",
+        "35–40% (Fat calories: high-energy diet)",
+        "≥3 months",
+        "30–50%",
+        "Neck hyperextension"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Incidence), not Pneumonia (CAP).",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Fat calories), not Pneumonia (CAP).",
+        "Incorrect: this applies to Recurrent LRTI (Persistent pneumonia), not Pneumonia (CAP).",
+        "Correct: directly matches Pneumonia (CAP) (Mixed etiology).",
+        "Incorrect: this applies to Recurrent LRTI (Vascular ring posture), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): Mixed etiology",
+      "one": "Pneumonia (CAP) — Mixed etiology: 30–50%.",
+      "src": "mat"
+    },
+    {
+      "id": "cap_m8",
+      "l": "cap",
+      "v": "In Community-acquired pneumonia (Pneumonia (CAP)), staph lung signs?",
+      "o": [
+        "Pneumatocele, empyema, pneumothorax",
+        "80% under 3 y",
+        "2 in 12 months, or 3 ever with clearing between",
+        "3 (Any time: CXR clears between)",
+        "10% (Radiopaque: aspirated objects)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Pneumonia (CAP) (Staph lung signs).",
+        "Incorrect: this applies to Recurrent LRTI (FB age group), not Pneumonia (CAP).",
+        "Incorrect: this applies to Recurrent LRTI (Recurrent pneumonia definition), not Pneumonia (CAP).",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Any time), not Pneumonia (CAP).",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Radiopaque), not Pneumonia (CAP)."
+      ],
+      "g": "Pneumonia (CAP): Staph lung signs",
+      "one": "Pneumonia (CAP) — Staph lung signs: Pneumatocele, empyema, pneumothorax.",
+      "src": "mat"
+    }
+  ],
+  "written": [
+    {
+      "id": "w3",
+      "l": "cap",
+      "q": "An 8-year-old boy presents with 3 days of wet cough, fever to 40 °C, RR 48/min, SpO₂ 90%, HR 130/min, nasal flaring, subcostal retractions, and crackles over the right lower lobe. (1) What is your initial clinical diagnosis? (2) Which diagnostic tests do you order? (3) How do you manage the patient while awaiting lab results? (4) List the main bacterial pathogens for this age group.",
+      "a": "(1) Severe community-acquired pneumonia (typical bacterial lobar pneumonia). (2) PA chest X-ray, CBC with differential, CRP/ESR, and blood culture (indicated in hospitalized CAP). (3) Hospitalize immediately (SpO₂ <92%, severe tachypnea/retractions), humidified supplemental O₂, IV fluids/antipyretics, and empiric IV antibiotics (Penicillin G / Ampicillin or Ceftriaxone ± Macrolide). (4) Streptococcus pneumoniae (#1), Mycoplasma pneumoniae, Chlamydophila pneumoniae, Staphylococcus aureus, and Group A Streptococcus."
+    }
+  ]
+}

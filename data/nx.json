@@ -1,0 +1,374 @@
+{
+  "lesson": {
+    "id": "nx",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 1,
+    "sn": "Neurological exam",
+    "c": "#7a5cc0",
+    "n": "Neurological examination",
+    "see": [
+      [
+        "nd",
+        "Neuro development"
+      ]
+    ],
+    "kn": [
+      [
+        "12",
+        "Cranial nerves",
+        ""
+      ],
+      [
+        "III",
+        "Down and out",
+        "ptosis, dilated pupil"
+      ],
+      [
+        "C5–6 · L2–4 · S1–2",
+        "Biceps · knee · ankle",
+        "roots"
+      ],
+      [
+        "Romberg",
+        "Proprioception",
+        "falls eyes closed"
+      ],
+      [
+        "Kernig",
+        "Meningeal",
+        "pain extending knee"
+      ],
+      [
+        "18 mo",
+        "Anterior fontanelle",
+        "closes"
+      ]
+    ],
+    "o": "Localise the lesion by testing consciousness, cranial nerves, motor, sensory, cerebellar and meningeal signs.",
+    "a": "Analogy: the exam is a wiring check from top to bottom. Each test lights up one segment so you can say where the break is.",
+    "one": [
+      "*Aim: localise the lesion; consciousness by AVPU (alert, verbal, pain, unresponsive)",
+      "*Cranial nerves: I smell · II vision/fundus/pupil reflex · III IV VI eye movements · V chewing + face sensation + corneal · VII expression + anterior 2/3 taste · VIII hearing/balance · IX gag + posterior 1/3 taste · X swallow/voice · XI trapezius/SCM · XII tongue",
+      "*CN III palsy: eye down and out, ptosis, dilated pupil; CN IV: eye deviates up; CN VI: lateral rectus, outward gaze",
+      "*Reflex roots: biceps C5–6, triceps C6–7, knee L2–4, Achilles S1–2; abnormal plantar response = upper motor neuron disease",
+      "*Strength 0–5: 3 = moves against gravity but not resistance; 4 = against some resistance; 5 normal",
+      "*Romberg: falls only with eyes closed = proprioception defect; unsteady open and closed = cerebellar",
+      "Tone: flaccid/hypotonic vs spastic/rigid; involuntary movements: tics, tremor, chorea",
+      "Sensory: light touch, pain/temperature (spinothalamic), vibration/position (posterior columns), stereognosis/graphesthesia (cortex)",
+      "Cerebellar: finger-to-nose, heel-to-shin, rapid alternating movements, tandem walk",
+      "Meningeal irritation: neck stiffness, Kernig (pain on knee extension), Brudzinski (neck flexion flexes hips/knees)"
+    ],
+    "tr": [
+      "Tempting wrong answer: CN IV for a down-and-out eye. That is CN III (with ptosis and dilated pupil).",
+      "Look-alike: central facial palsy spares the forehead; peripheral (LMN) paralyses the whole half."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Down-and-out eye?",
+        "CN III palsy"
+      ],
+      [
+        "Biceps reflex root?",
+        "C5–6"
+      ]
+    ],
+    "at": [
+      [
+        "Oculomotor Nerve (CN III) Palsy",
+        "Affected eye deviates ‘down and out’ (unopposed lateral rectus & superior oblique), accompanied by severe ptosis and a dilated pupil.",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Oculomotor_nerve_palsy.jpg?width=640",
+        "Right eye deviates ‘down and out’ with complete ptosis and a dilated non-reactive pupil. Name the cranial nerve affected."
+      ],
+      [
+        "Central (UMN) vs. Peripheral (LMN) Facial Palsy",
+        "Central UMN lesion spares the forehead (bilateral cortical innervation), whereas peripheral LMN lesion paralyzes both upper and lower ipsilateral face.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237a5cc0%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237a5cc0%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237a5cc0%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%237a5cc0%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECRANIAL%20NERVE%20VII%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A7%A0%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ECentral%20%28UMN%29%20vs.%20Peripheral%20%28LMN%29%20CN%20VII%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EUMN%20spares%20forehead%20%28bilateral%20innervation%29%20%C2%B7%20LMN%20paralyzes%20whole%20side%3C/text%3E%3C/svg%3E",
+        "Child with right-sided mouth droop who CAN still wrinkle the forehead and raise both eyebrows. Is this a central (UMN) or peripheral (LMN) CN VII lesion?"
+      ]
+    ],
+    "mc": [
+      [
+        "Central (UMN) vs. Peripheral (LMN) Facial Nerve Palsy",
+        [
+          "Upper face gets BILATERAL cortical UMN input; lower face gets CONTRALATERAL input",
+          "Central UMN lesion above facial nucleus",
+          "Forehead is SPARED (patient can raise eyebrows & wrinkle forehead)",
+          "Lower face is paralyzed on contralateral side",
+          "Peripheral LMN lesion (Bell’s) paralyzes the entire ipsilateral half of face"
+        ],
+        1,
+        "Check the forehead: spared = central UMN; paralyzed = peripheral LMN."
+      ]
+    ],
+    "cd": [
+      [
+        "CN VI function?",
+        "Lateral rectus abduction"
+      ],
+      [
+        "Knee reflex root?",
+        "L2–4"
+      ],
+      [
+        "Achilles root?",
+        "S1–2"
+      ],
+      [
+        "Brudzinski positive?",
+        "Neck flexion makes hips and knees flex"
+      ],
+      [
+        "Abnormal plantar response?",
+        "Upper motor neuron lesion"
+      ],
+      [
+        "Cerebellar tests?",
+        "Finger-to-nose, heel-to-shin, tandem"
+      ]
+    ],
+    "rp": [
+      "Slides only: the aim is localisation; Romberg compares eyes open and closed.",
+      "AVPU · CN list · Kernig · Romberg",
+      "🧠 Invented: III has three ways to go wrong: down, out, droopy."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neurological examination\nI. Overview of the Nervous System\n• CNS: Brain (frontal, parietal, occipital, temporal lobes; basal ganglia; thalamus; hypothalamus; cerebellum; brainstem) + Spinal Cord.\n• PNS: 12 pairs of cranial nerves + 31 pairs of spinal nerves.\n\nIII. Steps of Neurological Examination\n1. Observe Consciousness (AVPU): Alert, Verbal, Pain, Unresponsive.\n2. Mental Status: Frontal (abstraction), Temporal (3-word memory, speech, naming), Affect & mood.\n3. Inspect for Neurocutaneous Signs: Rashes, head shape, fontanelles (anterior closes 10-20 mo).\n4. Gait & Posture: Assess tone, symmetry, walking patterns.\n\nIV. Cranial Nerve Examination\n• I - Olfactory: Smell (1 nostril) | II - Optic: Acuity, fields, fundus\n• III, IV, VI - Oculomotor, Trochlear, Abducens: EOMs, ptosis, pupil response (CN III palsy = down & out, ptosis, dilated pupil)\n• V - Trigeminal: Facial sensation, mastication, corneal reflex\n• VII - Facial: Expression, taste ant. 2/3 (central UMN spares forehead; peripheral LMN paralyzes whole side)\n• VIII - Vestibulocochlear: Hearing, balance (Rinne, Weber)\n• IX, X - Glossopharyngeal, Vagus: Gag, swallowing, phonation, uvula movement\n• XI - Accessory: Shrug, head turn | XII - Hypoglossal: Tongue protrusion/asymmetry\n\nV–IX. Motor, Sensory, Cerebellar & Meningeal Signs\n• Strength (0-5 scale); Pronator Drift (early UMN sign); DTRs: Biceps (C5-C6), Triceps (C6-C7), Patellar (L2-L4), Achilles (S1-S2); Babinski sign = UMN lesion.\n• Sensory: Spinothalamic (pain/temp), Posterior columns (vibration/proprioception), Cortical (stereognosis, graphesthesia).\n• Coordination: RAMs, Finger-to-nose, Heel-to-shin, Tandem walking.\n• Romberg Test: Loss of balance with eyes closed = proprioception loss; unsteady eyes open + closed = cerebellar lesion.\n• Meningeal Signs: Neck stiffness, Brudzinski (flex neck → hip/knee flexion), Kernig (hip flexed → pain on knee extension)."
+  },
+  "questions": [
+    {
+      "id": "q42",
+      "l": "nx",
+      "v": "On neurological exam the eye deviates outward and downward with ptosis and a dilated pupil. Which cranial nerve is affected?",
+      "o": [
+        "Optic",
+        "Oculomotor",
+        "Trochlear",
+        "Abducens",
+        "Trigeminal"
+      ],
+      "a": 1,
+      "r": [
+        "Vision, pupillary afferent.",
+        "Right: CN III.",
+        "Eye deviates upward.",
+        "Eye can’t abduct.",
+        "Face sensation, chewing."
+      ],
+      "g": "Ocular nerve palsies",
+      "one": "Down and out + ptosis + dilated pupil = CN III.",
+      "src": "bank"
+    },
+    {
+      "id": "q43",
+      "l": "nx",
+      "v": "Which is TRUE of central facial nerve paralysis?",
+      "o": [
+        "Patient can raise eyebrows and wrinkle forehead",
+        "Patient cannot close the eyes",
+        "It is a lower motor neuron lesion",
+        "Patient cannot raise eyebrows",
+        "Patient cannot wrinkle forehead"
+      ],
+      "a": 0,
+      "r": [
+        "Right: bilateral cortical input spares the forehead.",
+        "That is peripheral.",
+        "Central = upper motor neuron.",
+        "Peripheral.",
+        "Peripheral."
+      ],
+      "g": "Central vs peripheral facial palsy",
+      "one": "Central spares the forehead.",
+      "src": "bank"
+    },
+    {
+      "id": "nx_b1",
+      "l": "nx",
+      "v": "On neurological examination the eye deviates outward and downward with ptosis and dilated pupil. Which cranial nerve has been affected?",
+      "o": [
+        "Optic nerve",
+        "Oculomotor nerve",
+        "Trochlear nerve",
+        "Abducens nerve",
+        "Trigeminal nerve"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neurological exam): 'Optic nerve' matches the diagnostic/management criterion in Neurological examination.",
+        "Incorrect here: 'Oculomotor nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Trochlear nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Abducens nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Trigeminal nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion."
+      ],
+      "g": "Neurological exam past-paper application",
+      "one": "Neurological exam: Optic nerve.",
+      "src": "bank"
+    },
+    {
+      "id": "nx_b2",
+      "l": "nx",
+      "v": "Which of the following options includes cranial nerves that participate in control of eye movements?",
+      "o": [
+        "Oculomotor nerve, trochlear nerve, facial nerve",
+        "Trochlear nerve, trigeminal nerve, facial nerve",
+        "Oculomotor nerve, trochlear nerve, abducens nerve",
+        "Oculomotor nerve, abducens nerve, trigeminal nerve",
+        "Trochlear nerve, abducens nerve, facial nerve"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neurological exam): 'Oculomotor nerve, trochlear nerve, facial nerve' matches the diagnostic/management criterion in Neurological examination.",
+        "Incorrect here: 'Trochlear nerve, trigeminal nerve, facial nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Oculomotor nerve, trochlear nerve, abducens nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Oculomotor nerve, abducens nerve, trigeminal nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Trochlear nerve, abducens nerve, facial nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion."
+      ],
+      "g": "Neurological exam past-paper application",
+      "one": "Neurological exam: Oculomotor nerve, trochlear nerve, facial nerve.",
+      "src": "bank"
+    },
+    {
+      "id": "nx_b3",
+      "l": "nx",
+      "v": "Which of the following cranial nerve innervates lateral rectus muscle and is responsible for lateral movement (abduction) of the eye?",
+      "o": [
+        "Oculomotor nerve",
+        "Trochlear nerve",
+        "Abducens nerve",
+        "Trigeminal nerve",
+        "Facial nerve"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Neurological exam): 'Oculomotor nerve' matches the diagnostic/management criterion in Neurological examination.",
+        "Incorrect here: 'Trochlear nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Abducens nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Trigeminal nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion.",
+        "Incorrect here: 'Facial nerve' applies to a different clinical situation or entity rather than this Neurological exam criterion."
+      ],
+      "g": "Neurological exam past-paper application",
+      "one": "Neurological exam: Oculomotor nerve.",
+      "src": "bank"
+    },
+    {
+      "id": "nx_m1",
+      "l": "nx",
+      "v": "In Neurological examination (Neurological exam), down-and-out eye?",
+      "o": [
+        "Serum Creatine Kinase (CK)",
+        "CN III palsy",
+        "5q11–13 (SMA locus: SMN1 deletion)",
+        "Normal (SMA CK: neurogenic EMG)",
+        "18–24 months (range 6 mo–6 y)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Neuromuscular (Best initial test for a 4-year-old with Gowers sign), not Neurological exam.",
+        "Correct: directly matches Neurological exam (Down-and-out eye).",
+        "Incorrect: this applies to Neuromuscular (Key benchmark for SMA locus), not Neurological exam.",
+        "Incorrect: this applies to Neuromuscular (Key benchmark for SMA CK), not Neurological exam.",
+        "Incorrect: this applies to Seizures (Peak age of febrile seizures), not Neurological exam."
+      ],
+      "g": "Neurological exam: Down-and-out eye",
+      "one": "Neurological exam — Down-and-out eye: CN III palsy.",
+      "src": "mat"
+    },
+    {
+      "id": "nx_m2",
+      "l": "nx",
+      "v": "In Neurological examination (Neurological exam), biceps reflex root?",
+      "o": [
+        "3 Hz RNS (Myasthenia: decremental response)",
+        "<15 min, generalized, once in 24 h (+ normal neuro)",
+        "Fosphenytoin, valproate, levetiracetam, or phenobarbital",
+        "C5–6",
+        "<15 min (Simple FS: generalized, 1×/24 h)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Neuromuscular (Key benchmark for Myasthenia), not Neurological exam.",
+        "Incorrect: this applies to Seizures (3 features of simple febrile seizure), not Neurological exam.",
+        "Incorrect: this applies to Seizures (SE second-line options (20–40 min)), not Neurological exam.",
+        "Correct: directly matches Neurological exam (Biceps reflex root).",
+        "Incorrect: this applies to Seizures (Key benchmark for Simple FS), not Neurological exam."
+      ],
+      "g": "Neurological exam: Biceps reflex root",
+      "one": "Neurological exam — Biceps reflex root: C5–6.",
+      "src": "mat"
+    },
+    {
+      "id": "nx_m3",
+      "l": "nx",
+      "v": "In Neurological examination (Neurological exam), cN VI function?",
+      "o": [
+        "Lateral rectus abduction",
+        "Passive flexion of the limb",
+        "IV Phenobarbital 20 mg/kg",
+        "5–30 min (Early SE: Status Epilepticus)",
+        "50% (Recurrence: if first FS <1 y)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches Neurological exam (CN VI function).",
+        "Incorrect: this applies to Seizures (How to stop jitteriness on exam), not Neurological exam.",
+        "Incorrect: this applies to Seizures (First-line drug for neonatal seizures (after ruling out hypoglycemia)), not Neurological exam.",
+        "Incorrect: this applies to Seizures (Key benchmark for Early SE), not Neurological exam.",
+        "Incorrect: this applies to Seizures (Key benchmark for Recurrence), not Neurological exam."
+      ],
+      "g": "Neurological exam: CN VI function",
+      "one": "Neurological exam — CN VI function: Lateral rectus abduction.",
+      "src": "mat"
+    },
+    {
+      "id": "nx_m4",
+      "l": "nx",
+      "v": "In Neurological examination (Neurological exam), knee reflex root?",
+      "o": [
+        "20 mg/kg (Phenobarbital: neonatal load IV)",
+        "Nuchal rigidity (neck stiffness)",
+        "L2–4",
+        "PMN pleocytosis (>80%), glucose <40 mg/dL (<0.31 ratio), elevated protein (100–500)",
+        "6 mo–4 y; basal meningeal enhancement (80%) & tuberculomas"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Seizures (Key benchmark for Phenobarbital), not Neurological exam.",
+        "Incorrect: this applies to CNS Infections (Pathognomonic clinical sign of meningeal irritation), not Neurological exam.",
+        "Correct: directly matches Neurological exam (Knee reflex root).",
+        "Incorrect: this applies to CNS Infections (Classic bacterial meningitis CSF triad), not Neurological exam.",
+        "Incorrect: this applies to CNS Infections (Typical age & MRI finding of TB meningitis), not Neurological exam."
+      ],
+      "g": "Neurological exam: Knee reflex root",
+      "one": "Neurological exam — Knee reflex root: L2–4.",
+      "src": "mat"
+    },
+    {
+      "id": "nx_m5",
+      "l": "nx",
+      "v": "In Neurological examination (Neurological exam), achilles root?",
+      "o": [
+        "Ceftriaxone (100 mg/kg/day) or Cefotaxime (± Vancomycin)",
+        "Hypertension, bradycardia, irregular breathing",
+        "<40 mg/dL (Bacterial CSF: glucose (<0.31 ratio))",
+        "6–8% (Herniation: delay LP if ↑ ICP)",
+        "S1–2"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to CNS Infections (Empiric IV antibiotic for bacterial meningitis >3 months), not Neurological exam.",
+        "Incorrect: this applies to CNS Infections (Cushing triad of brainstem compression), not Neurological exam.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Bacterial CSF), not Neurological exam.",
+        "Incorrect: this applies to CNS Infections (Key benchmark for Herniation), not Neurological exam.",
+        "Correct: directly matches Neurological exam (Achilles root)."
+      ],
+      "g": "Neurological exam: Achilles root",
+      "one": "Neurological exam — Achilles root: S1–2.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,355 @@
+{
+  "lesson": {
+    "id": "ht",
+    "s": "immu",
+    "dr": "nerin",
+    "dn": 1,
+    "sn": "History taking",
+    "c": "#8a5cf6",
+    "n": "Pediatric History Taking",
+    "see": [
+      [
+        "pe",
+        "Pediatric exam"
+      ]
+    ],
+    "kn": [
+      [
+        "Open",
+        "Questions",
+        "avoid leading ones"
+      ],
+      [
+        "CC",
+        "Own words",
+        "+ duration"
+      ],
+      [
+        "3",
+        "Perinatal stages",
+        "pre · birth · post"
+      ],
+      [
+        "Pedigree",
+        "Family history",
+        "draw it"
+      ]
+    ],
+    "o": "Take a structured pediatric history in the right order.",
+    "a": "Analogy: the history is the storyline and the exam only confirms the plot. Order: who → why → how it evolved → background.",
+    "one": [
+      "*Identifying data: name, age, gender, origin, admission route/time, historian and reliability",
+      "*Chief complaint: main problem + duration, in the patient’s own words; several complaints in time order",
+      "*HPC: when entirely well, sequence, associated positive/negative symptoms, tests/treatment elsewhere; per symptom: site, onset, character, radiation, relieving/worsening factors, time course, severity",
+      "*Past history: illnesses/admissions, surgery, injuries, transfusion, allergy",
+      "*Perinatal: prenatal (maternal age, parity, antenatal care, infections, drugs, Rh), birth (mode, cry, resuscitation, weight), postnatal (NICU, ventilation, jaundice, exchange transfusion)",
+      "Nutrition (breast/bottle, solids, vitamins), development (milestones, compare siblings, school), immunization card, drugs (generic names, OTC), ROS",
+      "Family: consanguinity, siblings, early deaths, pedigree; social: parents’ education, home, smokers, pets",
+      "Technique: privacy, introduce yourself, eye contact, open questions, don’t interrupt; involve adolescents"
+    ],
+    "tr": [
+      "Tempting wrong answer: opening with closed or leading questions. Open-ended first, then focused."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "First question style?",
+        "Open-ended"
+      ],
+      [
+        "CC recorded how?",
+        "In the patient’s own words with duration"
+      ]
+    ],
+    "at": [
+      [
+        "3-Generation Family Pedigree Symbols",
+        "Standard pedigree chart mapping consanguinity (double bar), affected males (shaded square), affected females (shaded circle), and proband (arrow).",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Pedigree-chart-example.svg?width=640",
+        "Essential family-history diagram used when evaluating consanguinity, early childhood deaths, or inherited metabolic/renal disorders. Name this tool & its key symbols."
+      ]
+    ],
+    "mc": [
+      [
+        "Clinical diagnostic funnel",
+        [
+          "Open-ended Chief Complaint (own words + duration)",
+          "Chronological History of Present Complaint",
+          "Perinatal, Nutrition, Development & Immunization context",
+          "Targeted Review of Systems & Family Pedigree",
+          "Focused physical exam & accurate diagnosis"
+        ],
+        0,
+        "Jumping to closed or leading questions too early misses key clues and breaks rapport."
+      ]
+    ],
+    "cd": [
+      [
+        "Identifying data items?",
+        "Name, age, gender, origin, admission route, time, historian"
+      ],
+      [
+        "HPC per-symptom list?",
+        "Site, onset, character, radiation, relieving/worsening factors, time course, severity"
+      ],
+      [
+        "Perinatal stages?",
+        "Prenatal, birth, postnatal"
+      ],
+      [
+        "Family history tool?",
+        "Pedigree"
+      ],
+      [
+        "Drug history rule?",
+        "Generic name, dose, frequency, duration, OTC, allergy"
+      ],
+      [
+        "Adolescent tip?",
+        "Involve them; private time"
+      ]
+    ],
+    "rp": [
+      "Slide scenarios: 4-y boy cough/dyspnea, 9-mo girl vomiting/diarrhea, 10-y boy abdominal pain.",
+      "chief complaint · HPC · perinatal · pedigree",
+      "🧠 Invented: ID-CC-HPC-PMH-PNDF-ROS (the order above)."
+    ]
+  },
+  "note": {
+    "exact": false,
+    "t": "⚠️ No summary note for this lecture was present in the uploaded notes PDFs. Generated in the same structured style:\n\nPediatric History Taking\n1. Structured Sequence\n• Identifying data: Name, age, sex, origin, admission time/route, historian & reliability\n• Chief Complaint (CC): Main symptom(s) + duration in the patient’s/parent’s own words\n• History of Present Complaint (HPC): Chronological progression from last time completely well; per symptom: site, onset, character, radiation, aggravating/relieving factors, timing, severity\n• Past Medical History: Hospitalizations, surgeries, trauma, transfusions, allergies\n\n2. Perinatal, Nutrition & Developmental Context\n• Perinatal: Prenatal (maternal health, infections, drugs, Rh), Natal (gestational age, delivery mode, birth weight, Apgar/resuscitation), Postnatal (NICU, jaundice, feeding)\n• Nutrition & Growth: Breastfeeding/formula duration, weaning, vitamin D/iron\n• Developmental milestones & Immunization record\n• Family History: Consanguinity, genetic diseases, early childhood deaths, 3-generation pedigree\n• Social & Adolescent History: Home environment, passive smoke; HEADSS interview in private for adolescents"
+  },
+  "questions": [
+    {
+      "id": "ht_m1",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), first question style?",
+      "o": [
+        "2 in 12 months or 3 ever, with clearing",
+        "Autosomal recessive",
+        "Situs inversus, chronic sinusitis, bronchiectasis",
+        "≥3 mo (Persistent: symptoms or CXR)",
+        "Open-ended"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Recurrent pneumonia), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (PCD inheritance), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (Kartagener triad), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Persistent), not History taking.",
+        "Correct: directly matches History taking (First question style)."
+      ],
+      "g": "History taking: First question style",
+      "one": "History taking — First question style: Open-ended.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m2",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), cC recorded how?",
+      "o": [
+        "2 / 12 mo (Pneumonias: = recurrent)",
+        "In the patient’s own words with duration",
+        "80% (FB aspiration: under 3 y)",
+        "Not hospitalised in last 2 weeks",
+        "Mycoplasma, Chlamydophila"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Pneumonias), not History taking.",
+        "Correct: directly matches History taking (CC recorded how).",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for FB aspiration), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (CAP definition), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (Atypical agents), not History taking."
+      ],
+      "g": "History taking: CC recorded how",
+      "one": "History taking — CC recorded how: In the patient’s own words with duration.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m3",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), identifying data items?",
+      "o": [
+        "<2m ≥60, 3–11m ≥50, 1–5y ≥40, >5y ≥30",
+        "30–50%",
+        "S. pneumoniae",
+        "Name, age, gender, origin, admission route, time, historian",
+        ">15,000 (WBC: get a CXR)"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Pneumonia (CAP) (WHO tachypnea cutoffs), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (Mixed etiology), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (Commonest bacterial agent), not History taking.",
+        "Correct: directly matches History taking (Identifying data items).",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for WBC), not History taking."
+      ],
+      "g": "History taking: Identifying data items",
+      "one": "History taking — Identifying data items: Name, age, gender, origin, admission route, time, historian.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m4",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), hPC per-symptom list?",
+      "o": [
+        "Site, onset, character, radiation, relieving/worsening factors, time course, severity",
+        "<3 mo (Admit: always)",
+        "−10 (RR if febrile: WHO rule)",
+        "Inspect, palpate, percuss, auscultate",
+        "Bronchiectasis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches History taking (HPC per-symptom list).",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for Admit), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (Key benchmark for RR if febrile), not History taking.",
+        "Incorrect: this applies to Respiratory exam (Exam order), not History taking.",
+        "Incorrect: this applies to Respiratory exam (Coarse crackles), not History taking."
+      ],
+      "g": "History taking: HPC per-symptom list",
+      "one": "History taking — HPC per-symptom list: Site, onset, character, radiation, relieving/worsening factors, time course, severity.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m5",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), perinatal stages?",
+      "o": [
+        "Increased",
+        "Pleurisy",
+        "Prenatal, birth, postnatal",
+        "Pneumothorax, emphysema",
+        "↑ (Fremitus: in consolidation)"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Fremitus in consolidation), not History taking.",
+        "Incorrect: this applies to Respiratory exam (Pleural rub), not History taking.",
+        "Correct: directly matches History taking (Perinatal stages).",
+        "Incorrect: this applies to Respiratory exam (Hyperresonance causes), not History taking.",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Fremitus), not History taking."
+      ],
+      "g": "History taking: Perinatal stages",
+      "one": "History taking — Perinatal stages: Prenatal, birth, postnatal.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m6",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), family history tool?",
+      "o": [
+        "4 (Steps: inspect · palpate · percuss · auscultate)",
+        "Dull (Percussion: consolidation, effusion, fibrosis)",
+        "Autosomal recessive; long arm of chromosome 7 (CFTR)",
+        "Elevated serum immunoreactive trypsinogen (IRT)",
+        "Pedigree"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Steps), not History taking.",
+        "Incorrect: this applies to Respiratory exam (Key benchmark for Percussion), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (CF inheritance & chromosome), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (Newborn screening marker for CF), not History taking.",
+        "Correct: directly matches History taking (Family history tool)."
+      ],
+      "g": "History taking: Family history tool",
+      "one": "History taking — Family history tool: Pedigree.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m7",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), drug history rule?",
+      "o": [
+        "ΔF508",
+        "Generic name, dose, frequency, duration, OTC, allergy",
+        "Meconium ileus",
+        "35–40% fat; pancreatic enzymes before meals and snacks",
+        "Chr 7q (CFTR gene: AR · ΔF508 commonest)"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Most common CF mutation), not History taking.",
+        "Correct: directly matches History taking (Drug history rule).",
+        "Incorrect: this applies to Cystic Fibrosis (Classic newborn GI presentation of CF), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (CF dietary fat target & enzyme timing), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for CFTR gene), not History taking."
+      ],
+      "g": "History taking: Drug history rule",
+      "one": "History taking — Drug history rule: Generic name, dose, frequency, duration, OTC, allergy.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m8",
+      "l": "ht",
+      "v": "In Pediatric History Taking (History taking), adolescent tip?",
+      "o": [
+        "Positive >60 mEq/L; borderline 40–60 mEq/L",
+        "1/2,000 (Incidence: European live births)",
+        "35–40% (Fat calories: high-energy diet)",
+        "Involve them; private time",
+        "≥3 months"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect: this applies to Cystic Fibrosis (Sweat chloride positive vs borderline cutoffs), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Incidence), not History taking.",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Fat calories), not History taking.",
+        "Correct: directly matches History taking (Adolescent tip).",
+        "Incorrect: this applies to Recurrent LRTI (Persistent pneumonia), not History taking."
+      ],
+      "g": "History taking: Adolescent tip",
+      "one": "History taking — Adolescent tip: Involve them; private time.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m9",
+      "l": "ht",
+      "v": "What is the key threshold or parameter for Questions in History taking?",
+      "o": [
+        "Open — avoid leading ones",
+        "A D E K (Vitamins: + pancreatic enzymes & NaCl)",
+        "80% under 3 y",
+        "2 in 12 months, or 3 ever with clearing between",
+        "3 (Any time: CXR clears between)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: directly matches History taking (What is the key threshold or parameter for Questions in History taking).",
+        "Incorrect: this applies to Cystic Fibrosis (Key benchmark for Vitamins), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (FB age group), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (Recurrent pneumonia definition), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Any time), not History taking."
+      ],
+      "g": "History taking: What is the key threshold or parameter for Questions in History taking",
+      "one": "History taking — What is the key threshold or parameter for Questions in History taking: Open — avoid leading ones.",
+      "src": "mat"
+    },
+    {
+      "id": "ht_m10",
+      "l": "ht",
+      "v": "What is the key threshold or parameter for Own words in History taking?",
+      "o": [
+        "Situs inversus, chronic sinusitis, bronchiectasis",
+        "≥3 mo (Persistent: symptoms or CXR)",
+        "CC — + duration",
+        "~60% (Kartagener: of pediatric PCD)",
+        "Admit, <3 mo, fever >39, WBC >15k, complications"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect: this applies to Recurrent LRTI (Kartagener triad), not History taking.",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Persistent), not History taking.",
+        "Correct: directly matches History taking (What is the key threshold or parameter for Own words in History taking).",
+        "Incorrect: this applies to Recurrent LRTI (Key benchmark for Kartagener), not History taking.",
+        "Incorrect: this applies to Pneumonia (CAP) (CXR triggers), not History taking."
+      ],
+      "g": "History taking: What is the key threshold or parameter for Own words in History taking",
+      "one": "History taking — What is the key threshold or parameter for Own words in History taking: CC — + duration.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

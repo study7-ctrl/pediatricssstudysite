@@ -1,0 +1,414 @@
+{
+  "lesson": {
+    "id": "pub",
+    "s": "endo",
+    "dr": "bank",
+    "dn": 3,
+    "sn": "Puberty",
+    "c": "#1d7fa8",
+    "src": "⚠️ supplemental",
+    "n": "Puberty and precocious puberty",
+    "kn": [
+      [
+        "8–13",
+        "Girls",
+        "y, normal puberty"
+      ],
+      [
+        "9–14",
+        "Boys",
+        "y, normal puberty"
+      ],
+      [
+        "<8 / <9",
+        "Precocious",
+        "girls / boys"
+      ],
+      [
+        "12–13",
+        "Menarche",
+        "y, average"
+      ],
+      [
+        "GnRH",
+        "Analog",
+        "central PP treatment"
+      ],
+      [
+        "Low LH",
+        "= peripheral",
+        "with high estradiol"
+      ]
+    ],
+    "o": "Tell normal, precocious and delayed puberty apart, and central from peripheral using LH/FSH, estradiol and bone age.",
+    "a": "Analogy: puberty is a car ignition. Central precocious puberty = the brain turned the key too early (GnRH on). Peripheral = hot-wired from outside, so LH/FSH stay low.",
+    "one": [
+      "*First sign: breast budding (girls), testicular enlargement (boys). Not pubic hair, acne or voice change",
+      "*Normal puberty girls 8–13 y, boys 9–14 y; precocious = girls <8 y, boys <9 y",
+      "*Central (GnRH-dependent): ↑LH/FSH, advanced bone age; idiopathic commonest; hypothalamic hamartoma/CNS lesion; treat with GnRH analog",
+      "*Peripheral (GnRH-independent): LH/FSH low, ↑estradiol; McCune-Albright, CAH, ovarian cyst/tumor, exogenous steroids",
+      "*McCune-Albright: precocious puberty + café-au-lait (irregular, ‘coast of Maine’) + polyostotic fibrous dysplasia",
+      "Premature thelarche: isolated mild breast development, usually ≤2 y, bone age NOT advanced, FSH-dominant",
+      "Premature adrenarche: isolated pubic/axillary hair, ↑DHEAS, reassure",
+      "Work-up: bone age, LH/FSH, estradiol/testosterone, GnRH stimulation test, pelvic US; brain MRI if central",
+      "Menarche ~12–13 y; irregular cycles for 1–2 y afterward are normal",
+      "Delayed: no breast by 13 / no testicular growth by 14. Constitutional delay commonest (bone age behind)",
+      "Hypogonadotropic (Kallmann with anosmia, craniopharyngioma): low FSH. Hypergonadotropic (Turner, Klinefelter): high FSH",
+      "Turner 45,X: short, broad chest, wide nipples, ↑FSH; karyotype; GH then estrogen",
+      "Gynecomastia is a normal adolescent problem in BOYS, not girls"
+    ],
+    "tr": [
+      "Tempting wrong answer: any girl with breasts at 6 = central PP. Low LH/FSH with high estradiol and no LHRH response = peripheral.",
+      "Look-alike: Turner (high FSH) vs Kallmann (low FSH)."
+    ],
+    "cf": [
+      "🚩 No endocrinology lecture uploaded; sources are bank questions/notes (⚠️).",
+      "🚩 The same 6-y-girl case appears twice in the bank: once with LOW LH/FSH, once with INCREASED. Low = peripheral (McCune-Albright); high = central. Read the labs in the stem."
+    ],
+    "ck": [
+      [
+        "First pubertal sign in boys?",
+        "Testicular enlargement"
+      ],
+      [
+        "LH/FSH low + estradiol high means?",
+        "Peripheral (GnRH-independent) precocity"
+      ]
+    ],
+    "at": [
+      [
+        "Left Hand & Wrist Bone Age X-Ray (Greulich-Pyle)",
+        "Evaluates epiphyseal ossification centers: advanced bone age in precocious puberty vs. delayed bone age in constitutional growth delay.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231d7fa8%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231d7fa8%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%231d7fa8%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%231d7fa8%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EENDOCRINE%20RADIOLOGY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A6%B4%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3ELeft%20Hand/Wrist%20Bone%20Age%20%28Greulich-Pyle%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EAdvanced%20in%20precocious%20puberty%20%C2%B7%20Delayed%20in%20constitutional%20delay%3C/text%3E%3C/svg%3E",
+        "Left hand/wrist radiograph ordered in a 6-year-old girl with Tanner 3 breasts. If bone age is 8.5 y with LOW LH/FSH and high estradiol, is this central or peripheral precocity?"
+      ],
+      [
+        "McCune-Albright Syndrome Café-au-Lait Macule",
+        "Irregular ‘coast of Maine’ hyperpigmented border paired with polyostotic fibrous dysplasia and GnRH-independent peripheral precocious puberty.",
+        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231d7fa8%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231d7fa8%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%231d7fa8%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%231d7fa8%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EPERIPHERAL%20PRECOCITY%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A7%AC%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EMcCune-Albright%20%E2%80%98Coast%20of%20Maine%E2%80%99%20Macule%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EJagged%20caf%C3%A9-au-lait%20%2B%20fibrous%20dysplasia%20%2B%20peripheral%20precocity%20%28low%20LH%29%3C/text%3E%3C/svg%3E",
+        "6-year-old girl with vaginal bleeding, breast development, low LH/FSH, fibrous bone dysplasia, and a jagged ‘coast of Maine’ skin patch. Name the syndrome."
+      ]
+    ],
+    "mc": [
+      [
+        "Central precocious puberty axis",
+        [
+          "Early hypothalamic GnRH pulses",
+          "↑ LH/FSH",
+          "Gonads make estradiol/testosterone",
+          "Breast/testis growth, fast growth, advanced bone age",
+          "Short adult height"
+        ],
+        0,
+        "A GnRH analog switches the pulses off."
+      ]
+    ],
+    "lk": [
+      [
+        "Central vs peripheral",
+        [
+          "Feature",
+          "Central",
+          "Peripheral"
+        ],
+        [
+          [
+            "LH/FSH",
+            "High, respond to LHRH",
+            "Low, no response"
+          ],
+          [
+            "Estradiol",
+            "High",
+            "High"
+          ],
+          [
+            "Causes",
+            "Idiopathic, hamartoma, CNS",
+            "McCune-Albright, CAH, cysts, exogenous"
+          ],
+          [
+            "Treatment",
+            "GnRH analog",
+            "Treat the cause"
+          ]
+        ]
+      ]
+    ],
+    "cd": [
+      [
+        "Normal puberty ages?",
+        "Girls 8–13, boys 9–14"
+      ],
+      [
+        "First sign in girls?",
+        "Breast budding"
+      ],
+      [
+        "Precocious cutoffs?",
+        "Girls <8, boys <9"
+      ],
+      [
+        "Central PP labs?",
+        "↑LH/FSH, advanced bone age"
+      ],
+      [
+        "Peripheral PP causes?",
+        "McCune-Albright, CAH, cysts, exogenous steroids"
+      ],
+      [
+        "Central PP treatment?",
+        "GnRH analog (leuprolide/triptorelin)"
+      ]
+    ],
+    "rp": [
+      "No lecture file; past-paper pattern: lab table (LH/FSH/E2/bone age) → central vs peripheral.",
+      "thelarche · hamartoma · GnRH stimulation · Kallmann · Turner",
+      "🧠 Invented: Low LH = Outside job (peripheral)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Normal puberty, Precocious puberty & Delayed Puberty\nNormal Puberty\n• Girls: 8-13 years (1st sign: breast budding / thelarche; menarche ~2.5 yrs later, average 12-13 yrs).\n• Boys: 9-14 years (1st sign: testicular enlargement ≥4 mL).\n• HPG Axis: Kisspeptin-GPR54 stimulates pulsatile GnRH → LH/FSH → gonadal steroids; Leptin links fat stores to pubertal timing.\n\nPrecocious Puberty (<8 yrs Girls / <9 yrs Boys)\n1. True (Central) Precocious Puberty (TPP): GnRH-dependent, always isosexual, ↑ LH/FSH (especially after GnRH stimulation), advanced bone age. Idiopathic (95% girls) vs organic CNS lesions (50-70% boys: hypothalamic hamartoma, astrocytoma, craniopharyngioma — brain MRI mandatory in all boys & girls <6 y). Rx: GnRH analogs (Leuprolide / Triptorelin).\n2. Pseudoprecocious (Peripheral) Puberty (PPP): GnRH-independent, suppressed LH/FSH, high estradiol/testosterone. Causes: McCune-Albright syndrome (GNAS1 mutation: café-au-lait spots + fibrous dysplasia + PPP), CAH, ovarian cysts/tumors, familial testotoxicosis (boys), exogenous steroids.\n3. Benign Variants: Premature thelarche (isolated breast growth ≤2 yrs, normal bone age, reassure), Premature adrenarche (isolated pubic/axillary hair, ↑ DHEAS), Pubertal gynecomastia (30-60% of boys, benign).\n\nDelayed Puberty (No breast by 13 yrs Girls / No testes ≥4 mL by 14 yrs Boys)\n• Hypogonadotropic Hypogonadism (Low LH/FSH): Constitutional delay (most common, delayed bone age, normal final height), chronic illness/malnutrition, Kallmann syndrome (KAL1 mutation + anosmia), craniopharyngioma.\n• Hypergonadotropic Hypogonadism (High LH/FSH): Primary gonadal failure — Turner syndrome (45,XO: short stature, webbed neck), Klinefelter syndrome (47,XXY: tall, small testes)."
+  },
+  "questions": [
+    {
+      "id": "q18",
+      "l": "pub",
+      "v": "What is the first sign of pubertal development in boys?",
+      "o": [
+        "Pubic hair",
+        "Acne",
+        "Testicular enlargement",
+        "Voice change",
+        "Penile enlargement"
+      ],
+      "a": 2,
+      "r": [
+        "Comes later.",
+        "Later androgen effect.",
+        "Right: testicular volume rises first.",
+        "Late sign.",
+        "Follows testicular growth."
+      ],
+      "g": "Order of pubertal signs",
+      "one": "Girls: breast bud. Boys: testis growth.",
+      "src": "bank"
+    },
+    {
+      "id": "q19",
+      "l": "pub",
+      "v": "A 6-year-old girl has breast stage 2, pubic hair stage 1, bone age 8.5 y, LOW LH and FSH and elevated estradiol. Most likely diagnosis? (🚩 a twin bank version says LH/FSH increased)",
+      "o": [
+        "Premature thelarche",
+        "Premature adrenarche",
+        "Central precocious puberty",
+        "Hypothalamic hamartoma",
+        "McCune-Albright syndrome"
+      ],
+      "a": 4,
+      "r": [
+        "Bone age would be normal and estradiol low.",
+        "Hair, not breast.",
+        "Central would have high LH/FSH.",
+        "Causes central precocity (high LH/FSH).",
+        "Right: GnRH-independent estrogen excess."
+      ],
+      "g": "Reading LH/FSH in precocity",
+      "one": "Low LH/FSH + high estradiol = peripheral.",
+      "src": "bank"
+    },
+    {
+      "id": "q20",
+      "l": "pub",
+      "v": "Which is INCORRECT for premature thelarche?",
+      "o": [
+        "Mild breast development",
+        "Typically ≤2 years of age",
+        "Height velocity is increased",
+        "Bone age is not advanced",
+        "FSH dominance"
+      ],
+      "a": 2,
+      "r": [
+        "True.",
+        "True.",
+        "Right: growth is normal; accelerated growth suggests true precocity.",
+        "True.",
+        "True."
+      ],
+      "g": "Thelarche vs true precocity",
+      "one": "Thelarche: breasts only, normal growth and bone age.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b1",
+      "l": "pub",
+      "v": "A 13-year-old girl came with height <3 percentiles, weight between 3-10 percentiles and no pubertal signs. On results: serum gonadotropin increased, bone age 11.5 years old. On pelvic USG: hypoplastic uterus. First diagnosis?",
+      "o": [
+        "Chronic nutritional deficiency",
+        "Constitutional growth and developmental retardation",
+        "Turner Syndrome",
+        "Kallman syndrome",
+        "Klinefelter syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Chronic nutritional deficiency' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Correct (Puberty): 'Constitutional growth and developmental retardation' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'Turner Syndrome' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Kallman syndrome' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Klinefelter syndrome' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Constitutional growth and developmental retardation.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b2",
+      "l": "pub",
+      "v": "Which of the following is not the reason for hypogonadotropic hypogonadism?",
+      "o": [
+        "Structural delayed puberty",
+        "Kallmann syndrome",
+        "Craniopharyngioma",
+        "Granulomatous diseases",
+        "Turner Syndrome"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect here: 'Structural delayed puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Kallmann syndrome' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Craniopharyngioma' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Correct (Puberty): 'Granulomatous diseases' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'Turner Syndrome' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Granulomatous diseases.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b3",
+      "l": "pub",
+      "v": "A 6-year-old female coming with small masses (budding) on her breast. On examination: breast development on Stage 2, pubic hair on Stage 1. Systemic findings are normal. Height in 75th percentile but mother and father's average height is at 10th percentile. Bone age 8 years. Increased LH and FSH, E2. PRL normal. Most likely diagnosis?",
+      "o": [
+        "Premature thelarche",
+        "True precocious puberty",
+        "False precocious puberty",
+        "Ovarian cyst",
+        "McCune Albright syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Puberty): 'Premature thelarche' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'True precocious puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'False precocious puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Ovarian cyst' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'McCune Albright syndrome' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Premature thelarche.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b4",
+      "l": "pub",
+      "v": "Which is wrong for puberty?",
+      "o": [
+        "Breast development in girls, increase in testicular volume in boys is the first sign",
+        "Increase in height in boys and girls seen at the beginning of puberty",
+        "Pubic hair growth in girls may begin before breast development",
+        "Puberty begins on average at age 10 for girls and 12 for boys",
+        "Menarche occurs at age 12-13 on average"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect here: 'Breast development in girls, increase in testicular volume in boys is the first sign' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Increase in height in boys and girls seen at the beginning of puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Pubic hair growth in girls may begin before breast development' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Puberty begins on average at age 10 for girls and 12 for boys' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Correct (Puberty): 'Menarche occurs at age 12-13 on average' matches the diagnostic/management criterion in Puberty and precocious puberty."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Menarche occurs at age 12-13 on average.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b5",
+      "l": "pub",
+      "v": "A 7-year-old girl was admitted with breast development. On examination: Axilla 1, pubic hair 1, breast Tanner stage 2. FSH and LH levels were prepubertal, estradiol levels high, bone age advanced. In LHRH stimulation test, peak LH response did not reach pubertal level. What is the possible diagnosis?",
+      "o": [
+        "Idiopathic True Precocious puberty",
+        "McCune Albright Syndrome",
+        "Congenital adrenal hyperplasia",
+        "Premature thelarche",
+        "Hypothalamic hamartoma"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect here: 'Idiopathic True Precocious puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'McCune Albright Syndrome' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Correct (Puberty): 'Congenital adrenal hyperplasia' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'Premature thelarche' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Hypothalamic hamartoma' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Congenital adrenal hyperplasia.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b6",
+      "l": "pub",
+      "v": "A 6-year-old girl presented with isolated breast enlargement. Her pubic hair stage was 1, height percentile 75, target height percentile 10, bone age 8 years. She had increased LH, FSH, E2 and normal PRL. What is your diagnosis?",
+      "o": [
+        "Premature thelarche",
+        "True precocious puberty",
+        "Exogenous sex steroids",
+        "Ovarian cysts",
+        "McCune Albright syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct (Puberty): 'Premature thelarche' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'True precocious puberty' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Exogenous sex steroids' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Ovarian cysts' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'McCune Albright syndrome' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Premature thelarche.",
+      "src": "bank"
+    },
+    {
+      "id": "pub_b7",
+      "l": "pub",
+      "v": "Mark the incorrect answer for premature thelarche.",
+      "o": [
+        "Mild breast development",
+        "Typically ≤2 years of age (60%)",
+        "Height velocity is increased",
+        "Bone age is not advanced",
+        "FSH dominance"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect here: 'Mild breast development' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Correct (Puberty): 'Typically ≤2 years of age (60%)' matches the diagnostic/management criterion in Puberty and precocious puberty.",
+        "Incorrect here: 'Height velocity is increased' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'Bone age is not advanced' applies to a different clinical situation or entity rather than this Puberty criterion.",
+        "Incorrect here: 'FSH dominance' applies to a different clinical situation or entity rather than this Puberty criterion."
+      ],
+      "g": "Puberty past-paper application",
+      "one": "Puberty: Typically ≤2 years of age (60%).",
+      "src": "bank"
+    }
+  ],
+  "written": [
+    {
+      "id": "w1",
+      "l": "pub",
+      "q": "A 6-year-old girl presents with Tanner stage 3 breast development, Tanner stage 1 pubic/axillary hair, no café-au-lait spots, and no family history of early puberty. (1) What is the normal age range for puberty in girls and boys? (2) Which initial endocrinological and imaging tests should you order? (3) If LH/FSH are suppressed with high estradiol and bone age 8 y, what is the diagnosis and two causes? If LH/FSH are elevated with high estradiol, what is the diagnosis and two causes? (4) If central, what additional imaging is mandatory and what is the treatment?",
+      "a": "(1) Girls: 8–13 years; Boys: 9–14 years. (2) Left hand/wrist bone age X-ray, basal & GnRH-stimulated LH/FSH, serum estradiol, and pelvic ultrasound. (3) Suppressed LH/FSH = Peripheral (GnRH-independent) precocious puberty (McCune-Albright syndrome, ovarian cyst/tumor, CAH, exogenous estrogen). Elevated LH/FSH = Central (GnRH-dependent) precocious puberty (idiopathic [commonest in girls], hypothalamic hamartoma or CNS tumor). (4) Contrast brain/pituitary MRI (mandatory in all boys and girls <6 y) + GnRH analog therapy (leuprolide or triptorelin)."
+    }
+  ]
+}
