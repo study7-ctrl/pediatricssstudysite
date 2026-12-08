@@ -4,6 +4,7 @@ let S={};
 try{S=JSON.parse(localStorage.getItem("pl2")||"{}");}catch(e){}
 S.q=S.q||{};S.c=S.c||{};S.chk=S.chk||{};
 S.custom=S.custom||[];
+S.img=S.img||{};
 S.mode=S.mode||"sub";
 S.sub=S.sub||"neph";
 S.doc=S.doc||"ipek";
@@ -21,8 +22,9 @@ function applyCustomPacks(){
     if(pack.doctor&&pack.doctor.id&&pack.doctor.name) DOCS[pack.doctor.id]=pack.doctor.name;
     if(pack.subject&&pack.subject.id&&pack.subject.name) SUBJ[pack.subject.id]=pack.subject.name;
     const idx=L.findIndex(x=>x.id===lid);
+    const nt=normLesson(pack.lesson,pack.note);
     if(idx>=0) L[idx]=pack.lesson; else L.push(pack.lesson);
-    if(pack.note) NOTES[lid]=pack.note;
+    if(nt) NOTES[lid]=nt;
     if(Array.isArray(pack.questions)){
       pack.questions.forEach(q=>{
         if(!q||!q.id) return;
@@ -48,27 +50,67 @@ function openImportModal(){
   $("#importModal").classList.add("open");
 }
 function closeImportModal(){$("#importModal").classList.remove("open");}
+/* Adds one lecture pack (JSON text). Returns the pack, or throws a readable error. */
+function importPackText(raw){
+  const clean=raw.trim().replace(/^```(?:json)?\s*/i,"").replace(/\s*```$/,"");
+  const pack=JSON.parse(clean);
+  if(pack&&pack.images&&!pack.lesson){            /* a photo list exported from the Image atlas */
+    S.img=Object.assign(S.img||{},pack.images);
+    return {lesson:{n:Object.keys(pack.images).length+" photos",id:null},photos:true};
+  }
+  if(!pack.lesson||!pack.lesson.id||!pack.lesson.n) throw new Error("Missing lesson id or title");
+  S.custom=S.custom||[];
+  const existing=S.custom.findIndex(p=>p.lesson&&p.lesson.id===pack.lesson.id);
+  if(existing>=0) S.custom[existing]=pack; else S.custom.push(pack);
+  applyCustomPacks();
+  return pack;
+}
+function showImported(pack){
+  if(!pack.lesson.id){S.tab="atlas";save();render();return;}
+  S.mode="doc";S.doc=pack.lesson.dr||S.doc;S.les=pack.lesson.id;S.tab="guide";
+  save();render();
+  $("#customCount").textContent=S.custom.length;
+}
 function importLecturePack(){
   const raw=$("#lectureJsonInput").value.trim();
   const msg=$("#importMsg");
-  if(!raw){msg.textContent="Please paste a JSON Lecture Pack first.";return;}
+  if(!raw){msg.textContent="Please paste a JSON Lecture Pack first, or drop a .json file above.";return;}
   try{
-    const clean=raw.replace(/^```(?:json)?\s*/i,"").replace(/\s*```$/,"");
-    const pack=JSON.parse(clean);
-    if(!pack.lesson||!pack.lesson.id||!pack.lesson.n) throw new Error("Missing lesson id or title");
-    S.custom=S.custom||[];
-    const existing=S.custom.findIndex(p=>p.lesson&&p.lesson.id===pack.lesson.id);
-    if(existing>=0) S.custom[existing]=pack; else S.custom.push(pack);
-    applyCustomPacks();
-    S.mode="doc";S.doc=pack.lesson.dr||S.doc;S.les=pack.lesson.id;S.tab="guide";
-    save();render();
-    $("#customCount").textContent=S.custom.length;
+    const pack=importPackText(raw);
+    showImported(pack);
     msg.textContent="✅ Added \""+pack.lesson.n+"\"!";
     setTimeout(closeImportModal,900);
   }catch(e){
     msg.textContent="❌ Invalid JSON Lecture Pack: "+e.message;
   }
 }
+/* Drag & drop / file picker: accepts one or many .json lecture files */
+async function importFiles(fileList){
+  const files=[...fileList].filter(f=>/\.json$/i.test(f.name));
+  const msg=$("#importMsg");
+  if(!$("#importModal").classList.contains("open")) openImportModal();
+  if(!files.length){msg.textContent="❌ Please drop .json lecture files.";return;}
+  const ok=[],bad=[];let last=null;
+  for(const f of files){
+    try{last=importPackText(await f.text());ok.push(last.lesson.n);}
+    catch(e){bad.push(f.name+" ("+e.message+")");}
+  }
+  if(last) showImported(last);
+  msg.textContent=(ok.length?"✅ Added "+ok.length+": "+ok.join(", ")+". ":"")+(bad.length?"❌ Skipped: "+bad.join("; "):"");
+  if(ok.length&&!bad.length) setTimeout(closeImportModal,1500);
+}
+(function setupDrop(){
+  const dz=()=>document.getElementById("dropZone");
+  const hasFiles=e=>e.dataTransfer&&[...(e.dataTransfer.types||[])].includes("Files");
+  window.addEventListener("dragover",e=>{if(!hasFiles(e))return;e.preventDefault();const z=dz();if(z)z.classList.add("over");});
+  window.addEventListener("dragleave",e=>{if(e.target===document.documentElement||e.target===document.body){const z=dz();if(z)z.classList.remove("over");}});
+  window.addEventListener("drop",e=>{
+    if(!hasFiles(e))return;
+    e.preventDefault();
+    const z=dz();if(z)z.classList.remove("over");
+    importFiles(e.dataTransfer.files);
+  });
+})();
 function clearCustomLectures(){
   if(!S.custom||!S.custom.length) return;
   S.custom=[];
@@ -129,12 +171,12 @@ function mergeRemote(raw){
   try{
     const r=typeof raw==="string"?JSON.parse(raw):raw;
     if(!r||typeof r!=="object") return;
-    const localHasData=Object.keys(S.q).length||Object.keys(S.c).length||Object.keys(S.chk).length||(S.custom&&S.custom.length);
+    const localHasData=Object.keys(S.q).length||Object.keys(S.c).length||Object.keys(S.chk).length||(S.custom&&S.custom.length)||Object.keys(S.img||{}).length;
     if(!localHasData||(r.ts&&(!S.ts||r.ts>S.ts))){
       const keepId=S.syncId;
       S=Object.assign({q:{},c:{},chk:{},custom:[],mode:"sub",sub:"neph",doc:"ipek",les:"all",tab:"guide",cm:"all"},r);
       if(keepId) S.syncId=keepId;
-      S.chk=S.chk||{};S.custom=S.custom||[];
+      S.chk=S.chk||{};S.custom=S.custom||[];S.img=S.img||{};
       if(S.les==="thy") S.les="all";
 if(S.sub==="res") S.sub="immu";
 if(S.sub==="inf") S.sub="endo";
@@ -333,22 +375,128 @@ function revealAtlas(btn,title){
   if(rev) rev.hidden=false;
 }
 
+/* ---------- IMAGE ATLAS: real photos only (Wikimedia Commons) ---------- */
+const escA=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const atlasQuery=t=>String(t).replace(/\([^)]*\)/g," ").replace(/[‘’“”&:\/—–·+\-]+/g," ").replace(/\s+/g," ").trim();
+const imgKey=(l,a)=>l.id+"|"+a[0];
+let ATLAS_MSG="";
+function imgInfo(l,a){
+  const k=imgKey(l,a),mine=(S.img||{})[k],shipped=(typeof IMGMAP!=="undefined"&&IMGMAP[k])||null;
+  const raw=(typeof a[2]==="string"&&/^https?:\/\//i.test(a[2]))?a[2]:"";
+  const o=mine||shipped||(raw?{u:raw}:null);
+  if(!o||!o.u) return {k,u:""};
+  let d=o.d||"";
+  const m=o.u.match(/Special:FilePath\/([^?]+)/);
+  if(!d&&m) d="https://commons.wikimedia.org/wiki/File:"+m[1];
+  return {k,u:o.u,d,c:o.c||"",auto:!!o.auto,mine:!!mine};
+}
+const noPic=(why)=>`<div class="nopic">🖼️ ${why||"No photo yet"}<br><button class="lk" onclick="atlasFind(this)">🔎 Find a real photo</button></div>`;
+const srcLine=I=>I.u?`<div class="src">📷 ${I.d?`<a href="${escA(I.d)}" target="_blank" rel="noopener">source &amp; license</a>`:"source unknown"}${I.c?" · "+escA(I.c):""}${I.auto?` · <b>auto-picked — check it matches</b> <button class="lk" onclick="imgConfirm(this)">✓ Correct</button>`:""}</div>`:"";
 V.atlas=()=>{
   const cards=LS().map(l=>{
     if(!l.at||!l.at.length) return "";
-    return hd(l)+`<div class="g">`+l.at.map(([n,f,im,pr],i)=>`
-      <div class="u">
-        ${im
-          ? `<img src="${im}" alt="Clinical Case ${i+1}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b0124a%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b0124a%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b0124a%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b0124a%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECLINICAL%20CASE%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%A9%BA%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EClinical%20Case%20Reference%20Visual%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EReview%20clinical%20findings%20%26amp%3B%20prompt%20below%20to%20identify%3C/text%3E%3C/svg%3E'">`
-          : `<span class="card-badge">Clinical Case Vignette</span>`}
+    return hd(l)+`<div class="g">`+l.at.map((a,i)=>{
+      const [n,f,,pr]=a,q=a[4]||atlasQuery(n),I=imgInfo(l,a);
+      return `
+      <div class="u" data-k="${escA(I.k)}" data-q="${escA(q)}">
+        <div class="aw">${I.u?`<img src="${escA(I.u)}" alt="Clinical Case ${i+1}" loading="lazy" referrerpolicy="no-referrer" onerror="atlasBroken(this)">`:noPic()}</div>
         <b class="unk-title" style="font-size:1.02rem;color:var(--ac)">Unknown #${i+1}</b>
         ${pr?`<div class="prompt-box"><b>🔍 Prompt:</b> ${pr}</div>`:""}
         <button onclick='revealAtlas(this,${JSON.stringify(n)})'>I’ve named it · reveal</button>
-        <div class="rev" hidden>${f}</div>
-      </div>`).join("")+`</div>`;
+        <div class="rev" hidden>${f}${srcLine(I)}</div>
+        <button class="lk" onclick="atlasFind(this)">🖼️ Change photo</button>
+      </div>`;}).join("")+`</div>`;
   }).join("");
-  return `<p class="mu">Inspect the clinical image and read the prompt to identify the finding, then tap reveal to replace <b>Unknown</b> with the clinical pearl's name.</p>`+(cards||`<p class="mu">No image atlas cards for this lesson yet.</p>`);
+  const bar=`<div class="atlasbar"><button class="lk" onclick="atlasAutoFill()">✨ Auto-find photos for empty cards</button><button class="lk" onclick="exportImages()">⬇️ Save my photo list</button><span id="atlasStatus" class="mu">${escA(ATLAS_MSG)}</span></div>`;
+  ATLAS_MSG="";
+  return `<p class="mu">Inspect the clinical image and read the prompt to identify the finding, then tap reveal to replace <b>Unknown</b> with the clinical pearl's name.</p>`+(cards?bar:"")+(cards||`<p class="mu">No image atlas cards for this lesson yet.</p>`);
 };
+function atlasBroken(img){
+  const w=img.closest(".aw"); if(w) w.innerHTML=noPic("This photo link is broken");
+}
+/* ----- Wikimedia Commons search (runs in your browser) ----- */
+async function commonsSearch(q,n){
+  const term=/filetype:/i.test(q)?q:q+" filetype:bitmap";
+  const url="https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit="+(n||12)+
+    "&gsrsearch="+encodeURIComponent(term)+"&prop=imageinfo&iiprop=url|mime|extmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName|Artist";
+  const r=await fetch(url);
+  if(!r.ok) throw new Error("error "+r.status);
+  const j=await r.json();
+  const strip=h=>String(h||"").replace(/<[^>]*>/g,"").replace(/\s+/g," ").trim().slice(0,60);
+  return Object.values((j.query&&j.query.pages)||{}).sort((x,y)=>x.index-y.index).map(p=>{
+    const ii=p.imageinfo&&p.imageinfo[0]; if(!ii||!/^image\//.test(ii.mime||"")) return null;
+    const em=ii.extmetadata||{};
+    return {title:String(p.title).replace(/^File:/,""),thumb:ii.thumburl||ii.url,page:ii.descriptionurl,
+            lic:strip(em.LicenseShortName&&em.LicenseShortName.value),artist:strip(em.Artist&&em.Artist.value)};
+  }).filter(Boolean);
+}
+const imgCredit=r=>(r.artist?r.artist+" · ":"")+(r.lic||"");
+let IMGCTX=null;
+function atlasFind(btn){
+  const card=btn.closest(".u");
+  S.img=S.img||{};
+  IMGCTX={k:card.dataset.k,results:[]};
+  $("#imgQ").value=card.dataset.q;$("#imgUrl").value="";$("#imgMsg").textContent="";$("#imgRes").innerHTML="";
+  $("#imgModal").classList.add("open");
+  imgRunSearch();
+}
+function closeImgModal(){$("#imgModal").classList.remove("open");}
+async function imgRunSearch(){
+  const q=$("#imgQ").value.trim(),box=$("#imgRes"),msg=$("#imgMsg");
+  if(!q||!IMGCTX) return;
+  box.innerHTML="";msg.textContent="Searching Wikimedia Commons…";
+  try{
+    const res=await commonsSearch(q,12);IMGCTX.results=res;
+    if(!res.length){msg.textContent="No photos found. Try simpler words, e.g. just the sign or disease name.";return;}
+    msg.textContent="Tap the photo that matches ("+res.length+" results from Wikimedia Commons).";
+    box.innerHTML=res.map((r,i)=>`<button class="ires" onclick="imgPick(${i})" title="${escA(r.title)}"><img src="${escA(r.thumb)}" referrerpolicy="no-referrer" loading="lazy" alt=""><small>${escA(r.lic)}</small></button>`).join("");
+  }catch(e){msg.textContent="Couldn't reach Wikimedia ("+e.message+"). Check your connection, or paste an image link below.";}
+}
+function imgPick(i){
+  const r=IMGCTX.results[i]; if(!r) return;
+  S.img[IMGCTX.k]={u:r.thumb,d:r.page,c:imgCredit(r)};
+  save();closeImgModal();render();
+}
+function imgUseUrl(){
+  const u=$("#imgUrl").value.trim();
+  if(!/^https?:\/\/\S+$/i.test(u)){$("#imgMsg").textContent="Please paste a full link that starts with https://";return;}
+  S.img[IMGCTX.k]={u};save();closeImgModal();render();
+}
+function atlasReset(){
+  if(IMGCTX&&S.img[IMGCTX.k]){delete S.img[IMGCTX.k];save();}
+  closeImgModal();render();
+}
+function imgConfirm(btn){
+  const k=btn.closest(".u").dataset.k;
+  S.img=S.img||{};
+  if(S.img[k]){delete S.img[k].auto;save();}
+  const s=btn.closest(".src");if(s) s.innerHTML=s.innerHTML.replace(/ · <b>auto-picked[\s\S]*$/,"");
+}
+async function atlasAutoFill(){
+  const cards=[...document.querySelectorAll("#m .u")].filter(c=>c.querySelector(".nopic"));
+  S.img=S.img||{};
+  const st=$("#atlasStatus");
+  if(!cards.length){st.textContent="Every card in this view already has a photo.";return;}
+  let ok=0,fail="";
+  for(let i=0;i<cards.length;i++){
+    st.textContent="Searching "+(i+1)+" of "+cards.length+"…";
+    try{
+      const r=(await commonsSearch(cards[i].dataset.q,5))[0];
+      if(r){S.img[cards[i].dataset.k]={u:r.thumb,d:r.page,c:imgCredit(r),auto:1};ok++;}
+    }catch(e){fail=" Stopped: couldn't reach Wikimedia ("+e.message+").";break;}
+    await new Promise(r=>setTimeout(r,250));
+  }
+  save();
+  ATLAS_MSG="Added "+ok+" of "+cards.length+" photos. Open each card's reveal to check it matches, then tap ✓ Correct."+fail;
+  render();
+}
+function exportImages(){
+  const all=Object.assign({},typeof IMGMAP!=="undefined"?IMGMAP:{},S.img||{});
+  const blob=new Blob([JSON.stringify({images:all},null,1)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="images.json";
+  document.body.appendChild(a);a.click();a.remove();
+  const st=$("#atlasStatus");if(st) st.textContent="Saved images.json — upload it to the data folder on GitHub to keep these photos for good.";
+}
 
 V.mech=()=>LS().map(l=>hd(l)+(l.mc||[]).map(([t,s,b,n])=>`<h3>${t}</h3><div class="ch">${s.map((x,i)=>`<div class="st${i==b?" br":""}">${x}</div>`).join('<div class="ar">↓</div>')}</div><p class="mu">🔴 Break point: ${n}</p>`).join("")).join("");
 

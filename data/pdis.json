@@ -82,19 +82,22 @@
         "ADEM Brain MRI (Multifocal Subcortical Lesions)",
         "Bilateral, asymmetric, poorly marginated hyperintense lesions in deep/subcortical white matter (sparing periventricular white matter).",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Fulminating_ADEM_showing_many_lesions.png?width=640",
-        "Axial FLAIR brain MRI of a lethargic 7-year-old 10 days after a viral URI showing large bilateral asymmetric subcortical white-matter lesions. Name the diagnosis & 1st-line drug."
+        "Axial FLAIR brain MRI of a lethargic 7-year-old 10 days after a viral URI showing large bilateral asymmetric subcortical white-matter lesions. Name the diagnosis & 1st-line drug.",
+        "ADEM Brain MRI"
       ],
       [
         "Optic Neuritis Fundoscopy (Papillitis)",
         "Swollen, hyperemic optic disc with blurred margins and painful eye movements; bilateral in ~50% of children <12–15 years.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Optic_Neuritis.png?width=640",
-        "Fundoscopy in a 10-year-old with subacute bilateral vision loss and pain on eye movement. Name the condition."
+        "Fundoscopy in a 10-year-old with subacute bilateral vision loss and pain on eye movement. Name the condition.",
+        "Optic Neuritis Fundoscopy"
       ],
       [
         "Optic Neuritis Orbital MRI",
         "Hyperintense enhancement of the inflamed optic nerve on orbital MRI.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Case-3-mri.png?width=640",
-        "Axial orbital MRI showing thickening and enhancement of the optic nerve. How does pediatric presentation (<12–15 y) differ from adults?"
+        "Axial orbital MRI showing thickening and enhancement of the optic nerve. How does pediatric presentation (<12–15 y) differ from adults?",
+        "Optic Neuritis Orbital MRI"
       ]
     ],
     "mc": [

@@ -133,3 +133,18 @@ button.on .l-done{color:#b7f7cf}
   .w{padding:10px}
   .hero{padding:16px}
 }
+
+.dz{display:block;text-align:center;padding:18px 12px;margin:0 0 10px;border:2px dashed var(--bd);border-radius:16px;background:var(--tl);cursor:pointer;color:var(--fg)}
+.dz.over,.dz:hover{border-color:var(--ac);background:var(--cd)}
+
+.aw{width:100%}
+.nopic{width:100%;min-height:150px;border-radius:12px;margin-bottom:8px;background:var(--tl);border:1.5px dashed var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--mu);font-size:.88rem;font-weight:600;padding:14px;text-align:center}
+.u button.lk,.atlasbar button.lk,.src button.lk{background:transparent;color:var(--ac);border:1px solid var(--bd);border-radius:999px;padding:3px 11px;font-size:.78rem;font-weight:700;margin-top:6px}
+.atlasbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 12px}
+.atlasbar .mu{font-size:.82rem}
+.src{font-size:.78rem;color:var(--mu);margin-top:6px;line-height:1.4}
+.imgres{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:10px;max-height:46vh;overflow:auto}
+.imgres .ires{display:flex;flex-direction:column;gap:2px;padding:4px;border:1.5px solid var(--bd);border-radius:12px;background:var(--cd);color:var(--mu);cursor:pointer}
+.imgres .ires img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+.imgres .ires small{font-size:.68rem;text-align:center}
+.imgres .ires:hover{border-color:var(--ac)}

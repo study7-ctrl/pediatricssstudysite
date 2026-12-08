@@ -79,25 +79,29 @@
         "Renal Osteodystrophy / Rickets Wrist X-Ray",
         "Metaphyseal cupping, fraying, widening, osteopenia; ↑ALP, ↑P, ↓Ca, ↑PTH, ↓1,25(OH)₂D.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/RicketsXray.jpg?width=640",
-        "Wrist X-ray in a child with stage 4 CKD showing widened, frayed, cupped metaphyses. Name the skeletal complication."
+        "Wrist X-ray in a child with stage 4 CKD showing widened, frayed, cupped metaphyses. Name the skeletal complication.",
+        "Renal Osteodystrophy Rickets Wrist X Ray"
       ],
       [
         "CKD Electrolyte ECG (Hyperkalemia + Hypocalcemia)",
         "Classic narrow-based peaked T waves (hyperkalemia) + prolonged QT / long ST segment (hypocalcemia) in chronic renal disease.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Combined_hyperkalemia_and_hypocalcemia.png?width=640",
-        "12-lead ECG in untreated end-stage renal disease showing tall peaked T waves alongside a prolonged ST segment. Name the two electrolyte abnormalities."
+        "12-lead ECG in untreated end-stage renal disease showing tall peaked T waves alongside a prolonged ST segment. Name the two electrolyte abnormalities.",
+        "CKD Electrolyte ECG"
       ],
       [
         "Renal Cortical Atrophy & Hydronephrosis (US)",
         "Dilated anechoic renal pelvis and calyces with cortical thinning—hallmark of chronic obstructive uropathy / CAKUT.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Ultrasonography_of_hydronephrosis_with_dilated_anechoic_pelvis_and_calyces%2C_along_with_cortical_atrophy.jpg?width=640",
-        "Renal ultrasound in a 3-year-old boy with recurrent UTIs and eGFR 28 showing severe pelvicalyceal dilation and cortical thinning. Name the underlying CKD category."
+        "Renal ultrasound in a 3-year-old boy with recurrent UTIs and eGFR 28 showing severe pelvicalyceal dilation and cortical thinning. Name the underlying CKD category.",
+        "Renal Cortical Atrophy Hydronephrosis"
       ],
       [
         "Peritoneal Dialysis Cycle",
         "Fill → dwell → drain. Diffusion + convection. Main complication: peritonitis (also exit-site infection, hernia).",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Peritoneal_dialysis.jpg?width=640",
-        "Preferred home-based renal replacement therapy in children that requires no vascular access and works via fill → dwell → drain cycles. Name the modality & its #1 complication."
+        "Preferred home-based renal replacement therapy in children that requires no vascular access and works via fill → dwell → drain cycles. Name the modality & its #1 complication.",
+        "Peritoneal Dialysis Cycle"
       ]
     ],
     "mc": [

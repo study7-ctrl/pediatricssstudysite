@@ -84,18 +84,24 @@
     "at": [
       [
         "Henoch-Schönlein Purpura (Palpable Purpura)",
-        "WIMG(\"Henoch-Schonlein_purpura.jpg\")",
-        "6-year-old boy with non-thrombocytopenic palpable purpura on the lower legs and buttocks, arthralgia, and colicky abdominal pain. Name the dominant immunoglobulin & EULAR/PRINTO/PRES criteria."
+        "Non-blanching palpable purpura on the buttocks and lower legs (IgA-dominant small-vessel vasculitis) with arthralgia, colicky abdominal pain and possible nephritis.",
+        "",
+        "6-year-old boy with non-thrombocytopenic palpable purpura on the lower legs and buttocks, arthralgia, and colicky abdominal pain. Name the dominant immunoglobulin & EULAR/PRINTO/PRES criteria.",
+        "Henoch-Schonlein purpura"
       ],
       [
         "Kawasaki Disease Principal Criteria & Incomplete Algorithm",
-        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b52b5b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b52b5b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMEDIUM-VESSEL%20VASCULITIS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%20font-size%3D%2224%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EKawasaki%20Disease%3A%20Fever%20%E2%89%A55%20d%20%2B%204/5%20Criteria%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EConjunctivitis%20%C2%B7%20Oral/Strawberry%20tongue%20%C2%B7%20Rash%20%C2%B7%20Extremity%20edema/peeling%20%C2%B7%20Cervical%20LAP%20%26gt%3B1.5%20cm%3C/text%3E%3C/svg%3E",
-        "Child with 6 days of fever, strawberry tongue, cracked lips, bilateral non-purulent conjunctivitis, and palmar erythema. Name the 1st-line IVIG dose & coronary Z-score cutoff for incomplete KD."
+        "Conjunctivitis · Oral/Strawberry tongue · Rash · Extremity edema/peeling · Cervical LAP >1.5 cm",
+        "",
+        "Child with 6 days of fever, strawberry tongue, cracked lips, bilateral non-purulent conjunctivitis, and palmar erythema. Name the 1st-line IVIG dose & coronary Z-score cutoff for incomplete KD.",
+        "Kawasaki disease"
       ],
       [
         "ANCA-Associated Vasculitis: GPA vs. MPA vs. EGPA",
-        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b52b5b%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b52b5b%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%23b52b5b%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23b52b5b%22/%3E%3Ctext%20x%3D%22119%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ESMALL-VESSEL%20VASCULITIS%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%AC%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EANCA%20Small-Vessel%20Vasculitis%20Differentiation%3C/text%3E%3Ctext%20x%3D%22320%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EGPA%3A%20c-ANCA%20%28PR3%29%20%2B%20granulomas%20%C2%B7%20MPA%3A%20p-ANCA%20%28MPO%29%2C%20no%20granulomas%20%C2%B7%20EGPA%3A%20p-ANCA%20%2B%20asthma%20%2B%20eosinophilia%20%26gt%3B10%25%3C/text%3E%3C/svg%3E",
-        "Adolescent with chronic hemorrhagic sinusitis, saddle-nose deformity, cavitary lung nodules, and pauci-immune crescentic GN. Name the ANCA pattern, target antigen & induction therapy."
+        "GPA: c-ANCA (PR3) + granulomas · MPA: p-ANCA (MPO), no granulomas · EGPA: p-ANCA + asthma + eosinophilia >10%",
+        "",
+        "Adolescent with chronic hemorrhagic sinusitis, saddle-nose deformity, cavitary lung nodules, and pauci-immune crescentic GN. Name the ANCA pattern, target antigen & induction therapy.",
+        "granulomatosis with polyangiitis saddle nose"
       ]
     ],
     "mc": [

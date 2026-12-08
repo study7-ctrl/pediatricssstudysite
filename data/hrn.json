@@ -88,13 +88,15 @@
         "Twin-to-Twin Transfusion Syndrome (TTTS)",
         "Monochorionic twins with Hgb gap >5 g/dL: pale, anemic, oligohydramniotic donor vs. plethoric, polycythemic, polyhydramniotic recipient.",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Twin-to-twin_transfusion_syndrome.jpg?width=640",
-        "Monochorionic twins at birth showing one pale, small twin and one plethoric, large twin (Hgb difference >5 g/dL). Name the syndrome & donor vs. recipient complications."
+        "Monochorionic twins at birth showing one pale, small twin and one plethoric, large twin (Hgb difference >5 g/dL). Name the syndrome & donor vs. recipient complications.",
+        "Twin to Twin Transfusion Syndrome"
       ],
       [
         "Infant of Diabetic Mother (IDM) Macrosomia",
         "Large, plethoric, cushingoid LGA newborn (>90th percentile) due to fetal hyperinsulinemia; high risk for hypoglycemia (<35 mg/dL), polycythemia, RVT, and HCM.",
-        "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22640%22%20height%3D%22360%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%238c3b9c%22%20stop-opacity%3D%220.16%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238c3b9c%22%20stop-opacity%3D%220.04%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22%23fffaf8%22/%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%238c3b9c%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2224%22%20y%3D%2222%22%20width%3D%22205%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%238c3b9c%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2241%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EHIGH-RISK%20NEWBORN%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22138%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2264%22%20text-anchor%3D%22middle%22%3E%F0%9F%91%B6%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22210%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22800%22%20fill%3D%22%232a1620%22%20text-anchor%3D%22middle%22%3EInfant%20of%20Diabetic%20Mother%20%28IDM%20%26gt%3B90th%20%25%29%3C/text%3E%3Ctext%20x%3D%22320%22%20y%3D%22248%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22600%22%20fill%3D%22%235e4652%22%20text-anchor%3D%22middle%22%3EFetal%20hyperinsulinemia%20%E2%86%92%20macrosomia%2C%20hypoglycemia%20%26lt%3B35%2C%20HCM%2C%20RVT%3C/text%3E%3C/svg%3E",
-        "4,600 g plethoric newborn of a mother with poorly controlled diabetes. Name the metabolic, hematologic, and cardiac risks."
+        "",
+        "4,600 g plethoric newborn of a mother with poorly controlled diabetes. Name the metabolic, hematologic, and cardiac risks.",
+        "infant of diabetic mother macrosomia"
       ]
     ],
     "mc": [
