@@ -5,6 +5,7 @@
    You normally never need to edit this file.
    ============================================================ */
 
+const VERSION="8.3";
 /* Containers the app expects. The loader fills them. */
 const SUBJ={},DOCS={},NB={},NB_BY_SUBJ={};
 const L=[],Q=[],W=[],NOTES={},IMGMAP={};
@@ -114,8 +115,10 @@ const getNb=l=>l.nb||NB_BY_SUBJ[l.s]||NB.gastro;
 
     /* start the app */
     const s=document.createElement("script");
-    s.src="js/app.js";
+    s.src="js/app.js?v="+VERSION;
     s.onload=()=>{
+      const v=document.getElementById("ver");
+      if(v) v.textContent="Peds Study Lab · version "+VERSION+" · "+L.length+" lessons · photo finder "+(typeof atlasFind==="function"?"✓ installed":"✗ MISSING (old app.js is being served)");
       if(problems.length){
         const d=document.createElement("div");
         d.className="cd";
