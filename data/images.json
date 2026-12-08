@@ -1,9 +1,191 @@
 {
-  "images": {
-    "imm|Wiskott-Aldrich Syndrome (Eczema + Thrombocytopenia)": {
-      "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiskott%E2%80%93Aldrich_syndrome_petechiae%2C_hematoma_and_eczema.jpg?width=640",
-      "d": "https://commons.wikimedia.org/wiki/File:Wiskott%E2%80%93Aldrich_syndrome_petechiae%2C_hematoma_and_eczema.jpg",
-      "c": "M. Albert & A. Freeman (EBMT IEWP) · CC BY 4.0"
-    }
+ "images": {
+  "imm|Wiskott-Aldrich Syndrome (Eczema + Thrombocytopenia)": {
+   "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiskott%E2%80%93Aldrich_syndrome_petechiae%2C_hematoma_and_eczema.jpg?width=640",
+   "d": "https://commons.wikimedia.org/wiki/File:Wiskott%E2%80%93Aldrich_syndrome_petechiae%2C_hematoma_and_eczema.jpg",
+   "c": "M. Albert & A. Freeman (EBMT IEWP) · CC BY 4.0"
+  },
+  "rx|Left Tension Pneumothorax on CXR": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/36/PMC3160360_1749-7922-6-23-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:PMC3160360_1749-7922-6-23-1.png",
+   "c": "Pilate SA, De Clercq S · CC BY 2.0"
+  },
+  "cap|Pneumothorax Complicating Bacterial Pneumonia": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Diseases_of_infancy_and_childhood_%281914%29_%2814769663224%29.jpg/960px-Diseases_of_infancy_and_childhood_%281914%29_%2814769663224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Diseases_of_infancy_and_childhood_(1914)_(14769663224).jpg",
+   "c": "Internet Archive Book Images · No restrictions"
+  },
+  "ht|3-Generation Family Pedigree Symbols": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/KE-Family_pedigree_01.png/960px-KE-Family_pedigree_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:KE-Family_pedigree_01.png",
+   "c": "Kuebi = Armin Kübelbeck · CC BY-SA 3.0"
+  },
+  "ckd|Renal Osteodystrophy / Rickets Wrist X-Ray": {
+   "u": "https://hkuelmed.hku.hk/wp-content/uploads/2014/11/renal_osteodystrophy_hands.jpg"
+  },
+  "ckd|Peritoneal Dialysis Cycle": {
+   "u": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj7xoc1tkuCIf_x-_GEq2GOVQNYtFECraS4j6geckOPrqACaVVaKh4rJ1h&s=10"
+  },
+  "nu|Breastfeeding Latch & Complementary Feeding Timeline": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/4_day_old_infant_with_SNS.jpg/960px-4_day_old_infant_with_SNS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:4_day_old_infant_with_SNS.jpg",
+   "c": "Loosethreads88 · CC BY-SA 4.0"
+  },
+  "vac|Infant IM Injection Site (Anterolateral Thigh)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Injection_Sites_Intramuscular_Thigh_Child.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Injection_Sites_Intramuscular_Thigh_Child.png",
+   "c": "BruceBlaus · CC BY-SA 4.0"
+  },
+  "vac|BCG Vaccine Scar (Left Deltoid)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bacillus_Calmette-Gu%C3%A9rin_scar.JPG/960px-Bacillus_Calmette-Gu%C3%A9rin_scar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Bacillus_Calmette-Gu%C3%A9rin_scar.JPG",
+   "c": "Gzzz · CC BY-SA 4.0"
+  },
+  "hk|Guthrie Newborn Heel-Prick Card": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Phenylketonuria_testing.jpg/960px-Phenylketonuria_testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Phenylketonuria_testing.jpg",
+   "c": "U.S. Air Force photo/Staff Sgt Eric T. Sheler · Public domain"
+  },
+  "hk|Developmental Dysplasia of the Hip (Ortolani/Barlow)": {
+   "u": "https://gpexams.com/wp-content/uploads/2024/02/Barlow-Ortolani-1024x650.jpg"
+  },
+  "imm|Delayed Umbilical Cord Separation (>1 mo) — LAD-1": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/P%C4%99pek.jpg/960px-P%C4%99pek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:P%C4%99pek.jpg",
+   "c": "Stagiryta · CC BY-SA 4.0"
+  },
+  "ana|Acute Urticaria & Angioedema in Anaphylaxis": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hives_urticaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Hives_urticaria.jpg",
+   "c": "Psixtras · CC0"
+  },
+  "fv|Capillary Refill Time (>2 s Sepsis Red Flag)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Assess_capillary_refill.jpg/960px-Assess_capillary_refill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Assess_capillary_refill.jpg",
+   "c": "Glynda Rees Doyle and Jodie Anita McCutcheon · CC BY 4.0"
+  },
+  "ge|Rotavirus Electron Micrograph": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Multiple_rotavirus_particles.jpg/960px-Multiple_rotavirus_particles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Multiple_rotavirus_particles.jpg",
+   "c": "Dr Graham Beards · CC BY 3.0"
+  },
+  "lym|Hodgkin vs. Non-Hodgkin Subtype Distribution": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hodgkin_lymphoma_cytology_large.jpg/960px-Hodgkin_lymphoma_cytology_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Hodgkin_lymphoma_cytology_large.jpg",
+   "c": "Nephron · CC BY-SA 3.0"
+  },
+  "lym|Endemic Burkitt Lymphoma (Jaw Swelling & EBV/Malaria)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/Malignant_Burkitt%E2%80%99s_lymphoma%2C_a_non-Hodgkin%E2%80%99s_lymphoma_%28NHL%29_064_lores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Malignant_Burkitt%E2%80%99s_lymphoma,_a_non-Hodgkin%E2%80%99s_lymphoma_(NHL)_064_lores.jpg",
+   "c": "Public domain"
+  },
+  "pub|Left Hand & Wrist Bone Age X-Ray (Greulich-Pyle)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/A_system_of_instruction_in_X-ray_methods_and_medical_uses_of_light%2C_hot-air%2C_vibration_and_high-frequency_currents_-_a_pictorial_system_of_teaching_by_clinical_instruction_plates_with_explanatory_text_%2814570284210%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:A_system_of_instruction_in_X-ray_methods_and_medical_uses_of_light,_hot-air,_vibration_and_high-frequency_currents_-_a_pictorial_system_of_teaching_by_clinical_instruction_plates_with_explanatory_text_(14570284210).jpg",
+   "c": "Internet Archive Book Images · No restrictions"
+  },
+  "pub|McCune-Albright Syndrome Café-au-Lait Macule": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mccune-albrightsyndrome1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Mccune-albrightsyndrome1.jpg",
+   "c": "see above · CC BY 2.0"
+  },
+  "dm|Diabetic Ketoacidosis (DKA) Biochemistry Pathway": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Diabetic_Ketoacidosis.png/960px-Diabetic_Ketoacidosis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Diabetic_Ketoacidosis.png",
+   "c": "Gblanchard16 · CC BY-SA 4.0"
+  },
+  "abdx|Cullen Sign & Grey Turner Sign": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hemorrhagic_pancreatitis_-_Grey_Turner%27s_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Hemorrhagic_pancreatitis_-_Grey_Turner%27s_sign.jpg",
+   "c": "Herbert L. Fred, MD and Hendrik A. van Dijk · CC BY 2.0"
+  },
+  "vom|Intussusception Ultrasound (Target Sign)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ultrasound_of_target_sign_in_intussusception_of_the_right_bowel.png/960px-Ultrasound_of_target_sign_in_intussusception_of_the_right_bowel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_target_sign_in_intussusception_of_the_right_bowel.png",
+   "c": "Cerevisae · CC BY-SA 4.0"
+  },
+  "abp|Intussusception Ultrasound (‘Coiled Spring’ / Target Sign)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Intussusception_on_ultrasound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Intussusception_on_ultrasound.jpg",
+   "c": "Frank Gaillard · CC BY-SA 3.0"
+  },
+  "malnu|Kwashiorkor (‘Flaky Paint’ Dermatosis & Edema)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kwashiorkor_dermatosis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Kwashiorkor_dermatosis.jpg",
+   "c": "Public domain"
+  },
+  "nx|Oculomotor Nerve (CN III) Palsy": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/5/55/Oculomotor_nerve_palsy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Oculomotor_nerve_palsy.png",
+   "c": "Wang Y, Wang XH, Tian MM, Xie CJ, Liu Y, Pan QQ, Lu YN · CC BY 4.0"
+  },
+  "nx|Central (UMN) vs. Peripheral (LMN) Facial Palsy": {
+   "u": "https://www.jems.com/wp-content/uploads/2014/05/1405JEMSmul-Fig2.jpg"
+  },
+  "nd|Infant Gross Motor Staircase (6–7 mo Sit → 12–15 mo Walk)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Infant_explores_colorful_toy_while_seated_in_a_high_chair%2C_showcasing_sensory_play_and_fine_motor_development.jpg/960px-Infant_explores_colorful_toy_while_seated_in_a_high_chair%2C_showcasing_sensory_play_and_fine_motor_development.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Infant_explores_colorful_toy_while_seated_in_a_high_chair,_showcasing_sensory_play_and_fine_motor_development.jpg",
+   "c": "Shixart1985 · CC BY 2.0"
+  },
+  "sz|Neonatal EEG Burst-Suppression / Seizure Pattern": {
+   "u": "https://www.researchgate.net/publication/237817132/figure/fig6/AS:1088966359031824@1636641220980/EEG-of-term-infant-with-glycine-encephalopathy-shows-burst-suppression-pattern-Pearl-2.jpg"
+  },
+  "pe|Infant Cranial Fontanelles (Anterior vs Posterior)": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fontanelles_Infant.png/960px-Fontanelles_Infant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Fontanelles_Infant.png",
+   "c": "BruceBlaus · CC BY-SA 4.0"
+  },
+  "pe|Infant Recumbent Length Measurement": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Young_baby_boy_%28JOKAMT2Se18-2%29.tif/lossy-page1-960px-Young_baby_boy_%28JOKAMT2Se18-2%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Young_baby_boy_(JOKAMT2Se18-2).tif",
+   "c": "Erkki Voutilainen · CC BY 4.0"
+  },
+  "ne|Cephalohematoma vs Caput Succedaneum": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Scalp_hematomas.jpg/960px-Scalp_hematomas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:Scalp_hematomas.jpg",
+   "c": "AMH Sheikh · CC BY-SA 3.0"
+  },
+  "bls|Infant Choking Back Blows & Chest Thrusts": {
+   "u": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBvz4AxhTigwFA6E86lEwhwvK1CoAqyLh0w7xihJDqg&s=10"
+  },
+  "bls|Pediatric AED Pad Placement (1–8 Years)": {
+   "u": "https://baysidecpr.com/wp-content/uploads/2026/09/anteroposterior-aed-placement-for-infant.webp"
+  },
+  "rdc|Croup ‘Steeple Sign’ (AP Neck Radiograph)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/1/12/Croup_steeple_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Croup_steeple_sign.jpg",
+   "c": "Frank Gaillard · CC BY-SA 3.0"
+  },
+  "rdc|Epiglottitis ‘Thumbprint Sign’ (Lateral Neck X-Ray)": {
+   "u": "https://introductiontoradiology.net/courses/rad/peds/chest_images/Epiglottitis%201.jpg"
+  },
+  "icard|Transthoracic Echocardiography (TTE) Four-Chamber View": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Apical_4_chamber_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Apical_4_chamber_view.png",
+   "c": "Patrick J. Lynch and C. Carl Jaffe · CC BY 2.5"
+  },
+  "cchd|Transposition of the Great Arteries (TGA) Anatomy": {
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/D-TGA.jpg/960px-D-TGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "d": "https://commons.wikimedia.org/wiki/File:D-TGA.jpg",
+   "c": "Brandi Catt · Attribution"
+  },
+  "cchd|Ebstein Anomaly (‘Himalayan P Waves’ & Box-Shaped Heart)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ebstein-sch%C3%A9ma.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Ebstein-sch%C3%A9ma.png",
+   "c": "Pezard · CC BY-SA 3.0"
+  },
+  "vasc|Henoch-Schönlein Purpura (Palpable Purpura)": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/d/de/Purpura_Schonlein_Henoch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Purpura_Schonlein_Henoch.JPG",
+   "c": "Mnokel at Arabic Wikipedia · Public domain"
+  },
+  "vasc|Kawasaki Disease Principal Criteria & Incomplete Algorithm": {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/96/Kawasaki_symptoms_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "d": "https://commons.wikimedia.org/wiki/File:Kawasaki_symptoms_B.jpg",
+   "c": "Kawasaki_symptoms.jpg: Dong Soo Kim derivative work: Natr (t · CC BY 2.0"
+  },
+  "vasc|ANCA-Associated Vasculitis: GPA vs. MPA vs. EGPA": {
+   "u": "https://s3.amazonaws.com/HMP/c360/imported/transfer/img_4db8c480e4ea9.jpg"
   }
+ }
 }

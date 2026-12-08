@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Peds Study Lab</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="css/style.css?v=8.3">
+<link rel="stylesheet" href="css/style.css?v=8.4">
 
 </head>
 <body>
@@ -81,6 +81,13 @@
 </div>
 
 
+
+<div id="lightbox" onclick="closeLightbox()">
+  <button class="lbx" onclick="closeLightbox()" aria-label="Close">✕</button>
+  <div class="lbwrap"><img id="lbImg" alt="" onclick="event.stopPropagation();this.closest('#lightbox').classList.toggle('zoom')"></div>
+  <div class="lbcap">Tap the picture to zoom in/out · tap outside or press Esc to close · <a id="lbSrc" href="#" target="_blank" rel="noopener" onclick="event.stopPropagation()" hidden>source &amp; license</a></div>
+</div>
+
 <div id="imgModal" class="modal-bg" onclick="if(event.target===this)closeImgModal()">
   <div class="modal" role="dialog" aria-modal="true" aria-label="Find a photo">
     <div class="modal-hd">
@@ -101,6 +108,6 @@
   </div>
 </div>
 <div id="ver" class="mu" style="text-align:center;font-size:.74rem;padding:12px 8px 24px">Loading…</div>
-<script src="js/loader.js?v=8.3"></script>
+<script src="js/loader.js?v=8.4"></script>
 </body>
 </html>

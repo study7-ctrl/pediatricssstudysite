@@ -33,6 +33,8 @@ Open `data/<id>.json`, click the pencil, change the text, commit.
 
 Every atlas card shows a **real photo** (from Wikimedia Commons) or a grey "No photo yet" box. No drawn or AI pictures.
 
+- Tap **✏️ Edit photos** at the top of the atlas to show the editing buttons (tap **Done editing** to hide them again).
+- Tap any picture to view it full size (tap it again to zoom).
 - Tap **🔎 Find a real photo** (or **🖼️ Change photo**) on a card, then tap the picture that matches.
 - Tap **✨ Auto-find photos for empty cards** to fill all empty cards in the current view. Check each one after revealing it, then tap **✓ Correct**.
 - Your choices are saved on your device. To keep them for good (and on every device), tap **⬇️ Save my photo list**, then upload the downloaded `images.json` into the `data` folder on GitHub (it replaces the old one).

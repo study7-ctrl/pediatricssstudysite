@@ -67,7 +67,7 @@ th,td{border:1px solid var(--bd);padding:8px 11px;text-align:left;vertical-align
 th{background:var(--tl);font-weight:800}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .u{background:var(--cd);border:1.5px solid var(--bd);border-radius:18px;padding:14px;text-align:center;display:flex;flex-direction:column;align-items:center}
-.u img{width:100%;height:195px;object-fit:cover;border-radius:12px;margin-bottom:8px;background:var(--tl);border:1px solid var(--bd)}
+.u img{width:100%;height:230px;object-fit:contain;cursor:zoom-in;border-radius:12px;margin-bottom:8px;background:var(--tl);border:1px solid var(--bd)}
 .u .offline-ph{width:100%;height:110px;border-radius:12px;margin-bottom:8px;background:var(--tl);border:1.5px dashed var(--bd);display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:.86rem;font-weight:600;padding:10px}
 .u .card-badge{display:inline-block;background:var(--tl);color:var(--ac);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.03em}
 .u .prompt-box{background:var(--tl);border:1px solid var(--bd);border-radius:12px;padding:8px 11px;margin:6px 0;font-size:.88rem;text-align:left;width:100%;line-height:1.45}
@@ -148,3 +148,13 @@ button.on .l-done{color:#b7f7cf}
 .imgres .ires img{width:100%;height:100px;object-fit:cover;border-radius:8px}
 .imgres .ires small{font-size:.68rem;text-align:center}
 .imgres .ires:hover{border-color:var(--ac)}
+
+#lightbox{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);flex-direction:column;align-items:center;justify-content:center;padding:12px}
+#lightbox.open{display:flex}
+#lightbox .lbwrap{flex:1;width:100%;overflow:auto;display:flex;align-items:center;justify-content:center;-webkit-overflow-scrolling:touch}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;border-radius:6px;background:#111}
+#lightbox.zoom .lbwrap{align-items:flex-start;justify-content:flex-start}
+#lightbox.zoom img{max-width:none;max-height:none;width:220%;cursor:zoom-out}
+#lightbox .lbx{position:absolute;top:10px;right:12px;z-index:2;background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;font-size:1rem;cursor:pointer}
+#lightbox .lbcap{color:#ddd;font-size:.8rem;padding:8px 6px 2px;text-align:center}
+#lightbox .lbcap a{color:#9cf}

@@ -390,8 +390,9 @@ function imgInfo(l,a){
   if(!d&&m) d="https://commons.wikimedia.org/wiki/File:"+m[1];
   return {k,u:o.u,d,c:o.c||"",auto:!!o.auto,mine:!!mine};
 }
-const noPic=(why)=>`<div class="nopic">🖼️ ${why||"No photo yet"}<br><button class="lk" onclick="atlasFind(this)">🔎 Find a real photo</button></div>`;
-const srcLine=I=>I.u?`<div class="src">📷 ${I.d?`<a href="${escA(I.d)}" target="_blank" rel="noopener">source &amp; license</a>`:"source unknown"}${I.c?" · "+escA(I.c):""}${I.auto?` · <b>auto-picked — check it matches</b> <button class="lk" onclick="imgConfirm(this)">✓ Correct</button>`:""}</div>`:"";
+const noPic=(why)=>`<div class="nopic">🖼️ ${why||"No photo yet"}${S.edit?`<br><button class="lk" onclick="atlasFind(this)">🔎 Find a real photo</button>`:""}</div>`;
+const fullUrl=u=>String(u).replace(/([?&]width=)\d+/,"$11600");
+const srcLine=I=>I.u?`<div class="src">📷 ${I.d?`<a href="${escA(I.d)}" target="_blank" rel="noopener">source &amp; license</a>`:"source unknown"}${I.c?" · "+escA(I.c):""}${I.auto?` · <b>auto-picked — check it matches</b>${S.edit?` <button class="lk" onclick="imgConfirm(this)">✓ Correct</button>`:""}`:""}</div>`:"";
 V.atlas=()=>{
   const cards=LS().map(l=>{
     if(!l.at||!l.at.length) return "";
@@ -399,18 +400,30 @@ V.atlas=()=>{
       const [n,f,,pr]=a,q=a[4]||atlasQuery(n),I=imgInfo(l,a);
       return `
       <div class="u" data-k="${escA(I.k)}" data-q="${escA(q)}">
-        <div class="aw">${I.u?`<img src="${escA(I.u)}" alt="Clinical Case ${i+1}" loading="lazy" referrerpolicy="no-referrer" onerror="atlasBroken(this)">`:noPic()}</div>
+        <div class="aw">${I.u?`<img src="${escA(I.u)}" data-full="${escA(fullUrl(I.u))}" data-src="${escA(I.d||"")}" alt="Clinical Case ${i+1} (tap to enlarge)" title="Tap to view full picture" loading="lazy" referrerpolicy="no-referrer" onclick="openLightbox(this)" onerror="atlasBroken(this)">`:noPic()}</div>
         <b class="unk-title" style="font-size:1.02rem;color:var(--ac)">Unknown #${i+1}</b>
         ${pr?`<div class="prompt-box"><b>🔍 Prompt:</b> ${pr}</div>`:""}
         <button onclick='revealAtlas(this,${JSON.stringify(n)})'>I’ve named it · reveal</button>
         <div class="rev" hidden>${f}${srcLine(I)}</div>
-        <button class="lk" onclick="atlasFind(this)">🖼️ Change photo</button>
+        ${S.edit?`<button class="lk" onclick="atlasFind(this)">🖼️ Change photo</button>`:""}
       </div>`;}).join("")+`</div>`;
   }).join("");
-  const bar=`<div class="atlasbar"><button class="lk" onclick="atlasAutoFill()">✨ Auto-find photos for empty cards</button><button class="lk" onclick="exportImages()">⬇️ Save my photo list</button><span id="atlasStatus" class="mu">${escA(ATLAS_MSG)}</span></div>`;
+  const bar=`<div class="atlasbar"><button class="lk" onclick="toggleEdit()">${S.edit?"✔ Done editing photos":"✏️ Edit photos"}</button>${S.edit?`<button class="lk" onclick="atlasAutoFill()">✨ Auto-find photos for empty cards</button><button class="lk" onclick="exportImages()">⬇️ Save my photo list</button>`:""}<span id="atlasStatus" class="mu">${escA(ATLAS_MSG)}</span></div>`;
   ATLAS_MSG="";
   return `<p class="mu">Inspect the clinical image and read the prompt to identify the finding, then tap reveal to replace <b>Unknown</b> with the clinical pearl's name.</p>`+(cards?bar:"")+(cards||`<p class="mu">No image atlas cards for this lesson yet.</p>`);
 };
+function toggleEdit(){S.edit=!S.edit;save();render();}
+/* ----- full-size picture viewer ----- */
+function openLightbox(img){
+  const card=img.closest(".u"),rev=card&&card.querySelector(".rev"),lb=$("#lightbox"),li=$("#lbImg");
+  li.src=img.dataset.full||img.src;
+  lb.classList.remove("zoom");
+  const link=$("#lbSrc"),src=img.dataset.src;
+  if(src&&rev&&!rev.hidden){link.href=src;link.hidden=false;}else{link.hidden=true;}  /* file name is hidden until you reveal the answer */
+  lb.classList.add("open");
+}
+function closeLightbox(){$("#lightbox").classList.remove("open");$("#lbImg").removeAttribute("src");}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#lightbox")&&$("#lightbox").classList.contains("open"))closeLightbox();});
 function atlasBroken(img){
   const w=img.closest(".aw"); if(w) w.innerHTML=noPic("This photo link is broken");
 }
