@@ -120,8 +120,102 @@ function clearCustomLectures(){
 
 let askReset=false,saveTimer=null,cloudTimer=null;
 const hasGAS=()=>typeof window!=="undefined"&&window.google&&google.script&&google.script.run;
-const urlSyncId=(()=>{try{return new URLSearchParams(location.search).get("sync")||"";}catch(e){return "";}})();
-if(urlSyncId&&!S.syncId) S.syncId=urlSyncId;
+delete S.syncId;   /* the old "Sync Link" never worked and is gone */
+
+/* ---------- CLOUD SYNC via a private GitHub Gist (your own GitHub account) ---------- */
+var GH_MSG="";
+var GH_FILE="peds-study-lab-progress.json";
+function ghTok(){try{return localStorage.getItem("pl_gh_token")||"";}catch(e){return "";}}
+function ghId(){try{return localStorage.getItem("pl_gh_gist")||"";}catch(e){return "";}}
+function ghOn(){return !!(ghTok()&&ghId());}
+function ghSet(k,v){try{if(v)localStorage.setItem(k,v);else localStorage.removeItem(k);}catch(e){}}
+async function ghApi(path,opt){
+  opt=opt||{};
+  let r;
+  try{
+    r=await fetch("https://api.github.com"+path,{method:opt.method||"GET",body:opt.body,cache:"no-store",
+      headers:Object.assign({Accept:"application/vnd.github+json",Authorization:"Bearer "+ghTok()},opt.headers||{})});
+  }catch(err){throw new Error("Couldn't reach GitHub. Check your internet connection and try again.");}
+  if(r.status===401){const e=new Error("GitHub did not accept this token (it may be mistyped or expired).");e.auth=true;throw e;}
+  if(r.status===403||r.status===404){const e=new Error("GitHub refused the request (error "+r.status+"). Make sure the token has the “gist” box ticked.");throw e;}
+  if(!r.ok) throw new Error("GitHub error "+r.status);
+  return r.json();
+}
+async function ghReadGist(id){
+  const g=await ghApi("/gists/"+id);
+  const f=g.files&&g.files[GH_FILE];
+  if(!f) return null;
+  if(f.truncated&&f.raw_url){const r=await fetch(f.raw_url,{cache:"no-store"});return r.ok?r.text():null;}
+  return f.content;
+}
+async function ghFindGist(){
+  for(let p=1;p<=5;p++){
+    const list=await ghApi("/gists?per_page=100&page="+p);
+    const hit=list.find(g=>g.files&&g.files[GH_FILE]);
+    if(hit) return hit.id;
+    if(list.length<100) break;
+  }
+  return "";
+}
+async function ghCreate(raw){
+  const g=await ghApi("/gists",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({description:"Peds Study Lab progress (private backup)",public:false,files:{[GH_FILE]:{content:raw}}})});
+  return g.id;
+}
+async function ghPush(){
+  if(!ghOn()) return;
+  await ghApi("/gists/"+ghId(),{method:"PATCH",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({files:{[GH_FILE]:{content:JSON.stringify(S)}}})});
+}
+/* newest copy wins: load the cloud copy if it is newer, otherwise upload ours */
+async function ghPull(){
+  if(!ghOn()) return;
+  const raw=await ghReadGist(ghId());
+  let rts=0;
+  if(raw){try{rts=JSON.parse(raw).ts||0;}catch(e){}mergeRemote(raw);}
+  if((S.ts||0)>rts) await ghPush();
+}
+function ghFail(e){
+  if(e&&e.auth){ghSet("pl_gh_token","");ghSet("pl_gh_gist","");}
+  GH_MSG="⚠️ "+((e&&e.message)||"Could not reach GitHub")+" Your progress is still saved on this device.";
+  updateSyncUI();
+}
+async function ghConnect(){
+  const st=$("#syncStatusTxt"),tok=($("#ghToken").value||"").trim();
+  if(!/^\S{20,}$/.test(tok)){GH_MSG="";st.textContent="Please paste the whole token you copied from GitHub (it starts with ghp_).";return;}
+  st.textContent="Connecting to GitHub…";
+  ghSet("pl_gh_token",tok);ghSet("pl_gh_gist","");
+  try{
+    await ghApi("/user");
+    let id=await ghFindGist();
+    if(id){ghSet("pl_gh_gist",id);await ghPull();}
+    else{id=await ghCreate(JSON.stringify(S));ghSet("pl_gh_gist",id);}
+    $("#ghToken").value="";GH_MSG="";
+    flashSaved("Cloud connected ☁️");
+  }catch(e){ghSet("pl_gh_token","");ghSet("pl_gh_gist","");GH_MSG="⚠️ Could not connect: "+e.message;}
+  updateSyncUI();
+}
+async function ghSyncNow(){
+  const st=$("#syncStatusTxt");st.textContent="Syncing…";
+  try{await ghPull();GH_MSG="";flashSaved("Cloud synced ☁️");}catch(e){ghFail(e);return;}
+  updateSyncUI();
+}
+function ghDisconnect(){
+  ghSet("pl_gh_token","");ghSet("pl_gh_gist","");GH_MSG="Disconnected from this device. Your cloud copy is still in your GitHub account.";
+  updateSyncUI();
+}
+function updateSyncUI(){
+  const st=$("#syncStatusTxt"),setup=$("#ghSetup"),act=$("#ghActive");
+  if(!st) return;
+  if(ghOn()){
+    st.textContent=GH_MSG||"✅ Connected. Your progress saves to a private Gist in your GitHub account automatically.";
+    setup.style.display="none";act.style.display="flex";
+  }else{
+    st.textContent=GH_MSG||"Not connected yet. Follow the 3 steps below (one time per device).";
+    setup.style.display="block";act.style.display="none";
+  }
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&ghOn()) ghPull().catch(ghFail);});
 
 function applyTheme(){
   if(S.theme) document.documentElement.setAttribute("data-theme",S.theme);
@@ -149,15 +243,11 @@ const save=()=>{
   const raw=JSON.stringify(S);
   try{localStorage.setItem("pl2",raw);}catch(e){}
   flashSaved("Saved ✓");
-  if(S.syncId){
+  if(ghOn()){
     clearTimeout(cloudTimer);
     cloudTimer=setTimeout(()=>{
-      fetch("https://api.npoint.io/"+encodeURIComponent(S.syncId),{
-        method:"POST",
-        headers:{"Content-Type":"application/json"},
-        body:raw
-      }).then(r=>{if(r.ok)flashSaved("Cloud Synced ☁️");}).catch(()=>{});
-    },600);
+      ghPush().then(()=>{GH_MSG="";flashSaved("Cloud Synced ☁️");}).catch(ghFail);
+    },2000);
   }else if(hasGAS()){
     clearTimeout(cloudTimer);
     cloudTimer=setTimeout(()=>{
@@ -187,66 +277,6 @@ if(S.sub==="inf") S.sub="endo";
       flashSaved("Cloud Loaded ☁️");
     }
   }catch(e){}
-}
-
-function getSyncLink(){
-  const u=new URL(location.href);
-  u.searchParams.set("sync",S.syncId);
-  return u.toString();
-}
-
-function updateSyncUI(){
-  const st=$("#syncStatusTxt"),box=$("#syncUrlBox"),cpBtn=$("#copySyncUrlBtn"),crBtn=$("#createSyncBtn");
-  if(!st) return;
-  if(S.syncId){
-    st.textContent="✅ Active! Bookmark or open this exact URL on your other device to stay synced:";
-    box.style.display="block";
-    box.value=getSyncLink();
-    cpBtn.style.display="inline-block";
-    crBtn.textContent="🔄 Sync Now";
-  }else{
-    st.textContent="Not connected yet. Create a Sync Link on one device, then open that link on your other device.";
-    box.style.display="none";
-    cpBtn.style.display="none";
-    crBtn.textContent="✨ Create Sync Link";
-  }
-}
-
-function createCloudSync(){
-  const st=$("#syncStatusTxt");
-  if(S.syncId){
-    st.textContent="Syncing...";
-    fetch("https://api.npoint.io/"+encodeURIComponent(S.syncId))
-      .then(r=>r.ok?r.json():null)
-      .then(data=>{if(data)mergeRemote(data);save();updateSyncUI();})
-      .catch(()=>{st.textContent="⚠️ Offline right now — saved locally.";});
-    return;
-  }
-  st.textContent="Creating your private Sync Link...";
-  S.ts=Date.now();
-  fetch("https://api.npoint.io",{
-    method:"POST",
-    headers:{"Content-Type":"application/json"},
-    body:JSON.stringify(S)
-  })
-    .then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
-    .then(res=>{
-      const id=(res&&res.id||"").trim();
-      if(!id) throw new Error("No ID");
-      S.syncId=id;
-      try{history.replaceState(null,"",getSyncLink());}catch(e){}
-      save();
-      updateSyncUI();
-    }).catch(()=>{
-      st.textContent="⚠️ Preview sandbox blocks external network calls — drag-and-drop this file onto app.netlify.com/drop first, then click Create Sync Link there!";
-    });
-}
-
-function copySyncUrl(){
-  const box=$("#syncUrlBox");box.select();
-  try{document.execCommand("copy");}catch(e){}
-  const b=$("#copySyncUrlBtn");
-  b.textContent="✅ Copied URL!";setTimeout(()=>b.textContent="📋 Copy Sync URL",1500);
 }
 
 function openBackup(){
@@ -747,11 +777,8 @@ function render(){
 }
 
 render();
-if(S.syncId){
-  fetch("https://api.npoint.io/"+encodeURIComponent(S.syncId))
-    .then(r=>r.ok?r.json():null)
-    .then(data=>{if(data)mergeRemote(data);})
-    .catch(()=>{});
+if(ghOn()){
+  ghPull().catch(()=>{});
 }else if(hasGAS()){
   google.script.run.withSuccessHandler(mergeRemote).loadProgress();
 }

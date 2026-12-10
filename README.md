@@ -39,3 +39,7 @@ Every atlas card shows a **real photo** (from Wikimedia Commons) or a grey "No p
 - Tap **✨ Auto-find photos for empty cards** to fill all empty cards in the current view. Check each one after revealing it, then tap **✓ Correct**.
 - Your choices are saved on your device. To keep them for good (and on every device), tap **⬇️ Save my photo list**, then upload the downloaded `images.json` into the `data` folder on GitHub (it replaces the old one).
 - You can also drag `images.json` onto the site to restore a saved photo list.
+
+## Cloud sync (phone <-> laptop)
+
+Open **Save / Restore** and follow the 3 steps under **Cloud Sync**. It stores your progress in a *secret Gist* in your own GitHub account, using a token that can only touch Gists. Do the 3 steps once on each device. After that it syncs by itself.

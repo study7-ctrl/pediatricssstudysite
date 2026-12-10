@@ -5,7 +5,7 @@
    You normally never need to edit this file.
    ============================================================ */
 
-const VERSION="8.4";
+const VERSION="8.5";
 /* Containers the app expects. The loader fills them. */
 const SUBJ={},DOCS={},NB={},NB_BY_SUBJ={};
 const L=[],Q=[],W=[],NOTES={},IMGMAP={};

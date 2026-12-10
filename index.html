@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Peds Study Lab</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="css/style.css?v=8.4">
+<link rel="stylesheet" href="css/style.css?v=8.5">
 
 </head>
 <body>
@@ -33,15 +33,26 @@
       <h3>💾 Save / Restore Progress</h3>
       <button class="mode-btn" onclick="closeBackup()">✕ Close</button>
     </div>
-    <p class="mu" style="margin:0 0 10px;font-size:.88rem">Your progress saves automatically in this browser. Connect a Sync Link below to sync live between your phone and laptop on any host (Netlify, GitHub Pages, etc.).</p>
+    <p class="mu" style="margin:0 0 10px;font-size:.88rem">Your progress saves automatically in this browser. Connect Cloud Sync below to keep your phone and laptop in step.</p>
     <div class="cd" style="background:var(--tl)">
-      <b>☁️ Cross-Device Auto-Sync (Phone ↔ Laptop)</b>
-      <p class="mu" style="margin:4px 0 8px;font-size:.84rem" id="syncStatusTxt">Not connected yet. Create a Sync Link on one device, then open that link on your other device.</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-        <button class="on" id="createSyncBtn" onclick="createCloudSync()">✨ Create Sync Link</button>
-        <button id="copySyncUrlBtn" style="display:none" onclick="copySyncUrl()">📋 Copy Sync URL</button>
+      <b>☁️ Cloud Sync (Phone ↔ Laptop)</b>
+      <p class="mu" style="margin:4px 0 8px;font-size:.84rem" id="syncStatusTxt">Not connected yet.</p>
+      <div id="ghSetup">
+        <ol style="margin:0 0 8px 18px;padding:0;font-size:.84rem;line-height:1.55">
+          <li><a href="https://github.com/settings/tokens/new?scopes=gist&description=Peds%20Study%20Lab%20sync" target="_blank" rel="noopener"><b>Tap here to make a token</b></a> (log in to GitHub if asked). On that page the <b>gist</b> box is already ticked. Set <b>Expiration</b> to <b>No expiration</b>, scroll down and click <b>Generate token</b>.</li>
+          <li>Copy the long code it shows you (starts with <code>ghp_</code>).</li>
+          <li>Paste it here and tap Connect. Do the same on your other device.</li>
+        </ol>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <input id="ghToken" type="password" placeholder="Paste token here (ghp_…)" autocomplete="off" style="flex:1;min-width:180px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--bd);background:var(--cd);color:var(--fg)">
+          <button class="on" onclick="ghConnect()">🔗 Connect</button>
+        </div>
+        <p class="mu" style="margin:6px 0 0;font-size:.76rem">Your progress is stored in a <b>secret Gist in your own GitHub account</b>. The token is kept only in this browser and can touch Gists only, not your repositories. If this device already has progress, the most recently changed copy wins.</p>
       </div>
-      <input id="syncUrlBox" readonly style="display:none;width:100%;margin-top:8px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--bd);background:var(--cd);color:var(--fg);font:12px monospace">
+      <div id="ghActive" style="display:none;gap:8px;flex-wrap:wrap;align-items:center">
+        <button class="on" onclick="ghSyncNow()">🔄 Sync now</button>
+        <button onclick="ghDisconnect()">Disconnect this device</button>
+      </div>
     </div>
     <div class="cd">
       <b>1. Copy your Save Code</b>
@@ -108,6 +119,6 @@
   </div>
 </div>
 <div id="ver" class="mu" style="text-align:center;font-size:.74rem;padding:12px 8px 24px">Loading…</div>
-<script src="js/loader.js?v=8.4"></script>
+<script src="js/loader.js?v=8.5"></script>
 </body>
 </html>
