@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "leu",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 6,
+    "sn": "Leukemia in Childhood",
+    "c": "#c62828",
+    "n": "Leukemia in Childhood (ALL, AML & CML)",
+    "see": [
+      [
+        "lym",
+        "Lymphomas"
+      ],
+      [
+        "ane",
+        "Childhood Anemias"
+      ]
+    ],
+    "kn": [
+      [
+        "30% / 4:100k",
+        "Incidence",
+        "peak 2–5 y (~10/yr N. Cyprus)"
+      ],
+      [
+        "97% / 3%",
+        "Acute vs Chronic",
+        "ALL 75% (B 80%, T 20%), AML 25%"
+      ],
+      [
+        "≥25% blasts",
+        "BM diagnosis",
+        "normal marrow blasts <5%"
+      ],
+      [
+        "t(12;21) / >50 chr",
+        "Favorable ALL",
+        "DNA index >1.16 (~90% 5-yr EFS)"
+      ],
+      [
+        "t(9;22) / t(4;11)",
+        "Very high-risk ALL",
+        "infants <1 y or >10 y, WBC ≥50k"
+      ],
+      [
+        "~3 years",
+        "ALL treatment",
+        "induction 1 mo, consol. 6–9 mo, maint. 2.5 y"
+      ]
+    ],
+    "o": "Recognize childhood leukemia epidemiology, acute vs. chronic distribution, bone-marrow failure and extramedullary signs, ≥25% blast bone-marrow diagnosis, ALL immunophenotypes/cytogenetics/risk/treatment (~3 yr), and AML/APL (ATRA) & HSCT indications.",
+    "a": "Analogy: malignant blasts crowd out the bone marrow’s normal factories—causing pallor/fatigue (anemia), fever/infections (neutropenia), and bleeding/petechiae (thrombocytopenia)—while spilling into nodes, liver/spleen, mediastinum (T-ALL), orbits/chloromas, CNS, or testes.",
+    "one": [
+      "*Leukemia accounts for ~30% of childhood hematologic malignancies (incidence ~4:100,000/yr; ~10 new cases/yr expected in North Cyprus), peaking at 2–5 years of age",
+      "*Distribution: ~97% acute (ALL ~75% [B-ALL ~80%, T-ALL ~20%]; AML ~25%) vs ~3% chronic (CML)",
+      "*Bone marrow failure signs: anemia (fatigue, pallor, tachycardia), neutropenia (fever, infections), thrombocytopenia (nose/gum bleeding, petechiae, purpura, ecchymosis); extramedullary infiltration = LAP, HSM, bone pain/arthralgia, orbito-ocular granulocytic sarcoma (exophthalmos), gingival hyperplasia, mediastinal mass (especially T-ALL), CNS or testicular involvement",
+      "*CBC & lab clues: anemia (~85%), thrombocytopenia (~75%), leukocytosis (~50%), elevated LDH, tumor lysis labs (↑uric acid, BUN, Cr, K), abnormal PT/APTT; Bone marrow aspiration is diagnostic with ≥25% blasts (normal <5%)",
+      "*Histochemistry & immunophenotyping: ALL is MPO−, Sudan Black−, PAS+; AML is MPO+, Sudan Black+, NSE+ (with Auer rods/nucleoli); B-ALL subtypes = Early pre-B (~70%, cIg−, sIg−; good prognosis), Pre-B (~28%, cIg+, sIg−), Mature B (~2%, cIg+, sIg+, Burkitt-like/EBV-linked)",
+      "*Predisposing factors: environmental (radiation, benzene, prior chemotherapy such as VP-16, cyclophosphamide, nitrogen mustard, melphalan) and genetic (Down syndrome, Fanconi anemia, Bloom syndrome, Noonan syndrome, neurofibromatosis, ataxia-telangiectasia)",
+      "*ALL cytogenetics & risk: favorable = age 1–9 y, WBC <50,000, hyperdiploidy (>50 chromosomes, DNA index >1.16 → ~90% 5-yr EFS), trisomy 4 & 10, t(12;21) [TEL-AML1]; high/very-high risk = age <1 y (infant leukemia) or >10 y, WBC ≥50,000, hypodiploidy (<45 chromosomes), CNS/testicular involvement, poor treatment response, t(1;19), t(9;22) [BCR-ABL], t(4;11) [MLL]",
+      "*ALL vs AML therapy & late effects: ALL treatment spans ~3 years (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr, plus CNS prophylaxis/treatment throughout; HSCT in first CR for t(9;22), t(4;11), or relapse); AML uses intense shorter chemotherapy (anthracyclines, Ara-C, VP-16; all-trans-retinoic acid [ATRA] in M3 APL; HSCT except low-risk such as Down syndrome, t(8;21), inv(16), t(15;17)); late effects = secondary malignancies (VP-16, CYC, cranial RT), cardiomyopathy (anthracyclines), neuroendocrine dysfunction (MTX, CYC, RT); supportive care includes TMP-SMX PCP prophylaxis"
+    ],
+    "tr": [
+      "Tempting wrong answer: confusing ALL and AML cytochemical stains or treating M3 acute promyelocytic leukemia without all-trans-retinoic acid (ATRA). ALL is MPO-negative and PAS-positive, whereas AML is MPO-positive (Auer rods), and M3 APL uses all-trans-retinoic acid (ATRA).",
+      "Look-alike: t(12;21) and hyperdiploidy (>50 chromosomes) are favorable prognostic markers in childhood ALL, whereas t(9;22), t(4;11), hypodiploidy (<45 chromosomes), and infant (<1 y) or >10 y age carry poor/high-risk prognosis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What bone marrow blast percentage confirms acute leukemia, and how do ALL and AML differ on MPO/PAS staining?",
+        "≥25% blasts on bone marrow aspiration (normal <5%); ALL is MPO−/PAS+, whereas AML is MPO+/Sudan Black+"
+      ],
+      [
+        "What is the typical duration of childhood ALL therapy, and what special agent is used in AML-M3 (APL)?",
+        "ALL therapy takes ~3 years (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr + CNS prophylaxis); AML-M3 (APL) uses all-trans-retinoic acid (ATRA)"
+      ]
+    ],
+    "at": [
+      [
+        "Acute Leukemia Blasts & Auer Rods",
+        "Bone marrow aspiration showing ≥25% blasts confirms acute leukemia; Auer rods and MPO positivity point to myeloid blasts (AML).",
+        "",
+        "Child with pallor, petechiae, fever, and bone marrow aspirate showing 65% blasts with Auer rods and MPO (+). Name the diagnosis & cytochemical/target therapy for M3 APL.",
+        "acute myeloid leukemia auer rods"
+      ],
+      [
+        "Mediastinal Mass / T-ALL & Extramedullary Infiltration",
+        "Anterior mediastinal mass is classically associated with T-cell ALL/LBL; orbito-ocular granulocytic sarcoma (chloroma) and gingival hyperplasia can also occur.",
+        "",
+        "Adolescent with T-ALL and a large anterior mediastinal mass or a child with proptosis/periorbital mass. Name the associated ALL subtype & high-risk features.",
+        "mediastinal mass leukemia chest xray"
+      ]
+    ],
+    "mc": [
+      [
+        "Risk Stratification & Therapy in Childhood Acute Leukemia",
+        [
+          "Confirm diagnosis with bone marrow aspiration (≥25% blasts) + immunophenotyping, cytogenetics & MRD/treatment response",
+          "Sort ALL risk: favorable (age 1–9 y, WBC <50k, >50 chromosomes/trisomy 4 & 10, t(12;21)) vs high/very-high risk (<1 y or >10 y, WBC ≥50k, <45 chromosomes, CNS+, t(9;22), t(4;11))",
+          "Deliver ~3-year ALL therapy (induction, consolidation, maintenance + CNS prophylaxis) or intensive AML chemotherapy (anthracyclines, Ara-C, VP-16; ATRA in M3) + HSCT when indicated",
+          "Maintain PCP prophylaxis (TMP-SMX) and monitor late effects (anthracycline cardiotoxicity, secondary malignancies, neuroendocrine dysfunction)"
+        ],
+        1,
+        "Cytogenetics, age, initial WBC, and early treatment response govern risk-adapted therapy and HSCT referral."
+      ]
+    ],
+    "cd": [
+      [
+        "Childhood leukemia incidence, peak age & North Cyprus estimate?",
+        "~4:100,000/yr, ~30% of hematologic malignancies, peak 2–5 y; ~10 new cases/yr in North Cyprus"
+      ],
+      [
+        "Acute vs chronic leukemia share and ALL vs AML split?",
+        "~97% acute (ALL ~75% [80% B-ALL, 20% T-ALL]; AML ~25%) vs ~3% chronic (CML)"
+      ],
+      [
+        "Diagnostic bone marrow blast threshold?",
+        "≥25% blasts on bone marrow aspiration (normal <5%)"
+      ],
+      [
+        "Histochemical stain contrast between ALL and AML?",
+        "ALL: MPO−, Sudan Black−, PAS+; AML: MPO+, Sudan Black+, NSE+"
+      ],
+      [
+        "Favorable vs very-high-risk translocations in ALL?",
+        "Favorable: t(12;21) and hyperdiploidy (>50 chromosomes); Very high risk: t(9;22) and t(4;11)"
+      ],
+      [
+        "Duration of childhood ALL chemotherapy?",
+        "Approximately 3 years (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr + CNS prophylaxis)"
+      ],
+      [
+        "Specific therapy for AML-M3 (APL)?",
+        "All-trans-retinoic acid (ATRA)"
+      ],
+      [
+        "Key late effects of leukemia treatment?",
+        "Secondary malignancies (VP-16, CYC, cranial RT), cardiomyopathy (anthracyclines), neuroendocrine dysfunction"
+      ]
+    ],
+    "rp": [
+      "Dr. Neşe's slides stress: ~30% of hematologic malignancies (peak 2–5 y), ≥25% blasts on BM aspiration, ALL ~3-yr treatment + CNS prophylaxis, cytogenetic risk (t(12;21) & >50 chr favorable; t(9;22) & t(4;11) very high risk), and ATRA in M3 APL.",
+      "≥25% blasts · B-ALL vs T-ALL · t(12;21) vs t(9;22)/t(4;11) · ~3 yr ALL Rx · ATRA in M3",
+      "🧠 Invented: 25% Blasts = Diagnosis; 12;21 = Good, 9;22 & 4;11 = High-Risk/HSCT."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Leukemia in Childhood — Dr. Neşe Akcan Özlük (NEU Pediatric Hematology Unit)\n1. Epidemiology, Types & Clinical Presentation\n• Accounts for ~30% of hematologic malignancies in childhood (incidence ~4:100,000/yr; ~10 new cases/yr in North Cyprus; peak age 2–5 years).\n• ~97% acute (ALL ~75% [80% B-ALL, 20% T-ALL]; AML ~25%) vs ~3% chronic (CML).\n• Marrow failure signs: anemia (pallor, fatigue, tachycardia), neutropenia (fever, infections), thrombocytopenia (petechiae, purpura, ecchymosis, epistaxis/gum bleeding); extramedullary infiltration = LAP, HSM, bone pain, orbito-ocular granulocytic sarcoma, gingival hyperplasia, mediastinal mass (T-ALL), CNS/testicular involvement.\n\n2. Diagnosis, Cytogenetics & Risk Factors\n• Bone marrow aspiration with ≥25% blasts is required for diagnosis (normal <5%); evaluate CBC, LDH, tumor lysis labs (uric acid, BUN, Cr, K), PT/APTT, histochemistry (ALL: MPO−, PAS+; AML: MPO+, Sudan Black+, NSE+), immunophenotyping (Early pre-B ~70% good prognosis, Pre-B ~28%, Mature B ~2% Burkitt-like), and cytogenetics.\n• Risk/predisposing factors: radiation, benzene, prior chemotherapy (VP-16, cyclophosphamide, nitrogen mustard, melphalan), Down syndrome, Fanconi anemia, Bloom, Noonan, NF, ataxia-telangiectasia.\n• ALL cytogenetics: favorable = hyperdiploidy (>50 chromosomes, DNA index >1.16), trisomy 4 & 10, t(12;21); high/very-high risk = <1 y or >10 y, WBC ≥50,000, hypodiploidy (<45 chromosomes), CNS/testicular disease, poor response, t(1;19), t(9;22), t(4;11).\n\n3. Treatment, Supportive Care & Late Effects\n• ALL treatment takes ~3 years (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr, plus CNS prophylaxis/treatment throughout; HSCT in first CR for t(9;22), t(4;11), or relapse).\n• AML uses shorter intensive chemotherapy (anthracyclines, Ara-C, VP-16; all-trans-retinoic acid [ATRA] in M3 APL; HSCT except low-risk such as Down syndrome, t(8;21), inv(16), t(15;17)).\n• Supportive care includes TMP-SMX PCP prophylaxis; late effects include secondary malignancies, anthracycline cardiomyopathy, and neuroendocrine dysfunction."
+  },
+  "questions": [
+    {
+      "id": "leu_m1",
+      "l": "leu",
+      "v": "What bone marrow blast threshold is required to diagnose acute leukemia, and what is the normal blast percentage in bone marrow?",
+      "o": [
+        "≥25% blasts for diagnosis (normal bone marrow blasts <5%)",
+        "≥2% blasts for diagnosis (normal bone marrow blasts 15–20%)",
+        "≥60% blasts for diagnosis (normal bone marrow blasts 10%)",
+        "Any blast >0% (normal bone marrow blasts 0%)",
+        "≥50% blasts only after 6 months of fever"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: bone marrow aspiration showing ≥25% blasts establishes acute leukemia, whereas normal bone marrow has <5% blasts.",
+        "Incorrect: normal marrow has <5% blasts and acute leukemia requires ≥25% blasts.",
+        "Incorrect: diagnostic threshold is ≥25% blasts.",
+        "Incorrect: normal marrow has <5% blasts.",
+        "Incorrect: diagnostic threshold is ≥25% blasts."
+      ],
+      "g": "Acute leukemia bone marrow blast threshold",
+      "one": "Acute leukemia: ≥25% blasts on bone marrow aspiration (normal <5%).",
+      "src": "mat"
+    },
+    {
+      "id": "leu_m2",
+      "l": "leu",
+      "v": "Which cytogenetic findings in childhood ALL are associated with favorable prognosis vs. very high risk?",
+      "o": [
+        "Favorable: hyperdiploidy (>50 chromosomes) & t(12;21); Very high risk: t(9;22) & t(4;11)",
+        "Favorable: t(9;22) & t(4;11); Very high risk: hyperdiploidy (>50 chromosomes) & t(12;21)",
+        "Favorable: hypodiploidy (<45 chromosomes); Very high risk: trisomy 4 & 10",
+        "All translocations in childhood ALL have identical prognosis",
+        "Cytogenetics do not affect risk group in childhood ALL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hyperdiploidy (>50 chromosomes, DNA index >1.16) and t(12;21) carry favorable prognosis, whereas t(9;22) and t(4;11) place patients in very high risk.",
+        "Incorrect: reversed risk groups.",
+        "Incorrect: hypodiploidy (<45 chromosomes) is high risk; >50 chromosomes and trisomy 4/10 are favorable.",
+        "Incorrect: cytogenetics strongly stratify prognosis and HSCT indication.",
+        "Incorrect: cytogenetics are key prognostic factors."
+      ],
+      "g": "Childhood ALL cytogenetic prognosis",
+      "one": "ALL genetics: >50 chromosomes & t(12;21) = favorable; t(9;22) & t(4;11) = very high risk.",
+      "src": "mat"
+    },
+    {
+      "id": "leu_m3",
+      "l": "leu",
+      "v": "What is the approximate total duration of childhood ALL chemotherapy, and which agent is specifically used in AML-M3 (APL)?",
+      "o": [
+        "~3 years for ALL (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr + CNS prophylaxis); all-trans-retinoic acid (ATRA) in AML-M3",
+        "5 days for ALL; oral penicillin in AML-M3",
+        "10 years for ALL; IVIG 2 g/kg in AML-M3",
+        "2 weeks for ALL; hydroxyurea only in AML-M3",
+        "6 months for ALL; no CNS prophylaxis needed"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: childhood ALL treatment spans ~3 years (induction ~1 mo, consolidation 6–9 mo, maintenance ~2.5 yr, plus CNS prophylaxis/treatment), and AML-M3 (APL) is treated with all-trans-retinoic acid (ATRA).",
+        "Incorrect: not the ALL treatment timeline or AML-M3 therapy.",
+        "Incorrect: not the ALL treatment timeline or AML-M3 therapy.",
+        "Incorrect: not the ALL treatment timeline or AML-M3 therapy.",
+        "Incorrect: CNS prophylaxis/treatment is given throughout ALL therapy."
+      ],
+      "g": "ALL treatment duration & AML-M3 ATRA",
+      "one": "ALL Rx: ~3 years (+ CNS prophylaxis); AML-M3 (APL): all-trans-retinoic acid (ATRA).",
+      "src": "mat"
+    },
+    {
+      "id": "leu_m4",
+      "l": "leu",
+      "v": "Which distribution of childhood leukemias is shown in Dr. Neşe's slides?",
+      "o": [
+        "~97% acute (ALL ~75% [80% B-ALL, 20% T-ALL]; AML ~25%) and ~3% chronic (CML)",
+        "~50% acute and ~50% chronic",
+        "~97% chronic and ~3% acute",
+        "AML ~85% and ALL ~15%",
+        "T-ALL ~80% and B-ALL ~20%"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: childhood leukemias are ~97% acute (ALL ~75%: 80% B-ALL, 20% T-ALL; AML ~25%) and ~3% chronic (CML).",
+        "Incorrect: acute leukemia accounts for ~97% of childhood cases.",
+        "Incorrect: ~97% are acute.",
+        "Incorrect: ALL (~75%) is much more common than AML (~25%) in children.",
+        "Incorrect: B-ALL (~80%) is more common than T-ALL (~20%) within ALL."
+      ],
+      "g": "Childhood leukemia subtype proportions",
+      "one": "Childhood leukemia: ~97% acute (ALL 75% [80% B, 20% T], AML 25%) vs ~3% chronic (CML).",
+      "src": "mat"
+    },
+    {
+      "id": "leu_m5",
+      "l": "leu",
+      "v": "Which late side effects can occur after childhood acute leukemia therapy?",
+      "o": [
+        "Secondary malignancies (VP-16, CYC, cranial RT), anthracycline cardiomyopathy, and neuroendocrine dysfunction",
+        "Only transient milk intolerance",
+        "Isolated posterior fontanelle closure delay",
+        "Self-limited 2-week viral rash with no long-term effects",
+        "Primary hyperaldosteronism only"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: late effects include secondary malignancies (etoposide/VP-16, cyclophosphamide, cranial radiation), cardiomyopathy (anthracyclines), and neuroendocrine dysfunction (MTX, CYC, radiation).",
+        "Incorrect: omits major late toxicities of therapy.",
+        "Incorrect: not a leukemia therapy late effect.",
+        "Incorrect: long-term survivorship monitoring is needed for cardiotoxicity, secondary cancers, and endocrine sequelae.",
+        "Incorrect: not a leukemia late effect."
+      ],
+      "g": "Late toxicities of childhood leukemia therapy",
+      "one": "Late effects: secondary malignancies (VP-16, CYC, cranial RT), cardiomyopathy (anthracyclines), neuroendocrine dysfunction.",
+      "src": "mat"
+    },
+    {
+      "id": "leu_m6",
+      "l": "leu",
+      "v": "Which immunophenotypic subtype of B-ALL is associated with immunoglobulin markers, a Burkitt-like appearance, EBV association, and very poor prognosis?",
+      "o": [
+        "Mature B-ALL (~2%, cIg+, sIg+)",
+        "Early pre-B ALL (~70%, cIg−, sIg−)",
+        "Low-grade follicular lymphoma",
+        "Essential thrombocythemia",
+        "Benign congenital hemangioma"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Mature B-ALL (~2% of ALL, cIg+, sIg+) resembles Burkitt lymphoma, is associated with EBV, and carries a very poor prognosis (distinct from Early pre-B ALL ~70% which has a good prognosis).",
+        "Incorrect: Early pre-B ALL (~70%, cIg−, sIg−) has a good prognosis.",
+        "Incorrect: not a B-ALL subtype.",
+        "Incorrect: myeloproliferative neoplasm.",
+        "Incorrect: benign vascular lesion."
+      ],
+      "g": "B-ALL immunophenotypic subtypes & prognosis",
+      "one": "B-ALL: Early pre-B (~70%, good prognosis), Pre-B (~28%), Mature B (~2%, cIg+/sIg+, Burkitt-like/EBV, very poor prognosis).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

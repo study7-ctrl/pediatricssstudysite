@@ -1,0 +1,294 @@
+{
+  "lesson": {
+    "id": "ane",
+    "s": "fun",
+    "dr": "zeynep",
+    "dn": 5,
+    "sn": "Childhood Anemias",
+    "c": "#b8293d",
+    "n": "Classification & Evaluation of Childhood Anemias",
+    "see": [
+      [
+        "malnu",
+        "Malnutrition"
+      ],
+      [
+        "bil",
+        "Jaundice (Bilirubin)"
+      ]
+    ],
+    "kn": [
+      [
+        "<2 SD",
+        "Anemia cutoff",
+        "age/sex-specific mean"
+      ],
+      [
+        "11.5–14.5%",
+        "Normal RDW",
+        "high in IDA & thalassemia major"
+      ],
+      [
+        ">35 g/dL",
+        "MCHC dehydrated",
+        "hereditary spherocytosis"
+      ],
+      [
+        "RPI >3",
+        "Bone marrow",
+        "hemolysis or blood loss"
+      ],
+      [
+        "RPI <2",
+        "Bone marrow",
+        "underproduction / ineffective"
+      ],
+      [
+        "150k–450k",
+        "Platelets /mm³",
+        "constant across ages"
+      ]
+    ],
+    "o": "Apply age-adjusted hematologic norms, calculate corrected reticulocytes and RPI, classify microcytic/normocytic/macrocytic and immune/non-immune hemolytic anemias, and recognize hypoproliferative anemias.",
+    "a": "Analogy: always check the child’s age first—a newborn’s normal hemoglobin (18.5 g/dL) would look polycythemic in a toddler, and a toddler’s normal MCV (78 fL) would look microcytic in an adult. Then check MCV (cell size), RDW (size variation), and Reticulocyte Production Index (whether the bone marrow is stepping up or stalling).",
+    "one": [
+      "*Anemia = reduction in red cell mass or blood hemoglobin concentration (<2 SD below the age- and sex-specific mean); worldwide prevalence is highest in Asia (45.8% <5 y, 58.4% school children) and Africa (40.4% <5 y, 49.8% school children)",
+      "*Age-specific Hb (-2 SD lower limits): 1–3 d 14.5 g/dL · 1 wk 13.5 · 2 wk 12.5 · 1 mo 10.0 · 2 mo 9.0 · 3–6 mo 9.5 · 0.5–2 y 10.5 · 2–4 y 11.0 · 4–10 y 11.5 · 10–14 y 12.0 · 14–18 y girl 12.0, boy 13.0",
+      "*Hematopoiesis timeline: Yolk sac starts wk 2 (decreases 2 mo, finishes 3 mo) → Liver starts wk 6 (decreases 6 mo, finishes 9 mo) → Bone marrow starts wk 20 (primary extrauterine site for RBC, WBC, platelets); Hct ≈ 3 × Hb",
+      "*MCV age formulas & cutoffs: <2 SD = microcytosis, >2 SD = macrocytosis; upper limit after 1 y ≈ 84 + (0.6 × age in years) [adult 100 fL]; lower limit after 2 y ≈ 70 + age in years",
+      "*MCH, MCHC & RDW: MCH = average Hb/RBC (pg); MCHC ~33 g/dL in childhood (>35 g/dL = dehydrated RBCs / spherocytosis); RDW normal 11.5–14.5% (high in iron-deficiency anemia & thalassemia major; typically normal in thalassemia trait)",
+      "*Reticulocyte & RPI: Reticulocytes = 3–7% in newborn, 0–1% in 0–2 mo; Corrected Reticulocyte = Patient Rtc × (Patient Hb / Average normal Hb); RPI = Corrected Rtc / 2; RPI >3 indicates increased production (hemolysis/blood loss), RPI <2 indicates insufficient production or ineffective erythropoiesis",
+      "*Morphologic & Physiologic sorting: Microcytic (iron deficiency, thalassemia trait/major, inflammation, sideroblastic, lead) · Normocytic (RPI >2 = hemolysis/bleeding; RPI <1–2 = low production) · Macrocytic (B12, folate, Diamond-Blackfan, Fanconi/marrow failure, hypothyroidism, drugs)",
+      "*Hemolysis (RPI >2): Immune (DAT/Coombs+: autoimmune [hematologic emergency, steroids], isoimmune [ABO/Rh], alloimmune) vs Non-immune (membrane [spherocytosis, elliptocytosis], enzyme [G6PD, pyruvate kinase], sickle cell, microvascular [DIC, HUS, cardiac valve])",
+      "*Low-reticulocyte (<1%) inadequate production: Parvovirus B19 (cytotoxic to erythroid progenitors → fifth disease, pure red cell aplasia in immunodeficiency, hydrops fetalis; giant pronormoblasts in marrow; RBC transfusion/IVIG), Transient Erythroblastopenia of Childhood (TEC: median age 23 mo, 80% >1 y, post-viral, transient 1–2 mo, supportive care only, excellent prognosis), Diamond-Blackfan anemia (macrocytic, absent/low erythroid progenitors, ~25% RPS19 mutation; steroids or chronic transfusion + chelation), marrow infiltration (leukemia, lymphoma)"
+    ],
+    "tr": [
+      "Tempting wrong answer: treating Transient Erythroblastopenia of Childhood (TEC) with corticosteroids or chronic transfusions like Diamond-Blackfan anemia. TEC is typically a transient post-viral anemia around age ~23 months (80% >1 year) with supportive care only and an excellent prognosis.",
+      "Look-alike: RDW is typically HIGH in iron-deficiency anemia and thalassemia major, but NORMAL in thalassemia trait; MCHC >35 g/dL points to dehydrated RBCs / spherocytosis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How are Corrected Reticulocyte and Reticulocyte Production Index (RPI) calculated, and what do RPI >3 vs <2 mean?",
+        "Corrected Rtc = Patient Rtc × (Patient Hb / Average normal Hb); RPI = Corrected Rtc / 2. RPI >3 = hemolysis/blood loss (increased production); RPI <2 = insufficient production / ineffective erythropoiesis"
+      ],
+      [
+        "What distinguishes Transient Erythroblastopenia of Childhood (TEC) from Diamond-Blackfan anemia?",
+        "TEC occurs at median age 23 mo (80% >1 y), is transient (1–2 mo) after a viral illness, and needs supportive care only; Diamond-Blackfan is a congenital macrocytic pure red-cell aplasia (~25% RPS19 mutation) managed with steroids or chronic transfusion + chelation"
+      ]
+    ],
+    "at": [
+      [
+        "Spherocytes & High MCHC (>35 g/dL)",
+        "Loss of membrane surface area creates dense, round microspherocytes with elevated MCHC (>35 g/dL) and non-immune hemolysis.",
+        "",
+        "Child with jaundice, splenomegaly, MCHC 36.2 g/dL, negative DAT, and round hyperchromic RBCs without central pallor on smear. Name the red-cell membrane disorder.",
+        "hereditary spherocytosis blood smear"
+      ],
+      [
+        "Bite / Blister Cells in G6PD Deficiency",
+        "Oxidant stress (infections, fava beans, drugs, naphthalene) oxidizes Hb into Heinz bodies, which splenic macrophages pluck out leaving ‘bite’ cells.",
+        "",
+        "Boy with acute hemolytic anemia, dark urine, and ‘bite’ cells on blood smear after an infection or oxidant exposure. Name the enzyme defect & inheritance.",
+        "bite cells G6PD deficiency smear"
+      ]
+    ],
+    "mc": [
+      [
+        "Stepwise CBC & Reticulocyte Anemia Work-Up",
+        [
+          "Compare Hb/Hct against age- (and sex-) specific normal (-2 SD cutoff)",
+          "Classify by MCV (microcytic, normocytic, macrocytic) and RDW (normal 11.5–14.5%)",
+          "Calculate Corrected Reticulocyte & RPI (Corrected Rtc / 2)",
+          "RPI >3 → hemolysis/bleeding (check DAT/Coombs for immune vs membrane/enzyme/microvascular); RPI <2 → marrow underproduction/infiltration"
+        ],
+        2,
+        "Always interpret pediatric Hb, MCV, and WBC/lymphocyte-neutrophil counts against age-specific reference ranges."
+      ]
+    ],
+    "cd": [
+      [
+        "Statistical definition of anemia?",
+        "Hb or red cell mass <2 SD below the age- (and sex-) specific normal mean"
+      ],
+      [
+        "Age-specific Hb lower limit (-2 SD) at 0.5–2 y and 4–10 y?",
+        "10.5 g/dL at 0.5–2 years; 11.5 g/dL at 4–10 years"
+      ],
+      [
+        "Normal RDW range and key contrast?",
+        "11.5–14.5%; high in iron-deficiency anemia & thalassemia major, normal in thalassemia trait"
+      ],
+      [
+        "MCHC >35 g/dL clinical clue?",
+        "Dehydrated erythrocytes / hereditary spherocytosis"
+      ],
+      [
+        "RPI >3 vs RPI <2 interpretation?",
+        "RPI >3 = hemolysis or blood loss; RPI <2 = insufficient production or ineffective erythropoiesis"
+      ],
+      [
+        "Parvovirus B19 marrow hallmark & clinical syndromes?",
+        "Giant pronormoblasts; fifth disease, pure red cell aplasia (immunodeficiency), hydrops fetalis"
+      ],
+      [
+        "TEC typical age & management?",
+        "Median age 23 months (80% >1 y), post-viral, transient (1–2 mo); supportive care only"
+      ],
+      [
+        "Diamond-Blackfan anemia key gene & therapy?",
+        "~25% RPS19 mutation, macrocytic anemia; corticosteroids or chronic transfusion + chelation"
+      ]
+    ],
+    "rp": [
+      "Slides stress: age-specific pediatric reference ranges, corrected reticulocyte & RPI (Example 6: Rtc 10.4% × Hb 8.5 / 12.5 = 7.0% → RPI 3.5 = hemolysis), DAT/Coombs sorting, and Parvovirus/TEC/Diamond-Blackfan.",
+      "MCV · RDW 11.5–14.5% · RPI >3 · DAT/Coombs · Parvovirus · TEC · Diamond-Blackfan",
+      "🧠 Invented: High RPI (>3) = Marrow Racing (hemolysis/bleed); Low RPI (<2) = Marrow Resting (underproduction)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Classification of Childhood Anemias (Assoc. Prof. Dr. Zeynep Cerit)\n1. Definition, Prevalence & Age-Specific Ranges\n• Anemia = reduction in red cell mass or blood hemoglobin concentration (<2 SD below the mean for age and sex); Hct ≈ 3 × Hb; normal platelets = 150,000–450,000/mm³ across ages.\n• Worldwide prevalence (<5 y / school children): Asia 45.8% / 58.4%, Africa 40.4% / 49.8%, America 23.3% / 36.9%, Australia 17.2% / 25.6%, Europe 13.5% / 10.0%, North America 4.7% / 2.7%.\n• Hb Mean / -2 SD by age: 1–3 d (18.5 / 14.5), 1 wk (17.5 / 13.5), 2 wk (16.5 / 12.5), 1 mo (14.0 / 10.0), 2 mo (11.5 / 9.0), 3–6 mo (11.5 / 9.5), 0.5–2 y (12.0 / 10.5), 2–4 y (12.5 / 11.0), 4–10 y (13.0 / 11.5), 10–14 y (13.5 / 12.0), 14–18 y girl (14.0 / 12.0), 14–18 y boy (14.5 / 13.0).\n\n2. Hematopoiesis, CBC Indices & Reticulocyte Production Index (RPI)\n• Hematopoiesis: Yolk sac (starts wk 2, decreases 2 mo, finishes 3 mo) → Liver (starts wk 6, decreases 6 mo, finishes 9 mo) → Bone marrow (starts wk 20; extrauterine RBC, WBC, platelet production).\n• MCV (<2 SD microcytosis, >2 SD macrocytosis): after 1 y upper limit ≈ 84 + (0.6 × age in years) [adult 100 fL]; after 2 y lower limit ≈ 70 + age in years. MCHC ~33 g/dL (>35 g/dL = dehydrated RBCs / spherocytosis). RDW normal 11.5–14.5% (high in iron deficiency & thalassemia major; normal in thalassemia trait).\n• Reticulocytes (3–7% newborn; 0–1% in 0–2 mo): Corrected Rtc = Patient Rtc × (Patient Hb / Average normal Hb); RPI = Corrected Rtc / 2. RPI >3 = hemolysis/blood loss; RPI <2 = insufficient production / ineffective erythropoiesis.\n\n3. Morphologic, Hemolytic & Hypoproliferative Anemias\n• Microcytic: iron deficiency, thalassemia trait/major, inflammation, sideroblastic anemia, lead poisoning.\n• Macrocytic: B12 deficiency, folate deficiency, Diamond-Blackfan anemia, Fanconi / acquired bone marrow failure, hypothyroidism, drugs.\n• Hemolytic (RPI >2): Immune (DAT/Coombs+: autoimmune [hematologic emergency, steroids], isoimmune [ABO/Rh], alloimmune) vs Non-immune (membrane [spherocytosis, elliptocytosis], enzyme [G6PD, pyruvate kinase], sickle cell, microvascular [DIC, HUS, cardiac valve]).\n• Inadequate production (Rtc <1%): Parvovirus B19 (cytotoxic to erythroid progenitors → fifth disease, pure red cell aplasia in immunodeficiency, hydrops fetalis; giant pronormoblasts in marrow; RBC transfusion/IVIG), Transient Erythroblastopenia of Childhood (TEC: median age 23 mo, 80% >1 y, post-viral, transient 1–2 mo, supportive care only), Diamond-Blackfan anemia (macrocytic, absent/paucity of erythroid progenitors, ~25% RPS19 mutation; steroids or chronic transfusion + chelation), marrow infiltration (leukemia, lymphoma)."
+  },
+  "questions": [
+    {
+      "id": "ane_m1",
+      "l": "ane",
+      "v": "In a 3-year-old boy with Hb 8.5 g/dL, normal reference Hb 12.5 g/dL, and reticulocyte count 10.4%, what are the corrected reticulocyte and RPI, and what do they indicate?",
+      "o": [
+        "Corrected Rtc 7.0%, RPI 3.5 → increased marrow production (hemolysis or blood loss)",
+        "Corrected Rtc 1.2%, RPI 0.6 → bone marrow aplasia",
+        "Corrected Rtc 15.3%, RPI 7.6 → megaloblastic anemia",
+        "Corrected Rtc 4.2%, RPI 2.1 → iron deficiency without response",
+        "Corrected Rtc 0.8%, RPI 0.4 → thalassemia trait"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Corrected Rtc = (10.4 × 8.5) / 12.5 ≈ 7.0%, and RPI = 7.0 / 2 = 3.5 (>3), indicating increased erythropoietic response from hemolysis or blood loss (worked Example 6).",
+        "Incorrect: RPI >3 indicates an active marrow response rather than aplasia.",
+        "Incorrect: formula uses Patient Rtc × (Patient Hb / Average normal Hb) divided by 2.",
+        "Incorrect: RPI >3 reflects increased production.",
+        "Incorrect: RPI >3 reflects increased production."
+      ],
+      "g": "Corrected reticulocyte & RPI calculation",
+      "one": "Corrected Rtc = Rtc × (Patient Hb / Normal Hb); RPI = Corrected Rtc / 2 (>3 = hemolysis/bleed, <2 = underproduction).",
+      "src": "mat"
+    },
+    {
+      "id": "ane_m2",
+      "l": "ane",
+      "v": "Which red-cell index pattern typically helps distinguish iron-deficiency anemia from thalassemia trait?",
+      "o": [
+        "RDW is typically high in iron deficiency and normal in thalassemia trait",
+        "MCHC is >42 g/dL in iron deficiency and <20 g/dL in thalassemia trait",
+        "Platelets are <20,000/mm³ in thalassemia trait only",
+        "Reticulocytes are >25% in untreated iron deficiency",
+        "MCV is >110 fL in iron deficiency"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: RDW (normal 11.5–14.5%) is elevated in iron-deficiency anemia (and thalassemia major) but typically normal in thalassemia trait.",
+        "Incorrect: childhood MCHC is around 33 g/dL (>35 g/dL indicates dehydrated RBCs/spherocytosis).",
+        "Incorrect: normal platelet range is 150,000–450,000/mm³.",
+        "Incorrect: iron deficiency is a hypoproliferative/underproduction anemia.",
+        "Incorrect: iron deficiency causes microcytosis (low MCV), not macrocytosis."
+      ],
+      "g": "RDW in microcytic anemias",
+      "one": "RDW (normal 11.5–14.5%): elevated in iron deficiency & thalassemia major; normal in thalassemia trait.",
+      "src": "mat"
+    },
+    {
+      "id": "ane_m3",
+      "l": "ane",
+      "v": "Which bone marrow finding and clinical spectrum are characteristic of Parvovirus B19 infection?",
+      "o": [
+        "Giant pronormoblasts; fifth disease, pure red cell aplasia (immunodeficiency), and hydrops fetalis",
+        "Ringed sideroblasts; X-linked sideroblastic anemia",
+        "Megaloblastic hypersegmented neutrophils; pernicious anemia",
+        "Dry tap with Reed-Sternberg cells; Hodgkin lymphoma",
+        "Hypocellular fatty marrow with 100% blasts; transient tachypnea"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Parvovirus B19 replicates in and is directly cytotoxic to erythroid progenitors, causing giant pronormoblasts in the marrow and fifth disease, pure red cell aplasia, or hydrops fetalis.",
+        "Incorrect: associated with sideroblastic anemia.",
+        "Incorrect: associated with megaloblastic B12/folate deficiency.",
+        "Incorrect: associated with Hodgkin lymphoma.",
+        "Incorrect: not the Parvovirus B19 hallmark."
+      ],
+      "g": "Parvovirus B19 hematologic pathology",
+      "one": "Parvovirus B19: giant pronormoblasts; fifth disease, pure red cell aplasia, hydrops fetalis; Rx = RBC transfusion/IVIG.",
+      "src": "mat"
+    },
+    {
+      "id": "ane_m4",
+      "l": "ane",
+      "v": "Which statement best characterizes Transient Erythroblastopenia of Childhood (TEC)?",
+      "o": [
+        "Transient acquired anemia lasting 1–2 months (median age ~23 mo, 80% >1 y), often post-viral, needing supportive care only",
+        "Congenital X-linked defect requiring lifelong bone marrow transplant before age 1",
+        "Autoimmune DAT-positive hemolytic crisis requiring emergency splenectomy",
+        "Chronic myeloproliferative neoplasm with Philadelphia chromosome",
+        "Macrocytic megaloblastic anemia caused by intrinsic factor deficiency"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: TEC is a transient acquired anemia lasting 1–2 months (median age 23 mo, 80% >1 y), often following a viral illness, with supportive care only and an excellent prognosis.",
+        "Incorrect: describes congenital marrow failure syndromes rather than TEC.",
+        "Incorrect: DAT-positive autoimmune hemolytic anemia is distinct from TEC.",
+        "Incorrect: describes CML.",
+        "Incorrect: describes pernicious anemia."
+      ],
+      "g": "Transient Erythroblastopenia of Childhood (TEC)",
+      "one": "TEC: transient 1–2 mo anemia (median ~23 mo, 80% >1 y), post-viral, supportive care only, excellent outcome.",
+      "src": "mat"
+    },
+    {
+      "id": "ane_m5",
+      "l": "ane",
+      "v": "Which features are characteristic of Diamond-Blackfan anemia?",
+      "o": [
+        "Macrocytic anemia with absent/paucity of erythroid progenitors (~25% RPS19 mutation), treated with steroids or chronic transfusion + chelation",
+        "Normocytic anemia with positive DAT and response to IVIG alone",
+        "Microcytic anemia with MCHC >38 g/dL and response to low-dose aspirin",
+        "Acute lymphoblastic leukemia with >25% lymphoblasts",
+        "Thrombocytosis (>800,000/mm³) with normal hemoglobin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Diamond-Blackfan anemia presents with macrocytic anemia, absent/low erythroid progenitors (and progenitor insensitivity to EPO; ~25% RPS19 mutation), managed with corticosteroids or chronic transfusion + chelation.",
+        "Incorrect: describes immune hemolysis.",
+        "Incorrect: not Diamond-Blackfan anemia.",
+        "Incorrect: describes acute leukemia.",
+        "Incorrect: not Diamond-Blackfan anemia."
+      ],
+      "g": "Diamond-Blackfan anemia features & management",
+      "one": "Diamond-Blackfan anemia: macrocytic anemia, low/absent erythroid progenitors (~25% RPS19); steroids or transfusion + chelation.",
+      "src": "mat"
+    },
+    {
+      "id": "ane_m6",
+      "l": "ane",
+      "v": "In the hematopoiesis timeline, what is the sequence of primary sites from embryonic to extrauterine life?",
+      "o": [
+        "Yolk sac (from wk 2) → Liver (from wk 6) → Bone marrow (from wk 20, extrauterine RBC/WBC/platelets)",
+        "Bone marrow (wk 2) → Spleen (wk 12) → Thymus (wk 30)",
+        "Liver (wk 1) → Yolk sac (wk 10) → Lymph nodes (wk 24)",
+        "Spleen (wk 2) → Kidney (wk 8) → Bone marrow (after birth only)",
+        "Yolk sac (wk 20) → Bone marrow (wk 6) → Liver (wk 2)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hematopoiesis begins in the yolk sac around week 2 (finishes by 3 mo), shifts to the liver around week 6 (finishes by 9 mo), and establishes in the bone marrow by week 20 for extrauterine blood cell production.",
+        "Incorrect: incorrect developmental sequence.",
+        "Incorrect: incorrect developmental sequence.",
+        "Incorrect: bone marrow hematopoiesis begins around week 20 in utero.",
+        "Incorrect: reversed order."
+      ],
+      "g": "Developmental hematopoiesis timeline",
+      "one": "Hematopoiesis: Yolk sac (wk 2) → Liver (wk 6) → Bone marrow (wk 20; extrauterine RBC, WBC, platelets).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

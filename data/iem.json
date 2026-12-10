@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "iem",
+    "s": "endo",
+    "dr": "mustafa",
+    "dn": 7,
+    "sn": "Inborn Errors of Metabolism",
+    "c": "#6a1b9a",
+    "n": "Inborn Errors of Metabolism (IEMs)",
+    "see": [
+      [
+        "hk",
+        "Healthy kids check"
+      ],
+      [
+        "dm",
+        "Diabetes"
+      ]
+    ],
+    "kn": [
+      [
+        ">1:1,000",
+        "Overall incidence",
+        "~25% present in newborn period"
+      ],
+      [
+        "3 Groups",
+        "Pathophysiology",
+        "intoxication · energy · complex mol."
+      ],
+      [
+        "Acidosis + ↑NH₃",
+        "Organic acidemias",
+        "MMA, propionic, isovaleric (+ ketones)"
+      ],
+      [
+        "↑NH₃ + Resp Alk",
+        "Urea cycle defects",
+        "OTC (X-linked), ASS, ASL, CPS1, NAGS"
+      ],
+      [
+        "Hypoketotic",
+        "Hypoglycemia",
+        "FAODs (MCAD, VLCAD, LCHAD, CPT)"
+      ],
+      [
+        ">500 µmol/L",
+        "NH₃ dialysis",
+        "hemodialysis + scavengers + stop protein"
+      ]
+    ],
+    "o": "Classify IEMs pathophysiologically, interpret neonatal metabolic acidosis, hypoglycemia, and hyperammonemia algorithms, recognize classic odors/liver/cardiac/dysmorphic clues, and initiate acute & chronic metabolic management.",
+    "a": "Analogy: an IEM is a broken factory step where raw material piles up behind a blocked enzyme. Sometimes the pile-up poisons the brain (urea cycle ammonia or MSUD leucine), sometimes the factory runs out of power (mitochondrial/FAOD), and sometimes uncleaned junk clogs cellular organelles (lysosomal/peroxisomal)—and in an acute crisis you shut off protein for 24–48 h, pump high glucose/lipids to stop catabolism, and clear toxins fast.",
+    "one": [
+      "*IEMs are single-enzyme hereditary disorders (>500 identified; overall incidence >1:1,000; ~25% present in the newborn period); most are autosomal recessive (check consanguinity/siblings), while OTC deficiency is X-linked (severe in males)",
+      "*3 Pathophysiological groups: (1) Intoxication type (intermediate block → toxic accumulation, e.g., urea cycle disorders, MSUD), (2) Energy deficiency type (impaired cellular ATP/energy, e.g., mitochondrial respiratory chain defects, FAODs), (3) Complex molecule synthesis/degradation (organelle lysosomal/peroxisomal disorders, e.g., MPS, Gaucher, Fabry, Zellweger)",
+      "*Key differential clues: Metabolic acidosis + hyperammonemia + ketonemia → Organic acidemias (MMA, propionic, isovaleric); Hypoglycemia WITHOUT ketosis (hypoketotic) → Fatty acid oxidation defects (MCAD, VLCAD, LCHAD, CPT I/II); Hyperammonemia + respiratory alkalosis → Urea cycle defects (OTC most common, ASS, ASL, CPS1, NAGS); Liver failure → Galactosemia, Tyrosinemia type I, HFI; Cardiomyopathy → Pompe (GSD II), VLCAD/LCHAD/CPT-II",
+      "*Neonatal metabolic acidosis & hypoglycemia sorting: Presence vs absence of ketosis + ammonia + lactate + glucose narrow the differential (e.g., Organic acidemias = ketosis + high anion-gap acidosis; FAOD = non-ketotic hypoglycemia; PDH deficiency = high lactate with normal ammonia, treat with ketogenic/low-CHO diet & thiamine)",
+      "*Classic urine/body odors: MSUD = maple syrup (BCKAD deficiency, ↑leucine/isoleucine/valine); Isovaleric acidemia or glutaric acidemia II = sweaty feet; PKU = mousy/musty; Multiple carboxylase deficiency = cat's urine; Trimethylaminuria = old fish; Tyrosinemia I / cystinuria = sulfur / boiled cabbage",
+      "*Characteristic organ & facial clues: Zellweger (peroxisomal: large fontanelle, high forehead, flat nasal bridge, epicanthal folds, hypotonia); MPS / Hurler (coarse facies, dysostosis multiplex, corneal opacity); WAGR/Beckwith-Wiedemann & Wilms; Tyrosinemia I / Galactosemia / HFI (liver failure + renal Fanconi/tubular dysfunction)",
+      "*Acute metabolic decompensation management (start even before confirmed diagnosis!): Stop enteral protein for 24–48 h to halt catabolism; provide high energy (~20% above normal: IV glucose 8–10 mg/kg/min + Intralipid 1–2 g/kg/day ± insulin 0.05–0.1 U/kg/h to maintain anabolism); IV hydration & L-carnitine (50–100 mg/kg/day in organic acidemias)",
+      "*Hyperammonemia & chronic therapy: IV sodium benzoate + sodium phenylacetate (Ammonul) + L-arginine (200 mg/kg in CPS/OTC; 600 mg/kg in ASS/ASL; NOT in arginase deficiency); Hemodialysis if ammonia >500 µmol/L or severe hyperleucinemia (MSUD); Cofactors = B12 (MMA), biotin (PA/MCD), thiamine (MSUD/PDH), riboflavin (glutaric aciduria II), carglumic acid/carbamyl glutamate (NAGS/CPS1)"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving a high-carbohydrate load to a child with suspected Pyruvate Dehydrogenase (PDH) deficiency. Excess glucose/carbohydrates worsen lactic acidosis in PDH deficiency—a ketogenic (high-fat, carbohydrate-restricted) diet and thiamine are used instead!",
+      "Look-alike: Urea cycle disorders typically present with hyperammonemia + RESPIRATORY ALKALOSIS (and minimal/absent lactic acidosis), whereas organic acidemias present with HIGH ANION-GAP METABOLIC ACIDOSIS + ketosis + hyperammonemia."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do Urea Cycle Disorders typically differ in acid-base status from Organic Acidemias?",
+        "Urea cycle disorders typically cause hyperammonemia with respiratory alkalosis (and minimal/absent lactate), whereas organic acidemias present with high anion-gap metabolic acidosis, ketosis, and hyperammonemia"
+      ],
+      [
+        "What are the first acute steps during neonatal metabolic decompensation, and when is hemodialysis indicated for hyperammonemia?",
+        "Stop protein intake for 24–48 h, reverse catabolism with ~20% extra energy (IV glucose + lipids ± insulin), give carnitine/ammonia scavengers, and perform hemodialysis if ammonia >500 µmol/L or severe hyperleucinemia (MSUD)"
+      ]
+    ],
+    "at": [
+      [
+        "Branched-Chain Amino Acid & Organic Acid Pathway (MSUD, IVA, PA, MMA)",
+        "BCKAD block → MSUD (maple syrup odor); Isovaleryl-CoA dehydrogenase block → IVA (sweaty feet odor); Propionyl-CoA carboxylase block → PA; Methylmalonyl-CoA mutase/B12 block → MMA (propionic acid inhibits NAGS & glycine cleavage → ↑NH₃ & ↑glycine).",
+        "",
+        "Neonate develops poor feeding, vomiting, ketotic metabolic acidosis, hyperammonemia, and a sweet/maple-syrup or sweaty-feet odor. Name the blocked enzyme/pathway & acute protein rule.",
+        "branched chain amino acid pathway MSUD"
+      ],
+      [
+        "Urea Cycle & Pyruvate Metabolism Cross-Talk",
+        "Urea cycle removes ammonia via CPS1 (activated by NAGS) → OTC → ASS → ASL → arginase; PDH converts pyruvate to acetyl-CoA (block → lactic acidosis, avoid high carbohydrate load).",
+        "",
+        "Term infant with hyperammonemia, respiratory alkalosis, and elevated urinary orotic acid vs. a floppy infant with severe lactic acidosis and normal ammonia. Name the two disorder groups.",
+        "urea cycle disorders OTC orotic acid"
+      ]
+    ],
+    "mc": [
+      [
+        "Acute Metabolic Crisis Stabilization & Anabolism",
+        [
+          "Suspect IEM in unexplained neonatal sepsis, coma, acidosis, hypoglycemia, or hyperammonemia",
+          "Stop enteral protein for 24–48 h to halt endogenous protein breakdown (catabolism)",
+          "Deliver ~20% above normal energy (IV glucose 8–10 mg/kg/min + Intralipid 1–2 g/kg/day ± insulin) to drive anabolism",
+          "Give cofactors/scavengers (carnitine, sodium benzoate/phenylacetate + arginine) & hemodialysis if NH₃ >500 µmol/L"
+        ],
+        1,
+        "Stopping protein for 24–48 h and providing high glucose/lipid calories stops catabolic toxin buildup while definitive labs return."
+      ]
+    ],
+    "cd": [
+      [
+        "Overall incidence of IEMs and newborn presentation share?",
+        ">1:1,000 overall; ~25% present in the newborn period"
+      ],
+      [
+        "3 pathophysiological classes of IEMs?",
+        "Intoxication type, energy deficiency type, and complex molecule synthesis/degradation disorders"
+      ],
+      [
+        "Hypoglycemia WITHOUT ketosis points to?",
+        "Fatty acid oxidation defects (e.g., MCAD, VLCAD, LCHAD, CPT I/II)"
+      ],
+      [
+        "Characteristic urine odors for MSUD, IVA, PKU, and MCD?",
+        "MSUD = maple syrup; IVA = sweaty feet; PKU = mousy/musty; Multiple carboxylase deficiency = cat's urine"
+      ],
+      [
+        "Neonatal liver failure IEMs to consider?",
+        "Galactosemia, Tyrosinemia type I, hereditary fructose intolerance, mitochondrial/bile acid defects"
+      ],
+      [
+        "L-arginine dosing rule in urea cycle disorders?",
+        "200 mg/kg in CPS/OTC; 600 mg/kg in ASS/ASL; NOT used in arginase deficiency"
+      ],
+      [
+        "Dietary rule in Pyruvate Dehydrogenase (PDH) deficiency?",
+        "Avoid high carbohydrate intake (worsens lactic acidosis); ketogenic/fat-rich diet + thiamine"
+      ],
+      [
+        "Cofactors for MMA, Propionic acidemia, MSUD, and NAGS deficiency?",
+        "MMA = vitamin B12 (adenosylcobalamin); Propionic/MCD = biotin; MSUD/PDH = thiamine; NAGS = carbamyl glutamate"
+      ]
+    ],
+    "rp": [
+      "Dr. Behçet's slides stress: never wait for confirmation to start acute crisis care, stop protein 24–48 h + give ~20% extra calories (glucose/lipids), separate acidosis+ketosis (organic acidemias) vs respiratory alkalosis (urea cycle) vs hypoketosis (FAOD), and hemodialyze NH₃ >500 µmol/L.",
+      "organic acidemias · urea cycle · hypoketotic hypoglycemia · maple syrup · sweaty feet · NH₃ >500",
+      "🧠 Invented: Crisis = Stop Protein (24–48 h), Feed Glucose/Lipids (+20%), Scavenge/Dialyze (>500 NH₃)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Inborn Errors of Metabolism (IEMs) — Dr. Behçet Şimşek (Lefkoşa, 2025)\n1. Overview, Inheritance & Pathophysiological Classification\n• Single-enzyme hereditary disorders (>500 identified; overall incidence >1:1,000; ~25% present in the newborn period); mostly autosomal recessive (check consanguinity/siblings), while OTC deficiency is X-linked (severe in males).\n• 3 groups: (1) Intoxication type (intermediate block → toxic accumulation, e.g., urea cycle disorders, MSUD), (2) Energy deficiency type (impaired energy production, e.g., mitochondrial respiratory chain defects, FAODs), (3) Complex molecule synthesis/degradation (lysosomal/peroxisomal organelle defects).\n\n2. Clinical & Biochemical Clues\n• Metabolic acidosis + hyperammonemia + ketonemia → Organic acidemias (MMA, propionic acidemia, isovaleric acidemia).\n• Hypoglycemia WITHOUT ketosis (hypoketotic) → Fatty acid oxidation defects (MCAD, VLCAD, LCHAD, CPT I/II).\n• Hyperammonemia + respiratory alkalosis → Urea cycle defects (OTC most common; ASS, ASL, CPS1, NAGS).\n• Liver failure → Galactosemia, Tyrosinemia type I, HFI; Cardiomyopathy → Pompe (GSD II), VLCAD/LCHAD/CPT-II.\n• Odors: MSUD (maple syrup), isovaleric/glutaric II (sweaty feet), PKU (mousy), multiple carboxylase deficiency (cat's urine), trimethylaminuria (old fish), tyrosinemia I/cystinuria (sulfur/boiled cabbage).\n\n3. Acute & Long-Term Management\n• Start treatment even before definitive diagnosis: stop enteral protein for 24–48 h to halt catabolism; provide ~20% above normal energy (IV glucose 8–10 mg/kg/min + Intralipid 1–2 g/kg/day ± insulin 0.05–0.1 U/kg/h) to promote anabolism.\n• Toxin elimination: IV hydration, L-carnitine (50–100 mg/kg/day in organic acidemias), IV sodium benzoate + sodium phenylacetate + L-arginine (200 mg/kg CPS/OTC; 600 mg/kg ASS/ASL; not in arginase deficiency), and hemodialysis if ammonia >500 µmol/L or severe hyperleucinemia (MSUD).\n• Chronic/cofactor therapy: protein-restricted/special formulas, uncooked cornstarch/frequent feeds for hypoglycemia, B12 (MMA), biotin (PA/MCD), thiamine (MSUD/PDH), riboflavin (glutaric aciduria II), carbamyl glutamate (NAGS/CPS1), and ketogenic diet in PDH deficiency."
+  },
+  "questions": [
+    {
+      "id": "iem_m1",
+      "l": "iem",
+      "v": "A newborn presents with poor feeding, vomiting, high anion-gap metabolic acidosis, ketonuria, and hyperammonemia. Which disorder group is most likely?",
+      "o": [
+        "Organic acidemias (e.g., methylmalonic, propionic, or isovaleric acidemia)",
+        "Simple physiologic jaundice",
+        "Hereditary spherocytosis",
+        "Secundum atrial septal defect",
+        "Acute otitis media"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: metabolic acidosis + ketosis + hyperammonemia (via propionyl-CoA inhibition of NAGS) is classic for organic acidemias.",
+        "Incorrect: unconjugated hyperbilirubinemia without metabolic acidosis or ketonuria.",
+        "Incorrect: red-cell membrane hemolytic anemia.",
+        "Incorrect: left-to-right shunt congenital heart defect.",
+        "Incorrect: middle-ear infection."
+      ],
+      "g": "Organic acidemia biochemical profile",
+      "one": "Organic acidemias: high anion-gap metabolic acidosis + ketosis + hyperammonemia; treat with protein hold, glucose/lipids, carnitine.",
+      "src": "mat"
+    },
+    {
+      "id": "iem_m2",
+      "l": "iem",
+      "v": "Which metabolic pattern is classic for fatty acid oxidation defects (such as MCAD and VLCAD deficiencies)?",
+      "o": [
+        "Hypoglycemia WITHOUT ketosis (hypoketotic hypoglycemia)",
+        "Hyperkalemic metabolic alkalosis with normal glucose",
+        "Isolated conjugated hyperbilirubinemia without hypoglycemia",
+        "Eosinophilia and IgE elevation",
+        "Retinal cherry-red spot with normal blood glucose"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: impaired beta-oxidation prevents ketone body production during fasting/stress, causing hypoketotic hypoglycemia along with hepatopathy/myopathy.",
+        "Incorrect: not the classic FAOD presentation.",
+        "Incorrect: does not describe FAODs.",
+        "Incorrect: allergic/hypersensitivity finding.",
+        "Incorrect: lysosomal sphingolipidosis clue."
+      ],
+      "g": "Fatty acid oxidation defect hypoglycemia",
+      "one": "Fatty acid oxidation defects (MCAD, VLCAD, LCHAD, CPT): hypoketotic hypoglycemia + acylcarnitine profile.",
+      "src": "mat"
+    },
+    {
+      "id": "iem_m3",
+      "l": "iem",
+      "v": "A neonate develops severe hyperammonemia (>500 µmol/L) and respiratory alkalosis with minimal lactic acidosis. Which disorder group is indicated?",
+      "o": [
+        "Urea cycle disorders (such as X-linked OTC deficiency, ASS, or ASL deficiency)",
+        "Iron-deficiency anemia",
+        "Acute viral bronchiolitis",
+        "Functional infant regurgitation",
+        "Simple febrile seizure"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: urea cycle disorders cause marked hyperammonemia often accompanied by respiratory alkalosis and minimal/absent lactic acidosis.",
+        "Incorrect: nutritional microcytic anemia.",
+        "Incorrect: viral lower respiratory tract infection in infants.",
+        "Incorrect: benign thriving infant spit-up.",
+        "Incorrect: brief generalized seizure with fever."
+      ],
+      "g": "Urea cycle defect hyperammonemia & alkalosis",
+      "one": "Urea cycle defects: marked hyperammonemia + respiratory alkalosis; OTC is X-linked.",
+      "src": "mat"
+    },
+    {
+      "id": "iem_m4",
+      "l": "iem",
+      "v": "Match the characteristic abnormal odor to Maple Syrup Urine Disease (MSUD) and Isovaleric Acidemia (IVA):",
+      "o": [
+        "MSUD = maple syrup odor; Isovaleric acidemia = sweaty feet odor",
+        "MSUD = old fish odor; Isovaleric acidemia = mousy odor",
+        "MSUD = cat's urine odor; Isovaleric acidemia = boiled cabbage odor",
+        "MSUD = mousy odor; Isovaleric acidemia = maple syrup odor",
+        "MSUD = sulfur odor; Isovaleric acidemia = wintergreen odor"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: MSUD (BCKAD deficiency) produces a maple-syrup odor, while isovaleric acidemia (and glutaric acidemia II) produces a sweaty-feet odor.",
+        "Incorrect: mismatched odors.",
+        "Incorrect: cat's urine is associated with multiple carboxylase deficiency.",
+        "Incorrect: mousy/musty odor is classic for PKU.",
+        "Incorrect: mismatched odors."
+      ],
+      "g": "IEM characteristic urine/body odors",
+      "one": "Odors: MSUD = maple syrup; Isovaleric acidemia = sweaty feet; PKU = mousy; MCD = cat's urine.",
+      "src": "mat"
+    },
+    {
+      "id": "iem_m5",
+      "l": "iem",
+      "v": "During acute neonatal metabolic decompensation of an IEM, what is the immediate dietary/nutritional step for the first 24–48 hours?",
+      "o": [
+        "Stop enteral protein intake for 24–48 hours and provide ~20% above normal energy (glucose/lipids ± insulin) to suppress catabolism",
+        "Give a high-protein bolus and withhold glucose to prevent hyperglycemia",
+        "Start iron supplementation immediately on hour 1",
+        "Restrict all fluids to <20 mL/kg/day regardless of perfusion",
+        "Delay all therapy until genetic sequencing returns in several weeks"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: halting enteral protein for 24–48 hours reduces toxic intermediate formation while ~20% extra calories (IV glucose + lipids ± insulin) reverse catabolism.",
+        "Incorrect: protein loading worsens ammonia/organic acid/BCAA accumulation.",
+        "Incorrect: not part of acute IEM decompensation management.",
+        "Incorrect: IV hydration is used to support toxin excretion while avoiding fluid overload.",
+        "Incorrect: treatment must begin immediately even before a definitive diagnosis is established."
+      ],
+      "g": "Acute IEM crisis nutritional & metabolic rule",
+      "one": "Acute IEM crisis: hold protein 24–48 h, give ~20% extra energy (glucose/lipids ± insulin) to stop catabolism.",
+      "src": "mat"
+    },
+    {
+      "id": "iem_m6",
+      "l": "iem",
+      "v": "Which metabolic disorders classically present in the neonatal/infancy period with severe cardiomyopathy?",
+      "o": [
+        "Glycogen storage disease type II (Pompe disease) and fatty acid oxidation defects (VLCAD, LCHAD, CPT-II)",
+        "Minimal change nephrotic syndrome and PSGN",
+        "Simple croup and acute otitis media",
+        "Transient erythroblastopenia of childhood",
+        "Functional constipation and IBS"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Pompe disease (GSD II) and long-chain fatty acid oxidation defects (VLCAD, LCHAD, CPT-II) are classic causes of neonatal/infant cardiomyopathy.",
+        "Incorrect: renal glomerular diseases.",
+        "Incorrect: upper respiratory infections.",
+        "Incorrect: transient red-cell aplasia.",
+        "Incorrect: functional GI disorders."
+      ],
+      "g": "IEM causes of neonatal cardiomyopathy",
+      "one": "Neonatal cardiomyopathy in IEM: Pompe disease (GSD II) and FAODs (VLCAD, LCHAD, CPT-II).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

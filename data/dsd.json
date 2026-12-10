@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "dsd",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 5,
+    "sn": "Ambiguous Genitalia / DSD",
+    "c": "#ad1457",
+    "n": "Ambiguous Genitalia & Disorders of Sex Development (DSD)",
+    "see": [
+      [
+        "pub",
+        "Puberty"
+      ],
+      [
+        "hrn",
+        "High Risk Newborn"
+      ]
+    ],
+    "kn": [
+      [
+        "<2 cm",
+        "Micropenis term",
+        "with no palpable gonad = DSD clue"
+      ],
+      [
+        "<1 cm",
+        "Term clitoris",
+        "4.0 ± 1.24 mm normal mean"
+      ],
+      [
+        "3 Groups",
+        "DSD classification",
+        "46,XX · 46,XY · Sex chromosome"
+      ],
+      [
+        "7–14 d",
+        "Salt-wasting crisis",
+        "21-OH / 3β-HSD (↓Na, ↑K, shock)"
+      ],
+      [
+        "11β / 17α-OH",
+        "Hypertensive CAH",
+        "elevated BP + virilization/DSD"
+      ],
+      [
+        "1500 U/m²",
+        "hCG test",
+        "×3 days IM for 46,XY synthesis/AIS"
+      ]
+    ],
+    "o": "Classify DSD under the 2006 ESPE/LWPES consensus, recognize ambiguous phenotypes and salt-wasting/hypertensive emergencies, interpret uterus/gonad/17-OHP/hCG work-up, and follow multidisciplinary gender-assignment, surgical, and hormone principles.",
+    "a": "Analogy: the birth of a baby with ambiguous genitalia is a psychosocial and sometimes life-saving endocrine emergency—check salt/potassium and blood pressure first (21-OH salt crisis hits around days 7–14), avoid rushing a gender label before expert evaluation, and map anatomy + hormones + karyotype together.",
+    "one": [
+      "*2006 ESPE/LWPES consensus replaces older ‘hermaphrodite/intersex’ terms with Disorders of Sex Development (DSD): chromosomal, gonadal, or genital anatomy abnormalities classified into 46,XX DSD, 46,XY DSD, and Sex chromosome DSD",
+      "*Ambiguous/DSD phenotypes to evaluate: incomplete labioscrotal fusion with no or unilateral gonad, micropenis (<2 cm in term newborn; normal term penile length 3.4 ± 0.3 cm, >1.9 cm) with no gonad or incomplete fusion, enlarged clitoris (normal term clitoris <1 cm, 4.0 ± 1.24 mm), hypospadias, unilateral/bilateral nonpalpable testes, inguinal hernia in a female",
+      "*46,XX DSD etiologies: fetal hyperandrogenism (CAH: 21-hydroxylase, 11β-hydroxylase, 3β-HSD deficiency; placental aromatase deficiency), maternal hyperandrogenism (exogenous androgens, luteomas of pregnancy, androgen-secreting tumors), gonadal/congenital anomaly causes; virilization graded by Prader stages 1–5",
+      "*46,XY DSD etiologies: testicular differentiation defects (Y short-arm deletion, XY pure gonadal dysgenesis SRY+/SRY−, vanishing testes, Denys-Drash/WAGR/campomelic), impaired androgen synthesis/action (Leydig cell hypoplasia/LHR mutation, 17-hydroxylase, 3β-HSD, 17,20-lyase, 17β-HSD/ketoreductase, 5α-reductase deficiency, AIS complete/partial, maternal ketoconazole/flutamide)",
+      "*Sex chromosome DSDs: 45,X (Turner), 47,XXY (Klinefelter), 45,X/46,XY (mixed gonadal dysgenesis / ovotesticular), 46,XX/46,XY (ovotesticular)",
+      "*Urgent clinical & diagnostic steps: 1st step = avoid premature gender assignment prior to expert evaluation and explain to parents that sexual development is incomplete; screen for salt-wasting crisis at days 7–14 (vomiting, weight loss, lethargy, hyponatremia, hyperkalemia in 21-OH/3β-HSD), hyperpigmentation (CAH), and hypertension (11β-OH, 17α-OH)",
+      "*Diagnostic work-up & hCG test: palpate gonads, check BP/hydration/dysmorphic signs, pelvic US (uterus +/−), 17-OH progesterone, karyotype; in incomplete masculinization, hCG stimulation test (1,500 U/m²/dose ×3 days IM) evaluates testosterone and precursor/DHT response",
+      "*Multidisciplinary management: team = pediatric endocrinology, surgery/urology, genetics, neonatology/gynecology, psychiatry/psychology, nursing, social work, ethics; all 46,XX CAH raised as female; early gonadectomy if Y-bearing dysgenetic gonads; pubertal sex hormones (girls: 6–12 mo continuous estrogen then cyclic estrogen + progesterone; boys: testosterone IM depot or transdermal patch) + genetic/psychosocial counseling"
+    ],
+    "tr": [
+      "Tempting wrong answer: announcing a definitive sex to parents at delivery before clinical/endocrine/genetic evaluation, or overlooking salt-wasting adrenal crisis at 7–14 days in a virilized 46,XX infant. Always avoid premature gender assignment and monitor electrolytes/hydration closely in 21-OH and 3β-HSD deficiencies.",
+      "Look-alike: 21-hydroxylase and 3β-HSD deficiencies cause salt wasting (low Na, high K), whereas 11β-hydroxylase and 17α-hydroxylase deficiencies can present with hypertension."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the 3 main DSD categories under the 2006 ESPE/LWPES consensus, and what is the 1st-line management rule at birth?",
+        "46,XX DSD, 46,XY DSD, and Sex chromosome DSD; avoid premature gender assignment prior to multidisciplinary expert evaluation and explain that sexual development is incomplete"
+      ],
+      [
+        "Which CAH enzyme defects cause salt-wasting crisis vs. hypertension, and how is pubertal estrogen started in girls without functional gonads?",
+        "Salt-wasting = 21-hydroxylase and 3β-HSD deficiencies (days 7–14: ↓Na, ↑K); Hypertension = 11β-hydroxylase and 17α-hydroxylase; girls receive continuous estrogen for the first 6–12 months, then cyclic estrogen + progesterone"
+      ]
+    ],
+    "at": [
+      [
+        "Steroidogenesis Pathway in 46,XX & 46,XY DSD",
+        "Cholesterol → pregnenolone/progesterone via 3β-HSD & 17α-OH/17,20-lyase → mineralocorticoids (21-OH, 11β-OH, 18-OH/18-HSD), glucocorticoids (21-OH, 11β-OH), and androgens (DHEA/androstenedione → testosterone → DHT via 5α-reductase).",
+        "",
+        "Term infant with ambiguous genitalia, hyperpigmentation, uterus (+), elevated 17-OH progesterone, and 46,XX karyotype. Name the most common enzyme defect & expected sex of rearing.",
+        "21 hydroxylase deficiency 17 hydroxyprogesterone"
+      ],
+      [
+        "DSD Diagnostic & Multidisciplinary Triage",
+        "Assess gonads, BP, pigmentation, and salt-wasting (days 7–14); perform US (uterus +/−), 17-OHP, karyotype, and hCG stimulation (1,500 U/m² ×3 d IM) within a multidisciplinary team.",
+        "",
+        "46,XY infant with palpable gonads, absent uterus, hypospadias, and hCG stimulation showing normal testosterone with low DHT. Name the enzyme defect.",
+        "5 alpha reductase deficiency DHT testosterone"
+      ]
+    ],
+    "mc": [
+      [
+        "Stepwise Evaluation of Ambiguous Genitalia / DSD",
+        [
+          "Do NOT assign sex prematurely at birth; explain incomplete genital development to parents & refer to multidisciplinary team",
+          "Check emergency physiology: salt-wasting crisis (7–14 d: ↓Na, ↑K, shock in 21-OH / 3β-HSD), hyperpigmentation, or hypertension (11β-OH / 17α-OH)",
+          "Examine gonads & dysmorphism; obtain pelvic US (uterus +/−), 17-OHP, karyotype, and hCG stimulation (1,500 U/m² ×3 d IM) when indicated",
+          "Plan sex of rearing, timely surgery (including early gonadectomy for Y-bearing dysgenetic gonads), pubertal hormones & counseling"
+        ],
+        1,
+        "Rule out life-threatening salt-wasting crisis (7–14 days) and avoid premature gender assignment before specialist evaluation."
+      ]
+    ],
+    "cd": [
+      [
+        "Consensus term and 3 main DSD categories (2006)?",
+        "Disorders of Sex Development (DSD): 46,XX DSD, 46,XY DSD, and Sex chromosome DSD"
+      ],
+      [
+        "Normal term penile length and clitoral size?",
+        "Penile length ~3.4 ± 0.3 cm (>1.9 cm; <2 cm = micropenis); clitoris <1 cm (4.0 ± 1.24 mm)"
+      ],
+      [
+        "Salt-wasting crisis timing & key electrolytes?",
+        "Typically 7–14 days of life; hyponatremia, hyperkalemia, vomiting, weight loss, lethargy"
+      ],
+      [
+        "CAH deficiencies associated with hypertension?",
+        "11β-hydroxylase and 17α-hydroxylase deficiencies"
+      ],
+      [
+        "hCG stimulation test protocol in incomplete masculinization?",
+        "1,500 U/m²/dose × 3 days IM, measuring testosterone and precursors/DHT"
+      ],
+      [
+        "Gender assignment rule for 46,XX DSD due to CAH?",
+        "All 46,XX DSD due to CAH should be raised as female"
+      ],
+      [
+        "Early gonadectomy rule in DSD?",
+        "Perform early gonadectomy in children with dysgenetic gonads who possess a Y chromosome"
+      ],
+      [
+        "Pubertal hormone replacement in girls without functional gonads?",
+        "Continuous estrogen for the first 6–12 months, followed by cyclic estrogen and progesterone"
+      ]
+    ],
+    "rp": [
+      "Prof. Bundak's slides stress: never rush gender assignment before expert team evaluation, watch for salt-wasting crisis at days 7–14 (21-OH / 3β-HSD), check BP (11β-OH / 17α-OH), and perform early gonadectomy if Y-bearing dysgenetic gonads are present.",
+      "46,XX · 46,XY · sex chromosome DSD · 21-OH salt loss · hCG test · early gonadectomy",
+      "🧠 Invented: Team First, Salt Check (Days 7–14), Y-Dysgenesis Gonads Out Early."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Ambiguous Genitalia / Disorders of Sex Development (DSD) — Prof. Dr. Rüveyde Bundak (Univ. of Kyrenia) / Dr. Neşe\n1. Nomenclature, Phenotypes & Classification (2006 ESPE/LWPES Consensus)\n• Disorders of Sex Development (DSD) encompass chromosomal, gonadal, or genital anatomy abnormalities: 46,XX DSD, 46,XY DSD, and Sex chromosome DSD (45,X Turner; 47,XXY Klinefelter; 45,X/46,XY mixed gonadal dysgenesis/ovotesticular; 46,XX/46,XY ovotesticular).\n• Ambiguous/DSD phenotypes include incomplete labioscrotal fusion with no/unilateral gonad, micropenis (<2 cm in term infant; normal term penile length 3.4 ± 0.3 cm) with no gonad or incomplete fusion, enlarged clitoris (normal term <1 cm, 4.0 ± 1.24 mm), hypospadias, unilateral/bilateral nonpalpable testes, and inguinal hernia in a female.\n\n2. Etiologies & Clinical Work-Up\n• 46,XX DSD: fetal hyperandrogenism (CAH: 21-OH, 11β-OH, 3β-HSD deficiencies; placental aromatase deficiency), maternal hyperandrogenism (exogenous androgens, luteomas, androgen-secreting tumors), gonadal/congenital anomaly causes (Prader stages 1–5).\n• 46,XY DSD: testicular differentiation defects (Y short-arm deletion, XY pure gonadal dysgenesis SRY+/SRY−, vanishing testes, Denys-Drash/WAGR/campomelic) and impaired androgen synthesis/action (Leydig cell hypoplasia/LHR mutation, 17-OH, 3β-HSD, 17,20-lyase, 17β-HSD, 5α-reductase deficiency, complete/partial AIS, ketoconazole/flutamide).\n• Urgent evaluation: avoid premature gender assignment prior to expert evaluation and inform parents that sexual development is incomplete; check for salt-wasting crisis at days 7–14 (vomiting, weight loss, lethargy, hyponatremia, hyperkalemia), hyperpigmentation, hypertension (11β-OH, 17α-OH), gonadal palpation, pelvic US (uterus +/−), 17-OHP, karyotype, and hCG test (1,500 U/m²/dose ×3 d IM).\n\n3. Multidisciplinary Management\n• Multidisciplinary team (endocrinology, surgery/urology, genetics, neonatology/gynecology, psychiatry/psychology, nursing, social work, ethics); all 46,XX CAH raised as female; early gonadectomy for Y-bearing dysgenetic gonads; girls receive 6–12 mo continuous estrogen then cyclic estrogen + progesterone; boys receive testosterone (IM depot or transdermal patch) plus genetic & psychosocial counseling."
+  },
+  "questions": [
+    {
+      "id": "dsd_m1",
+      "l": "dsd",
+      "v": "Under the 2006 ESPE/LWPES consensus, what are the three primary diagnostic categories of Disorders of Sex Development (DSD), and what is the immediate rule at birth?",
+      "o": [
+        "46,XX DSD, 46,XY DSD, and Sex chromosome DSD; avoid premature gender assignment before expert evaluation",
+        "True hermaphrodite, male pseudohermaphrodite, and female pseudohermaphrodite; announce male sex immediately",
+        "Central, peripheral, and mixed DSD; perform gonadectomy on day 1 in all infants",
+        "Prader I, Prader II, and Prader III; delay all laboratory testing until puberty",
+        "Gonadal, adrenal, and pituitary DSD; start oral estrogen on day 2"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the 2006 ESPE/LWPES consensus uses 46,XX DSD, 46,XY DSD, and Sex chromosome DSD, and stresses avoiding premature gender assignment prior to multidisciplinary evaluation.",
+        "Incorrect: older terms were replaced by DSD, and sex must not be assigned prematurely before evaluation.",
+        "Incorrect: gonadectomy is not indicated for all infants on day 1.",
+        "Incorrect: urgent evaluation is required in the newborn period.",
+        "Incorrect: sex hormone therapy is used for pubertal development when indicated, not day 2."
+      ],
+      "g": "DSD classification & birth management rule",
+      "one": "DSD: 46,XX, 46,XY, and sex chromosome DSD; avoid premature gender assignment before expert evaluation.",
+      "src": "mat"
+    },
+    {
+      "id": "dsd_m2",
+      "l": "dsd",
+      "v": "When do salt-wasting adrenal crisis symptoms typically appear in untreated 21-hydroxylase or 3β-HSD deficiency, and what electrolyte pattern occurs?",
+      "o": [
+        "Around 7–14 days of life with hyponatremia, hyperkalemia, vomiting, weight loss, and lethargy",
+        "Only after puberty with hypernatremia and hypokalemia",
+        "At 6 months with isolated hypercalcemia",
+        "In the first 2 hours of life with hyperchloremic alkalosis",
+        "Only in males with normal electrolytes"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: salt-wasting crisis typically presents around days 7–14 with vomiting, weight loss, lethargy/dehydration, hyponatremia, and hyperkalemia.",
+        "Incorrect: salt-wasting crisis is a neonatal/early-infant emergency with low Na and high K.",
+        "Incorrect: not the classic presentation of 21-OH / 3β-HSD salt loss.",
+        "Incorrect: not the classic timing or electrolyte pattern.",
+        "Incorrect: affects both 46,XX and 46,XY infants with salt-wasting CAH."
+      ],
+      "g": "Salt-wasting CAH crisis timing & electrolytes",
+      "one": "Salt-wasting crisis (21-OH / 3β-HSD): days 7–14; hyponatremia, hyperkalemia, vomiting, weight loss, shock.",
+      "src": "mat"
+    },
+    {
+      "id": "dsd_m3",
+      "l": "dsd",
+      "v": "Which CAH enzyme deficiencies can present with hypertension alongside virilization or ambiguous genitalia?",
+      "o": [
+        "11β-hydroxylase deficiency and 17α-hydroxylase deficiency",
+        "21-hydroxylase deficiency alone and 3β-HSD deficiency alone",
+        "Complete androgen insensitivity syndrome",
+        "5α-reductase deficiency",
+        "45,X Turner syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: 11β-hydroxylase and 17α-hydroxylase deficiencies are associated with hypertension.",
+        "Incorrect: 21-hydroxylase and 3β-HSD deficiencies are classic causes of salt wasting.",
+        "Incorrect: AIS is a disorder of androgen receptor action with female external phenotype.",
+        "Incorrect: 5α-reductase deficiency impairs conversion of testosterone to DHT.",
+        "Incorrect: Turner syndrome is a sex chromosome DSD."
+      ],
+      "g": "Hypertensive forms of CAH",
+      "one": "Hypertensive CAH: 11β-hydroxylase and 17α-hydroxylase deficiencies.",
+      "src": "mat"
+    },
+    {
+      "id": "dsd_m4",
+      "l": "dsd",
+      "v": "What is the recommended gender assignment and early gonadal surgery rule for Y-bearing dysgenetic gonads?",
+      "o": [
+        "All 46,XX DSD due to CAH are raised as female; early gonadectomy is performed when dysgenetic gonads carry a Y chromosome",
+        "All 46,XX DSD due to CAH are raised as male; Y-bearing gonads are never removed",
+        "All 46,XY DSD are raised as female regardless of phallus size or androgen response",
+        "Gender is assigned strictly by karyotype alone without considering anatomy or family",
+        "Gonadectomy is delayed until age 30 in all DSD patients"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: all 46,XX DSD from CAH are raised as female, and early gonadectomy is required in children with dysgenetic gonads who possess a Y chromosome (due to gonadal tumor risk).",
+        "Incorrect: 46,XX CAH is raised as female, and Y-bearing dysgenetic gonads require early gonadectomy.",
+        "Incorrect: in 46,XY DSD, phallus size, testosterone responsiveness, anatomy, fertility potential, and family/psychosocial factors are evaluated.",
+        "Incorrect: multiple clinical, anatomical, endocrine, and psychosocial factors are considered.",
+        "Incorrect: early gonadectomy is indicated for dysgenetic gonads with a Y chromosome."
+      ],
+      "g": "DSD gender assignment & gonadectomy rule",
+      "one": "46,XX CAH → raised as female; dysgenetic gonads with Y chromosome → early gonadectomy.",
+      "src": "mat"
+    },
+    {
+      "id": "dsd_m5",
+      "l": "dsd",
+      "v": "What is the standard protocol for initiating estrogen therapy at puberty in a girl without functional gonads?",
+      "o": [
+        "Continuous estrogen for the first 6–12 months, followed by cyclic estrogen and progesterone",
+        "Cyclic progesterone only for 2 years, then estrogen",
+        "High-dose testosterone for 12 months",
+        "Single-dose estrogen injection once at age 16",
+        "No hormone therapy is ever used"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in girls without proper gonads, pubertal feminization starts with continuous estrogen for the first 6–12 months, followed by cyclic estrogen and progesterone.",
+        "Incorrect: estrogen is started first continuously for 6–12 months before adding cyclic progesterone.",
+        "Incorrect: testosterone is used for virilization in boys.",
+        "Incorrect: requires ongoing replacement.",
+        "Incorrect: sex hormone replacement induces secondary sexual characteristics at puberty."
+      ],
+      "g": "Pubertal estrogen replacement in girls with DSD",
+      "one": "Pubertal estrogen in girls without functional gonads: continuous estrogen ×6–12 mo, then cyclic estrogen + progesterone.",
+      "src": "mat"
+    },
+    {
+      "id": "dsd_m6",
+      "l": "dsd",
+      "v": "What is the hCG stimulation test dose and schedule used in evaluating incomplete masculinization?",
+      "o": [
+        "1,500 U/m²/dose × 3 days IM",
+        "50 mg/kg PO × 10 days",
+        "20 mL/kg IV bolus once",
+        "60 mg/m²/day PO × 28 days",
+        "0.01 mg/kg IM once"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the hCG stimulation test uses 1,500 U/m²/dose × 3 days IM to assess testosterone and precursor/DHT response.",
+        "Incorrect: not the hCG test protocol.",
+        "Incorrect: fluid bolus dose.",
+        "Incorrect: nephrotic syndrome prednisolone dose.",
+        "Incorrect: anaphylaxis epinephrine dose."
+      ],
+      "g": "hCG stimulation test dosing",
+      "one": "hCG stimulation test: 1,500 U/m²/dose × 3 days IM.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
