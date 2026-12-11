@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "tha",
+    "s": "fun",
+    "dr": "ceyhun",
+    "dn": 8,
+    "sn": "Thalassemias",
+    "c": "#9c27b0",
+    "n": "Thalassemias (Alpha & Beta Thalassemia)",
+    "see": [
+      [
+        "ane",
+        "Childhood Anemias"
+      ],
+      [
+        "bil",
+        "Jaundice (Bilirubin)"
+      ]
+    ],
+    "kn": [
+      [
+        "Chr 16 / Chr 11",
+        "Globin genes",
+        "alpha (4 genes) / beta (2 genes)"
+      ],
+      [
+        "4 deletions",
+        "Bart's Hgb (γ4)",
+        "hydrops fetalis (fatal)"
+      ],
+      [
+        "3 deletions",
+        "Hgb H (β4)",
+        "variable severity (<β-thal major)"
+      ],
+      [
+        "≤13 / ≥13",
+        "Mentzer index",
+        "MCV/RBC: ≤13 thal · ≥13 Fe def."
+      ],
+      [
+        "10–12 g/dL",
+        "Transfusion Hb",
+        "monthly PRBCs in β-thal major"
+      ],
+      [
+        ">250 mL/kg/y",
+        "Splenectomy clue",
+        "PRBCs >250 mL/kg/y or +50% in 6 mo"
+      ]
+    ],
+    "o": "Differentiate alpha-thalassemia (1–4 gene deletions on chromosome 16) from beta-thalassemia (point mutations on chromosome 11), apply the Mentzer index and hemoglobin electrophoresis, and manage chronic transfusion, chelation, splenectomy, and complications.",
+    "a": "Analogy: hemoglobin needs a balanced pair of alpha and beta chains. When beta chains are missing or reduced in beta-thalassemia major, excess unmatched alpha chains clump and destroy red-cell precursors in the marrow (ineffective erythropoiesis) and spleen—while repeated transfusions and extra iron absorption load up the heart, liver, and endocrine glands unless chelated.",
+    "one": [
+      "*Thalassemias are inherited hypochromic anemias caused by genetic defects reducing or abolishing globin mRNA/chain synthesis (≥100 mutations; high prevalence in Asia, Africa, Middle East, and Mediterranean)",
+      "*Normal Hb types: Hgb A1 (~92%, α2β2), Hgb A2 (~2.5%, α2δ2), Hgb F (<1%, α2γ2); abnormal variants include Hgb H (β4), Bart's Hgb (γ4), Hgb S (β6 Glu→Val), Hgb C (β6 Glu→Lys)",
+      "*Alpha-thalassemia (chromosome 16, 4 alpha genes per diploid cell, gene deletions): 1 deletion = silent carrier (no clinical significance); 2 deletions = thalassemia trait (mild hypochromic microcytic anemia); 3 deletions = Hgb H disease (variable severity, less severe than β-thal major); 4 deletions = Bart's Hgb / hydrops fetalis (in utero or early neonatal death)",
+      "*Beta-thalassemia (chromosome 11, 2 beta genes per diploid cell, point mutations): β⁰ = no β-globin synthesis, β⁺ = reduced synthesis; excess α-globin chains precipitate, causing intramedullary precursor destruction (ineffective erythropoiesis) and splenic RBC sequestration",
+      "*Clinical spectrum of beta-thalassemia: Thalassemia minor (minimal anemia, no treatment needed), Thalassemia intermedia (most often no chronic transfusions), Beta-thalassemia major / Cooley's anemia (severe anemia, FTT, poor brain development, jaundice, splenomegaly, marrow hyperplasia with frontal bossing & bone pain, extramedullary erythropoiesis, iron overload → endocrine/cardiomyopathy/liver failure)",
+      "*Lab & Electrophoresis clues: hypochromic microcytic anemia, target cells, nucleated RBCs, ↑reticulocytes, ↑bilirubin, late LFT/TFT/glucose changes; Mentzer index (MCV / RBC count): ≤13 favors thalassemia, ≥13 favors iron deficiency; Electrophoresis: Normal (HbA >95%, HbA2 <3.5%, HbF <2%), Thalassemia minor (HbA 90–95%, HbA2 3.5–8%, HbF 2–10%), Thalassemia major (HbA 0, HbA2 2–5%, HbF ~95%)",
+      "*Treatment & Complications: Chronic monthly PRBC transfusions to maintain Hb 10–12 g/dL (suppresses ineffective erythropoiesis & excessive iron absorption) + iron chelation (e.g., deferoxamine; oral chelators emerging) + monitor ferritin, cardiomyopathy/CHF (diuretics, digoxin, deferoxamine), endocrine/DKA, sepsis from encapsulated organisms (especially S. pneumoniae), and splenectomy if PRBCs >250 mL/kg/yr, transfusion need rises >50% in 6 mo, or severe leukopenia/thrombocytopenia"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving repeated iron supplements to a child with hypochromic microcytic anemia and elevated HbA2 (4.2%) / normal-high iron & ferritin without checking iron studies or electrophoresis. Thalassemia causes iron overload, not iron deficiency!",
+      "Look-alike: Mentzer index (MCV / RBC) ≤13 points toward thalassemia (high RBC count relative to MCV), whereas ≥13 points toward iron-deficiency anemia; 4 alpha-gene deletions = Bart's hydrops fetalis (lethal), whereas 3 deletions = Hgb H disease."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How does the Mentzer index (MCV / RBC) help differentiate thalassemia from iron-deficiency anemia, and what is the hemoglobin electrophoresis profile of beta-thalassemia minor vs. major?",
+        "Mentzer index ≤13 favors thalassemia and ≥13 favors iron deficiency; β-thal minor shows HbA 90–95%, HbA2 3.5–8%, HbF 2–10%, whereas β-thal major shows HbA 0, HbA2 2–5%, HbF ~95%"
+      ],
+      [
+        "What are the 4 alpha-globin gene deletion phenotypes on chromosome 16, and what are indications for splenectomy in beta-thalassemia major?",
+        "1 deletion = silent carrier; 2 = trait; 3 = Hgb H disease; 4 = Bart's Hgb / hydrops fetalis. Splenectomy is considered if PRBC requirement >250 mL/kg/yr or increases >50% in 6 mo, or severe leukopenia/thrombocytopenia"
+      ]
+    ],
+    "at": [
+      [
+        "Alpha vs. Beta Globin Gene Loci & Deletions",
+        "Alpha globin on chromosome 16 (4 genes: 1 del = silent, 2 = trait, 3 = Hgb H, 4 = Bart's hydrops); Beta globin on chromosome 11 (2 genes: β⁰/β⁺ point mutations).",
+        "",
+        "Fetus with severe hydrops fetalis and 4 alpha-globin gene deletions on chromosome 16. Name the abnormal hemoglobin tetramer & why 3 deletions differ.",
+        "alpha thalassemia barts hydrops fetalis"
+      ],
+      [
+        "Target Cells & Electrophoresis in Thalassemia",
+        "Hypochromic microcytic anemia with target cells, nucleated RBCs, Mentzer index ≤13, and elevated HbA2 (3.5–8% in minor) or markedly elevated HbF (~95% in major).",
+        "",
+        "5-year-old girl repeatedly treated with iron for hypochromic microcytic anemia whose electrophoresis shows HbA 92%, HbA2 4.2%, HbF 4%. Name the diagnosis & Mentzer index cutoff.",
+        "beta thalassemia minor hemoglobin electrophoresis"
+      ]
+    ],
+    "mc": [
+      [
+        "Beta-Thalassemia Major Pathophysiology & Transfusion/Chelation Cycle",
+        [
+          "β⁰ or β⁺ point mutations on chromosome 11 reduce/absent β-globin chains",
+          "Unpaired excess α-globin chains precipitate → intramedullary precursor destruction & splenic RBC lysis",
+          "Chronic anemia + marrow expansion (frontal bossing, bone pain, extramedullary hematopoiesis)",
+          "Chronic PRBC transfusions (target Hb 10–12 g/dL) + chelation (deferoxamine) + encapsulated-organism prophylaxis & endocrine/heart monitoring"
+        ],
+        1,
+        "Maintain Hb 10–12 g/dL with regular transfusions while preventing/treating transfusional iron overload."
+      ]
+    ],
+    "cd": [
+      [
+        "Chromosomal locations of alpha and beta globin genes?",
+        "Alpha globin on chromosome 16 (4 genes); Beta globin on chromosome 11 (2 genes)"
+      ],
+      [
+        "Phenotypes of 1, 2, 3, and 4 alpha-globin gene deletions?",
+        "1 = silent carrier; 2 = thalassemia trait; 3 = Hgb H disease; 4 = Bart's Hgb (γ4) / hydrops fetalis"
+      ],
+      [
+        "Mentzer index formula and cutoff for thalassemia?",
+        "MCV / RBC count; ≤13 favors thalassemia, ≥13 favors iron deficiency"
+      ],
+      [
+        "Hemoglobin electrophoresis in beta-thalassemia minor vs. major?",
+        "Minor: HbA 90–95%, HbA2 3.5–8%, HbF 2–10%; Major: HbA 0, HbA2 2–5%, HbF ~95%"
+      ],
+      [
+        "Target hemoglobin during chronic transfusion therapy in beta-thalassemia major?",
+        "10–12 g/dL (monthly PRBC transfusions)"
+      ],
+      [
+        "Indications for splenectomy in beta-thalassemia major?",
+        "Transfusion need increases >50% in 6 mo, PRBCs >250 mL/kg/yr, or severe leukopenia/thrombocytopenia"
+      ],
+      [
+        "Key bacterial infection risk in thalassemia major?",
+        "Encapsulated organisms (especially Streptococcus pneumoniae)"
+      ],
+      [
+        "Curative options highlighted in the lecture?",
+        "Bone marrow (hematopoietic stem cell) transplantation and gene therapy"
+      ]
+    ],
+    "rp": [
+      "Dr. Ceyhun's slides stress: Chr 16 alpha (4 genes: silent/trait/Hgb H/Bart's hydrops) vs Chr 11 beta (β⁰/β⁺), Mentzer index ≤13, electrophoresis (HbA2 3.5–8% in minor; HbF ~95% in major), monthly PRBCs to Hb 10–12 g/dL, chelation (deferoxamine), and pneumococcal/Hep B protection.",
+      "Chr 16 vs Chr 11 · Bart's hydrops · Mentzer ≤13 · HbA2 / HbF · Hb 10–12 · deferoxamine",
+      "🧠 Invented: 4 Gone = Bart's Hydrops; 3 Gone = Hgb H; Mentzer ≤13 = Thal."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Thalassemias (Assoc. Prof. Dr. Ceyhun Dalkan, NEU)\n1. Globin Genetics & Hemoglobin Types\n• Inherited hypochromic anemias from genetic defects decreasing/abolishing globin mRNA and chain synthesis (≥100 mutations; common in Asia, Africa, Middle East, Mediterranean).\n• Normal Hb: Hgb A1 (~92%, α2β2), Hgb A2 (~2.5%, α2δ2), Hgb F (<1%, α2γ2); abnormal variants include Hgb H (β4), Bart's Hgb (γ4), Hgb S (β6 Glu→Val), Hgb C (β6 Glu→Lys).\n• Alpha-thalassemia (chromosome 16, 4 alpha genes): 1 deletion = silent carrier; 2 deletions = thalassemia trait; 3 deletions = Hgb H disease; 4 deletions = Bart's Hgb / hydrops fetalis (in utero or early neonatal death).\n• Beta-thalassemia (chromosome 11, 2 beta genes; β⁰ or β⁺ point mutations): excess α-globin precipitates → ineffective erythropoiesis (marrow destruction) and splenic RBC destruction.\n\n2. Clinical, Laboratory & Electrophoresis Features\n• Beta-thalassemia minor (minimal anemia, no treatment needed), intermedia (usually no chronic transfusions), major / Cooley's anemia (severe anemia, FTT, poor brain growth, jaundice, splenomegaly, frontal bossing/bone pain, extramedullary erythropoiesis, iron overload → endocrine/cardiomyopathy/liver disease).\n• Labs: hypochromic microcytic anemia, target cells, nucleated RBCs, ↑reticulocytes, ↑bilirubin; Mentzer index (MCV/RBC): ≤13 favors thalassemia, ≥13 favors iron deficiency.\n• Electrophoresis: Normal (HbA >95%, HbA2 <3.5%, HbF <2%); Thalassemia minor (HbA 90–95%, HbA2 3.5–8%, HbF 2–10%); Thalassemia major (HbA 0, HbA2 2–5%, HbF ~95%).\n\n3. Management & Follow-Up\n• Monthly PRBC transfusions to maintain Hb 10–12 g/dL + iron chelation (e.g., deferoxamine; oral chelators in development) + monitor ferritin, heart/CHF (diuretics, digoxin, deferoxamine), endocrine/DKA, and Hep B / pneumococcal immunizations; splenectomy if PRBCs >250 mL/kg/yr, transfusion need rises >50% in 6 mo, or severe leukopenia/thrombocytopenia; curative options include BMT and gene therapy."
+  },
+  "questions": [
+    {
+      "id": "tha_m1",
+      "l": "tha",
+      "v": "What does a deletion of all four alpha-globin genes on chromosome 16 cause, and what does a three-gene deletion cause?",
+      "o": [
+        "Four deletions = Bart's Hgb (γ4) / hydrops fetalis (fatal); Three deletions = Hgb H disease",
+        "Four deletions = thalassemia minor; Three deletions = silent carrier",
+        "Four deletions = iron-deficiency anemia; Three deletions = pernicious anemia",
+        "Four deletions = normal HbA2; Three deletions = sickle cell trait",
+        "Four deletions = reversible after 10 days of penicillin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: four alpha-gene deletions on chromosome 16 cause Bart's Hgb (γ4) and hydrops fetalis (in utero/early neonatal death), whereas three deletions cause Hgb H disease.",
+        "Incorrect: 1 deletion is silent carrier and 2 deletions is thalassemia trait.",
+        "Incorrect: alpha-thalassemia results from alpha-globin gene deletions on chromosome 16.",
+        "Incorrect: HbS is a beta-globin point mutation (Glu→Val).",
+        "Incorrect: genetic deletion disorder, not a bacterial infection."
+      ],
+      "g": "Alpha-globin gene deletion phenotypes",
+      "one": "Alpha-thal (Chr 16): 1 del = silent, 2 = trait, 3 = Hgb H, 4 = Bart's Hgb / hydrops fetalis.",
+      "src": "mat"
+    },
+    {
+      "id": "tha_m2",
+      "l": "tha",
+      "v": "How is the Mentzer index calculated, and which value favors thalassemia over iron-deficiency anemia?",
+      "o": [
+        "MCV / RBC count; a value ≤13 favors thalassemia (whereas ≥13 favors iron deficiency)",
+        "Hemoglobin × 3; a value >100 favors thalassemia",
+        "Platelets / WBC; a value <1 favors thalassemia",
+        "Ferritin / TIBC; a value >50 favors thalassemia",
+        "Reticulocyte % / MCHC; a value >10 favors thalassemia"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Mentzer index = MCV / RBC; ≤13 favors thalassemia, whereas ≥13 favors iron deficiency.",
+        "Incorrect: Hb × 3 approximates hematocrit.",
+        "Incorrect: not the Mentzer index.",
+        "Incorrect: not the Mentzer index.",
+        "Incorrect: not the Mentzer index."
+      ],
+      "g": "Mentzer index formula & cutoff",
+      "one": "Mentzer index (MCV / RBC): ≤13 favors thalassemia; ≥13 favors iron deficiency.",
+      "src": "mat"
+    },
+    {
+      "id": "tha_m3",
+      "l": "tha",
+      "v": "Which hemoglobin electrophoresis pattern is typical of beta-thalassemia minor vs. beta-thalassemia major?",
+      "o": [
+        "Beta-thal minor: HbA 90–95%, HbA2 3.5–8%, HbF 2–10%; Beta-thal major: HbA 0, HbA2 2–5%, HbF ~95%",
+        "Beta-thal minor: HbA 0%, HbF 0%; Beta-thal major: HbA 98%, HbA2 <1%",
+        "Both have HbA >96% and HbA2 <2%",
+        "Beta-thal minor has HbS 95%",
+        "Electrophoresis is normal in beta-thalassemia major"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: beta-thalassemia minor typically shows HbA 90–95%, HbA2 3.5–8%, and HbF 2–10%, whereas beta-thalassemia major shows HbA 0, HbA2 2–5%, and HbF ~95%.",
+        "Incorrect: reversed/inaccurate electrophoresis values.",
+        "Incorrect: elevated HbA2 (3.5–8%) is a classic marker of beta-thalassemia trait/minor.",
+        "Incorrect: HbS indicates sickle hemoglobin.",
+        "Incorrect: beta-thalassemia major markedly alters HbA and HbF proportions."
+      ],
+      "g": "Hemoglobin electrophoresis in beta-thalassemia",
+      "one": "Hb electrophoresis: β-thal minor = HbA2 3.5–8%, HbF 2–10%; β-thal major = HbA 0, HbF ~95%.",
+      "src": "mat"
+    },
+    {
+      "id": "tha_m4",
+      "l": "tha",
+      "v": "What is the target hemoglobin level maintained by chronic monthly PRBC transfusions in beta-thalassemia major?",
+      "o": [
+        "10–12 g/dL",
+        "4–5 g/dL",
+        "18–20 g/dL",
+        "6–7 g/dL",
+        "16–18 g/dL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: monthly PRBC transfusions in beta-thalassemia major aim to maintain Hb around 10–12 g/dL to support growth and suppress ineffective erythropoiesis.",
+        "Incorrect: too low.",
+        "Incorrect: polycythemic/hyperviscous range.",
+        "Incorrect: below target maintenance level.",
+        "Incorrect: too high."
+      ],
+      "g": "Transfusion target Hb in beta-thalassemia major",
+      "one": "Beta-thalassemia major chronic transfusion target: maintain Hb 10–12 g/dL + chelation (deferoxamine).",
+      "src": "mat"
+    },
+    {
+      "id": "tha_m5",
+      "l": "tha",
+      "v": "Which of the following is an indication for splenectomy in a patient with beta-thalassemia major?",
+      "o": [
+        "PRBC requirement >250 mL/kg/year or increasing >50% over 6 months (or severe leukopenia/thrombocytopenia)",
+        "Single mild viral cold with Hb 11 g/dL",
+        "Normal spleen size and normal CBC",
+        "First-time diagnosis before any transfusions",
+        "Isolated mild elevation of HbA2 to 4.2%"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: splenectomy is indicated when PRBC transfusion requirements exceed >250 mL/kg/yr or rise >50% within 6 months, or when severe leukopenia/thrombocytopenia occurs.",
+        "Incorrect: not an indication for splenectomy.",
+        "Incorrect: not an indication.",
+        "Incorrect: not an indication.",
+        "Incorrect: describes beta-thalassemia minor."
+      ],
+      "g": "Splenectomy indications in beta-thalassemia major",
+      "one": "Splenectomy in β-thal major: PRBCs >250 mL/kg/yr, >50% increase in 6 mo, or severe cytopenia.",
+      "src": "mat"
+    },
+    {
+      "id": "tha_m6",
+      "l": "tha",
+      "v": "Which organism is a major cause of severe sepsis in thalassemia major patients?",
+      "o": [
+        "Encapsulated organisms such as Streptococcus pneumoniae",
+        "Treponema pallidum",
+        "Taenia solium",
+        "Entamoeba histolytica",
+        "Schistosoma mansoni"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: patients with thalassemia major are at high risk for sepsis from encapsulated organisms, particularly Streptococcus pneumoniae (requiring Pneumovax and Hep B immunizations).",
+        "Incorrect: not the primary sepsis risk highlighted in thalassemia major.",
+        "Incorrect: cestode parasite.",
+        "Incorrect: intestinal protozoan.",
+        "Incorrect: trematode parasite."
+      ],
+      "g": "Infection risk in thalassemia major",
+      "one": "Thalassemia major sepsis risk: encapsulated organisms (especially Streptococcus pneumoniae); give Pneumovax & Hep B.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

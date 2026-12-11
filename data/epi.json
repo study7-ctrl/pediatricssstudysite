@@ -1,0 +1,291 @@
+{
+  "lesson": {
+    "id": "epi",
+    "s": "nrl",
+    "dr": "neuro",
+    "dn": 7,
+    "sn": "Epilepsy in Children",
+    "c": "#5e35b1",
+    "n": "Epilepsy in Children (ILAE Classification, Syndromes, EEG, Imaging & Therapy)",
+    "see": [
+      [
+        "sz",
+        "Seizures"
+      ],
+      [
+        "nx",
+        "Neurological exam"
+      ]
+    ],
+    "kn": [
+      [
+        "≥2 / >24 h",
+        "Epilepsy rule",
+        "unprovoked seizures (>70–80% idiopathic)"
+      ],
+      [
+        "3–13 y",
+        "Rolandic (BECTS)",
+        "mouth/face/sleep · centrotemporal spikes"
+      ],
+      [
+        "4–10 y (6–7)",
+        "Childhood absence",
+        "4–20 s stare · 3-Hz spike-wave · ethosuximide"
+      ],
+      [
+        "Puberty (Chr 6)",
+        "Juvenile myoclonic",
+        "morning jerks · sleep loss · valproate (lifelong)"
+      ],
+      [
+        "3–12 mo (4–7)",
+        "West syndrome",
+        "spasms + arrest + hypsarrhythmia (ACTH/vigabatrin)"
+      ],
+      [
+        "<2.5 Hz",
+        "Lennox-Gastaut",
+        "tonic, atonic, atypical absence · slow spike-wave"
+      ]
+    ],
+    "o": "Apply the 2017 ILAE seizure classification and epilepsy definition, differentiate common vs. catastrophic childhood epilepsy syndromes and EEG patterns, order appropriate EEG and MRI/PET/SPECT studies, and manage anticonvulsants, ketogenic diet, VNS, and surgery.",
+    "a": "Analogy: epilepsy is recurring unprovoked brain electrical surges—sorted by where they start (focal vs. generalized vs. unknown) and by syndrome age/EEG signature, from self-limited childhood Rolandic or absence seizures to catastrophic early-life West/Lennox-Gastaut epilepsies, where long-term control uses tailored ASMs, ketogenic diet, VNS, or resective/palliative surgery.",
+    "one": [
+      "*Epilepsy = ≥2 unprovoked seizures >24 hours apart; ~70–80% idiopathic/epileptic, and ~20%+ genetic or secondary to cerebral damage (HIE, congenital infection, IVH), malformations/hydrocephalus, tumor, neurodegenerative, or neurocutaneous disorders",
+      "*ILAE 2017 Classification: Focal onset (Aware vs Impaired Awareness; Motor [automatisms, atonic, clonic, epileptic spasms, hyperkinetic, myoclonic, tonic] vs Nonmotor [autonomic, behavior arrest, cognitive, emotional, sensory] ± focal to bilateral tonic-clonic), Generalized onset (always LOC; Motor [tonic-clonic, clonic, tonic, myoclonic, myoclonic-tonic-clonic, myoclonic-atonic, atonic, epileptic spasms] vs Nonmotor absence [typical, atypical, myoclonic, eyelid myoclonia]), Unknown onset, Unclassified; replaced 'partial' with 'focal' and eliminated 'simple/complex partial' and 'dyscognitive'",
+      "*3 Common Syndromes: (1) Benign childhood epilepsy with centrotemporal spikes / Rolandic (BECTS, ~3–13 y): mouth/face tingling, speech arrest, often nocturnal/generalized, high-voltage centrotemporal spikes, normal imaging, remits by puberty/mid-adolescence; (2) Childhood Absence Epilepsy (~4–10 y, peak 6–7 y): brief 4–20 s blank stare/arrest (often with automatisms/eyelid flutter), hyperventilation-induced, thalamocortical T-type Ca²⁺ circuits, generalized 3-Hz spike-wave EEG, treated with ethosuximide, valproate, lamotrigine, or levetiracetam; (3) Juvenile Myoclonic Epilepsy (JME, around puberty, Chr 6 / AD): morning myoclonic jerks ± GTCS/absence triggered by sleep deprivation, 4–5 Hz generalized/multifocal spike/polyspike-wave EEG, valproate first-line (lifelong)",
+      "*2 Catastrophic Epileptic Syndromes: (1) West Syndrome (onset 3–12 mo, peak 4–7 mo, <1 y): triad of infantile/epileptic spasms (flexor/extensor/mixed in clusters, often on awakening), psychomotor arrest/regression, and hypsarrhythmia (chaotic high-voltage multifocal spikes) on EEG; treated short-term with ACTH, oral steroids, or vigabatrin (especially tuberous sclerosis; watch retinal toxicity); (2) Lennox-Gastaut Syndrome (LGS): seizures (tonic, atonic drop attacks, atypical absence), intellectual/psychomotor delay, and <2.5 Hz slow spike-wave / bianterior discharges on EEG",
+      "*EEG & Neuroimaging: EEG is normal in 10–20% of patients with epilepsy and can be slowed by ASMs, diffuse processes, or postictal state; structural MRI is preferred over CT (no ionizing radiation, better posterior fossa/lesion detail; CT fast for acute/calcification), indicated in status epilepticus/acute severe epilepsy, focal epilepsy (outside benign focal syndromes), refractory epilepsy, neurocutaneous disease, or onset >20 y; PET/SPECT/fMRI/Wada aid surgical localization",
+      "*Therapy & Pharmacoresistant Options: suppress repetitive action potentials (Na⁺ channel, Ca²⁺ channel, GABA, membrane hyperpolarization); NEVER abruptly withdraw ASMs (risk of precipitating seizures/status epilepticus); monitor teratogenicity/neural tube defects, hepatotoxicity, Stevens-Johnson syndrome; pharmacoresistant options = ketogenic diet (high fat, very low CHO, min RDA protein + vitamins/minerals), Vagus Nerve Stimulation (VNS: adjunctive partial-onset ≥12 y, also used <12 y; intermittent + magnet on-demand), and epilepsy surgery (anterior temporal lobectomy ~70% seizure-free in selected cases, hemispherectomy/multilobar, corpus callosotomy, multiple subpial transections in eloquent cortex)"
+    ],
+    "tr": [
+      "Tempting wrong answer: abruptly stopping an antiseizure medication when a child is seizure-free or has a side effect. Abrupt ASM withdrawal can trigger rebound seizures or status epilepticus!",
+      "Look-alike: Childhood Absence Epilepsy shows generalized 3-Hz spike-and-wave discharges (ethosuximide/valproate), whereas West Syndrome shows hypsarrhythmia with infantile spasms (ACTH/steroids/vigabatrin) and Lennox-Gastaut shows <2.5 Hz slow spike-wave with tonic, atonic, and atypical absence seizures."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the classic triad and EEG pattern of West Syndrome, and what treatments are used?",
+        "Triad: infantile spasms, arrest of psychomotor development, and hypsarrhythmia on EEG; treated with ACTH, oral steroids, or vigabatrin (especially in tuberous sclerosis, monitoring for retinal toxicity)"
+      ],
+      [
+        "What EEG patterns characterize Childhood Absence Epilepsy, Juvenile Myoclonic Epilepsy (JME), and Lennox-Gastaut Syndrome?",
+        "Childhood absence = generalized 3-Hz spike-wave; JME = generalized/multifocal 4–5 Hz spike-wave and polyspike-wave (triggered by sleep deprivation, valproate first-line); Lennox-Gastaut = <2.5 Hz slow spike-wave with tonic, atonic, and atypical absence seizures"
+      ]
+    ],
+    "at": [
+      [
+        "Infantile Spasms (‘Jackknife’ Posture) & West Syndrome",
+        "Clustered flexor/extensor/mixed spasms in infancy (peak 4–7 mo) with developmental arrest and hypsarrhythmia on EEG.",
+        "",
+        "6-month-old infant with clusters of sudden torso/neck flexion spasms on awakening, developmental regression, and chaotic high-voltage hypsarrhythmia on EEG. Name the syndrome & 1st-line medications.",
+        "infantile spasms west syndrome hypsarrhythmia"
+      ],
+      [
+        "Vagus Nerve Stimulation (VNS) & Epilepsy Surgery",
+        "VNS delivers intermittent mild electrical pulses to the left vagus nerve (+ magnet on-demand); resective surgery such as anterior temporal lobectomy achieves ~70% seizure freedom in selected cases.",
+        "",
+        "14-year-old with pharmacoresistant focal epilepsy and a chest generator with a lead on the left vagus nerve using a handheld magnet for aura/seizures. Name the therapy & most common resective surgery.",
+        "vagus nerve stimulation epilepsy surgery"
+      ]
+    ],
+    "mc": [
+      [
+        "Syndrome & EEG Pattern Recognition in Pediatric Epilepsy",
+        [
+          "Confirm ≥2 unprovoked seizures >24 h apart & rule out mimics (syncope, breath-holding spells, migraine, PNES, sleep disorders)",
+          "Match age & seizure semiology: <1 y spasms → West; 4–10 y brief stares → Absence; puberty morning jerks + sleep loss → JME; mixed tonic/atonic/atypical absence → Lennox-Gastaut",
+          "Correlate EEG (3-Hz spike-wave, centrotemporal spikes, hypsarrhythmia, <2.5 Hz) with MRI/functional imaging (PET/SPECT/fMRI) when indicated",
+          "Select targeted ASM or ketogenic diet / VNS / epilepsy surgery and NEVER stop ASMs abruptly"
+        ],
+        1,
+        "Pair clinical semiology with EEG rhythm and structural MRI before choosing long-term therapy."
+      ]
+    ],
+    "cd": [
+      [
+        "Definition of epilepsy?",
+        "≥2 unprovoked seizures occurring >24 hours apart"
+      ],
+      [
+        "Key 2017 ILAE classification changes from 1981?",
+        "Replaced 'partial' with 'focal', added awareness as a focal classifier, and eliminated 'simple/complex partial', 'dyscognitive', and 'secondarily generalized'"
+      ],
+      [
+        "Classic EEG pattern and treatment of Childhood Absence Epilepsy?",
+        "Generalized 3-Hz spike-wave (4–20 s stares, hyperventilation-induced); ethosuximide, valproate, lamotrigine, or levetiracetam"
+      ],
+      [
+        "Juvenile Myoclonic Epilepsy (JME) trigger, genetics & drug of choice?",
+        "Triggered by sleep deprivation around puberty; chromosome 6; valproate (lifelong therapy)"
+      ],
+      [
+        "West Syndrome triad and EEG finding?",
+        "Infantile spasms + psychomotor arrest + hypsarrhythmia on EEG"
+      ],
+      [
+        "Vigabatrin special indication and adverse-effect watch?",
+        "Especially useful in tuberous sclerosis; monitor for potential retinal toxicity"
+      ],
+      [
+        "Lennox-Gastaut Syndrome 3 main seizure types & EEG frequency?",
+        "Tonic, atonic, and atypical absence seizures; <2.5 Hz slow spike-wave on EEG"
+      ],
+      [
+        "Risk of abrupt antiseizure drug withdrawal & common resective surgery?",
+        "Precipitates seizures/status epilepticus; anterior temporal lobectomy (~70% seizure freedom in selected patients)"
+      ]
+    ],
+    "rp": [
+      "Epilepsy slides stress: ILAE 2017 terms ('focal' instead of 'partial'), Rolandic (centrotemporal spikes, remits by puberty), Absence (3-Hz spike-wave), JME (sleep deprivation, valproate), West (hypsarrhythmia, ACTH/steroids/vigabatrin), Lennox-Gastaut (<2.5 Hz), MRI vs CT, and never stopping ASMs abruptly.",
+      "ILAE 2017 · Rolandic · 3-Hz absence · JME valproate · hypsarrhythmia · VNS",
+      "🧠 Invented: 3-Hz = Absence; Hypsarrhythmia = West; <2.5 Hz = Lennox-Gastaut."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Epilepsy in Children (Pediatric Neurology)\n1. Definition, ILAE 2017 Classification & Syndromes\n• Epilepsy = ≥2 unprovoked seizures >24 hours apart (~70–80% idiopathic/epileptic, ~20%+ genetic or secondary to cerebral injury, malformation, tumor, neurodegenerative, or neurocutaneous disorders).\n• ILAE 2017 replaces 'partial' with 'focal' (aware vs impaired awareness; motor vs nonmotor ± focal to bilateral tonic-clonic), classifies generalized onset (always LOC; motor vs nonmotor absence), and removes 'simple/complex partial' and 'dyscognitive'.\n• Common syndromes: Benign Rolandic / centrotemporal spikes (3–13 y; mouth/face/speech arrest, often nocturnal, normal imaging, remits by puberty), Childhood Absence (4–10 y, peak 6–7 y; 4–20 s blank stare, hyperventilation-provoked, 3-Hz spike-wave; ethosuximide/valproate/lamotrigine/levetiracetam), Juvenile Myoclonic Epilepsy (puberty, Chr 6, sleep deprivation trigger, 4–5 Hz spike/polyspike-wave; valproate).\n• Catastrophic syndromes: West syndrome (3–12 mo, peak 4–7 mo; spasms + psychomotor arrest + hypsarrhythmia; ACTH, oral steroids, vigabatrin esp. in tuberous sclerosis with retinal toxicity watch) and Lennox-Gastaut syndrome (tonic, atonic, atypical absence; <2.5 Hz spike-wave).\n\n2. Work-Up, Medications, Diet, VNS & Surgery\n• EEG is normal in 10–20% of epilepsy patients and can be slowed by ASMs, diffuse processes, or postictal state; MRI is superior to CT (no radiation, better posterior fossa/lesion detail; CT fast for acute/calcification), indicated in status epilepticus/acute severe epilepsy, focal epilepsy (outside benign focal syndromes), refractory epilepsy, neurocutaneous syndrome, or onset >20 y; PET/SPECT/fMRI/Wada assist presurgical planning.\n• Avoid abrupt ASM withdrawal (triggers seizures); watch teratogenicity/neural tube defects, hepatotoxicity, and Stevens-Johnson syndrome.\n• Pharmacoresistant therapies: ketogenic diet (high fat, very low CHO, min RDA protein + vitamins/minerals), VNS (intermittent + magnet on-demand; FDA approved 1997 for ≥12 y partial-onset, also used <12 y), and surgery (anterior temporal lobectomy ~70% seizure-free in selected cases, hemispherectomy/multilobar, corpus callosotomy, multiple subpial transections in eloquent cortex)."
+  },
+  "questions": [
+    {
+      "id": "epi_m1",
+      "l": "epi",
+      "v": "Which triad and EEG finding define West syndrome (infantile spasms), and which medications are used in treatment?",
+      "o": [
+        "Triad of infantile spasms, arrest of psychomotor development, and hypsarrhythmia on EEG; treated with ACTH, oral steroids, or vigabatrin (especially in tuberous sclerosis)",
+        "Generalized 3-Hz spike-wave with 10-second stares; treated with ethosuximide only",
+        "Ascending areflexic paralysis with albuminocytologic dissociation; treated with IVIG only",
+        "Sandpaper rash and strawberry tongue; treated with penicillin",
+        "Migratory polyarthritis and subcutaneous nodules; treated with aspirin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: West syndrome classically combines infantile spasms (often in clusters on awakening, peak 4–7 mo), psychomotor arrest, and hypsarrhythmia on EEG, and is treated with ACTH, oral steroids, or vigabatrin (especially in tuberous sclerosis, monitoring for retinal toxicity).",
+        "Incorrect: describes childhood absence epilepsy.",
+        "Incorrect: describes Guillain-Barré syndrome.",
+        "Incorrect: describes scarlet fever (GAS).",
+        "Incorrect: describes acute rheumatic fever."
+      ],
+      "g": "West syndrome triad, hypsarrhythmia & therapy",
+      "one": "West syndrome: spasms + psychomotor arrest + hypsarrhythmia; ACTH, steroids, or vigabatrin (tuberous sclerosis).",
+      "src": "mat"
+    },
+    {
+      "id": "epi_m2",
+      "l": "epi",
+      "v": "Which EEG abnormality and first-line anticonvulsant are classic for Childhood Absence Epilepsy vs. Juvenile Myoclonic Epilepsy (JME)?",
+      "o": [
+        "Childhood absence = generalized 3-Hz spike-wave (ethosuximide/valproate); JME = 4–5 Hz spike/polyspike-wave triggered by sleep deprivation (valproate)",
+        "Both show hypsarrhythmia and are treated exclusively with surgical hemispherectomy",
+        "Childhood absence = <2.5 Hz slow spike-wave; JME = absence of electrical activity",
+        "Both are diagnosed only by liver biopsy",
+        "Neither shows any epileptiform discharge on EEG"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: childhood absence epilepsy classically shows generalized 3-Hz spike-wave (treated with ethosuximide, valproate, lamotrigine, or levetiracetam), whereas JME presents around puberty with myoclonic jerks precipitated by sleep deprivation, 4–5 Hz spike/polyspike-wave EEG, and valproate as first-line therapy.",
+        "Incorrect: hypsarrhythmia is characteristic of West syndrome.",
+        "Incorrect: <2.5 Hz slow spike-wave is characteristic of Lennox-Gastaut syndrome.",
+        "Incorrect: epilepsy evaluation uses clinical history, EEG, and neuroimaging as indicated.",
+        "Incorrect: characteristic interictal/ictal discharges occur on EEG."
+      ],
+      "g": "Absence vs JME EEG & antiseizure drugs",
+      "one": "Absence: 3-Hz spike-wave (ethosuximide/valproate); JME: 4–5 Hz spike/polyspike-wave, sleep loss trigger (valproate).",
+      "src": "mat"
+    },
+    {
+      "id": "epi_m3",
+      "l": "epi",
+      "v": "What is a major danger of abruptly withdrawing an antiseizure drug in a patient with epilepsy?",
+      "o": [
+        "Precipitating recurrent seizures or status epilepticus",
+        "Immediate permanent cure without follow-up",
+        "Causing a positive sweat chloride test",
+        "Increasing hemoglobin above 20 g/dL",
+        "Closing the anterior fontanelle early"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: abrupt withdrawal of antiseizure medications can precipitate seizures (including status epilepticus), alongside risks of teratogenicity, hepatotoxicity, and Stevens-Johnson syndrome during therapy.",
+        "Incorrect: stopping ASMs abruptly risks rebound seizures.",
+        "Incorrect: unrelated to sweat chloride testing.",
+        "Incorrect: unrelated to hemoglobin.",
+        "Incorrect: unrelated to fontanelle closure."
+      ],
+      "g": "Anticonvulsant abrupt withdrawal risk",
+      "one": "Never abruptly withdraw anticonvulsants—risk of precipitating seizures/status epilepticus.",
+      "src": "mat"
+    },
+    {
+      "id": "epi_m4",
+      "l": "epi",
+      "v": "Which three main seizure types characterize Lennox-Gastaut syndrome, and what is its classic EEG spike-wave frequency?",
+      "o": [
+        "Tonic, atonic, and atypical absence seizures; <2.5 Hz spike-wave activity on EEG",
+        "Only simple febrile seizures lasting <5 minutes with fever >39 °C",
+        "Only nocturnal facial tingling with normal EEG",
+        "Only neonatal subtle eye deviation with hypoglycemia",
+        "Only focal sensory déjà-vu without motor signs"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Lennox-Gastaut syndrome is characterized by seizures (tonic, atonic, and atypical absence), intellectual/psychomotor delay, and <2.5 Hz spike-wave discharges on EEG.",
+        "Incorrect: febrile seizures are provoked by fever in young children.",
+        "Incorrect: describes benign Rolandic epilepsy.",
+        "Incorrect: neonatal metabolic/seizure presentation.",
+        "Incorrect: focal nonmotor aura alone."
+      ],
+      "g": "Lennox-Gastaut seizure types & <2.5 Hz EEG",
+      "one": "Lennox-Gastaut: tonic, atonic, and atypical absence seizures + <2.5 Hz spike-wave + developmental delay.",
+      "src": "mat"
+    },
+    {
+      "id": "epi_m5",
+      "l": "epi",
+      "v": "Which surgical procedure is the most frequent resective surgery for epilepsy, and roughly what seizure-free rate is reported in selected patients?",
+      "o": [
+        "Anterior temporal lobectomy; ~70% of selected patients become seizure-free",
+        "Appendectomy; ~99% seizure-free",
+        "Pericardiocentesis; ~50% seizure-free",
+        "Splenectomy; ~10% seizure-free",
+        "Tonsillectomy; ~85% seizure-free"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: anterior temporal lobectomy is the most frequent resective surgical procedure for epilepsy, with ~70% of selected patients becoming seizure-free.",
+        "Incorrect: not an epilepsy surgery.",
+        "Incorrect: pericardial fluid drainage.",
+        "Incorrect: spleen removal.",
+        "Incorrect: tonsil removal."
+      ],
+      "g": "Epilepsy resective surgery & outcome",
+      "one": "Anterior temporal lobectomy: most frequent epilepsy resection (~70% seizure-free in selected cases).",
+      "src": "mat"
+    },
+    {
+      "id": "epi_m6",
+      "l": "epi",
+      "v": "What percentage of patients with epilepsy may have a normal routine EEG, and why is MRI generally preferred over CT for structural evaluation?",
+      "o": [
+        "10–20% may have a normal EEG; MRI provides superior soft-tissue/posterior-fossa detail without ionizing radiation (though CT is faster for acute/calcification)",
+        "100% always have an abnormal EEG; CT is always superior to MRI for posterior fossa",
+        "0% ever have a normal EEG; MRI uses high-dose X-rays",
+        "80% have a normal EEG; EEG is never indicated in suspected epilepsy",
+        "50% have a normal EEG; CT is required in pregnancy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: EEG can be normal in 10–20% of patients with epilepsy (and slowed by ASMs or postictal state), while MRI offers better multiplanar/posterior-fossa resolution without ionizing radiation compared with CT.",
+        "Incorrect: a normal EEG does not exclude epilepsy (10–20% normal), and MRI is better than CT for posterior fossa lesions.",
+        "Incorrect: MRI does not use ionizing radiation.",
+        "Incorrect: EEG is indicated whenever epilepsy is suspected.",
+        "Incorrect: CT involves ionizing radiation."
+      ],
+      "g": "EEG normal rate & MRI vs CT in epilepsy",
+      "one": "EEG normal in 10–20% of epilepsy; MRI preferred over CT (no radiation, better posterior fossa detail).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

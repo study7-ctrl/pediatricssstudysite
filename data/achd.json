@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "achd",
+    "s": "card",
+    "dr": "selman",
+    "dn": 2,
+    "sn": "Acyanotic CHD",
+    "c": "#c21f5b",
+    "n": "Acyanotic Congenital Heart Diseases (L→R Shunts & Obstructive Lesions)",
+    "see": [
+      [
+        "icard",
+        "Intro to Peds Card"
+      ],
+      [
+        "cchd",
+        "Cyanotic CHD"
+      ]
+    ],
+    "kn": [
+      [
+        "6–8 wk",
+        "Moderate/large VSD",
+        "shunt after PVR drops"
+      ],
+      [
+        "55% / 4 y",
+        "Secundum ASD",
+        "spontaneous closure (Qp/Qs >1.5)"
+      ],
+      [
+        "2nd L ICS",
+        "ASD & PS murmur",
+        "ASD: wide fixed S2 · PS: ejection click"
+      ],
+      [
+        "1st wk life",
+        "CoAo neonate",
+        "commonest acyanotic HF cause"
+      ],
+      [
+        "2nd R / 3rd L",
+        "Aortic stenosis",
+        "thrill SSN/carotids · PGE1 if critical"
+      ],
+      [
+        "10% of CHD",
+        "Pulmonary stenosis",
+        "↓ lung markings · balloon valvuloplasty"
+      ]
+    ],
+    "o": "Classify acyanotic CHD into left-to-right shunt lesions (VSD, ASD, PDA, AVSD) and stenotic/obstructive lesions (CoAo, AS, PS), and match murmurs, ECG/CXR findings, and treatments.",
+    "a": "Analogy: left-to-right shunts (VSD, ASD, PDA, AVSD) push extra blood back into the lungs (so pulmonary markings rise and heart failure shows up around 6–8 weeks as newborn lung pressure falls), whereas obstructive lesions (CoAo, AS, PS) act like a pinched hose that forces the upstream chamber to pump harder.",
+    "one": [
+      "*2 Main Categories: (a) Left-to-right shunts with increased pulmonary blood flow (ASD, VSD, PDA, AVSD, AP window) and (b) Stenotic/obstructive defects (AS, PS, CoAo)",
+      "*VSD: moderate/large VSD produces significant L→R shunt after 6–8 weeks (CHF, PH, Eisenmenger syndrome); ECG = LVH + LAE (RVH when PH develops); CXR = cardiomegaly (CTI >50%, >60% in infants) + prominent PA + ↑ lung markings; 1/3 of perimembranous/muscular defects close spontaneously, others need interventional or surgical closure",
+      "*ASD: wide and fixed split S2 + soft systolic murmur at 2nd left ICS; CHF/PH typically in 2nd–3rd decade, arrhythmia, rare cerebral embolism; ECG = RAE/RA dilatation + RVH + RBBB; ~55% of secundum defects close spontaneously in first 4 years; close if Qp/Qs >1.5 or CHF",
+      "*PDA: continuous murmur in left infraclavicular/subclavian region + apical diastolic rumble (loud P2 with PH); ECG = LAE + LVH; CXR = cardiomegaly + ↑ pulmonary markings; preterm = indomethacin or ibuprofen (or surgical ligation for HF); infant/older child = transcatheter or surgical closure",
+      "*AVSD (AV canal / endocardial cushion defect): partial (primum ASD + mitral cleft) vs complete (primum ASD + inlet VSD + common AV valve); common in Down syndrome; ECG = superior QRS axis deviation (−40° to −150°), prolonged PR, RBBB, biventricular hypertrophy; surgery in infancy (2–6 months)",
+      "*Coarctation of Aorta (CoAo, 5–8% of CHD, male predominance): commonest structural anomaly causing heart failure in the 1st week of life in an acyanotic neonate; weak/absent femoral pulses + upper-limb HTN / lower-limb hypotension (headaches, nosebleeds, leg claudication in older kids); ECG = LVH; surgery or balloon angioplasty",
+      "*Aortic Stenosis (AS, male predominance; bicuspid AoV in 50%): valvar (most common), subaortic, supravalvular; critical newborn AS is duct-dependent (PGE1) with CHF/low output; older child = exertional chest pain/syncope/sudden death, systolic thrill at SSN/carotids/URSB, systolic ejection murmur at 2nd R or 3rd L ICS; ECG = LVH + strain; balloon dilation (palliative 1st choice) or AVR/Ross",
+      "*Pulmonary Stenosis (PS, ~10% of CHD): valvar, infundibular, peripheral; severe PS gives exertional dyspnea, chest pain, syncope, cyanosis; systolic thrill + ejection murmur at 2nd L ICS, valvar ejection click, diminished S2; ECG = RVH + RAD; CXR = normal heart size, ↓ pulmonary markings, post-stenotic PA dilatation; balloon valvuloplasty or surgery"
+    ],
+    "tr": [
+      "Tempting wrong answer: expecting a moderate/large VSD to cause severe heart failure on Day 1 of life. Because neonatal pulmonary vascular resistance is initially high, significant L→R shunting and CHF typically appear after 6–8 weeks as PVR falls.",
+      "Look-alike: Wide, FIXED split S2 is classic for ASD (with RBBB/RVH on ECG), whereas a continuous left subclavian murmur is classic for PDA, and superior QRS axis deviation (−40° to −150°) with Down syndrome points to AVSD."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the classic auscultation and ECG findings of ASD vs. AVSD?",
+        "ASD: wide and fixed split S2 + soft systolic murmur at 2nd left ICS, ECG shows RAE, RVH, RBBB; AVSD: superior QRS axis deviation (−40° to −150°), prolonged PR, RBBB, biventricular hypertrophy (common in Down syndrome)"
+      ],
+      [
+        "Which acyanotic obstructive lesion is the commonest structural cause of heart failure in the first week of life, and what pulse/BP finding is classic?",
+        "Coarctation of the aorta (CoAo): weak/absent femoral pulses with higher BP in upper extremities than lower extremities"
+      ]
+    ],
+    "at": [
+      [
+        "Coarctation of the Aorta (2D Echo & CW Doppler)",
+        "Narrowing of the thoracic descending aorta with high-velocity Doppler jet and upper-vs-lower extremity BP/pulse gradient; #1 structural acyanotic HF cause in week 1.",
+        "",
+        "5-day-old acyanotic boy in heart failure with weak/absent femoral pulses and higher upper-limb BP than lower-limb BP. Name the defect & why it presents in week 1.",
+        "coarctation of aorta doppler echo"
+      ],
+      [
+        "Left-to-Right Shunts: VSD, ASD, PDA & AVSD",
+        "VSD (LVH/LAE, ↑PBF after 6–8 wk), ASD (wide fixed S2, RBBB/RVH), PDA (continuous subclavian murmur, indomethacin/ibuprofen in preterm), AVSD (superior axis −40° to −150°, Down syndrome).",
+        "",
+        "Infant with Down syndrome, cardiomegaly, ↑ pulmonary vascular markings, and ECG showing superior QRS axis deviation (−40° to −150°) with prolonged PR. Name the defect & timing of surgery.",
+        "atrioventricular septal defect ECG axis"
+      ]
+    ],
+    "mc": [
+      [
+        "Left-to-Right Shunt Physiology & Timing",
+        [
+          "Anatomic communication (VSD, ASD, PDA, or AVSD) allows oxygenated left-side blood to shunt left-to-right",
+          "Newborn pulmonary vascular resistance initially limits shunting; over 6–8 weeks PVR falls",
+          "Increased pulmonary blood flow returns extra volume to LA/LV (or RA/RV in ASD)",
+          "Volume overload → cardiomegaly, ↑ pulmonary markings, and CHF (or late Eisenmenger if untreated)"
+        ],
+        1,
+        "Monitor shunt magnitude (Qp/Qs), pulmonary artery pressure, and signs of heart failure or ventricular overload."
+      ]
+    ],
+    "cd": [
+      [
+        "Two main groups of acyanotic CHD?",
+        "Left-to-right shunt defects with ↑ pulmonary blood flow (ASD, VSD, PDA, AVSD, AP window) and obstructive/stenotic defects (AS, PS, CoAo)"
+      ],
+      [
+        "When does a moderate/large VSD typically cause significant L→R shunt/CHF?",
+        "After 6–8 weeks of life (as pulmonary vascular resistance drops)"
+      ],
+      [
+        "Classic S2 finding in ASD and spontaneous closure rate of secundum ASD?",
+        "Wide and fixed split S2; ~55% of secundum ASDs close spontaneously in the first 4 years"
+      ],
+      [
+        "PDA murmur location and medical closure drugs in preterm infants?",
+        "Continuous murmur in left subclavian/infraclavicular region; indomethacin or ibuprofen in preterm infants"
+      ],
+      [
+        "Classic ECG axis of AVSD and genetic association?",
+        "Superior QRS axis deviation (−40° to −150°), prolonged PR, RBBB; common in Down syndrome"
+      ],
+      [
+        "Commonest structural acyanotic cause of HF in week 1 of life?",
+        "Coarctation of the aorta (weak/absent femoral pulses, upper > lower BP)"
+      ],
+      [
+        "Critical newborn Aortic Stenosis ductal dependence & ECG strain?",
+        "Duct-dependent (PGE1 infusion); ECG shows LVH with LV strain (negative T + ST depression in left precordial leads)"
+      ],
+      [
+        "Pulmonary Stenosis CXR & first-line transcatheter treatment?",
+        "Normal heart size, ↓ pulmonary vascular markings, post-stenotic PA dilatation; balloon valvuloplasty"
+      ]
+    ],
+    "rp": [
+      "Prof. Selman's slides stress: VSD shunt after 6–8 wk, ASD wide fixed split S2 (55% secundum closure in 4 y; close if Qp/Qs >1.5), PDA continuous murmur & preterm indomethacin/ibuprofen, AVSD superior axis (−40° to −150°), CoAo week-1 HF & femoral pulses, AS PGE1/balloon/Ross, and PS ↓ lung markings & balloon valvuloplasty.",
+      "Qp/Qs >1.5 · wide fixed S2 · continuous murmur · superior axis · CoAo week 1 · PGE1 · balloon valvuloplasty",
+      "🧠 Invented: VSD = 6–8 wk; ASD = Fixed S2; PDA = Continuous; AVSD = Superior Axis; CoAo = Weak Femoral."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Acyanotic Congenital Heart Diseases (Prof. Selman Vefa Yıldırım)\n1. Left-to-Right Shunt Defects (Increased Pulmonary Blood Flow)\n• VSD: Moderate/large VSD causes significant L→R shunt after 6–8 weeks (CHF, PH, Eisenmenger); ECG = LVH + LAE (RVH with PH); CXR = cardiomegaly (CTI >50%, >60% infants), prominent PA, ↑ lung markings; 1/3 of perimembranous/muscular close spontaneously, others closed interventionally or surgically.\n• ASD: Wide, fixed split S2 + soft systolic murmur at 2nd left ICS; CHF/PH in 2nd–3rd decade, arrhythmia, rare cerebral embolism; ECG = RAE, RVH, RBBB; ~55% of secundum defects close spontaneously in first 4 years; close if Qp/Qs >1.5 or CHF.\n• PDA: Continuous murmur in left subclavian area + apical diastolic rumble (loud P2 with PH); ECG = LAE + LVH; CXR = cardiomegaly + ↑ pulmonary markings; preterm = indomethacin or ibuprofen (surgical ligation for HF); infant/older child = transcatheter or surgical closure.\n• AVSD (AV canal / endocardial cushion defect): Partial (primum ASD + mitral cleft) vs complete (primum ASD + inlet VSD + common AV valve); common in Down syndrome; ECG = superior QRS axis (−40° to −150°), prolonged PR, RBBB, biventricular hypertrophy; surgery at 2–6 months.\n\n2. Stenotic / Obstructive Defects\n• Coarctation of Aorta (5–8% of CHD, male > female): Commonest structural acyanotic cause of HF in week 1 of life; weak/absent femoral pulses, upper > lower extremity BP (headaches, epistaxis, calf pain in older kids); ECG = LVH; surgery or balloon angioplasty.\n• Aortic Stenosis (male > female; bicuspid AoV in 50%): Valvar (most common), subaortic, supravalvular; critical newborn AS is duct-dependent (PGE1); older child = exertional chest pain/syncope/sudden death, systolic thrill at SSN/carotids/URSB, ejection murmur at 2nd R or 3rd L ICS; ECG = LVH + strain; balloon dilation (palliative 1st choice) or AVR/Ross.\n• Pulmonary Stenosis (~10% of CHD): Valvar, infundibular, peripheral; severe PS = exertional dyspnea/chest pain/syncope/cyanosis; systolic thrill + ejection murmur at 2nd L ICS, ejection click, diminished S2; ECG = RVH + RAD; CXR = normal heart size, ↓ pulmonary markings, post-stenotic PA dilatation; balloon valvuloplasty or surgery."
+  },
+  "questions": [
+    {
+      "id": "achd_m1",
+      "l": "achd",
+      "v": "Which auscultatory and ECG findings are classic for an Atrial Septal Defect (ASD)?",
+      "o": [
+        "Wide and fixed split S2 with a soft systolic murmur at the 2nd left ICS; ECG shows RAE, RVH, and RBBB",
+        "Continuous machine-like murmur in the right infraclavicular area; ECG shows left axis deviation (−40° to −150°)",
+        "Single S2 with an egg-shaped heart on CXR and cyanosis at birth",
+        "Absent femoral pulses with hypertension in the legs only",
+        "Sandpaper rash and strawberry tongue"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: ASD classically presents with a wide, fixed split S2, soft systolic murmur at the 2nd left ICS, and ECG findings of right atrial enlargement, RVH, and RBBB.",
+        "Incorrect: PDA murmur is in the left subclavian region; superior axis (−40° to −150°) is characteristic of AVSD.",
+        "Incorrect: describes TGA.",
+        "Incorrect: CoAo causes higher BP in upper extremities and lower BP / weak or absent femoral pulses in lower extremities.",
+        "Incorrect: scarlet fever (GAS)."
+      ],
+      "g": "ASD auscultation & ECG hallmarks",
+      "one": "ASD: wide fixed split S2 + 2nd L ICS systolic murmur; ECG = RAE, RVH, RBBB; ~55% secundum close in 4 y.",
+      "src": "mat"
+    },
+    {
+      "id": "achd_m2",
+      "l": "achd",
+      "v": "Which acyanotic obstructive congenital heart defect is the most common structural cause of heart failure in the first week of life?",
+      "o": [
+        "Coarctation of the aorta",
+        "Secundum atrial septal defect",
+        "Mild valvar pulmonary stenosis",
+        "Small restrictive VSD",
+        "Bicuspid aortic valve without stenosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: coarctation of the aorta is the commonest structural anomaly causing heart failure in the first week of life in an acyanotic neonate, with weak/absent femoral pulses.",
+        "Incorrect: secundum ASD usually remains asymptomatic in infancy and often closes spontaneously (~55% in 4 y).",
+        "Incorrect: mild PS is typically asymptomatic.",
+        "Incorrect: small restrictive VSDs usually cause no clinical problem.",
+        "Incorrect: uncomplicated bicuspid aortic valve does not cause first-week heart failure."
+      ],
+      "g": "Coarctation of the aorta neonatal presentation",
+      "one": "Coarctation of the aorta: #1 structural acyanotic HF cause in week 1; weak/absent femoral pulses.",
+      "src": "mat"
+    },
+    {
+      "id": "achd_m3",
+      "l": "achd",
+      "v": "When does a moderate-to-large Ventricular Septal Defect (VSD) typically produce a significant left-to-right shunt and heart failure?",
+      "o": [
+        "After 6–8 weeks of life (as pulmonary vascular resistance declines)",
+        "Only after age 30 years",
+        "Never; VSDs only shunt right-to-left",
+        "Only during adolescence after growth spurt",
+        "Only in preterm infants with PDA"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in a moderate or large VSD, significant left-to-right shunting and CHF typically develop after 6–8 weeks as pulmonary vascular resistance falls.",
+        "Incorrect: moderate/large VSDs manifest in infancy after the initial drop in PVR.",
+        "Incorrect: VSDs cause left-to-right shunting unless Eisenmenger physiology develops late.",
+        "Incorrect: manifests in infancy.",
+        "Incorrect: occurs in moderate/large VSDs regardless of prematurity."
+      ],
+      "g": "VSD left-to-right shunt timing",
+      "one": "Moderate/large VSD: significant L→R shunt & CHF after 6–8 weeks; 1/3 of perimembranous/muscular close spontaneously.",
+      "src": "mat"
+    },
+    {
+      "id": "achd_m4",
+      "l": "achd",
+      "v": "Which ECG axis abnormality and genetic syndrome are classically associated with Atrioventricular Septal Defect (AVSD)?",
+      "o": [
+        "Superior QRS axis deviation (−40° to −150°) with prolonged PR and RBBB; common in Down syndrome",
+        "Left axis deviation + LVH only; associated with Alport syndrome",
+        "Himalayan P waves; associated with Prader-Willi syndrome",
+        "Normal axis with tall peaked T waves; associated with Bartter syndrome",
+        "Right axis deviation with boot-shaped heart; associated with Turner syndrome"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: AVSD (AV canal defect) is common in Down syndrome and classically shows superior QRS axis deviation (−40° to −150°), prolonged PR, RBBB, and biventricular hypertrophy.",
+        "Incorrect: LAD + LVH is classic for tricuspid atresia.",
+        "Incorrect: Himalayan P waves occur in Ebstein anomaly.",
+        "Incorrect: hyperkalemia ECG change.",
+        "Incorrect: not the classic AVSD ECG pattern."
+      ],
+      "g": "AVSD ECG & Down syndrome association",
+      "one": "AVSD: superior QRS axis (−40° to −150°), prolonged PR, RBBB, biventricular hypertrophy; common in Down syndrome.",
+      "src": "mat"
+    },
+    {
+      "id": "achd_m5",
+      "l": "achd",
+      "v": "What is the classic murmur location of a Patent Ductus Arteriosus (PDA), and which medications are used to close a PDA in a preterm infant?",
+      "o": [
+        "Continuous murmur in the left subclavian region; indomethacin or ibuprofen in preterm infants",
+        "Mid-diastolic rumble at the right sternal border; IVIG and aspirin",
+        "Systolic click at the apex; propranolol and morphine",
+        "No murmur with fixed split S2; digoxin and furosemide only",
+        "Subxiphoid friction rub; pericardiocentesis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: PDA classically produces a continuous murmur in the left subclavian region (with apical diastolic rumble and loud P2 if PH develops), and indomethacin or ibuprofen is used in preterm babies.",
+        "Incorrect: not the PDA murmur or medical closure therapy.",
+        "Incorrect: not the PDA presentation or therapy.",
+        "Incorrect: describes ASD.",
+        "Incorrect: describes pericarditis/tamponade."
+      ],
+      "g": "PDA murmur & preterm closure therapy",
+      "one": "PDA: continuous murmur in left subclavian area; preterm closure with indomethacin or ibuprofen.",
+      "src": "mat"
+    },
+    {
+      "id": "achd_m6",
+      "l": "achd",
+      "v": "Which chest X-ray and treatment features are characteristic of Pulmonary Stenosis (PS)?",
+      "o": [
+        "Normal heart size, decreased pulmonary vascular markings, and post-stenotic PA dilatation; treated with balloon valvuloplasty or surgery",
+        "Egg-shaped heart with markedly increased pulmonary markings; treated with Jatene switch",
+        "Globular water-bottle heart; treated with pericardiocentesis",
+        "Snowman sign with increased markings; treated with high-fat diet",
+        "Boot-shaped heart with right-sided aortic arch; treated with urate oxidase"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: PS (~10% of CHD) typically shows normal heart size, decreased pulmonary vascular markings, and post-stenotic PA dilatation on CXR, and is treated with balloon valvuloplasty or surgery.",
+        "Incorrect: describes TGA.",
+        "Incorrect: describes pericardial effusion.",
+        "Incorrect: describes TAPVR.",
+        "Incorrect: not PS."
+      ],
+      "g": "Pulmonary stenosis CXR & balloon valvuloplasty",
+      "one": "Pulmonary stenosis (~10% of CHD): ↓ lung markings, normal heart size, post-stenotic PA dilatation; balloon valvuloplasty.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

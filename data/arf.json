@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "arf",
+    "s": "card",
+    "dr": "selman",
+    "dn": 5,
+    "sn": "Acute Rheumatic Fever",
+    "c": "#9c1c4c",
+    "n": "Acute Rheumatic Fever (ARF & Rheumatic Heart Disease)",
+    "see": [
+      [
+        "uri",
+        "URTI"
+      ],
+      [
+        "cvi",
+        "CV Infections"
+      ]
+    ],
+    "kn": [
+      [
+        "5–15 y",
+        "Susceptible age",
+        "rare <3 y · 1–3 wk latent period"
+      ],
+      [
+        "80% / 40–50%",
+        "Arthritis / Carditis",
+        "carditis = only permanent sequela"
+      ],
+      [
+        "2 Maj or 1M+2m",
+        "Modified Jones",
+        "+ proof of recent GABHS infection"
+      ],
+      [
+        "600k / 1.2M U",
+        "Benzathine Pen G",
+        "<27 kg / >27 kg (IM single or q21d)"
+      ],
+      [
+        "75–100 mg/kg",
+        "Aspirin arthritis",
+        "4 doses ×6 wk (carditis: steroid→ASA)"
+      ],
+      [
+        "5 y or 21 y",
+        "2° prophylaxis",
+        "lifelong if carditis + persistent valve dz"
+      ]
+    ],
+    "o": "Recognize GABHS pharyngitis pathogenesis (1–3 week latency), major & minor Jones criteria (and exceptions), acute anti-inflammatory therapy (aspirin vs. prednisolone + aspirin), and primary vs. secondary penicillin prophylaxis.",
+    "a": "Analogy: 1–3 weeks after Group A strep pharyngitis (never skin infection for ARF), antibodies cross-react with heart valves, joints, skin, and basal ganglia. Joints swell and migrate without leaving permanent joint damage, whereas carditis (pancarditis) is the one that leaves scarred, leaky, or stenotic valves—so secondary penicillin prophylaxis prevents repeat attacks from scarring the heart further.",
+    "one": [
+      "*ARF is a recurrent systemic connective-tissue inflammatory disease following GABHS pharyngitis (M types 1, 3, 5, 6, 18, 24; skin infection causes PSGN only, NOT ARF) after a 1–3 week latent period; peak age 5–15 y (rare <3 y), fall/winter/early spring, crowding/poverty; F>M in Sydenham chorea",
+      "*Pathology: fibrinoid connective-tissue degeneration & Aschoff nodules → pancarditis (endocarditis, myocarditis, pericarditis), migratory polyarthritis, Sydenham chorea (basal ganglia), subcutaneous nodules",
+      "*5 Major Jones criteria: (1) Carditis (40–50% — ONLY manifestation leaving permanent valvular sequelae: mitral valve most common, thick fused chordae, regurgitation/stenosis), (2) Migratory polyarthritis (~80% — large joints: knee, ankle, elbow, wrist; no chronic arthritis), (3) Sydenham chorea (5–10% — jerky movements, grimacing, poor handwriting, emotional lability, 1–8 mo post-attack, mainly girls 5–13 y), (4) Erythema marginatum (<5% — transient serpiginous pink rash with pale center, trunk/limbs, non-pruritic, worsens with heat, linked to chronic carditis), (5) Subcutaneous nodules (~10% — painless firm nodules over extensor surfaces/spine/scapulae/scalp, linked to severe carditis)",
+      "*Minor Jones criteria & diagnosis: Clinical (previous ARF/RHD, arthralgia, fever); Lab (elevated ESR/CRP, leukocytosis, prolonged PR interval on ECG); Diagnosis requires 2 major OR 1 major + 2 minor PLUS evidence of recent GABHS infection (ASO >330 Todd units [peaks ~3 wk, normal 6 wk–6 mo], anti-DNase B, throat culture, or rapid strep A)",
+      "*Exceptions to Jones criteria: chorea alone (after excluding other causes), insidious/late-onset carditis without other explanation, and recurrent ARF in documented RHD/prior ARF (1 major, or fever + arthralgia + high CRP)",
+      "*Step I Primary prophylaxis (treat GABHS within 10 days): Benzathine penicillin G IM single dose (600,000 U if <27 kg; 1,200,000 U if >27 kg) or oral Penicillin V ×10 days (250 mg 2–3×/d children; 500 mg 2–3×/d adolescents/adults); allergy = erythromycin",
+      "*Step II–IV Anti-inflammatory & Secondary prophylaxis: Arthritis alone = Aspirin 75–100 mg/kg/day in 4 doses ×6 wk; Carditis = Prednisolone 2–2.5 mg/kg/day in 2 doses ×2 wk, taper over 2 wk while adding Aspirin 75 mg/kg/day ×2 wk, then Aspirin 100 mg/kg/day ×4 wk; Chorea = diazepam or haloperidol; Step IV Secondary prophylaxis = Benzathine Pen G IM every 21 days (600,000 U <27 kg; 1,200,000 U >27 kg) for 5 years or until age 21 (whichever is longer), and LIFELONG if carditis with persistent valvular disease"
+    ],
+    "tr": [
+      "Tempting wrong answer: thinking GABHS skin infection (pyoderma) can trigger Acute Rheumatic Fever, or stopping secondary penicillin prophylaxis at age 21 in a patient who has carditis with persistent valvular disease. GABHS pharyngitis (not skin infection) triggers ARF, and carditis with persistent valvular disease requires LIFELONG secondary prophylaxis!",
+      "Look-alike: Subcutaneous nodules in ARF (10%) are PAINLESS and associated with severe carditis (and are over extensor surfaces/spine/scapulae/scalp), whereas migratory polyarthritis (~80%) affects large joints and never causes chronic deforming arthritis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the 5 Major Jones criteria, which manifestation leaves permanent sequelae, and when is secondary prophylaxis lifelong?",
+        "Major = Carditis, Migratory polyarthritis, Sydenham chorea, Erythema marginatum, Subcutaneous nodules. Carditis is the ONLY one leaving permanent valvular damage; secondary prophylaxis is LIFELONG if carditis with persistent valvular disease is present"
+      ],
+      [
+        "What is the Benzathine Penicillin G dosing by weight (<27 kg vs >27 kg) and interval for secondary prophylaxis?",
+        "600,000 U IM for <27 kg and 1,200,000 U IM for >27 kg, administered every 21 days (for ≥5 years or until age 21, whichever is longer, or lifelong if persistent valvular disease)"
+      ]
+    ],
+    "at": [
+      [
+        "Rheumatic Heart Disease (Thickened Mitral Valve & Chordae)",
+        "Chronic valvulitis leads to thickened, fibrotic, calcified valve leaflets and fused chordae tendineae (mitral valve most commonly affected).",
+        "",
+        "Pathology specimen of rheumatic heart disease showing thickened mitral leaflets and fused chordae. Which ARF manifestation causes permanent sequelae, and how long is secondary prophylaxis if persistent valvular disease is present?",
+        "rheumatic heart disease mitral valve chordae"
+      ],
+      [
+        "Erythema Marginatum & Subcutaneous Nodules in ARF",
+        "Erythema marginatum (<5%): serpiginous erythematous rash with pale center on trunk/limbs, worse with heat. Subcutaneous nodules (10%): painless extensor/spinal nodules linked to severe carditis.",
+        "",
+        "Child with transient serpiginous pink rash with a pale center worsening with warmth, plus painless nodules over extensor joint surfaces. Name both major Jones manifestations.",
+        "erythema marginatum subcutaneous nodules"
+      ]
+    ],
+    "mc": [
+      [
+        "GABHS Pharyngitis → ARF & Secondary Prophylaxis",
+        [
+          "GABHS pharyngitis (NOT skin infection) followed by 1–3 week latent period",
+          "Cross-reactive immune response → Aschoff nodules, migratory arthritis, carditis, chorea, rash, nodules",
+          "Confirm via Modified Jones criteria (2 major or 1 major + 2 minor + recent strep proof) & treat acute inflammation",
+          "Secondary prophylaxis (Benzathine Pen G IM every 21 days) prevents recurrent GABHS pharyngitis and progressive valve scarring"
+        ],
+        3,
+        "Consistent every-21-day secondary prophylaxis is critical to prevent recurrent attacks and worsening valvular heart disease."
+      ]
+    ],
+    "cd": [
+      [
+        "Latent period after GABHS pharyngitis and peak age of ARF?",
+        "1–3 weeks latent period; peak age 5–15 years (rare <3 years)"
+      ],
+      [
+        "Does GABHS skin infection cause ARF?",
+        "No — GABHS pharyngitis can cause ARF and PSGN, whereas skin infection causes PSGN only"
+      ],
+      [
+        "Modified Jones criteria requirement to diagnose ARF?",
+        "2 major OR 1 major + 2 minor manifestations PLUS evidence of recent streptococcal infection"
+      ],
+      [
+        "Which major manifestation of ARF leaves permanent damage?",
+        "Carditis (pancarditis → chronic valvular fibrosis/calcification/stenosis, especially mitral valve)"
+      ],
+      [
+        "Benzathine Penicillin G weight cutoff (<27 kg vs >27 kg)?",
+        "600,000 U IM for <27 kg; 1,200,000 U IM for >27 kg"
+      ],
+      [
+        "Duration of secondary prophylaxis in ARF?",
+        "5 years or until age 21 (whichever is longer); LIFELONG if carditis with persistent valvular disease"
+      ],
+      [
+        "Anti-inflammatory treatment in arthritis alone vs. carditis?",
+        "Arthritis alone: Aspirin 75–100 mg/kg/day ×6 wk; Carditis: Prednisolone 2–2.5 mg/kg/day ×2 wk, taper while adding Aspirin"
+      ],
+      [
+        "Typical onset window and sex predominance of Sydenham chorea?",
+        "1–8 months after attack; female predominance (F>M), mainly ages 5–13 years"
+      ]
+    ],
+    "rp": [
+      "Dr. Selman's slides stress: 1–3 wk latency after GABHS pharyngitis (not skin), 5 major Jones criteria (carditis = only permanent sequela), 27 kg weight split for 600k vs 1.2M U Benzathine Pen G, every-21-day secondary prophylaxis, and lifelong prophylaxis if persistent valvular disease.",
+      "Jones criteria · Aschoff nodules · 27 kg split · q21d Pen G · lifelong if valve disease",
+      "🧠 Invented: 27 kg = 600k / 1.2M U; Carditis = Permanent Valve Scar → Lifelong Prophylaxis if Persistent."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Acute Rheumatic Fever (Dr. Selman Vefa Yıldırım)\n1. Etiology, Pathogenesis & Clinical Features\n• Systemic connective-tissue inflammatory disease following GABHS pharyngitis (M types 1, 3, 5, 6, 18, 24; skin infection causes PSGN only) after a 1–3 week latent period; ages 5–15 y (rare <3 y), fall/winter/early spring, crowding/poverty; F>M in Sydenham chorea.\n• Fibrinoid degeneration & Aschoff nodules; 5 Major Jones manifestations: Carditis (40–50% — ONLY manifestation leaving permanent sequelae: pancarditis → chronic valvular fibrosis/calcification/stenosis, especially mitral valve), Migratory polyarthritis (~80% — large joints, no chronic arthritis), Sydenham chorea (5–10% — jerky movements, grimacing, handwriting drop, emotional lability, 1–8 mo post-attack, mainly girls 5–13 y), Erythema marginatum (<5% — transient serpiginous rash with pale center, trunk/limbs, worse with heat), Subcutaneous nodules (10% — painless extensor/spinal/scalp nodules, severe carditis).\n\n2. Diagnosis & Management\n• Minor criteria: clinical (prior ARF/RHD, arthralgia, fever) and lab (↑ESR, ↑CRP, leukocytosis, prolonged PR); diagnosis requires 2 major OR 1 major + 2 minor PLUS recent GABHS proof (ASO >330 Todd units [peaks ~3 wk, normal 6 wk–6 mo], anti-DNase B, throat culture, rapid strep A), with exceptions for chorea alone, insidious/late carditis, or recurrence.\n• Primary prophylaxis (within 10 d): Benzathine Pen G IM once (600,000 U <27 kg; 1,200,000 U >27 kg) or oral Penicillin V ×10 d (erythromycin if allergic).\n• Anti-inflammatory: Arthritis alone = Aspirin 75–100 mg/kg/day in 4 doses ×6 wk; Carditis = Prednisolone 2–2.5 mg/kg/day in 2 doses ×2 wk, taper over 2 wk while adding Aspirin 75 mg/kg/day ×2 wk, then Aspirin 100 mg/kg/day ×4 wk; Chorea = diazepam or haloperidol.\n• Secondary prophylaxis: Benzathine Pen G IM every 21 days (600,000 U <27 kg; 1,200,000 U >27 kg) for 5 years or until age 21 (whichever is longer), and LIFELONG if carditis with persistent valvular disease."
+  },
+  "questions": [
+    {
+      "id": "arf_m1",
+      "l": "arf",
+      "v": "Which major manifestation of Acute Rheumatic Fever is the ONLY one that leaves permanent sequelae (valvular damage), and when is secondary penicillin prophylaxis lifelong?",
+      "o": [
+        "Carditis is the only one leaving permanent valvular sequelae; secondary prophylaxis is lifelong if carditis with persistent valvular disease is present",
+        "Migratory polyarthritis is the only one leaving permanent sequelae; prophylaxis stops after 6 weeks",
+        "Erythema marginatum causes permanent joint fusion; prophylaxis is never needed",
+        "Subcutaneous nodules cause permanent blindness; prophylaxis is given for 3 days only",
+        "Sydenham chorea causes permanent renal failure; prophylaxis stops at age 5"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: carditis (pancarditis) is the only ARF manifestation that causes permanent sequelae (valvular fibrosis/calcification/stenosis), and secondary prophylaxis is lifelong if carditis with persistent valvular disease is present.",
+        "Incorrect: migratory polyarthritis does not cause chronic arthritis.",
+        "Incorrect: erythema marginatum is a transient rash.",
+        "Incorrect: subcutaneous nodules are painless nodules associated with severe carditis.",
+        "Incorrect: Sydenham chorea affects the basal ganglia and typically resolves."
+      ],
+      "g": "ARF carditis sequelae & lifelong prophylaxis rule",
+      "one": "ARF carditis = only permanent sequela; secondary prophylaxis is lifelong if persistent valvular disease.",
+      "src": "mat"
+    },
+    {
+      "id": "arf_m2",
+      "l": "arf",
+      "v": "What are the Benzathine Penicillin G doses for <27 kg and >27 kg, and what is the dosing interval for secondary prophylaxis?",
+      "o": [
+        "600,000 U IM (<27 kg) and 1,200,000 U IM (>27 kg), given every 21 days for secondary prophylaxis",
+        "50,000 U PO once every 6 months",
+        "5,000,000 U IV daily for 1 year regardless of weight",
+        "100,000 U IM once in a lifetime",
+        "1,200,000 U PO every 2 hours"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Benzathine Penicillin G is dosed at 600,000 U IM for <27 kg and 1,200,000 U IM for >27 kg (single dose for primary prophylaxis; every 21 days for secondary prophylaxis).",
+        "Incorrect: not the Benzathine Penicillin G regimen.",
+        "Incorrect: not the Benzathine Penicillin G regimen.",
+        "Incorrect: not the Benzathine Penicillin G regimen.",
+        "Incorrect: Benzathine Penicillin G is given IM, not PO every 2 hours."
+      ],
+      "g": "Benzathine Penicillin G dosing & 21-day secondary interval",
+      "one": "Benzathine Pen G: 600,000 U (<27 kg) or 1,200,000 U (>27 kg) IM; secondary prophylaxis every 21 days.",
+      "src": "mat"
+    },
+    {
+      "id": "arf_m3",
+      "l": "arf",
+      "v": "What is the typical latent period after GABHS pharyngitis before Acute Rheumatic Fever develops, and which streptococcal site causes ARF?",
+      "o": [
+        "1–3 weeks latent period; follows GABHS pharyngitis (NOT skin infection)",
+        "Immediate 0-minute onset; follows skin infection only",
+        "6–12 months latent period; follows viral gastroenteritis",
+        "24–48 hours latent period; follows urinary tract infection",
+        "3–5 years latent period; follows rotavirus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: ARF follows GABHS pharyngitis after a 1–3 week latent period; GABHS skin infection leads to PSGN, not ARF.",
+        "Incorrect: ARF has a 1–3 week latency and follows pharyngitis.",
+        "Incorrect: not caused by viral gastroenteritis.",
+        "Incorrect: not caused by UTI.",
+        "Incorrect: not caused by rotavirus."
+      ],
+      "g": "ARF latent period & pharyngitis vs skin trigger",
+      "one": "ARF: 1–3 week latent period after GABHS pharyngitis (skin infection causes PSGN only).",
+      "src": "mat"
+    },
+    {
+      "id": "arf_m4",
+      "l": "arf",
+      "v": "Which combination satisfies the Modified Jones criteria to diagnose Acute Rheumatic Fever?",
+      "o": [
+        "2 major criteria OR 1 major + 2 minor criteria PLUS evidence of recent streptococcal infection",
+        "Any 1 minor criterion alone without streptococcal evidence",
+        "Elevated ASO titer alone without clinical or lab criteria",
+        "Positive throat culture alone without any symptoms",
+        "3 minor criteria only with negative ASO and normal ESR"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: diagnosing ARF requires 2 major criteria OR 1 major + 2 minor criteria PLUS evidence of recent GABHS infection (subject to specific exceptions such as chorea alone or recurrence).",
+        "Incorrect: insufficient for diagnosis.",
+        "Incorrect: ASO shows recent strep exposure, not ARF alone.",
+        "Incorrect: throat culture alone does not diagnose ARF.",
+        "Incorrect: insufficient for diagnosis."
+      ],
+      "g": "Modified Jones diagnostic criteria",
+      "one": "Modified Jones: 2 major OR 1 major + 2 minor + recent GABHS evidence.",
+      "src": "mat"
+    },
+    {
+      "id": "arf_m5",
+      "l": "arf",
+      "v": "How does anti-inflammatory therapy differ between ARF presenting with arthritis alone vs. ARF with carditis?",
+      "o": [
+        "Arthritis alone = Aspirin 75–100 mg/kg/day ×6 wk; Carditis = Prednisolone 2–2.5 mg/kg/day ×2 wk with taper while overlapping Aspirin",
+        "Carditis = no anti-inflammatory therapy ever; Arthritis = IVIG 2 g/kg",
+        "Both use lifelong insulin and low-protein diet",
+        "Arthritis alone = exchange transfusion; Carditis = oral penicillin for 2 days",
+        "Neither uses aspirin or corticosteroids"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: arthritis alone is treated with Aspirin 75–100 mg/kg/day (in 4 doses) for 6 weeks, whereas carditis uses Prednisolone 2–2.5 mg/kg/day (in 2 doses) for 2 weeks, tapered over 2 weeks while adding Aspirin 75 mg/kg/day ×2 wk then 100 mg/kg/day ×4 wk.",
+        "Incorrect: not the ARF anti-inflammatory protocol.",
+        "Incorrect: not the ARF protocol.",
+        "Incorrect: not the ARF protocol.",
+        "Incorrect: aspirin and corticosteroids are core anti-inflammatory therapies in ARF."
+      ],
+      "g": "ARF arthritis vs carditis anti-inflammatory regimen",
+      "one": "ARF anti-inflammatory: arthritis alone = Aspirin 75–100 mg/kg/d ×6 wk; carditis = Prednisolone → taper + Aspirin.",
+      "src": "mat"
+    },
+    {
+      "id": "arf_m6",
+      "l": "arf",
+      "v": "Which clinical features describe Sydenham chorea in Acute Rheumatic Fever?",
+      "o": [
+        "Uncoordinated jerky movements, grimacing, handwriting deterioration, and emotional lability (1–8 mo post-attack, mainly girls 5–13 y)",
+        "Symmetric ascending paralysis with absent deep tendon reflexes",
+        "Painful unilateral cervical lymphadenopathy >1.5 cm with cracked lips",
+        "Non-bilious projectile vomiting with epigastric olive mass",
+        "Periorbital edema with low serum albumin <2.5 g/dL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Sydenham chorea (5–10% of ARF) presents with uncoordinated jerky movements, grimacing, worsening handwriting, and emotional lability, typically 1–8 months after the attack, mainly in girls aged 5–13 years.",
+        "Incorrect: describes Guillain-Barré syndrome.",
+        "Incorrect: describes Kawasaki disease.",
+        "Incorrect: describes hypertrophic pyloric stenosis.",
+        "Incorrect: describes nephrotic syndrome."
+      ],
+      "g": "Sydenham chorea clinical features",
+      "one": "Sydenham chorea: jerky movements, grimacing, poor handwriting, emotional lability (1–8 mo post-attack, girls 5–13 y).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

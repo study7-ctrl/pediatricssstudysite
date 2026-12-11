@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "ctum",
+    "s": "endo",
+    "dr": "zeynep",
+    "dn": 7,
+    "sn": "Childhood Tumors",
+    "c": "#880e4f",
+    "n": "Childhood Tumors (CNS, Neuroblastoma, Wilms, Osteosarcoma, Ewing, Retinoblastoma)",
+    "see": [
+      [
+        "leu",
+        "Leukemia in Childhood"
+      ],
+      [
+        "lym",
+        "Lymphomas"
+      ]
+    ],
+    "kn": [
+      [
+        "~20% / #2",
+        "CNS tumors",
+        "2nd most common; 1/3–1/2 post. fossa"
+      ],
+      [
+        "<12 mo / #1",
+        "Neuroblastoma",
+        "#1 infant cancer; N-myc / 1p36 bad"
+      ],
+      [
+        "11p13 / 11p15.5",
+        "Wilms genetics",
+        "WAGR & Denys-Drash / Beckwith-W."
+      ],
+      [
+        "Codman / Sunburst",
+        "Osteosarcoma",
+        "metaphysis (femur/tibia/humerus)"
+      ],
+      [
+        "Onion skin",
+        "Ewing sarcoma",
+        "diaphysis/pelvis; 146 d mean lag"
+      ],
+      [
+        "13q14 (RB1)",
+        "Retinoblastoma",
+        "leukocoria / strabismus; two-hit"
+      ]
+    ],
+    "o": "Recognize childhood cancer distribution (Turkey vs. USA), benign & CNS tumors/syndromes, Neuroblastoma, Rhabdomyosarcoma, Wilms tumor, Hepatoblastoma, Osteosarcoma, Ewing sarcoma, and Retinoblastoma.",
+    "a": "Analogy: childhood solid tumors have signature ages, locations, and clues—neuroblastoma hits infants/adrenal/sympathetic chain ('raccoon eyes'/Horner/catecholamines), Wilms hits young kidneys (WT1/WAGR/Beckwith-Wiedemann), osteosarcoma hits metaphyses ('sunburst'/Codman triangle), Ewing hits diaphyses/pelvis ('onion skin'), and retinoblastoma hits <2 y eyes (leukocoria/strabismus, RB1 13q14).",
+    "one": [
+      "*Cancer proportions: Turkey slides report Leukemias 32.0%, Lymphomas 25.3%, CNS tumors 10.6%, Renal 6.5%, Neuroblastoma 6.1%, Soft tissue 5.7%, Bone 3.0%, Retinoblastoma 1.3%; CNS tumors are ~20% of childhood malignancies (2nd most common overall; 1/3 to 1/2 in posterior fossa)",
+      "*Benign lesions & teratomas: hemangiomas (most common in infancy; port-wine stains), lymphangiomas/lymphangiectasis, fibrous tumors (myofibromatosis), teratomas (most commonly sacrococcygeal in infancy/childhood; ~75% mature/benign, ~12% immature/malignant)",
+      "*CNS tumors & syndromes: morning headaches relieved by vomiting, Valsalva worse, papilledema, macrocephaly/bulging fontanelle/setting-sun sign in infants; syndromes include Li-Fraumeni (TP53), NF-1, NF-2, Gorlin (PTCH, medulloblastoma), Tuberous sclerosis (TSC1/TSC2, SEGA), Turcot (APC/MMR), VHL (hemangioblastoma), Cowden (PTEN); MRI best for posterior fossa & spinal seeding; CT fast for calcification/emergency",
+      "*Neuroblastoma: neural crest / sympathetic chain / adrenal medulla; #1 cancer in infants <12 mo and #1 extracranial solid tumor in first 2 y; catecholamines (dopamine, HVA, VMA), Horner syndrome, raccoon eyes/orbital metastases; <1 y & hyperdiploidy = good prognosis; N-myc amplification & 1p36 deletion = poor prognosis; histology = Homer-Wright pseudorosettes",
+      "*Wilms Tumor (nephroblastoma): metanephric blastema; large abdominal mass, pain, hematuria (~20%), HTN, lung metastases; WT1 (11p13 → WAGR, Denys-Drash) & WT2/11p15.5 (Beckwith-Wiedemann) — screen with U/S every 3 months in WAGR/BWS; triphasic favorable histology (blastemal, stromal, epithelial) vs anaplasia (multipolar mitoses = poor outcome)",
+      "*Bone & Soft-Tissue Tumors: Osteosarcoma = #1 bone tumor, metaphysis of long bones (distal femur, proximal tibia/humerus), 'sunburst' / 'moth-eaten' / Codman triangle, malignant osteoid; Ewing sarcoma/PNET = 2nd bone tumor, diaphysis/pelvis/scapula, 'onion skin' periosteal reaction, longest diagnostic lag (mean 146 days); Rhabdomyosarcoma = embryonal (head/neck, GU), sarcoma botryoides (grape-like vagina/bladder in infants), alveolar (extremities/adolescents, t(1;13) or t(2;13))",
+      "*Retinoblastoma & Hepatoblastoma: Retinoblastoma = #1 primary intraocular malignancy (<2 y, ~1/3 bilateral), RB1 tumor suppressor at 13q14 (Knudson two-hit model; 40% hereditary germline vs 60% non-hereditary), presents with leukocoria or strabismus (trilateral = with intracranial PNET); Hepatoblastoma = #1 primary liver malignancy in first 2 y (M>F 2:1), markedly elevated serum AFP, associated with BWS, trisomy 18, FAP"
+    ],
+    "tr": [
+      "Tempting wrong answer: confusing Osteosarcoma and Ewing sarcoma locations or X-ray signs. Osteosarcoma typically involves the METAPHYSIS of long bones (e.g., distal femur, proximal tibia/humerus) with 'sunburst' / Codman triangle, whereas Ewing sarcoma typically involves the DIAPHYSIS or pelvis with an 'onion skin' periosteal reaction.",
+      "Look-alike: WAGR syndrome (Wilms, Aniridia, GU anomalies, mental Retardation) and Denys-Drash link to WT1 (11p13), whereas Beckwith-Wiedemann (macrosomia/gigantism, macroglossia, omphalocele, hemihypertrophy) links to 11p15.5 (WT2)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do Osteosarcoma and Ewing sarcoma typically differ in bone site and classic plain-film periosteal appearance?",
+        "Osteosarcoma affects the metaphysis of long bones (distal femur, proximal tibia/humerus) with 'sunburst' / Codman triangle; Ewing sarcoma affects the diaphysis/pelvis/scapula with an 'onion skin' periosteal reaction"
+      ],
+      [
+        "What are the hallmark presentation, gene/locus, and inheritance model of Retinoblastoma?",
+        "Presents in <2 years with leukocoria (white pupillary reflex) or strabismus; caused by RB1 tumor-suppressor inactivation at 13q14 (Knudson two-hit model; 40% hereditary germline, 60% non-hereditary)"
+      ]
+    ],
+    "at": [
+      [
+        "Retinoblastoma Leukocoria (White Pupillary Reflex)",
+        "#1 primary intraocular malignancy of childhood (<2 y, ~1/3 bilateral); RB1 gene (13q14) two-hit model; presents with leukocoria or strabismus.",
+        "",
+        "18-month-old child noted to have a white pupillary reflex (leukocoria) in the left eye on flash photos and strabismus. Name the tumor, chromosome locus & two-hit model.",
+        "retinoblastoma leukocoria white reflex"
+      ],
+      [
+        "Osteosarcoma Metaphyseal Lesion & Codman Triangle",
+        "Primary osteoid-producing bone tumor at the metaphysis of long bones (distal femur, proximal tibia/humerus) showing 'sunburst' appearance and Codman triangle.",
+        "",
+        "13-year-old with knee/tibia pain and swelling; X-ray shows metaphyseal bone destruction, 'sunburst' reaction, and periosteal elevation (Codman triangle). Name the tumor.",
+        "osteosarcoma codman triangle sunburst"
+      ]
+    ],
+    "mc": [
+      [
+        "Childhood Solid Tumor Clues & Syndromes",
+        [
+          "CNS tumors (~20% of childhood cancer; 1/3–1/2 posterior fossa): morning headache relieved by vomiting, papilledema, ataxia; MRI best for posterior fossa/spinal seeding",
+          "Neuroblastoma (<12 mo #1 cancer): neural crest/adrenal, HVA/VMA/dopamine, Horner/orbital metastases; N-myc & 1p36 bad",
+          "Wilms tumor (11p13 WT1 / 11p15.5 BWS): abdominal mass, ~20% hematuria; U/S screen q3 mo in WAGR/BWS",
+          "Bone & Eye tumors: Osteosarcoma (metaphysis, sunburst/Codman), Ewing (diaphysis/pelvis, onion skin), Retinoblastoma (13q14 RB1, leukocoria)"
+        ],
+        1,
+        "Combine patient age, anatomic site, imaging sign, and genetic syndrome to narrow the solid tumor diagnosis."
+      ]
+    ],
+    "cd": [
+      [
+        "Most common primary intraocular malignancy in children and its gene/locus?",
+        "Retinoblastoma; RB1 tumor suppressor gene on chromosome 13q14 (Knudson two-hit hypothesis)"
+      ],
+      [
+        "Typical presentation of Retinoblastoma?",
+        "Leukocoria (white pupillary reflex) or strabismus, usually <2 years of age (~1/3 bilateral)"
+      ],
+      [
+        "Genetic syndromes linked to Wilms tumor (11p13 & 11p15.5)?",
+        "11p13 (WT1): WAGR syndrome and Denys-Drash syndrome; 11p15.5 (WT2): Beckwith-Wiedemann syndrome (screen U/S q3 mo)"
+      ],
+      [
+        "Prognostic markers in Neuroblastoma?",
+        "Age <1 y & hyperdiploidy = good prognosis; N-myc amplification & 1p36 deletion = poor prognosis"
+      ],
+      [
+        "Classic X-ray signs of Osteosarcoma vs. Ewing sarcoma?",
+        "Osteosarcoma: metaphysis, 'sunburst' / 'moth-eaten' / Codman triangle; Ewing: diaphysis/pelvis, 'onion skin' periosteal reaction"
+      ],
+      [
+        "Most common primary liver malignancy in early childhood and tumor marker?",
+        "Hepatoblastoma (first 2 years, M>F 2:1); markedly elevated serum alpha-fetoprotein (AFP)"
+      ],
+      [
+        "Most common site and histology split of childhood teratomas?",
+        "Sacrococcygeal most common; ~75% benign (mature) and ~12% malignant (immature)"
+      ],
+      [
+        "Sarcoma botryoides variant of rhabdomyosarcoma?",
+        "Grape-like embryonal rhabdomyosarcoma arising in the wall of the vagina or bladder in infants"
+      ]
+    ],
+    "rp": [
+      "Dr. Zeynep's slides stress: CNS tumors (~20%, posterior fossa), Neuroblastoma (<12 mo #1 cancer, N-myc/1p36, HVA/VMA), Wilms (11p13 WAGR/Denys-Drash, 11p15.5 Beckwith-Wiedemann, U/S q3 mo), Osteosarcoma ('sunburst'/Codman), Ewing ('onion skin', 146 d lag), Hepatoblastoma (↑AFP), and Retinoblastoma (13q14 RB1, leukocoria).",
+      "RB1 13q14 · WT1 11p13 · N-myc · Codman/sunburst · onion skin · AFP",
+      "🧠 Invented: Meta-Osteo ('sunburst'/Codman), Dia-Ewing ('onion skin'), Eye-Rb (leukocoria, 13q14)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Childhood Tumors (Assoc. Prof. Dr. Zeynep Cerit, NEU Pediatric Department)\n1. Overview, Benign Lesions & CNS Tumors\n• Turkey cancer proportions: Leukemias 32.0%, Lymphomas 25.3%, CNS tumors 10.6%, Renal 6.5%, Neuroblastoma 6.1%, Soft tissue 5.7%, Bone 3.0%, Retinoblastoma 1.3%. CNS tumors represent ~20% of childhood malignancies (2nd most common; 1/3–1/2 in posterior fossa).\n• Benign lesions: Hemangiomas (#1 in infancy; port-wine stains), lymphangiomas/lymphangiectasis, fibrous tumors (myofibromatosis), teratomas (most commonly sacrococcygeal; ~75% mature/benign, ~12% immature/malignant).\n• CNS tumors: ↑ICP (morning headaches relieved by vomiting, Valsalva worse, papilledema; infant fontanelle/sutures/macrocephaly/setting-sun sign) & focal deficits; syndromes include Li-Fraumeni (TP53), NF-1, NF-2, Gorlin (PTCH, medulloblastoma), Tuberous sclerosis (TSC1/TSC2, SEGA), Turcot, VHL, Cowden; MRI best for posterior fossa & spinal seeding.\n\n2. Neuroblastoma, Wilms Tumor & Hepatoblastoma\n• Neuroblastoma: Neural crest/sympathetic/adrenal; #1 cancer in infants <12 mo; catecholamines (dopamine, HVA, VMA), Horner syndrome, orbital metastases/raccoon eyes; <1 y & hyperdiploidy favorable; N-myc amplification & 1p36 deletion unfavorable; Homer-Wright pseudorosettes.\n• Wilms Tumor: Abdominal mass, pain, ~20% hematuria, HTN; WT1 (11p13 → WAGR, Denys-Drash) & 11p15.5 (Beckwith-Wiedemann) → U/S screening every 3 months; favorable triphasic (blastemal, stromal, epithelial) vs anaplasia (multipolar mitoses = poor outcome).\n• Hepatoblastoma: #1 primary liver tumor in first 2 y (M>F 2:1), markedly elevated serum AFP, linked to BWS, trisomy 18, FAP.\n\n3. Bone, Soft-Tissue & Intraocular Tumors\n• Osteosarcoma: #1 bone tumor, metaphysis of long bones (distal femur, proximal tibia/humerus), 'sunburst' / Codman triangle, malignant osteoid.\n• Ewing Sarcoma/PNET: 2nd bone tumor, diaphysis/pelvis/scapula, 'onion skin' periosteal reaction, longest mean diagnostic lag (146 days).\n• Rhabdomyosarcoma: embryonal (head/neck, GU), sarcoma botryoides (grape-like vagina/bladder in infants), alveolar (extremities/adolescents, t(1;13) or t(2;13)).\n• Retinoblastoma: #1 primary intraocular tumor (<2 y, ~1/3 bilateral), RB1 gene at 13q14 (two-hit model; 40% hereditary, 60% non-hereditary), leukocoria or strabismus."
+  },
+  "questions": [
+    {
+      "id": "ctum_m1",
+      "l": "ctum",
+      "v": "Which clinical signs, gene locus, and genetic model characterize Retinoblastoma?",
+      "o": [
+        "Leukocoria (white pupillary reflex) or strabismus in young children; RB1 gene at 13q14 via the two-hit model",
+        "Flank ecchymosis and saddle-nose deformity; c-ANCA positivity",
+        "Sweaty-feet odor and metabolic alkalosis; 5α-reductase deficiency",
+        "Wide fixed split S2 and RBBB; 22q11.2 deletion",
+        "Tea-colored urine and low C3; anti-DNase B positivity"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: retinoblastoma is the most common primary intraocular malignancy in children (mostly <2 y), typically presenting with leukocoria or strabismus due to inactivation of both RB1 alleles at 13q14 (Knudson two-hit model).",
+        "Incorrect: not retinoblastoma.",
+        "Incorrect: metabolic disorder.",
+        "Incorrect: cardiac/chromosomal findings.",
+        "Incorrect: post-streptococcal glomerulonephritis."
+      ],
+      "g": "Retinoblastoma presentation & RB1 13q14 two-hit model",
+      "one": "Retinoblastoma: leukocoria or strabismus (<2 y); RB1 tumor suppressor at 13q14 (two-hit model).",
+      "src": "mat"
+    },
+    {
+      "id": "ctum_m2",
+      "l": "ctum",
+      "v": "Which radiograph findings distinguish Osteosarcoma from Ewing sarcoma?",
+      "o": [
+        "Osteosarcoma = metaphyseal 'sunburst' / Codman triangle; Ewing sarcoma = diaphyseal/pelvic 'onion skin' periosteal reaction",
+        "Osteosarcoma = 'onion skin' in skull only; Ewing sarcoma = water-bottle heart",
+        "Osteosarcoma = steeple sign; Ewing sarcoma = thumbprint sign",
+        "Osteosarcoma = double-bubble sign; Ewing sarcoma = coiled-spring sign",
+        "Neither produces periosteal reaction on plain film"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: osteosarcoma typically arises in the metaphysis of long bones (distal femur, proximal tibia/humerus) with 'sunburst' / 'moth-eaten' bone and Codman triangle, whereas Ewing sarcoma typically affects the diaphysis/pelvis/scapula with an 'onion skin' periosteal reaction.",
+        "Incorrect: mismatched sites and imaging signs.",
+        "Incorrect: upper airway X-ray signs.",
+        "Incorrect: GI imaging signs.",
+        "Incorrect: both show characteristic radiographic/periosteal patterns."
+      ],
+      "g": "Osteosarcoma vs Ewing sarcoma plain-film signs",
+      "one": "Osteosarcoma = metaphysis ('sunburst', Codman triangle); Ewing = diaphysis/pelvis ('onion skin').",
+      "src": "mat"
+    },
+    {
+      "id": "ctum_m3",
+      "l": "ctum",
+      "v": "Which genetic syndromes and ultrasound screening schedule are associated with Wilms tumor?",
+      "o": [
+        "WAGR and Denys-Drash (WT1 at 11p13) and Beckwith-Wiedemann (11p15.5); screen with ultrasound every 3 months",
+        "Turner and Klinefelter syndromes; screen with sweat chloride test",
+        "Pyloric stenosis and Hirschsprung disease; screen with barium enema",
+        "Celiac disease and Crohn disease; screen with tTG-IgA only",
+        "No genetic syndromes are associated with Wilms tumor"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Wilms tumor is associated with WT1 (11p13: WAGR, Denys-Drash) and 11p15.5 (Beckwith-Wiedemann syndrome), with ultrasound screening recommended every 3 months in at-risk overgrowth/WAGR children.",
+        "Incorrect: not the Wilms tumor syndrome associations.",
+        "Incorrect: GI conditions.",
+        "Incorrect: GI conditions.",
+        "Incorrect: specific genetic syndromes and overgrowth disorders predispose to Wilms tumor."
+      ],
+      "g": "Wilms tumor genetic syndromes & U/S surveillance",
+      "one": "Wilms tumor: 11p13 (WAGR, Denys-Drash) & 11p15.5 (Beckwith-Wiedemann); U/S screening q3 months.",
+      "src": "mat"
+    },
+    {
+      "id": "ctum_m4",
+      "l": "ctum",
+      "v": "Which features are characteristic of Neuroblastoma in early childhood?",
+      "o": [
+        "Most common cancer in infants <12 mo; neural crest/adrenal origin, ↑catecholamines (HVA/VMA/dopamine), and unfavorable prognosis with N-myc amplification or 1p36 deletion",
+        "Most common in adolescents >18 y; exclusively intracranial without metastases",
+        "Caused by excess dietary gluten; cured by gluten-free diet",
+        "Always presents with wide fixed split S2 and RBBB",
+        "Associated with decreased serum AFP in infancy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: neuroblastoma is the most common malignancy in infants <12 months (and #1 extracranial solid tumor in the first 2 years), arises from neural crest/sympathetic/adrenal tissue, produces catecholamines (HVA, VMA, dopamine), and has a worse prognosis with N-myc amplification or 1p36 deletion.",
+        "Incorrect: peaks in infancy/early childhood and frequently metastasizes (bone, orbital, liver, lymph nodes).",
+        "Incorrect: describes celiac disease.",
+        "Incorrect: describes ASD.",
+        "Incorrect: elevated AFP in early childhood is associated with hepatoblastoma."
+      ],
+      "g": "Neuroblastoma epidemiology, catecholamines & genetics",
+      "one": "Neuroblastoma: #1 infant cancer (<12 mo), neural crest/adrenal, HVA/VMA/dopamine; N-myc & 1p36 = poor prognosis.",
+      "src": "mat"
+    },
+    {
+      "id": "ctum_m5",
+      "l": "ctum",
+      "v": "What is the most common primary liver malignancy in early childhood, and which tumor marker is markedly elevated?",
+      "o": [
+        "Hepatoblastoma; markedly elevated serum alpha-fetoprotein (AFP)",
+        "Hemangioma; elevated sweat chloride",
+        "Medulloblastoma; elevated urinary 17-OH progesterone",
+        "Rhabdomyosarcoma; elevated anti-PR3 c-ANCA",
+        "Ewing sarcoma; elevated serum IgE"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hepatoblastoma is the most common primary hepatic malignancy in early childhood (first 2 years, M>F 2:1) and is characterized by markedly elevated serum AFP.",
+        "Incorrect: not hepatoblastoma.",
+        "Incorrect: medulloblastoma is a CNS embryonal tumor.",
+        "Incorrect: soft-tissue sarcoma vs ANCA vasculitis.",
+        "Incorrect: bone/PNET tumor vs allergy marker."
+      ],
+      "g": "Hepatoblastoma & elevated AFP",
+      "one": "Hepatoblastoma: #1 primary liver malignancy in first 2 years; markedly elevated serum AFP.",
+      "src": "mat"
+    },
+    {
+      "id": "ctum_m6",
+      "l": "ctum",
+      "v": "Which variant of embryonal rhabdomyosarcoma has a grape-like appearance and arises in the wall of the vagina or bladder in infants?",
+      "o": [
+        "Botryoid variant (sarcoma botryoides)",
+        "Nodular sclerosis variant",
+        "Diffuse large B-cell variant",
+        "Pilocytic astrocytoma variant",
+        "Classic seminoma variant"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: sarcoma botryoides (botryoid rhabdomyosarcoma) is a grape-like form of embryonal rhabdomyosarcoma arising in the wall of the vagina or bladder almost exclusively in infants.",
+        "Incorrect: a subtype of classical Hodgkin lymphoma.",
+        "Incorrect: a non-Hodgkin lymphoma.",
+        "Incorrect: a low-grade glioma.",
+        "Incorrect: a germ-cell tumor."
+      ],
+      "g": "Sarcoma botryoides rhabdomyosarcoma variant",
+      "one": "Sarcoma botryoides: grape-like embryonal rhabdomyosarcoma of vagina/bladder in infants.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

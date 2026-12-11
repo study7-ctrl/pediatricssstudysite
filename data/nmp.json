@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "nmp",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 8,
+    "sn": "Neonatal Metabolic Problems",
+    "c": "#5e35b1",
+    "n": "Neonatal Metabolic Problems (Hypoglycemia, Hyperglycemia, Hypocalcemia, Hypomagnesemia)",
+    "see": [
+      [
+        "hrn",
+        "High Risk Newborn"
+      ],
+      [
+        "dm",
+        "Diabetes"
+      ]
+    ],
+    "kn": [
+      [
+        "<30 / <45 mg/dL",
+        "Hypoglycemia",
+        "<24 h / first 24 h (target >45–50+)"
+      ],
+      [
+        "90%",
+        "Neonatal brain",
+        "share of glucose consumption"
+      ],
+      [
+        "2 mL/kg D10W",
+        "Glucose bolus",
+        "200 mg/kg; IV inf. 5–8 mg/kg/min"
+      ],
+      [
+        ">125 / >150",
+        "Hyperglycemia",
+        "blood >125 / plasma >150 mg/dL"
+      ],
+      [
+        "<8 / <7 mg/dL",
+        "Hypocalcemia",
+        "term <8 · preterm <7 (iCa <3–4.4)"
+      ],
+      [
+        "<1.5 mg/dL",
+        "Hypomagnesemia",
+        "MgSO4 100 mg/kg (15% 0.7 mL/kg)"
+      ]
+    ],
+    "o": "Recognize definitions, risk factors, clinical signs, and treatment protocols for neonatal hypoglycemia, neonatal hyperglycemia, early/late neonatal hypocalcemia, and hypomagnesemia.",
+    "a": "Analogy: the newborn brain runs almost entirely on glucose (~90% of neonatal glucose use) and relies on steady calcium and magnesium for nerve/muscle stability. When placental glucose stops at cord clamping or calcium/magnesium drops, the newborn can develop jitteriness, seizures, apnea, or heart dysfunction fast.",
+    "one": [
+      "*Neonatal hypoglycemia is the most common metabolic problem in newborns (overall incidence 1–5/1,000 live births; ~30% in at-risk infants: LGA 8%, preterm 15%, SGA 15%, IDM 20%; 10% in normal newborns if feeding is delayed 3–6 h)",
+      "*Brain & birth transition: neonatal brain accounts for ~90% of glucose consumption; fetal glucose is 60–80% of maternal glucose and glycogen stores build mainly in the last month of the 3rd trimester; cord clamping abruptly stops placental glucose supply",
+      "*Hypoglycemia cutoffs & targets: defined in lecture as plasma glucose <30 mg/dL or <45 mg/dL in first 24 h; target ≥45 mg/dL prior to routine feeds (4–24 h), postprandial >50 mg/dL at 48 h, and >60 mg/dL after 48 h in high-risk infants; serum glucose is gold standard, bedside is screening",
+      "*Hypoglycemia signs & management: jitteriness, tremors, irritability, high-pitched cry, hypotonia/lethargy, poor feeding, apnea, cyanosis, seizures, CHF; early feeding within 30–60 min; IV glucose bolus = 200 mg/kg (D10W 2 mL/kg) and/or IV infusion 5–8 mg/kg/min (80–100 mL/kg/day)",
+      "*Neonatal hyperglycemia: often blood glucose >125 mg/dL or plasma >150 mg/dL (preterm/LBW 180–200 mg/dL); linked to excess glucose/TPN, sepsis/stress, drugs (caffeine, steroids, phenytoin, maternal diazoxide), and increased risk of IVH, ROP, NEC, BPD, death; treat underlying cause, reduce glucose delivery, start insulin if needed",
+      "*Neonatal hypocalcemia: total Ca <8 mg/dL (2 mmol/L) in term or <7 mg/dL (1.75 mmol/L) in preterm, or ionized Ca <3.0–4.4 mg/dL (0.75–1.1 mmol/L), QTc >0.4 s; Early (<3 d, usually transient, asymptomatic or jitteriness/seizures/prolonged QT in preterm <32 wk, IDM, asphyxia) vs Late (after day 3 / end of wk 1, often symptomatic tetany/seizures from high phosphate load, hypomagnesemia, vit D def., DiGeorge)",
+      "*Hypocalcemia & hypomagnesemia treatment: symptomatic Ca = 2 mL/kg 10% calcium gluconate (1:1 with D5W over 10 min with cardiac monitor) then 80 mg/kg/day (8 mL/kg/day of 10% Ca gluconate) ×48 h, taper to 40 mg/kg/day ×1 d; check Mg! Hypomagnesemia (<1.5 mg/dL, <0.6 mmol/L) = MgSO4 100 mg/kg/dose (0.4 mmol/kg; 15% MgSO4 0.7 mL/kg IM or IV over 10 min), repeat q8–12 h"
+    ],
+    "tr": [
+      "Tempting wrong answer: treating neonatal hypocalcemia with calcium alone without checking/correcting magnesium or giving a rapid undiluted calcium bolus without ECG/cardiac monitoring. Hypomagnesemia impairs PTH secretion/action and causes refractory hypocalcemia; rapid calcium can cause bradycardia/arrhythmia.",
+      "Look-alike: Early neonatal hypocalcemia (<3 days) is often asymptomatic and transient, whereas late neonatal hypocalcemia (after day 3 / end of week 1) is typically symptomatic with tetany or seizures (often from high phosphate load)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the IV glucose bolus and continuous infusion rates for neonatal hypoglycemia, and what share of neonatal glucose consumption does the brain use?",
+        "Bolus = 200 mg/kg (2 mL/kg of 10% dextrose) and/or IV infusion 5–8 mg/kg/min (80–100 mL/kg/day); cerebral glucose utilization accounts for ~90% of neonatal glucose consumption"
+      ],
+      [
+        "What are the serum calcium cutoffs for neonatal hypocalcemia in term vs. preterm infants, and what is the MgSO4 dose for hypomagnesemia (<1.5 mg/dL)?",
+        "Total Ca <8 mg/dL in term or <7 mg/dL in preterm (iCa <3.0–4.4 mg/dL); hypomagnesemia (<1.5 mg/dL) is treated with MgSO4 100 mg/kg/dose (0.7 mL/kg of 15% MgSO4) IM or IV over 10 min, repeatable q8–12 h"
+      ]
+    ],
+    "at": [
+      [
+        "Transitional Neonatal Glucose Homeostasis & Bolus/Infusion",
+        "Feed within 1 h, screen glucose; IV bolus = 200 mg/kg (D10W 2 mL/kg) and/or IV infusion 5–8 mg/kg/min (80–100 mL/kg/day) targeting ≥45 mg/dL pre-feed.",
+        "",
+        "Late-preterm/IDM newborn with jitteriness and glucose <40 mg/dL. Give the D10W bolus volume (mL/kg) and IV glucose infusion rate (mg/kg/min).",
+        "neonatal hypoglycemia dextrose infusion"
+      ],
+      [
+        "Neonatal Hypocalcemia & Prolonged QTc (>0.4 s)",
+        "Low serum Ca (<8 mg/dL term, <7 mg/dL preterm) causes neuromuscular irritability (jitteriness/seizures/tetany) and prolonged QTc (>0.4 s); check Mg and treat with 10% calcium gluconate.",
+        "",
+        "Newborn with twitching/seizures, QTc 0.46 s, low calcium, and low magnesium (<1.5 mg/dL). Name the calcium bolus dose & magnesium sulfate dose.",
+        "hypocalcemia prolonged QT interval"
+      ]
+    ],
+    "mc": [
+      [
+        "Postnatal Glucose Transition & Hypoglycemia Risk",
+        [
+          "Fetal glucose equals 60–80% of maternal glucose; liver/muscle glycogen accumulates mainly in late 3rd trimester",
+          "Cord clamping ends placental glucose transfer while brain uses ~90% of neonatal glucose",
+          "Preterm (<37 wk), SGA, LGA, or IDM (fetal hyperinsulinism) infants face high hypoglycemia risk (~30% at-risk)",
+          "Early feeding + serial glucose checks + IV D10W (2 mL/kg bolus / 5–8 mg/kg/min infusion) prevent neurologic injury"
+        ],
+        1,
+        "Feed early and check serum/bedside glucose promptly in at-risk or symptomatic neonates."
+      ]
+    ],
+    "cd": [
+      [
+        "Most common metabolic problem in newborns?",
+        "Neonatal hypoglycemia"
+      ],
+      [
+        "Percentage of neonatal glucose consumption used by the brain?",
+        "~90%"
+      ],
+      [
+        "IV dextrose bolus and infusion rates for neonatal hypoglycemia?",
+        "200 mg/kg (D10W 2 mL/kg) and/or IV infusion 5–8 mg/kg/min (80–100 mL/kg/day)"
+      ],
+      [
+        "Neonatal hyperglycemia thresholds?",
+        "Blood glucose >125 mg/dL or plasma >150 mg/dL (preterm/LBW 180–200 mg/dL)"
+      ],
+      [
+        "Total calcium cutoffs for hypocalcemia in term vs. preterm neonates?",
+        "Term: <8 mg/dL (2 mmol/L); Preterm: <7 mg/dL (1.75 mmol/L); iCa <3.0–4.4 mg/dL"
+      ],
+      [
+        "Symptomatic calcium gluconate (10%) bolus & 48-h infusion?",
+        "Bolus 2 mL/kg (1:1 with D5W over 10 min on cardiac monitor), then 80 mg/kg/day (8 mL/kg/day of 10% Ca gluconate) ×48 h"
+      ],
+      [
+        "Early (<3 d) vs. Late (>3 d) neonatal hypocalcemia?",
+        "Early is usually transient & asymptomatic (preterm <32 wk, IDM, asphyxia); Late is often symptomatic tetany/seizures (high phosphate load, hypomagnesemia)"
+      ],
+      [
+        "Hypomagnesemia definition & MgSO4 dose?",
+        "Serum Mg <1.5 mg/dL (<0.6 mmol/L); MgSO4 100 mg/kg/dose (15% MgSO4 0.7 mL/kg) IM or IV over 10 min, q8–12 h"
+      ]
+    ],
+    "rp": [
+      "Dr. Ceyhun's slides stress: ~90% brain glucose share, early feeding & D10W (2 mL/kg bolus, 5–8 mg/kg/min), preterm hyperglycemia complications (IVH, ROP, NEC, BPD), term/preterm Ca cutoffs (<8 vs <7 mg/dL), and checking/treating Mg (<1.5 mg/dL) in hypocalcemia.",
+      "90% brain glucose · D10W 2 mL/kg · Ca <8/<7 mg/dL · QTc >0.4 s · MgSO4 100 mg/kg",
+      "🧠 Invented: Brain Eats 90% Sugar; Ca <8 Term / <7 Preterm; Low Mg Blocks Ca Fix."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Neonatal Metabolic Problems (Assoc. Prof. Dr. Ceyhun Dalkan, NEU)\n1. Neonatal Hypoglycemia & Hyperglycemia\n• Hypoglycemia: Most common neonatal metabolic problem (1–5/1,000 live births; ~30% in at-risk infants: LGA 8%, preterm 15%, SGA 15%, IDM 20%; 10% in normal infants if feeding delayed 3–6 h); brain uses ~90% of neonatal glucose; cord clamping stops placental glucose supply while glycogen stores build mainly in late 3rd trimester.\n• Cutoffs & Targets: Defined as plasma glucose <30 mg/dL or <45 mg/dL in first 24 h; target ≥45 mg/dL pre-feed (4–24 h), postprandial >50 mg/dL at 48 h, and >60 mg/dL after 48 h in high-risk babies. Signs = jitteriness, tremors, irritability, high-pitched cry, hypotonia/lethargy, poor feeding, apnea, cyanosis, seizures, CHF. Rx = early feeding within 30–60 min; 200 mg/kg glucose (D10W 2 mL/kg) and/or IV infusion 5–8 mg/kg/min (80–100 mL/kg/day).\n• Hyperglycemia: Blood glucose >125 mg/dL or plasma >150 mg/dL (preterm/LBW 180–200 mg/dL); linked to excess glucose/TPN, sepsis/stress, drugs (caffeine, steroids, phenytoin, maternal diazoxide), and risk of IVH, ROP, NEC, BPD, death; treat underlying cause, reduce glucose delivery, give insulin if needed.\n\n2. Neonatal Hypocalcemia & Hypomagnesemia\n• Hypocalcemia: Total Ca <8 mg/dL (2 mmol/L) in term or <7 mg/dL (1.75 mmol/L) in preterm; iCa <3.0–4.4 mg/dL; QTc >0.4 s. Early (<3 d, usually transient/asymptomatic in preterm <32 wk, IDM, asphyxia) vs Late (>3 d / end of wk 1, often symptomatic tetany/seizures from high phosphate load, hypomagnesemia, vit D def., DiGeorge).\n• Treatment: Symptomatic = 2 mL/kg 10% calcium gluconate (1:1 with D5W over 10 min with cardiac monitoring) followed by 80 mg/kg/day (8 mL/kg/day of 10% Ca gluconate) ×48 h, taper to 40 mg/kg/day ×1 d. Hypomagnesemia (<1.5 mg/dL, <0.6 mmol/L) = MgSO4 100 mg/kg/dose (0.4 mmol/kg; 15% MgSO4 0.7 mL/kg) IM or IV over 10 min, repeat q8–12 h."
+  },
+  "questions": [
+    {
+      "id": "nmp_m1",
+      "l": "nmp",
+      "v": "Approximately what percentage of a neonate's total glucose consumption is accounted for by the brain, and what is the standard IV dextrose bolus/infusion regimen for hypoglycemia?",
+      "o": [
+        "~90% brain glucose share; IV glucose 200 mg/kg (D10W 2 mL/kg) and/or infusion 5–8 mg/kg/min (80–100 mL/kg/day)",
+        "~10% brain glucose share; oral water only",
+        "~50% brain glucose share; IV insulin bolus 5 U/kg",
+        "~20% brain glucose share; 50% dextrose 50 mL/kg bolus",
+        "~5% brain glucose share; withhold feeds for 24 hours"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: cerebral glucose utilization accounts for ~90% of neonatal glucose consumption, and hypoglycemia is treated with early feeding / IV glucose 200 mg/kg (D10W 2 mL/kg) and/or infusion 5–8 mg/kg/min.",
+        "Incorrect: the neonatal brain uses ~90% of glucose consumption and requires prompt glucose correction.",
+        "Incorrect: insulin lowers glucose and would worsen hypoglycemia.",
+        "Incorrect: hyperosmolar concentrated dextrose is not used in this manner.",
+        "Incorrect: prolonged fasting worsens neonatal hypoglycemia."
+      ],
+      "g": "Neonatal brain glucose demand & hypoglycemia treatment",
+      "one": "Neonatal hypoglycemia: brain uses ~90% of glucose; D10W 2 mL/kg (200 mg/kg) and/or IV 5–8 mg/kg/min.",
+      "src": "mat"
+    },
+    {
+      "id": "nmp_m2",
+      "l": "nmp",
+      "v": "What are the total serum calcium thresholds defining neonatal hypocalcemia in term vs. preterm infants?",
+      "o": [
+        "Term: <8 mg/dL (2 mmol/L); Preterm: <7 mg/dL (1.75 mmol/L)",
+        "Term: <15 mg/dL; Preterm: <14 mg/dL",
+        "Term: <3 mg/dL; Preterm: <2 mg/dL",
+        "Term: <11 mg/dL; Preterm: <10.5 mg/dL",
+        "Identical cutoff of <10 mg/dL in all neonates"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: total serum calcium <8 mg/dL (2 mmol/L) in term infants and <7 mg/dL (1.75 mmol/L) in preterm infants defines neonatal hypocalcemia.",
+        "Incorrect: above normal/hypocalcemic thresholds.",
+        "Incorrect: below normal total Ca thresholds.",
+        "Incorrect: not the neonatal hypocalcemia cutoffs.",
+        "Incorrect: term and preterm cutoffs differ (<8 vs <7 mg/dL)."
+      ],
+      "g": "Term vs preterm neonatal hypocalcemia cutoffs",
+      "one": "Neonatal hypocalcemia: total Ca <8 mg/dL (term) and <7 mg/dL (preterm); check Mg and QTc.",
+      "src": "mat"
+    },
+    {
+      "id": "nmp_m3",
+      "l": "nmp",
+      "v": "How does late-onset neonatal hypocalcemia (after day 3 / end of week 1) typically differ from early-onset hypocalcemia?",
+      "o": [
+        "Late-onset is usually symptomatic (tetany or seizures), often linked to high phosphate load or hypomagnesemia, whereas early-onset is often transient and asymptomatic",
+        "Late-onset occurs only in the first 2 hours of birth and is always asymptomatic",
+        "Early-onset is always caused by cow's milk phosphate overload",
+        "Late-onset never causes seizures or tetany",
+        "Early-onset is treated with insulin infusion"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: early hypocalcemia (<3 days) is often transient and asymptomatic, whereas late hypocalcemia (after day 3 / end of week 1) is typically symptomatic with tetany or seizures (often from high phosphate load, hypomagnesemia, vit D deficiency, or DiGeorge).",
+        "Incorrect: late-onset presents after day 3 (often end of week 1).",
+        "Incorrect: high phosphate load is a classic trigger of late-onset hypocalcemia.",
+        "Incorrect: late-onset hypocalcemia commonly presents with tetany or seizures.",
+        "Incorrect: insulin is not a treatment for hypocalcemia."
+      ],
+      "g": "Early vs late neonatal hypocalcemia",
+      "one": "Early hypocalcemia (<3 d): often transient/asymptomatic; Late (>3 d): often symptomatic tetany/seizures (high P load).",
+      "src": "mat"
+    },
+    {
+      "id": "nmp_m4",
+      "l": "nmp",
+      "v": "What serum magnesium level defines neonatal hypomagnesemia, and what is the MgSO4 dose?",
+      "o": [
+        "Serum Mg <1.5 mg/dL (<0.6 mmol/L); MgSO4 100 mg/kg/dose (15% MgSO4 0.7 mL/kg) IM or IV over 10 min, q8–12 h",
+        "Serum Mg <5.0 mg/dL; MgSO4 500 mg/kg/dose once",
+        "Serum Mg >4.0 mg/dL; calcium gluconate 100 mg/kg",
+        "Serum Mg <2.5 mg/dL; oral vitamin D only",
+        "Serum Mg <0.1 mg/dL; exchange transfusion"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hypomagnesemia is defined as serum Mg <1.5 mg/dL (<0.6 mmol/L) and treated with MgSO4 100 mg/kg/dose (15% MgSO4 0.7 mL/kg) IM or IV over 10 min, repeatable every 8–12 hours.",
+        "Incorrect: incorrect cutoff and dose.",
+        "Incorrect: hypomagnesemia is low Mg (<1.5 mg/dL).",
+        "Incorrect: requires magnesium replacement when hypomagnesemic.",
+        "Incorrect: not the treatment for hypomagnesemia."
+      ],
+      "g": "Neonatal hypomagnesemia cutoff & MgSO4 dose",
+      "one": "Hypomagnesemia: Mg <1.5 mg/dL; MgSO4 100 mg/kg (15% 0.7 mL/kg) IM/IV over 10 min, q8–12 h.",
+      "src": "mat"
+    },
+    {
+      "id": "nmp_m5",
+      "l": "nmp",
+      "v": "Which adverse outcomes are associated with neonatal hyperglycemia?",
+      "o": [
+        "Intraventricular hemorrhage (IVH), retinopathy of prematurity (ROP), necrotizing enterocolitis (NEC), bronchopulmonary dysplasia (BPD), and death",
+        "Decreased length of hospital stay and zero mortality",
+        "Isolated hair loss without systemic risk",
+        "Complete protection against sepsis",
+        "Spontaneous closure of all septal defects"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: neonatal hyperglycemia is associated with IVH, ROP, NEC, BPD, prolonged hospital stay, and increased mortality.",
+        "Incorrect: hyperglycemia is associated with prolonged hospital stay and adverse outcomes.",
+        "Incorrect: carries serious systemic and preterm risks.",
+        "Incorrect: sepsis is a recognized trigger/precipitant of neonatal hyperglycemia.",
+        "Incorrect: unrelated to congenital heart shunt closure."
+      ],
+      "g": "Neonatal hyperglycemia adverse outcomes",
+      "one": "Neonatal hyperglycemia risks: IVH, ROP, NEC, BPD, prolonged stay, and death.",
+      "src": "mat"
+    },
+    {
+      "id": "nmp_m6",
+      "l": "nmp",
+      "v": "What is the recommended initial IV dose of 10% calcium gluconate for symptomatic neonatal hypocalcemia?",
+      "o": [
+        "2 mL/kg of 10% calcium gluconate (diluted 1:1 with 5% dextrose over 10 minutes under cardiac monitoring), followed by 80 mg/kg/day infusion for 48 hours",
+        "20 mL/kg rapid IV push over 10 seconds without monitoring",
+        "0.01 mL/kg IM once",
+        "100 mL/kg IV over 1 minute",
+        "Oral calcium is the only option during active hypocalcemic seizures"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: symptomatic hypocalcemia is treated with a slow IV bolus of 2 mL/kg 10% calcium gluconate (diluted 1:1 with D5W over 10 min under cardiac monitoring) followed by 80 mg/kg/day (8 mL/kg/day of 10% Ca gluconate) for 48 hours, then tapered to 40 mg/kg/day for 1 day.",
+        "Incorrect: rapid calcium infusion risks cardiac arrhythmia/bradycardia.",
+        "Incorrect: incorrect route/dose.",
+        "Incorrect: unsafe volume/rate.",
+        "Incorrect: symptomatic/seizing hypocalcemia requires IV calcium gluconate under cardiac monitoring."
+      ],
+      "g": "Symptomatic neonatal hypocalcemia IV protocol",
+      "one": "Symptomatic hypocalcemia: 10% Ca gluconate 2 mL/kg (1:1 in D5W over 10 min, monitor heart) → 80 mg/kg/d ×48 h → 40 mg/kg/d ×1 d.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
