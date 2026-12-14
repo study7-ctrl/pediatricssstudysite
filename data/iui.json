@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "iui",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 11,
+    "sn": "Intrauterine Infections",
+    "c": "#3949ab",
+    "n": "Intrauterine & Perinatal Infections (HSV, VZV, CMV, Rubella, Toxoplasma, Syphilis)",
+    "see": [
+      [
+        "ppi",
+        "Premature Infants"
+      ],
+      [
+        "cnsi",
+        "CNS Infections"
+      ]
+    ],
+    "kn": [
+      [
+        "75–80% / 85%",
+        "Neonatal HSV",
+        "HSV-2 share / intrapartum delivery share"
+      ],
+      [
+        "14 d / 21 d",
+        "IV Acyclovir HSV",
+        "14 d SEM · 21 d disseminated or CNS"
+      ],
+      [
+        "−5 d to +2 d",
+        "High-risk VZV",
+        "maternal rash 5 d pre to 2 d post-birth"
+      ],
+      [
+        "30–50% / 0.5–3%",
+        "CMV transmission",
+        "primary vs recurrent maternal infection"
+      ],
+      [
+        "<8 wk / <17 wk",
+        "Rubella teratogen",
+        "1st 8 wk classic; very low risk >17 wk"
+      ],
+      [
+        "15% / 30% / 60%",
+        "Toxoplasma risk",
+        "1st / 2nd / 3rd trimester transmission"
+      ]
+    ],
+    "o": "Distinguish congenital (in utero), perinatal (intrapartum), and postnatal infections, and apply diagnostics, clinical syndromes, and antimicrobial treatments for HSV, VZV, CMV, Rubella, Toxoplasmosis, and congenital syphilis.",
+    "a": "Analogy: timing of exposure and organism tropism shape the baby's picture—early in-utero hits can cause growth restriction, calcifications, cataracts, or hearing loss, intrapartum HSV hits around day 3 (SEM, CNS, or disseminated sepsis needing IV acyclovir), and congenital syphilis targets bones, nose/rhinitis, rash, and teeth/joints if untreated.",
+    "one": [
+      "*Timing definitions: Congenital = in utero (prenatal: CMV, Parvovirus B19, VZV, Rubella, Toxoplasma, Syphilis); Perinatal = intrapartum during labor/delivery (HSV, Hep B, Hep C); Postnatal = postpartum/1st month (RSV, Enterovirus, Rotavirus)",
+      "*General congenital viral clues & testing: IUGR, nonimmune hydrops, HSM, jaundice, petechiae/purpura/thrombocytopenia, microcephaly/hydrocephaly, intracranial calcifications (CMV, Toxoplasmosis, LCMV), chorioretinitis, cataracts, 'blueberry muffin' rash + sensorineural deafness (CMV, Rubella); prefer virology/PCR over serology alone",
+      "*Neonatal HSV: 75–80% HSV-2; ~85% acquired during delivery; symptoms typically start around day 3; 3 patterns = SEM (skin/eye/mouth; IV acyclovir 14 days), CNS (seizures ~1/3 without skin vesicles; IV acyclovir 21 days), Disseminated (sepsis/hepatitis/DIC/pneumonitis; IV acyclovir 21 days); do LP & PCR, though negative CSF PCR does NOT rule out neonatal HSV",
+      "*VZV (Varicella): 1st/2nd trimester primary infection risks Congenital Varicella Syndrome (limb hypoplasia, skin/CNS/eye/GI defects); maternal rash from 5 days before until 2 days after delivery carries high risk of severe/fatal neonatal varicella (incubation 10–21 d); Rx = IV acyclovir; breastfeeding not contraindicated",
+      "*CMV: primary maternal infection has 30–50% transmission vs 0.5–3% in recurrent; 85–90% asymptomatic at birth (10–15% develop sequelae, especially sensorineural hearing loss) vs 10–15% symptomatic at birth (60–90% sequelae); periventricular calcifications; diagnose via CMV PCR (first 2–3 wk) or urine/saliva culture; ganciclovir",
+      "*Rubella & Toxoplasmosis: Rubella classic triad = deafness, cataracts, CHD (PDA, PS), highest teratogenic risk in first 8 weeks (very low after 17 wk), 'blueberry muffin' rash, +IgM; Toxoplasmosis transmission rises across trimesters (15% 1st, 30% 2nd, 60% 3rd) while severity is worse with earlier infection; treat with spiramycin (maternal prevention) or pyrimethamine + sulfadiazine + folinic acid",
+      "*Congenital Syphilis (Treponema pallidum): screen at first prenatal visit; persistent rhinitis ('snuffles' in ~2/3), osteochondritis/periostitis, pseudoparalysis of Parrot, perioral/perinasal/diaper rash, hepatosplenomegaly, nonimmune hydrops, nephrotic syndrome; late untreated stigmata = Hutchinson triad (interstitial keratitis, CN VIII deafness, Hutchinson peg-shaped teeth), mulberry molars, Clutton joints; treat with penicillin (aqueous IV or procaine IM 10–14 d for neurosyphilis; benzathine Pen G regimens by stage)"
+    ],
+    "tr": [
+      "Tempting wrong answer: ruling out neonatal HSV CNS disease because CSF HSV PCR is negative, or assuming neonatal HSV always has skin vesicles. Skin vesicles are absent in ~1/3 of CNS HSV cases, and a negative CSF HSV PCR does NOT exclude neonatal HSV!",
+      "Look-alike: CMV classically causes PERIVENTRICULAR calcifications (with sensorineural hearing loss), whereas Toxoplasmosis is classically associated with diffuse/intracranial calcifications, hydrocephalus, and chorioretinitis."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the IV acyclovir durations for neonatal HSV SEM vs. CNS or disseminated disease, and does a negative CSF HSV PCR rule out HSV?",
+        "14 days of IV acyclovir for SEM disease; 21 days of IV acyclovir for disseminated or CNS disease. A negative CSF HSV PCR does NOT exclude neonatal HSV"
+      ],
+      [
+        "What are the classic triad of congenital rubella and the Hutchinson triad of late untreated congenital syphilis?",
+        "Congenital rubella triad = deafness, cataracts, and congenital heart disease (e.g., PDA, PS). Hutchinson triad = interstitial keratitis, CN VIII deafness, and Hutchinson (peg-shaped) teeth"
+      ]
+    ],
+    "at": [
+      [
+        "Congenital CMV Brain Imaging & Calcifications",
+        "Congenital CMV can cause periventricular calcifications, ventriculomegaly, microcephaly, neuronal migration defects, and sensorineural hearing loss; diagnose via PCR within first 2–3 weeks.",
+        "",
+        "Neonate with microcephaly, petechiae, hepatosplenomegaly, sensorineural hearing loss, and periventricular calcifications on neuroimaging. Name the virus & diagnostic test window.",
+        "congenital CMV periventricular calcifications"
+      ],
+      [
+        "Congenital Syphilis Long-Bone X-Ray & Hutchinson Teeth",
+        "Treponema pallidum causes osteochondritis and periostitis on long-bone X-rays, rhinitis, rash, and late Hutchinson teeth/mulberry molars/Clutton joints; treated with penicillin.",
+        "",
+        "Infant with persistent nasal discharge, long-bone osteochondritis/periostitis, and peg-shaped incisors (Hutchinson teeth). Name the organism & primary drug class.",
+        "congenital syphilis bone X-ray hutchinson teeth"
+      ]
+    ],
+    "mc": [
+      [
+        "Maternal-Fetal Timing & Pathogen Recognition",
+        [
+          "Classify exposure timing: prenatal/congenital (in utero), perinatal (intrapartum), or postnatal",
+          "Identify hallmark syndromes: Rubella (deafness, cataracts, CHD; 1st 8 wk), CMV (periventricular calcifications, hearing loss), VZV (limb hypoplasia <2nd tri; high risk −5 d to +2 d delivery), HSV (~d 3; SEM/CNS/disseminated)",
+          "Confirm with targeted PCR/virology or syphilis serology/CSF evaluation",
+          "Start timely therapy: IV acyclovir (14 d SEM / 21 d CNS or disseminated HSV), pyrimethamine/sulfadiazine/folinic acid (toxoplasmosis), or penicillin (syphilis)"
+        ],
+        1,
+        "Treat suspected neonatal HSV or congenital syphilis/toxoplasmosis promptly without waiting for delayed results."
+      ]
+    ],
+    "cd": [
+      [
+        "Difference between congenital, perinatal, and postnatal infection?",
+        "Congenital = in utero; Perinatal = intrapartum during delivery; Postnatal = postpartum in first month of life"
+      ],
+      [
+        "Neonatal HSV-2 share, delivery acquisition share & symptom onset?",
+        "~75–80% HSV-2; ~85% acquired during delivery; symptoms typically start around day 3 of life"
+      ],
+      [
+        "IV acyclovir duration in neonatal HSV SEM vs. CNS/disseminated?",
+        "14 days for SEM disease; 21 days for disseminated or CNS disease"
+      ],
+      [
+        "Maternal varicella window with highest risk of severe neonatal varicella?",
+        "Maternal illness starting 5 days before until 2 days after delivery"
+      ],
+      [
+        "CMV transmission rate in primary vs. recurrent maternal infection?",
+        "30–50% in primary maternal infection vs. 0.5–3% in recurrent infection"
+      ],
+      [
+        "Classic triad of congenital rubella syndrome?",
+        "Deafness, cataracts, and congenital heart disease (e.g., PDA, pulmonary stenosis)"
+      ],
+      [
+        "Toxoplasmosis medications highlighted in slides?",
+        "Spiramycin (pregnant woman to reduce transplacental spread) and pyrimethamine + sulfadiazine + folinic acid"
+      ],
+      [
+        "Hutchinson triad components in late congenital syphilis?",
+        "Interstitial keratitis, eighth cranial nerve deafness, and Hutchinson (peg-shaped) teeth"
+      ]
+    ],
+    "rp": [
+      "Dr. Ceyhun's slides stress: HSV acyclovir 14 d (SEM) vs 21 d (CNS/disseminated) + negative CSF PCR doesn't rule out HSV, VZV −5 d to +2 d delivery risk, CMV periventricular calcifications & hearing loss, Rubella triad (<8 wk), Toxoplasmosis transmission by trimester, and Syphilis penicillin.",
+      "HSV 14/21 d acyclovir · VZV −5/+2 d · CMV periventricular · Rubella triad · Syphilis penicillin",
+      "🧠 Invented: HSV = 14 d SEM, 21 d CNS/Dissem; Rubella = Deafness + Cataracts + Heart."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Intrauterine Infections (Prof. Ceyhun Dalkan, NEU)\n1. Definitions, HSV & VZV\n• Congenital = in utero (prenatal: CMV, Parvovirus B19, VZV, Rubella, Toxoplasma, Syphilis); Perinatal = intrapartum during labor/delivery (HSV, Hep B, Hep C); Postnatal = postpartum in 1st month (RSV, Enterovirus, Rotavirus). Prefer virology/PCR over serology alone.\n• Neonatal HSV: 75–80% HSV-2; ~85% acquired during delivery; symptoms often start day 3; SEM (14 days IV acyclovir), CNS (~1/3 lack skin vesicles; negative CSF PCR does NOT exclude HSV; 21 days IV acyclovir), Disseminated (sepsis/hepatitis/DIC/pneumonitis; 21 days IV acyclovir).\n• VZV: 1st/2nd trimester primary infection → Congenital Varicella Syndrome (limb hypoplasia, CNS/eye/GI anomalies); maternal rash 5 days before to 2 days after delivery → high risk of severe/fatal neonatal varicella (incubation 10–21 d); IV acyclovir; breastfeeding not contraindicated.\n\n2. CMV, Rubella, Toxoplasmosis & Syphilis\n• CMV: Primary infection 30–50% transmission vs recurrent 0.5–3%; 85–90% asymptomatic at birth (10–15% sequelae, especially SNHL) vs 10–15% symptomatic (60–90% sequelae); periventricular calcifications; CMV PCR in first 2–3 wk or urine/saliva culture; ganciclovir.\n• Rubella: Classic triad = deafness, cataracts, CHD (PDA, PS); highest teratogenic risk in first 8 weeks (very low >17 wk); 'blueberry muffin' rash; +IgM.\n• Toxoplasmosis: Transmission 15% (1st tri), 30% (2nd tri), 60% (3rd tri); spiramycin (maternal) and pyrimethamine + sulfadiazine + folinic acid.\n• Syphilis (T. pallidum): Screen at first prenatal visit; rhinitis (~2/3), osteochondritis/periostitis, pseudoparalysis of Parrot, rash, HSM, hydrops, nephrotic syndrome; late untreated = Hutchinson triad (interstitial keratitis, CN VIII deafness, Hutchinson peg-shaped teeth), mulberry molars, Clutton joints; penicillin therapy (aqueous IV or procaine IM 10–14 d for neurosyphilis; benzathine Pen G regimens by stage)."
+  },
+  "questions": [
+    {
+      "id": "iui_m1",
+      "l": "iui",
+      "v": "What are the recommended IV acyclovir durations for neonatal HSV limited to skin/eye/mouth (SEM) vs. CNS or disseminated disease?",
+      "o": [
+        "14 days for SEM disease; 21 days for disseminated or CNS disease",
+        "3 days for SEM disease; 5 days for CNS disease",
+        "6 months for SEM disease; 2 years for CNS disease",
+        "Single dose of 100 mg IV once; no repeat doses",
+        "Acyclovir is contraindicated in all neonatal HSV cases"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: neonatal HSV is treated with IV acyclovir for 14 days in SEM disease and 21 days in disseminated or CNS disease.",
+        "Incorrect: too short for neonatal HSV.",
+        "Incorrect: not the neonatal HSV IV acyclovir duration.",
+        "Incorrect: requires a full 14- or 21-day IV course.",
+        "Incorrect: IV acyclovir is the antiviral treatment for neonatal HSV."
+      ],
+      "g": "Neonatal HSV IV acyclovir duration",
+      "one": "Neonatal HSV IV acyclovir: 14 days for SEM; 21 days for disseminated or CNS disease.",
+      "src": "mat"
+    },
+    {
+      "id": "iui_m2",
+      "l": "iui",
+      "v": "Which three findings constitute the classic triad of congenital rubella syndrome, and during which gestational window is teratogenic risk highest?",
+      "o": [
+        "Deafness, cataracts, and congenital heart disease (e.g., PDA, pulmonary stenosis); highest in the first 8 weeks of gestation",
+        "Arachnodactyly, lens dislocation, and aortic root dilatation; highest in the 3rd trimester",
+        "Maple-syrup odor, ketonuria, and macroglossia; only after birth",
+        "Strawberry tongue, cracked lips, and conjunctivitis; only in school-age children",
+        "Aniridia, Wilms tumor, and genitourinary anomalies; only in males"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: congenital rubella classically causes deafness, cataracts, and congenital heart disease (such as PDA and pulmonary stenosis), with classic findings most linked to maternal infection in the first 8 weeks (and very low risk after 17 weeks).",
+        "Incorrect: describes Marfan syndrome.",
+        "Incorrect: metabolic disorder.",
+        "Incorrect: describes Kawasaki disease.",
+        "Incorrect: describes WAGR syndrome."
+      ],
+      "g": "Congenital rubella triad & early-pregnancy risk",
+      "one": "Congenital rubella triad: deafness, cataracts, CHD (PDA, PS); highest risk in first 8 weeks.",
+      "src": "mat"
+    },
+    {
+      "id": "iui_m3",
+      "l": "iui",
+      "v": "Which three features make up the Hutchinson triad of late untreated congenital syphilis?",
+      "o": [
+        "Interstitial keratitis, eighth cranial nerve deafness, and Hutchinson (peg-shaped) teeth",
+        "Fever, rash, and splenomegaly",
+        "Hydrops, hepatomegaly, and anemia",
+        "Pyloric olive, projectile vomiting, and alkalosis",
+        "Ataxia, nystagmus, and dysarthria"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: late manifestations of untreated congenital syphilis include the Hutchinson triad (interstitial keratitis, CN VIII deafness, and peg-shaped Hutchinson teeth), mulberry molars, and Clutton joints.",
+        "Incorrect: not the Hutchinson triad.",
+        "Incorrect: non-specific fetal/neonatal findings.",
+        "Incorrect: hypertrophic pyloric stenosis.",
+        "Incorrect: cerebellar signs."
+      ],
+      "g": "Hutchinson triad in late congenital syphilis",
+      "one": "Hutchinson triad (late congenital syphilis): interstitial keratitis, CN VIII deafness, and Hutchinson teeth.",
+      "src": "mat"
+    },
+    {
+      "id": "iui_m4",
+      "l": "iui",
+      "v": "When maternal varicella occurs around delivery, which timing window carries a high risk of severe or fatal neonatal varicella?",
+      "o": [
+        "Maternal illness starting 5 days before delivery until 2 days after delivery",
+        "Maternal illness 6 months before conception",
+        "Maternal illness 10 years after delivery",
+        "Maternal varicella never affects the newborn",
+        "Only when the mother had chickenpox in childhood with immunity"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: when maternal varicella begins 5 days or less before delivery or up to 2 days after delivery, the infant has a high risk of severe neonatal varicella.",
+        "Incorrect: prior immunity/infection before pregnancy protects rather than causing acute peripartum neonatal varicella.",
+        "Incorrect: not a perinatal exposure.",
+        "Incorrect: perinatal VZV can cause severe neonatal disease.",
+        "Incorrect: primary maternal infection near delivery is the high-risk scenario."
+      ],
+      "g": "High-risk perinatal VZV exposure window",
+      "one": "High-risk neonatal varicella window: maternal illness from 5 days before to 2 days after delivery.",
+      "src": "mat"
+    },
+    {
+      "id": "iui_m5",
+      "l": "iui",
+      "v": "How do transmission rates compare between primary and recurrent maternal CMV infection, and what is a key late sequela even in asymptomatic newborns?",
+      "o": [
+        "Primary maternal infection has a 30–50% transmission rate vs. 0.5–3% in recurrent; sensorineural hearing loss can occur even in 10–15% of initially asymptomatic infants",
+        "Recurrent infection has a 95% transmission rate vs. 1% in primary infection",
+        "Asymptomatic CMV-infected infants never develop any hearing or neurodevelopmental sequelae",
+        "CMV is diagnosed only after 5 years of age by bone marrow biopsy",
+        "CMV causes no CNS or hearing abnormalities"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: congenital CMV transmission is 30–50% with primary maternal infection vs. 0.5–3% with recurrent infection, and 10–15% of infants who are asymptomatic at birth still develop sequelae (such as sensorineural hearing loss).",
+        "Incorrect: primary infection carries a higher transmission rate (30–50%) than recurrent infection (0.5–3%).",
+        "Incorrect: 10–15% of asymptomatic infants develop sequelae.",
+        "Incorrect: CMV DNA PCR is performed within the first 2–3 weeks (or urine/saliva culture).",
+        "Incorrect: CMV is a leading cause of sensorineural hearing loss and CNS sequelae."
+      ],
+      "g": "Congenital CMV transmission & hearing-loss sequelae",
+      "one": "CMV: 30–50% transmission in primary vs 0.5–3% in recurrent; SNHL can appear even in asymptomatic newborns.",
+      "src": "mat"
+    },
+    {
+      "id": "iui_m6",
+      "l": "iui",
+      "v": "Which statement about diagnosing neonatal HSV CNS infection is accurate according to the slides?",
+      "o": [
+        "Skin vesicles are absent in ~1/3 of CNS HSV cases, and a negative CSF HSV PCR does not exclude the diagnosis",
+        "Skin vesicles are present in 100% of CNS HSV cases and a negative CSF PCR rules it out",
+        "Lumbar puncture is contraindicated in suspected neonatal HSV",
+        "HSV-1 causes 95% of neonatal HSV infections",
+        "Neonatal HSV never presents before 6 months of age"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in neonatal HSV CNS disease, skin vesicles are absent in ~1/3 of cases, all presumed cases should have LP/PCR, and a negative CSF HSV PCR does NOT exclude neonatal HSV.",
+        "Incorrect: vesicles can be absent in ~1/3 of CNS cases and negative CSF PCR does not exclude infection.",
+        "Incorrect: all infants with presumed neonatal HSV disease should undergo lumbar puncture.",
+        "Incorrect: 75–80% of neonatal HSV cases are due to HSV-2.",
+        "Incorrect: symptoms commonly start around day 3 of life."
+      ],
+      "g": "Neonatal HSV CNS pitfalls & CSF PCR",
+      "one": "Neonatal HSV CNS: ~1/3 lack skin vesicles, and negative CSF HSV PCR does NOT exclude diagnosis.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

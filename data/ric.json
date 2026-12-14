@@ -1,0 +1,291 @@
+{
+  "lesson": {
+    "id": "ric",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 8,
+    "sn": "Rickets",
+    "c": "#6a1b9a",
+    "n": "Rickets & Vitamin D / Mineral Disorders (Dr. Neşe)",
+    "see": [
+      [
+        "gf",
+        "Growth Failure"
+      ],
+      [
+        "nmp",
+        "Neonatal Metabolic Problems"
+      ]
+    ],
+    "kn": [
+      [
+        "290–315 nm",
+        "UVB wavelength",
+        "skin vitamin D synthesis"
+      ],
+      [
+        "400 / 600 IU/d",
+        "Daily prevention",
+        "400 IU (<1 y) · 600 IU (>1 y)"
+      ],
+      [
+        "2000–6000 IU/d",
+        "Daily Rx dose",
+        "or single bolus (50k/150k/300k IU)"
+      ],
+      [
+        "1–2 mL/kg",
+        "10% Ca IV tetany",
+        "q4–8 h if convulsions/tetany"
+      ],
+      [
+        "6–7 d / 96 h",
+        "Healing timeline",
+        "X-ray calcification 6–7 d; ↑P 96 h"
+      ],
+      [
+        "PHEX / FGF-23",
+        "Hypophosphatemic",
+        "XLH (PHEX), ADHR (FGF-23); target P 3"
+      ]
+    ],
+    "o": "Differentiate rickets (growing growth plate) from osteomalasia (after epiphyseal fusion), recognize clinical/tetany/X-ray signs (cupping, fraying, rachitic rosary, craniotabes, bowing), interpret calciopenic vs. phosphopenic labs, and apply vitamin D, calcium, and phosphate treatments.",
+    "a": "Analogy: rickets is a soft, unmineralized growth plate in a growing child (whereas after growth plates close it's osteomalasia). Sun UV (290–315 nm) → liver 25(OH)D → kidney 1,25(OH)₂D + calcium and phosphate build hard bone—so low vitamin D or low calcium/phosphate leaves soft, cupped, frayed growth plates that bow under weight.",
+    "one": [
+      "*Rickets = mineralization defect of growth-plate cartilage in a growing bone (after epiphyseal fusion = osteomalasia); skin produces vitamin D under UV light (290–315 nm), liver forms 25(OH)D via 25-hydroxylase, kidney forms active 1,25(OH)₂D via 1α-hydroxylase",
+      "*Prevention & epidemiology: in Turkey incidence reported as 1.7–19% with ~80% vitamin D deficiency in pregnant/reproductive-age women; prevention = sunlight + 400 IU/day in first year (<1 y: 3 drops D-Vit or 5 mL multivitamin) and 600 IU/day after age 1 year",
+      "*Clinical & tetany signs: craniotabes, frontal bossing, delayed fontanelle closure, widened wrists, rachitic rosary, Harrison groove/pectus carinatus or excavatum, genu varum ('O' legs) or valgum ('X' legs), hypotonia/joint laxity, hypocalcemic convulsions (<6 mo); tetany (4 mo–3 y) = subtle (Chvostek, Trousseau, Erb; Ca ~7–7.5 mg/dL, iCa <3–4 mg/dL) or overt (Ca <7 mg/dL: carpopedal spasm, laryngospasm/stridor, convulsions)",
+      "*Radiology & lab work-up: left hand/wrist X-ray shows cupping, fraying, and widening of metaphysis; first labs = Ca, P, ALP, PTH, urea/creatinine, pH/HCO₃, albumin; second-line = 25(OH)D₃, 1,25(OH)₂D₃, urine Ca/Cr, TRP (tubular reabsorption of phosphate)",
+      "*Calciopenic vs Phosphopenic rickets: Nutritional vitamin D deficiency → Ca ↓/N, P ↓, PTH ↑, ALP ↑, 25(OH)D ↓; Vitamin D-dependent rickets Type 1 (1α-OH / CYP27B1 defect) → low 1,25(OH)₂D; Type 2 (VDR defect) → high 1,25(OH)₂D (may have alopecia); Hypophosphatemic rickets (XLH PHEX, ADHR FGF-23) → Ca normal, P ↓, PTH normal/↑, low TRP, target serum P ~3 mg/dL",
+      "*Treatment & healing milestones: acute tetany/convulsions = IV 10% calcium gluconate 1–2 mL/kg q4–8 h + oral Ca (500 mg/d maintenance/support; 4–6 g/d in regimen); Nutritional rickets Vitamin D = daily 2,000 IU (<3 mo or 3 mo–1 y), 3,000–6,000 IU (1–12 y), 6,000 IU (>12 y) OR single dose 50,000 IU (3 mo–1 y), 150,000 IU (1–12 y), 300,000 IU (>12 y); serum P rises in ~96 h, X-ray calcification starts in 6–7 days (if no X-ray improvement by 3 weeks, suspect Type 2 rickets); VDDR Type 1 uses 1,25(OH)₂D₃ 0.5–2 µg/d; VDDR Type 2 uses 1,25(OH)₂D₃ 3–6 µg/d + high Ca (~3 g/d); hypophosphatemic rickets uses 1,25(OH)₂D₃ + oral phosphate (1–4 g/d divided 4–6×/d, target P 3 mg/d) while monitoring nephrocalcinosis"
+    ],
+    "tr": [
+      "Tempting wrong answer: waiting 3 months to recheck an X-ray in suspected nutritional rickets when no calcification line appears by 3 weeks. In nutritional rickets, serum phosphate rises in ~96 hours and radiographic calcification starts in 6–7 days—if there is NO radiological improvement by 3 weeks, think about Type 2 rickets (VDR resistance)!",
+      "Look-alike: Vitamin D-dependent rickets Type 1 has LOW 1,25(OH)₂D₃ (1α-hydroxylase defect), whereas Type 2 (VDR mutation) has MARKEDLY ELEVATED 1,25(OH)₂D₃ (and can present with alopecia)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the daily prophylactic vitamin D doses and the treatment doses/single doses for nutritional rickets across age groups?",
+        "Prophylaxis: 400 IU/day (<1 y) and 600 IU/day (>1 y). Treatment: daily 2,000 IU (<1 y), 3,000–6,000 IU (1–12 y), 6,000 IU (>12 y) OR single dose 50,000 IU (3 mo–1 y), 150,000 IU (1–12 y), 300,000 IU (>12 y)"
+      ],
+      [
+        "How fast do phosphate and X-ray healing change in nutritional rickets, and what should you suspect if X-ray improvement does not start by 3 weeks?",
+        "Phosphate rises in ~96 hours and X-ray calcification starts in 6–7 days; if no radiological improvement starts by 3 weeks, suspect Type 2 rickets"
+      ]
+    ],
+    "at": [
+      [
+        "Wrist X-Ray Cupping & Fraying in Rickets",
+        "Metaphyseal cupping, fraying, and widening of the growth plate on wrist/long-bone radiographs; healing begins with a calcification line in 6–7 days on effective therapy.",
+        "",
+        "Toddler with bowed legs, widened wrists, and wrist X-ray showing metaphyseal cupping and fraying. Name the radiographic signs & how soon X-ray healing starts in nutritional rickets.",
+        "rickets wrist X-ray cupping fraying"
+      ],
+      [
+        "Bowlegs ('O' Deformity) & Alopecia in Rickets",
+        "Weight-bearing bends soft growth plates into genu varum ('O' legs) or valgum ('X' legs); alopecia can accompany Vitamin D-dependent rickets Type 2.",
+        "",
+        "Child with bowed legs ('O' deformity), widened wrists, and alopecia with markedly elevated 1,25(OH)₂D₃. Name the rickets type & its gene/receptor defect.",
+        "rickets bowlegs genu varum alopecia"
+      ]
+    ],
+    "mc": [
+      [
+        "Rickets Work-Up & Targeted Therapy",
+        [
+          "Identify growth-plate mineralization defect clinically (craniotabes, rosary, wide wrists, bowing, tetany) and via wrist X-ray (cupping/fraying)",
+          "Check Ca, P, ALP, PTH, 25(OH)D₃, 1,25(OH)₂D₃, and urine Ca/Cr + TRP to separate calciopenic vs phosphopenic rickets",
+          "Treat acute tetany/convulsions with IV 10% calcium gluconate (1–2 mL/kg q4–8 h) and give age-appropriate vitamin D (daily or single dose)",
+          "Track P at ~96 h, X-ray healing at 6–7 d (flag Type 2 if none by 3 wk), and monitor urine Ca/Cr & nephrocalcinosis"
+        ],
+        1,
+        "Match treatment to the underlying biochemical defect (vitamin D, calcium, calcitriol, and/or phosphate) and monitor nephrocalcinosis."
+      ]
+    ],
+    "cd": [
+      [
+        "Difference between Rickets and Osteomalasia?",
+        "Rickets = mineralization defect of growth-plate cartilage before fusion; Osteomalasia = mineralization defect after epiphyseal fusion"
+      ],
+      [
+        "Recommended daily vitamin D prophylaxis in infancy and >1 year?",
+        "400 IU/day in first year (<1 y); 600 IU/day after 1 year of age"
+      ],
+      [
+        "Single-dose vitamin D regimens for 3 mo–1 y, 1–12 y, and >12 y?",
+        "50,000 IU (3 mo–1 y); 150,000 IU (1–12 y); 300,000 IU (>12 y)"
+      ],
+      [
+        "Daily vitamin D treatment doses for <1 y, 1–12 y, and >12 y?",
+        "2,000 IU (<1 y); 3,000–6,000 IU (1–12 y); 6,000 IU (>12 y)"
+      ],
+      [
+        "IV 10% calcium gluconate dose for convulsions/tetany in rickets?",
+        "1–2 mL/kg every 4–8 hours (plus oral calcium support)"
+      ],
+      [
+        "Timeline for P rise and X-ray calcification in nutritional rickets?",
+        "Phosphate rises in ~96 hours; X-ray calcification starts in 6–7 days (suspect Type 2 if no X-ray improvement by 3 weeks)"
+      ],
+      [
+        "Key genes in X-linked and autosomal dominant hypophosphatemic rickets?",
+        "PHEX (X-linked hypophosphatemic rickets) and FGF-23 (autosomal dominant hypophosphatemic rickets)"
+      ],
+      [
+        "1,25(OH)₂D₃ dosing in VDDR Type 1 vs. Type 2?",
+        "Type 1: 0.5–2 µg/day; Type 2: 3–6 µg/day (+ high calcium ~3 g/day)"
+      ]
+    ],
+    "rp": [
+      "Dr. Neşe's slides stress: 400 IU (<1 y) / 600 IU (>1 y) prevention, single-dose 50k/150k/300k IU or daily 2k/3–6k/6k IU treatment, IV 10% Ca (1–2 mL/kg q4–8 h) for tetany/convulsions, P rise ~96 h & X-ray healing 6–7 d (Type 2 if none by 3 wk), and PHEX / FGF-23 in hypophosphatemic rickets.",
+      "cupping/fraying · 400/600 IU · 50k/150k/300k · 96 h P / 6–7 d X-ray · PHEX/FGF-23",
+      "🧠 Invented: Single Vitamin D = 50k (<1 y), 150k (1–12 y), 300k (>12 y); X-Ray Healing = ~1 Week (6–7 d)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Rickets (Dr. Neşe — Prof. Dr. Rüveyde Bundak Lecture Material)\n1. Bone Physiology, Prevention, Clinical & X-Ray Features\n• Rickets = growth-plate mineralization defect before fusion (after fusion = osteomalasia); UV (290–315 nm) drives skin vitamin D synthesis, liver 25-hydroxylase makes 25(OH)D, kidney 1α-hydroxylase makes active 1,25(OH)₂D.\n• Prevention: sunlight + 400 IU/day (<1 y) and 600 IU/day (>1 y); in Turkey incidence reported as 1.7–19% with ~80% vitamin D deficiency in pregnant/reproductive-age women.\n• Clinical & X-ray: craniotabes, frontal bossing, delayed fontanelle closure, wide wrists, rachitic rosary, pectus carinatus/excavatum, 'O' or 'X' legs, hypotonia, hypocalcemic convulsions (<6 mo); tetany (4 mo–3 y) = subtle (Chvostek, Trousseau, Erb; Ca ~7–7.5 mg/dL, iCa <3–4 mg/dL) or overt (Ca <7 mg/dL: carpopedal spasm, laryngospasm/stridor, seizures); wrist X-ray shows cupping and fraying.\n\n2. Differential Diagnosis & Treatment\n• Nutritional vitamin D deficiency: Ca ↓/N, P ↓, PTH ↑, ALP ↑, 25(OH)D ↓; VDDR Type 1 (1α-OH defect) = low 1,25(OH)₂D₃; VDDR Type 2 (VDR defect) = high 1,25(OH)₂D₃; Hypophosphatemic rickets (XLH PHEX, ADHR FGF-23) = normal Ca, low P, low TRP, target P ~3 mg/dL.\n• Tetany/convulsions: IV 10% calcium gluconate 1–2 mL/kg q4–8 h + oral Ca (500 mg/d maintenance; 4–6 g/d in regimen).\n• Nutritional rickets vitamin D: daily 2,000 IU (<3 mo or 3 mo–1 y), 3,000–6,000 IU (1–12 y), 6,000 IU (>12 y) OR single dose 50,000 IU (3 mo–1 y), 150,000 IU (1–12 y), 300,000 IU (>12 y); P rises in ~96 h and X-ray calcification begins in 6–7 days (suspect Type 2 if no X-ray improvement by 3 weeks).\n• VDDR Type 1: 1,25(OH)₂D₃ 0.5–2 µg/d; VDDR Type 2: 1,25(OH)₂D₃ 3–6 µg/d + Ca ~3 g/d; Hypophosphatemic rickets: 1,25(OH)₂D₃ + oral phosphate 1–4 g/d (4–6 divided doses, target P 3 mg/d), monitoring nephrocalcinosis."
+  },
+  "questions": [
+    {
+      "id": "ric_m1",
+      "l": "ric",
+      "v": "What are the recommended daily prophylactic vitamin D doses and the single-dose treatment regimens for nutritional rickets across age groups?",
+      "o": [
+        "Prophylaxis: 400 IU/d (<1 y) & 600 IU/d (>1 y); Single-dose Rx: 50,000 IU (3 mo–1 y), 150,000 IU (1–12 y), 300,000 IU (>12 y)",
+        "Prophylaxis: 10,000 IU/d (<1 y); Single-dose Rx: 500 IU once",
+        "Prophylaxis: 50 IU/d; Single-dose Rx: 2,000,000 IU in all ages",
+        "Vitamin D is never used to prevent or treat nutritional rickets",
+        "Prophylaxis is only given after age 16"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: prevention uses 400 IU/day (<1 y) and 600 IU/day (>1 y), while single-dose nutritional rickets regimens are 50,000 IU (3 mo–1 y), 150,000 IU (1–12 y), and 300,000 IU (>12 y) (or daily 2,000 / 3,000–6,000 / 6,000 IU).",
+        "Incorrect: inaccurate doses.",
+        "Incorrect: inaccurate doses.",
+        "Incorrect: vitamin D is central to preventing and treating nutritional rickets.",
+        "Incorrect: prophylaxis starts in infancy."
+      ],
+      "g": "Vitamin D prophylaxis & single-dose treatment in rickets",
+      "one": "Prophylaxis: 400 IU/d (<1 y), 600 IU/d (>1 y); Single Rx: 50k (3 mo–1 y), 150k (1–12 y), 300k IU (>12 y).",
+      "src": "mat"
+    },
+    {
+      "id": "ric_m2",
+      "l": "ric",
+      "v": "In treated nutritional rickets, how quickly do serum phosphate and radiographic healing begin, and what should be suspected if X-ray improvement does not start by 3 weeks?",
+      "o": [
+        "Serum phosphate rises in ~96 hours and X-ray calcification starts in 6–7 days; if no X-ray improvement starts by 3 weeks, suspect Type 2 rickets",
+        "X-ray healing takes 5 years to begin and Type 2 rickets is excluded",
+        "Serum phosphate drops to 0.1 mg/dL within 1 hour of treatment",
+        "Radiographs never show calcification lines in rickets",
+        "A negative X-ray at 6 days requires immediate amputation"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in nutritional rickets, phosphate increases in ~96 hours, ALP falls over 2–4 weeks, and radiological calcification starts in 6–7 days—if there is no radiological improvement by 3 weeks, think about Type 2 rickets.",
+        "Incorrect: radiological improvement starts in 6–7 days.",
+        "Incorrect: effective therapy raises serum phosphate over ~96 hours.",
+        "Incorrect: calcification lines appear on radiographs during healing.",
+        "Incorrect: medical/endocrine re-evaluation (such as Type 2 rickets) is indicated rather than amputation."
+      ],
+      "g": "Rickets biochemical & radiographic healing milestones",
+      "one": "Nutritional rickets healing: P rises in ~96 h, X-ray calcification starts in 6–7 d; if none by 3 wk, think Type 2 rickets.",
+      "src": "mat"
+    },
+    {
+      "id": "ric_m3",
+      "l": "ric",
+      "v": "How do rickets and osteomalasia differ anatomically, and what are the classic wrist X-ray findings in rickets?",
+      "o": [
+        "Rickets affects the growth plate before epiphyseal fusion (cupping and fraying on wrist X-ray); osteomalasia is a mineralization defect after epiphyseal fusion",
+        "Rickets occurs only after epiphyseal fusion; osteomalasia occurs only in infants",
+        "Both are strictly diseases of the spleen with no bone changes",
+        "Wrist X-ray shows 'onion skin' periosteal reaction only",
+        "Neither involves calcium, phosphate, or vitamin D"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: rickets is a growth-plate cartilage mineralization defect in a growing bone (showing metaphyseal cupping and fraying on wrist X-ray), whereas osteomalasia occurs after epiphyseal fusion.",
+        "Incorrect: reversed definitions.",
+        "Incorrect: rickets and osteomalasia are bone mineralization disorders.",
+        "Incorrect: metaphyseal cupping and fraying are classic for rickets.",
+        "Incorrect: calcium, phosphate, and vitamin D regulate bone mineralization."
+      ],
+      "g": "Rickets vs osteomalasia & wrist X-ray signs",
+      "one": "Rickets = growth plate before fusion (cupping & fraying); Osteomalasia = after epiphyseal fusion.",
+      "src": "mat"
+    },
+    {
+      "id": "ric_m4",
+      "l": "ric",
+      "v": "Which genes are classic for X-linked and autosomal dominant hypophosphatemic rickets, and what is the target serum phosphate level during treatment?",
+      "o": [
+        "PHEX (X-linked) and FGF-23 (autosomal dominant); target serum phosphate ~3 mg/dL",
+        "RB1 (13q14) and WT1 (11p13); target serum phosphate 15 mg/dL",
+        "RPS19 and CFTR; target serum phosphate 0.2 mg/dL",
+        "BRCA1 and TP53 only; target serum phosphate 10 mg/dL",
+        "No genes are associated with hypophosphatemic rickets"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: X-linked hypophosphatemic rickets involves PHEX and autosomal dominant hypophosphatemic rickets involves FGF-23, with therapy using 1,25(OH)₂D₃ and oral phosphate (1–4 g/d in 4–6 doses) targeting a serum phosphate of ~3 mg/dL.",
+        "Incorrect: not the hypophosphatemic rickets genes or target phosphate.",
+        "Incorrect: not hypophosphatemic rickets.",
+        "Incorrect: not hypophosphatemic rickets.",
+        "Incorrect: specific genetic causes of renal phosphate wasting are described."
+      ],
+      "g": "Hypophosphatemic rickets genes & target phosphate",
+      "one": "Hypophosphatemic rickets: PHEX (X-linked) & FGF-23 (AD); target serum P ~3 mg/dL with calcitriol + phosphate.",
+      "src": "mat"
+    },
+    {
+      "id": "ric_m5",
+      "l": "ric",
+      "v": "What is the acute calcium regimen for convulsions or tetany in rickets?",
+      "o": [
+        "IV 10% calcium solution 1–2 mL/kg every 4–8 hours (plus oral calcium support, such as 500 mg/day or 4–6 g/day in regimen)",
+        "Single oral dose of 5 mg once",
+        "High-dose insulin infusion",
+        "Immediate splenectomy",
+        "Restrict all calcium and vitamin D permanently"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: when convulsions or tetany are present in rickets, 10% calcium solution is given IV at 1–2 mL/kg every 4–8 hours alongside oral calcium (such as 500 mg/day or 4–6 g/day in the regimen) and vitamin D.",
+        "Incorrect: insufficient for hypocalcemic tetany/convulsions.",
+        "Incorrect: not a treatment for hypocalcemic tetany.",
+        "Incorrect: not indicated for rickets.",
+        "Incorrect: calcium and vitamin D are required for mineralization."
+      ],
+      "g": "Acute tetany/convulsion calcium dosing in rickets",
+      "one": "Rickets tetany/convulsions: IV 10% calcium 1–2 mL/kg q4–8 h + oral calcium & vitamin D.",
+      "src": "mat"
+    },
+    {
+      "id": "ric_m6",
+      "l": "ric",
+      "v": "Which clinical signs reflect subtle vs. overt tetany in rickets?",
+      "o": [
+        "Subtle (Ca ~7–7.5 mg/dL): Chvostek, Trousseau, and Erb signs; Overt (Ca <7 mg/dL): carpopedal spasm, laryngospasm/stridor, and convulsions",
+        "Subtle: alopecia alone; Overt: port-wine stain",
+        "Subtle: leukocoria; Overt: strawberry tongue",
+        "Subtle: café-au-lait spots; Overt: blueberry muffin rash",
+        "Tetany only occurs when serum calcium is >16 mg/dL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: subtle tetany (often Ca 7–7.5 mg/dL, iCa <3–4 mg/dL) is elicited via Chvostek, Trousseau, and Erb signs, whereas overt tetany (generally Ca <7 mg/dL) presents with spontaneous carpopedal spasm, laryngospasm (inspiratory stridor), or convulsions.",
+        "Incorrect: not signs of tetany.",
+        "Incorrect: not signs of tetany.",
+        "Incorrect: not signs of tetany.",
+        "Incorrect: tetany is a hypocalcemic neuromuscular excitability manifestation."
+      ],
+      "g": "Subtle vs overt tetany signs in rickets",
+      "one": "Tetany: subtle = Chvostek, Trousseau, Erb (Ca ~7–7.5 mg/dL); overt = carpopedal spasm, laryngospasm, seizures (Ca <7 mg/dL).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

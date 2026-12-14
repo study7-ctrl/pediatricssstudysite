@@ -1,0 +1,291 @@
+{
+  "lesson": {
+    "id": "gf",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 7,
+    "sn": "Growth Failure",
+    "c": "#7b1fa2",
+    "n": "Growth Failure & Short Stature (Dr. Neşe)",
+    "see": [
+      [
+        "ric",
+        "Rickets"
+      ],
+      [
+        "pub",
+        "Puberty"
+      ]
+    ],
+    "kn": [
+      [
+        "<3rd / <-2 SD",
+        "Short stature",
+        "<-3 SD = severe short stature"
+      ],
+      [
+        "ICP phases",
+        "Growth drivers",
+        "Infancy (nutrition/IGF), Child (GH/T4), Puberty"
+      ],
+      [
+        "<10 / <7 / <5 cm/y",
+        "Low height velocity",
+        "1–2 y <10 · 2–4 y <7 · 4 y–puberty <5 cm/y"
+      ],
+      [
+        "1/2500",
+        "Turner & SHOX",
+        "FH ~140–145 cm in Turner; SHOX haploinsuff."
+      ],
+      [
+        "<-2.5 SD (<3 y)",
+        "Specialist referral",
+        "or <-3 SD; at ≥3 y refer <-2.5 SD or <-2 SD + clue"
+      ],
+      [
+        "B2 / G3–4",
+        "Peak height spurt",
+        "girls at Tanner B2; boys at genital stage 3–4"
+      ]
+    ],
+    "o": "Evaluate growth curves, target height, height velocity, and bone age, differentiate normal-variant short stature (familial, constitutional) from pathological causes (GH deficiency, hypothyroidism, Turner/SHOX, chronic/malnutrition), and identify referral triggers.",
+    "a": "Analogy: a child's height chart is like a road trip—normal variant short stature (familial or constitutional delay) follows a steady or delayed road that still reaches the expected family destination, whereas true growth failure or an endocrine/chronic/genetic block slows the speed (height velocity) or pulls the child off the family target lane.",
+    "one": [
+      "*ICP growth model: Infancy driven mainly by nutrition & IGF-1; Childhood driven mainly by GH & thyroid hormone; Puberty driven by sex steroids + GH; between age 2 and puberty a child normally tracks along a steady percentile line",
+      "*Growth failure / short stature definitions: height <3rd percentile (<−2 SD); <−3 SD = severe short stature; below target height range; or decreased height velocity (HV <25th centile, HV SDS <−0.8, or <10 cm/yr at 1–2 y, <7 cm/yr at 2–4 y, <5 cm/yr from 4 y to puberty; or crossing >2 lines <2 y or >1 line >2 y)",
+      "*Proportionate vs disproportionate: most short children have normal-variant/proportionate stature (familial, constitutional), while disproportionate short stature suggests skeletal dysplasia or SHOX haploinsufficiency (1/2,500; upper/lower segment or sitting-height/height ratio)",
+      "*Familial vs Constitutional delay: Familial = short parents, normal HV, bone age = chronologic age, final height fits target height; Constitutional = onset ~3–5 y, <3rd centile until puberty, delayed puberty & delayed bone age (Greulich-Pyle / Tanner-Whitehouse), final height still reaches target height range",
+      "*Endocrine, Turner & silent causes: check IGF-1 (low in GH deficiency [<−2 SD], hypothyroidism, malnutrition, liver disease; basal GH is not valuable), TSH/T4, Ca/P/ALP, celiac/CBC/ESR/renal/acid-base; consider Turner syndrome (1/2,500; slow growth from infancy, no pubertal spurt, final height ~140–145 cm; karyotype & FSH <2 y or >9 y) and silent causes (Crohn disease, RTA, GH deficiency)",
+      "*Puberty & referral rules: peak height velocity occurs at breast stage B2 in girls and genital stage 3–4 in boys (menarche occurs as growth slows); refer to specialist if age <3 y with height <−3 SD or repeatedly <−2.5 SD, or age ≥3 y with height <−2.5 SD or <−2 SD with SGA/emotional deprivation/disproportion/dysmorphism/below target height/Δheight SDS <−1"
+    ],
+    "tr": [
+      "Tempting wrong answer: relying on a single random basal GH level to diagnose GH deficiency or assuming a child with height just below the 3rd percentile (−2 SD) and normal height velocity/bone age has severe endocrine disease. Basal GH is not valuable—use IGF-1 (and IGFBP-3) plus auxology/bone age/provocative testing when indicated, and track height velocity over time.",
+      "Look-alike: Familial short stature has bone age ≈ chronologic age with short parents, whereas Constitutional delay has bone age < chronologic age and delayed puberty, yet BOTH reach a final height appropriate for their target height."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the height velocity cutoffs by age group, and when does peak height velocity occur in girls vs. boys?",
+        "Decreased height velocity: <10 cm/yr at 1–2 y, <7 cm/yr at 2–4 y, <5 cm/yr from 4 y to puberty (or <25th centile / HV SDS <−0.8). Peak height velocity occurs at Tanner B2 in girls and genital stage 3–4 in boys"
+      ],
+      [
+        "What are the specialist referral criteria for a short child aged <3 years vs. ≥3 years?",
+        "Age <3 y: height <−3 SD or repeatedly <−2.5 SD. Age ≥3 y: height <−2.5 SD, or <−2 SD with SGA, emotional deprivation, disproportion, dysmorphism, below target height, or Δheight SDS <−1"
+      ]
+    ],
+    "at": [
+      [
+        "Greulich-Pyle Wrist X-Ray (Bone Age Assessment)",
+        "Left hand/wrist radiograph estimates bone age; bone age < chronologic age is seen in constitutional delay, endocrine disorders, chronic illness, or emotional deprivation.",
+        "",
+        "11-year-old boy with short stature and delayed puberty whose left hand/wrist bone age is delayed behind chronologic age. Contrast constitutional delay with familial short stature.",
+        "greulich pyle bone age wrist radiograph"
+      ],
+      [
+        "Turner Syndrome Growth Chart & Clinical Features",
+        "Turner syndrome (~1/2,500) shows slow growth from infancy, lack of pubertal growth spurt, and typical adult height ~140–145 cm; screen with karyotype and FSH (<2 y or >9 y).",
+        "",
+        "Short girl with slow growth from infancy, absent pubertal growth spurt, and final height around 140–145 cm. Name the condition & key diagnostic tests.",
+        "turner syndrome growth chart short stature"
+      ]
+    ],
+    "mc": [
+      [
+        "Stepwise Evaluation of Growth Failure / Short Stature",
+        [
+          "Measure height, weight, parental heights & calculate target height, height velocity (HV), and SDS (z-score)",
+          "Assess body proportions (upper/lower segment, sitting height) and bone age",
+          "Order targeted 1st-step labs (CBC, ESR, Ca, P, ALP, TSH/T4, IGF-1, celiac + IgA, renal/electrolytes/acid-base; karyotype/FSH if Turner suspected)",
+          "Separate normal variants (familial/constitutional) from pathological causes and refer per age-specific SDS/HV criteria"
+        ],
+        1,
+        "Always pair height SDS with height velocity, bone age, parental target height, and physical exam clues."
+      ]
+    ],
+    "cd": [
+      [
+        "Statistical cutoff for short stature and severe short stature?",
+        "Height <3rd percentile (<−2 SD); <−3 SD indicates severe short stature"
+      ],
+      [
+        "Absolute height velocity cutoffs at 1–2 y, 2–4 y, and 4 y to puberty?",
+        "<10 cm/yr at 1–2 y; <7 cm/yr at 2–4 y; <5 cm/yr from 4 y to puberty"
+      ],
+      [
+        "Timing of peak height velocity in girls and boys?",
+        "Girls: breast stage B2; Boys: genital stage 3–4 (menarche occurs when growth slows)"
+      ],
+      [
+        "Is basal GH valuable in evaluating short stature?",
+        "No — basal GH is not valuable; IGF-1 (and IGFBP-3) is valuable (also low in hypothyroidism, malnutrition, liver disease)"
+      ],
+      [
+        "Turner syndrome prevalence & approximate final height?",
+        "~1/2,500; final height ~140–145 cm (slow growth from infancy, no pubertal spurt)"
+      ],
+      [
+        "SHOX haploinsufficiency prevalence & body proportion pattern?",
+        "~1/2,500; disproportionate short stature (mesomelic shortness / abnormal proportions)"
+      ],
+      [
+        "Specialist referral thresholds for age <3 years?",
+        "Height <−3 SD or <−2.5 SD repeatedly"
+      ],
+      [
+        "Specialist referral thresholds for age ≥3 years?",
+        "Height <−2.5 SD, or <−2 SD with SGA, emotional deprivation, disproportion, dysmorphism, below target height, or Δheight SDS <−1"
+      ]
+    ],
+    "rp": [
+      "Dr. Neşe's slides stress: height <−2 SD (<3rd centile; <−3 SD severe), HV cutoffs (<10, <7, <5 cm/yr), peak HV at B2 (girls) and G3–4 (boys), IGF-1 (<−2 SD) vs basal GH, Turner (~1/2,500, FH ~140–145 cm) & SHOX (~1/2,500), and <3 y vs ≥3 y referral rules.",
+      "<−2 SD / <−3 SD · HV <10/<7/<5 · B2 & G3–4 · IGF-1 · Turner ~140–145 cm",
+      "🧠 Invented: Peak Growth = B2 Girls, G3–4 Boys; Refer <3 y at <−2.5 (rep) or <−3 SD."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Growth Failure (Dr. Neşe — Prof. Dr. Rüveyde Bundak Lecture Material)\n1. Growth Curves, Velocity, Puberty & Definitions\n• ICP model: Infancy (nutrition, IGF-1), Childhood (GH, thyroid hormone), Puberty (sex steroids + GH); steady percentile tracking between age 2 and puberty.\n• Definitions: Height <3rd centile (<−2 SD); <−3 SD = severe short stature; below target height range; decreased height velocity (HV <25th centile, HV SDS <−0.8, or <10 cm/yr at 1–2 y, <7 cm/yr at 2–4 y, <5 cm/yr from 4 y to puberty; or crossing >2 lines <2 y or >1 line >2 y).\n• Peak height velocity occurs at B2 in girls and genital stage 3–4 in boys; menarche occurs when growth slows.\n\n2. Differential Diagnosis, Work-Up & Referral Criteria\n• Normal variants: Familial short stature (short parents, normal HV, bone age = chronologic age, final height fits target) and Constitutional delay (onset ~3–5 y, <3rd centile until puberty, delayed puberty & delayed bone age, final height fits target).\n• Pathological / endocrine / genetic: GH deficiency, hypothyroidism, cortisol excess, SGA, malnutrition, chronic/silent causes (Crohn disease, RTA), Turner syndrome (~1/2,500; slow growth from infancy, no pubertal spurt, FH ~140–145 cm; karyotype & FSH <2 y or >9 y), SHOX haploinsufficiency (~1/2,500; disproportionate).\n• IGF-1 is valuable (<−2 SD in GHD, also low in hypothyroidism, malnutrition, liver disease); basal GH is not valuable.\n• Referral: Age <3 y with height <−3 SD or repeatedly <−2.5 SD; Age ≥3 y with height <−2.5 SD or <−2 SD with SGA, emotional deprivation, disproportion, dysmorphism, below target height, or Δheight SDS <−1."
+  },
+  "questions": [
+    {
+      "id": "gf_m1",
+      "l": "gf",
+      "v": "Which height velocity cutoffs and pubertal milestones are highlighted in the growth failure slides?",
+      "o": [
+        "Decreased HV: <10 cm/yr (1–2 y), <7 cm/yr (2–4 y), <5 cm/yr (4 y–puberty); peak HV at B2 in girls and genital stage 3–4 in boys",
+        "Decreased HV: <30 cm/yr after age 5; peak HV occurs only before age 1",
+        "Menarche occurs at the exact peak of height acceleration before breast development",
+        "Height velocity never changes from birth to adulthood",
+        "Peak HV in boys occurs at age 2 with no pubertal spurt"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: decreased absolute HV is <10 cm/yr at 1–2 y, <7 cm/yr at 2–4 y, and <5 cm/yr from 4 y to puberty, with peak HV at breast stage B2 in girls and genital stage 3–4 in boys (and menarche when growth slows).",
+        "Incorrect: incorrect velocity thresholds and timing.",
+        "Incorrect: menarche occurs when growth slows down.",
+        "Incorrect: height velocity varies substantially across infancy, childhood, and puberty.",
+        "Incorrect: puberty brings a distinct height-velocity peak."
+      ],
+      "g": "Height velocity cutoffs & pubertal growth spurt",
+      "one": "HV cutoffs: <10 cm/yr (1–2 y), <7 cm/yr (2–4 y), <5 cm/yr (4 y–puberty); peak HV at B2 (girls) & G3–4 (boys).",
+      "src": "mat"
+    },
+    {
+      "id": "gf_m2",
+      "l": "gf",
+      "v": "Which specialist referral thresholds apply to a short child aged ≥3 years according to the slides?",
+      "o": [
+        "Height <−2.5 SD, OR height <−2 SD with SGA, emotional deprivation, disproportion, dysmorphism, below target height, or Δheight SDS <−1",
+        "Only if height is >+3 SD above the mean",
+        "Only if the child has normal height velocity and is above target height",
+        "No referral is ever needed after age 3",
+        "Only if parental height is >190 cm"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: for children aged ≥3 years, specialist referral is indicated for height <−2.5 SD, or height <−2 SD accompanied by SGA, emotional deprivation, disproportion, dysmorphism, below target height, or Δheight SDS <−1.",
+        "Incorrect: referral criteria address short stature / growth failure.",
+        "Incorrect: normal HV with height just below −2 SD without clinical/target-height clues favors normal variant follow-up.",
+        "Incorrect: clear referral criteria exist for age ≥3 years.",
+        "Incorrect: not a referral criterion."
+      ],
+      "g": "Specialist referral criteria for short stature (≥3 years)",
+      "one": "Age ≥3 y referral: height <−2.5 SD, or <−2 SD with SGA, emotional deprivation, disproportion, dysmorphism, below target height, or ΔSDS <−1.",
+      "src": "mat"
+    },
+    {
+      "id": "gf_m3",
+      "l": "gf",
+      "v": "How do Familial Short Stature and Constitutional Delay compare in bone age, puberty, and final adult height?",
+      "o": [
+        "Familial has bone age ≈ chronologic age and short parents; Constitutional has delayed bone age and delayed puberty; both reach final height within target height",
+        "Both cause permanent growth arrest with final height <110 cm",
+        "Constitutional delay has advanced bone age (+4 years) and precocious puberty",
+        "Familial short stature always results from severe hypothyroidism",
+        "Neither has any relationship to parental target height"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: familial short stature shows bone age ≈ chronologic age with short parents, while constitutional delay shows delayed bone age and delayed puberty, and both typically achieve final height appropriate for the target height range.",
+        "Incorrect: both are normal-variant patterns whose final height aligns with target height.",
+        "Incorrect: constitutional delay features delayed bone age and delayed puberty.",
+        "Incorrect: familial short stature is a normal variant.",
+        "Incorrect: target height is calculated from parental heights."
+      ],
+      "g": "Familial vs constitutional short stature",
+      "one": "Familial: BA = CA, short parents; Constitutional: delayed BA & puberty; both fit target height at maturity.",
+      "src": "mat"
+    },
+    {
+      "id": "gf_m4",
+      "l": "gf",
+      "v": "Which endocrine/screening test is valuable in evaluating suspected GH deficiency, and what other conditions can lower IGF-1?",
+      "o": [
+        "IGF-1 (and IGFBP-3) is valuable (<−2 SD in GHD), while basal GH is not valuable; IGF-1 is also low in hypothyroidism, malnutrition, and liver disease",
+        "Random basal GH is the gold-standard single test; IGF-1 is only elevated in malnutrition",
+        "Serum ammonia is the primary test for GH deficiency",
+        "Bone age is never obtained in growth evaluation",
+        "Urine ketones diagnose GH deficiency"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: basal GH is not valuable, whereas IGF-1 (and IGFBP-3) is valuable (<−2 SD in GHD) and can also be low in hypothyroidism, malnutrition, and liver diseases.",
+        "Incorrect: basal GH is not valuable; malnutrition lowers IGF-1.",
+        "Incorrect: not a GH test.",
+        "Incorrect: bone age is a standard part of growth failure evaluation.",
+        "Incorrect: not a GH test."
+      ],
+      "g": "IGF-1 vs basal GH in growth evaluation",
+      "one": "Basal GH is not valuable; IGF-1 (<−2 SD) helps evaluate GHD and is also low in hypothyroidism, malnutrition, and liver disease.",
+      "src": "mat"
+    },
+    {
+      "id": "gf_m5",
+      "l": "gf",
+      "v": "Which features are characteristic of Turner syndrome in growth evaluation?",
+      "o": [
+        "Prevalence ~1/2,500, slow growth from infancy, lack of pubertal growth spurt, and final height ~140–145 cm (evaluate with karyotype and FSH)",
+        "Prevalence 1/50, final height >195 cm, and early puberty at age 4",
+        "Exclusively a disease of adult males",
+        "Always causes normal growth velocity throughout childhood and adolescence",
+        "Cured by a 5-day course of oral amoxicillin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Turner syndrome (~1/2,500) is characterized by short stature, slow growth from infancy, absent pubertal growth spurt, and final height ~140–145 cm, and should be evaluated with karyotype and FSH (<2 y or >9 y).",
+        "Incorrect: Turner syndrome causes short stature and absent pubertal growth spurt.",
+        "Incorrect: affects females (Turner syndrome).",
+        "Incorrect: slow growth and lack of pubertal spurt are classic.",
+        "Incorrect: chromosomal disorder, not a bacterial infection."
+      ],
+      "g": "Turner syndrome growth features & testing",
+      "one": "Turner syndrome (~1/2,500): slow growth from infancy, no pubertal spurt, FH ~140–145 cm; karyotype & FSH.",
+      "src": "mat"
+    },
+    {
+      "id": "gf_m6",
+      "l": "gf",
+      "v": "Which 'silent' systemic or endocrine causes should be considered when history and physical exam show no obvious pathology in a short child?",
+      "o": [
+        "Crohn disease, renal disease (renal tubular acidosis), Turner syndrome, and GH deficiency",
+        "Acute viral croup and simple laceration",
+        "Seasonal allergic rhinitis alone",
+        "Mild astigmatism alone",
+        "Normal physiologic tooth eruption"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: when initial history and physical exam are unremarkable, silent causes such as Crohn disease, renal tubular acidosis, Turner syndrome, and GH deficiency should be considered.",
+        "Incorrect: not silent causes of chronic growth failure.",
+        "Incorrect: not a silent cause of growth failure.",
+        "Incorrect: not a cause of growth failure.",
+        "Incorrect: normal developmental milestone."
+      ],
+      "g": "Silent causes of growth failure",
+      "one": "Silent growth-failure causes: Crohn disease, renal tubular acidosis, Turner syndrome, and GH deficiency.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

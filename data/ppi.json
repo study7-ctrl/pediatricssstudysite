@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "ppi",
+    "s": "neo",
+    "dr": "ceyhun",
+    "dn": 10,
+    "sn": "Premature Infants",
+    "c": "#4527a0",
+    "n": "Problems of Premature Infants (RDS, PDA, IVH, NEC, ROP, Osteopenia, BPD)",
+    "see": [
+      [
+        "nmp",
+        "Neonatal Metabolic Problems"
+      ],
+      [
+        "hrn",
+        "High Risk Newborn"
+      ]
+    ],
+    "kn": [
+      [
+        "<37 wk / <2500 g",
+        "Preterm & LBW",
+        "VLBW <1500 g · ELBW <1000 g"
+      ],
+      [
+        "12–15 h / 2–3 wk",
+        "PDA closure",
+        "physiologic / anatomic; >1.5 mm & LA/Ao >1.4"
+      ],
+      [
+        "<50k / Cr >1.2",
+        "PG inhibitor stop",
+        "platelets <50k, Cr >1.2, NEC, G3-4 IVH, GI bleed"
+      ],
+      [
+        "31 wk PMA / 4 wk CA",
+        "ROP screening",
+        "whichever is later; laser standard"
+      ],
+      [
+        "3–12 wk",
+        "Osteopenia onset",
+        "GA <32 wk, BW <1500 g; ↑ALP, ↓P, ↓Ca"
+      ],
+      [
+        "≥28 d O2",
+        "BPD definition",
+        "assess 36 wk PMA (<32 wk) or 56 d (≥32 wk)"
+      ]
+    ],
+    "o": "Recognize definitions of prematurity and birth-weight categories, and diagnose and manage RDS, PDA, IVH/PVL, NEC, ROP, osteopenia of prematurity, and bronchopulmonary dysplasia (BPD).",
+    "a": "Analogy: a premature baby arrives before organs finish their final dress rehearsal—lungs lack surfactant (RDS), the ductus arteriosus may stay open and steal/flood blood flow (PDA), fragile germinal-matrix vessels can bleed (IVH), the immature gut can inflame (NEC), retina vessels can proliferate abnormally (ROP), and bones miss late-pregnancy mineral loading (osteopenia).",
+    "one": [
+      "*Definitions: preterm birth = <37 completed weeks gestation; Low Birth Weight (LBW) = <2,500 g; Very Low Birth Weight (VLBW) = <1,500 g; Extremely Low Birth Weight (ELBW) = <1,000 g",
+      "*RDS: surfactant deficiency causing alveolar collapse/atelectasis; tachypnea >60 bpm, grunting, flaring, retractions, apnea, cyanosis; CXR = low volume, 'ground glass' / reticulogranular pattern, air bronchograms, bell-shaped thorax; Rx = endotracheal surfactant, mechanical ventilation, supportive care",
+      "*PDA: physiologic closure in 12–15 h, anatomic in 2–3 wk; hemodynamically significant PDA = >1.5 mm and LA/aorta ratio >1.4 (murmur, bounding pulses, hyperdynamic precordium, HF/apnea); indomethacin or ibuprofen (~85% closure; may repeat if <2 wk), contraindicated if platelets <50,000/mm³, creatinine >1.2, NEC, Grade 3–4 IVH, or GI bleeding; surgical ligation if needed",
+      "*IVH & PVL: germinal matrix fragile vessels bleed (higher in <1,000 g); prevent with antenatal betamethasone, delayed cord clamping, avoiding asphyxia; early = posthemorrhagic hydrocephalus, periventricular hemorrhagic infarction; late (Grade 3–4) = cerebral palsy, intellectual disability, epilepsy; PVL = white-matter injury",
+      "*NEC: immature gut mucosal barrier/host defense + ischemia/infection; feeding intolerance, abdominal distension, bloody stool, bilious gastric aspirates; Rx = NPO + TPN, antibiotics, surgery if perforation",
+      "*ROP & Osteopenia: ROP = proliferative retinal vessel disorder in immature retina (screen at 31 wk PMA or 4 wk CA, whichever is later; laser photocoagulation standard, anti-VEGF); Osteopenia of prematurity = onset 3–12 wk in GA <32 wk / BW <1,500 g / prolonged TPN / diuretics / steroids, ↑ALP, ↓P, ↓Ca → Ca, P & vitamin D supplementation",
+      "*Bronchopulmonary Dysplasia (BPD): supplemental O₂ >21% for ≥28 days; assessed at 36 weeks PMA (<32 wk GA) or >28 to <56 days postnatal age (≥32 wk GA) into mild (room air), moderate (<30% O₂ at 36 wk or >30% at 56 d), or severe (≥30% O₂ and/or PPV/NCPAP); Rx = caffeine, budesonide/systemic steroids, vitamins A + D, respiratory support"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving indomethacin or ibuprofen for a preterm PDA when platelets are <50,000/mm³, creatinine is >1.2, or Grade 3–4 IVH / NEC / GI bleeding is present. Those are contraindications to prostaglandin inhibitors!",
+      "Look-alike: ROP initial eye exam timing is 31 weeks PMA or 4 weeks chronologic age, whichever is LATER, whereas BPD requires supplemental O₂ for ≥28 days and is graded at 36 weeks PMA (<32 wk GA) or 56 days (≥32 wk GA)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are key contraindications to prostaglandin inhibitors (indomethacin/ibuprofen) in preterm PDA, and what echo criteria indicate a hemodynamically significant PDA?",
+        "Contraindications: thrombocytopenia (<50,000/mm³), creatinine >1.2, NEC, Grade 3–4 IVH, or GI bleeding. Significant PDA echo clues: PDA >1.5 mm and LA/aorta ratio >1.4"
+      ],
+      [
+        "How is ROP initial screening timed, and when is BPD assessed for severity grading?",
+        "ROP initial screening: 31 weeks PMA or 4 weeks chronologic age, whichever is later. BPD requires ≥28 days of supplemental O₂ and is assessed at 36 weeks PMA (<32 wk GA) or 56 days (≥32 wk GA)"
+      ]
+    ],
+    "at": [
+      [
+        "Neonatal RDS Chest X-Ray ('Ground Glass' & Air Bronchograms)",
+        "Surfactant deficiency causes diffuse alveolar atelectasis with low lung volume, reticulogranular 'ground glass' opacities, and air bronchograms; treated with endotracheal surfactant and respiratory support.",
+        "",
+        "30-week preterm infant with tachypnea >60/min, grunting, retractions, and CXR showing 'ground glass' lung fields with air bronchograms. Name the condition & surfactant therapy.",
+        "neonatal RDS ground glass air bronchograms"
+      ],
+      [
+        "NEC Abdominal Radiograph & Germinal Matrix / PVL",
+        "Preterm NEC presents with feeding intolerance, abdominal distension, bloody stool, and bilious aspirates (NPO, TPN, antibiotics, surgery if perforation); Grade 3–4 IVH and PVL risk CP, developmental delay, and epilepsy.",
+        "",
+        "VLBW preterm infant develops abdominal distension, bloody stools, and bilious aspirates. Name the condition & initial management steps.",
+        "necrotizing enterocolitis abdominal radiograph"
+      ]
+    ],
+    "mc": [
+      [
+        "Prematurity Organ Immaturity & Management",
+        [
+          "Preterm birth (<37 wk) or VLBW (<1,500 g) / ELBW (<1,000 g) leaves lungs, ductus, germinal matrix, gut, retina & bone immature",
+          "Target acute issues: surfactant/ventilation for RDS; prostaglandin inhibitors (if no contraindications) or ligation for significant PDA; antenatal betamethasone/delayed clamping for IVH prevention",
+          "Monitor for NEC (NPO/TPN/Abx/surgery if perforated), ROP (screen at later of 31 wk PMA or 4 wk CA), osteopenia (3–12 wk, ↑ALP/↓P), and BPD (≥28 d O₂)",
+          "Support long-term somatic growth and neurodevelopment"
+        ],
+        1,
+        "Check contraindications before prostaglandin inhibitors and screen retina/bones/lungs on schedule in VLBW infants."
+      ]
+    ],
+    "cd": [
+      [
+        "Gestational age & birth-weight cutoffs for Preterm, LBW, VLBW, and ELBW?",
+        "Preterm <37 wk; LBW <2,500 g; VLBW <1,500 g; ELBW <1,000 g"
+      ],
+      [
+        "Classic CXR findings in neonatal RDS?",
+        "Low lung volume, 'ground glass' / reticulogranular appearance, air bronchograms, bell-shaped thorax"
+      ],
+      [
+        "Echo markers of a hemodynamically significant PDA?",
+        "PDA >1.5 mm and LA/aorta ratio >1.4"
+      ],
+      [
+        "Contraindications to indomethacin/ibuprofen in PDA?",
+        "Platelets <50,000/mm³, creatinine >1.2, NEC, Grade 3–4 IVH, or GI bleeding"
+      ],
+      [
+        "IVH prevention measures highlighted in slides?",
+        "Antenatal betamethasone, delayed cord clamping, prevention of asphyxia"
+      ],
+      [
+        "Timing of initial ROP eye examination?",
+        "31 weeks postmenstrual age (PMA) or 4 weeks chronologic age (CA), whichever is later"
+      ],
+      [
+        "Osteopenia of prematurity onset window, risk & lab pattern?",
+        "3–12 weeks of life; GA <32 wk, BW <1,500 g, prolonged TPN; ↑ALP, ↓phosphate, ↓calcium"
+      ],
+      [
+        "BPD oxygen duration & assessment timepoints?",
+        "Supplemental O₂ >21% for ≥28 days; assessed at 36 wk PMA (<32 wk GA) or 56 d postnatal age (≥32 wk GA)"
+      ]
+    ],
+    "rp": [
+      "Dr. Ceyhun's slides stress: VLBW (<1,500 g) / ELBW (<1,000 g), RDS 'ground glass' & surfactant, PDA >1.5 mm & LA/Ao >1.4 + PG contraindications, antenatal betamethasone/delayed clamping for IVH, ROP screening at later of 31 wk PMA or 4 wk CA, osteopenia 3–12 wk (↑ALP/↓P), and BPD ≥28 d O₂.",
+      "VLBW/ELBW · ground glass · PDA >1.5 mm · 31 wk PMA / 4 wk CA · ↑ALP/↓P · BPD ≥28 d",
+      "🧠 Invented: ROP = Later of 31 wk PMA or 4 wk CA; BPD = ≥28 d O₂."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Problems of Premature Infants (Assoc. Prof. Dr. Ceyhun Dalkan, NEU)\n1. Definitions, RDS & PDA\n• Preterm <37 completed weeks; LBW <2,500 g; VLBW <1,500 g; ELBW <1,000 g.\n• RDS: Surfactant deficiency causing alveolar collapse/atelectasis; tachypnea >60 bpm, grunting, flaring, retractions, apnea, cyanosis; CXR = low volume, 'ground glass' / reticulogranular pattern, air bronchograms, bell-shaped thorax; Rx = endotracheal surfactant, mechanical ventilation, supportive care.\n• PDA: Physiologic closure 12–15 h, anatomic 2–3 wk; hemodynamically significant PDA = >1.5 mm and LA/aorta >1.4 (murmur, bounding pulses, hyperdynamic precordium, HF/apnea); indomethacin or ibuprofen (~85% closure; may repeat if <2 wk), contraindicated if platelets <50,000/mm³, creatinine >1.2, NEC, Grade 3–4 IVH, or GI bleeding; surgical ligation if needed.\n\n2. IVH/PVL, NEC, ROP, Osteopenia & BPD\n• IVH & PVL: Germinal matrix bleeding (highest <1,000 g); prevent with antenatal betamethasone, delayed cord clamping, avoiding asphyxia; early = posthemorrhagic hydrocephalus, periventricular hemorrhagic infarction; late (Grade 3–4) = cerebral palsy, intellectual disability, epilepsy; PVL = white-matter damage.\n• NEC: Immature gut + ischemia/infection; feeding intolerance, abdominal distension, bloody stool, bilious aspirates; Rx = NPO + TPN, antibiotics, surgery if perforation.\n• ROP & Osteopenia: ROP initial eye exam at 31 wk PMA or 4 wk CA, whichever is later (laser photocoagulation standard, anti-VEGF); Osteopenia of prematurity = onset 3–12 wk in GA <32 wk / BW <1,500 g / prolonged TPN / diuretics / steroids, ↑ALP, ↓P, ↓Ca → Ca, P & vitamin D supplementation.\n• BPD: Supplemental O₂ >21% for ≥28 days; assessed at 36 wk PMA (<32 wk GA) or >28 to <56 days postnatal age (≥32 wk GA) into mild, moderate, or severe; Rx = caffeine, budesonide/systemic steroids, vitamins A + D, respiratory support."
+  },
+  "questions": [
+    {
+      "id": "ppi_m1",
+      "l": "ppi",
+      "v": "Which birth-weight definitions apply to LBW, VLBW, and ELBW, and when is preterm birth defined?",
+      "o": [
+        "Preterm <37 weeks; LBW <2,500 g, VLBW <1,500 g, ELBW <1,000 g",
+        "Preterm <40 weeks; LBW <4,000 g, VLBW <3,000 g, ELBW <2,000 g",
+        "Preterm <34 weeks; LBW <5,000 g, VLBW <3,500 g, ELBW <2,500 g",
+        "Preterm <38 weeks; LBW <1,000 g, VLBW <500 g, ELBW <250 g",
+        "All infants <3,500 g are classified as ELBW"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: preterm birth is <37 completed weeks; LBW is <2,500 g, VLBW is <1,500 g, and ELBW is <1,000 g.",
+        "Incorrect: inaccurate gestational age and birth-weight cutoffs.",
+        "Incorrect: inaccurate cutoffs.",
+        "Incorrect: inaccurate cutoffs.",
+        "Incorrect: ELBW is <1,000 g."
+      ],
+      "g": "Prematurity & birth-weight cutoffs",
+      "one": "Preterm <37 wk; LBW <2,500 g, VLBW <1,500 g, ELBW <1,000 g.",
+      "src": "mat"
+    },
+    {
+      "id": "ppi_m2",
+      "l": "ppi",
+      "v": "Which of the following is a contraindication to prostaglandin inhibitors (indomethacin or ibuprofen) in a preterm infant with PDA?",
+      "o": [
+        "Platelets <50,000/mm³, creatinine >1.2, NEC, Grade 3–4 IVH, or GI bleeding",
+        "Gestational age >28 weeks with normal platelets and creatinine 0.4",
+        "Bounding pulses with normal kidney function and no bleeding",
+        "Mild tachypnea alone with normal coagulation and platelets 250,000/mm³",
+        "There are no contraindications to indomethacin or ibuprofen"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: prostaglandin inhibitors are contraindicated in thrombocytopenia (<50,000/mm³), renal impairment (creatinine >1.2), NEC, Grade 3–4 IVH, or GI bleeding.",
+        "Incorrect: normal renal/platelet status without bleeding/NEC/severe IVH does not contraindicate therapy.",
+        "Incorrect: bounding pulses are a clinical sign of PDA rather than a contraindication.",
+        "Incorrect: normal platelets/renal status without bleeding/NEC/severe IVH.",
+        "Incorrect: specific bleeding, renal, platelet, NEC, and severe IVH contraindications apply."
+      ],
+      "g": "PDA prostaglandin inhibitor contraindications",
+      "one": "Avoid indomethacin/ibuprofen in PDA if platelets <50,000/mm³, Cr >1.2, NEC, Grade 3–4 IVH, or GI bleed.",
+      "src": "mat"
+    },
+    {
+      "id": "ppi_m3",
+      "l": "ppi",
+      "v": "When should initial ROP eye screening be performed, and what is the standard treatment for threshold/prethreshold ROP?",
+      "o": [
+        "At 31 weeks PMA or 4 weeks chronologic age (whichever is later); laser photocoagulation is standard (along with anti-VEGF / surgical options)",
+        "At birth in the delivery room for all term infants; oral penicillin",
+        "At 5 years of age only; dietary gluten restriction",
+        "At 48 hours of life only; exchange transfusion",
+        "No eye exam is ever needed in premature infants"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: initial ROP screening is performed at 31 weeks PMA or 4 weeks chronologic age, whichever is later, with laser photocoagulation as standard treatment (plus anti-VEGF or vitrectomy/scleral buckling when indicated).",
+        "Incorrect: not the ROP screening rule.",
+        "Incorrect: ROP is a neonatal retinal vascular disorder of prematurity.",
+        "Incorrect: not the ROP protocol.",
+        "Incorrect: timely screening prevents blindness from ROP."
+      ],
+      "g": "ROP screening timing & standard therapy",
+      "one": "ROP initial exam: 31 wk PMA or 4 wk CA (whichever is later); laser photocoagulation standard.",
+      "src": "mat"
+    },
+    {
+      "id": "ppi_m4",
+      "l": "ppi",
+      "v": "When does osteopenia of prematurity typically present, and what laboratory pattern is characteristic?",
+      "o": [
+        "Usually between 3 and 12 weeks of life in GA <32 wk / BW <1,500 g, with elevated ALP and low phosphate and calcium",
+        "Only after age 18 years with low ALP and high phosphate",
+        "In the first 5 minutes after birth with normal bones and normal ALP",
+        "Only in term macrosomic infants with normal ALP",
+        "Causes immediate hypercalcemia >18 mg/dL with zero ALP"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: osteopenia of prematurity typically develops between 3 and 12 weeks of life (especially GA <32 wk, BW <1,500 g, prolonged TPN, diuretics, steroids) with elevated ALP and low phosphate and calcium.",
+        "Incorrect: occurs in preterm infants during early infancy.",
+        "Incorrect: demineralization develops over weeks postnatally.",
+        "Incorrect: associated with prematurity/VLBW and mineral deficits.",
+        "Incorrect: classically associated with raised ALP and low phosphate/calcium."
+      ],
+      "g": "Osteopenia of prematurity timing & labs",
+      "one": "Osteopenia of prematurity: onset 3–12 wk (GA <32 wk / BW <1,500 g); ↑ALP, ↓phosphate, ↓calcium.",
+      "src": "mat"
+    },
+    {
+      "id": "ppi_m5",
+      "l": "ppi",
+      "v": "Which key antenatal and delivery-room interventions help prevent intraventricular hemorrhage (IVH) in premature infants?",
+      "o": [
+        "Antenatal betamethasone administration, delayed cord clamping, and prevention of asphyxia",
+        "Routine early cord clamping at 1 second and avoiding antenatal steroids",
+        "Withholding all respiratory and blood-pressure stabilization",
+        "Inducing deliberate hypoxia at delivery",
+        "High-dose aspirin given to the preterm infant"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: antenatal betamethasone, delayed cord clamping, and prevention of asphyxia (alongside pain control, BP stabilization, and treating bleeding diathesis) help prevent IVH.",
+        "Incorrect: antenatal betamethasone and delayed cord clamping are protective.",
+        "Incorrect: stabilization is essential.",
+        "Incorrect: asphyxia/hypoxia increases IVH risk.",
+        "Incorrect: aspirin increases bleeding risk."
+      ],
+      "g": "IVH prevention in preterm infants",
+      "one": "IVH prevention: antenatal betamethasone, delayed cord clamping, and preventing asphyxia.",
+      "src": "mat"
+    },
+    {
+      "id": "ppi_m6",
+      "l": "ppi",
+      "v": "What is the clinical presentation and initial management of Necrotizing Enterocolitis (NEC) in a premature infant?",
+      "o": [
+        "Feeding intolerance, abdominal distension, bloody stool, and bilious gastric aspirates; stop enteral feeds + TPN, antibiotics, and surgery if perforation occurs",
+        "Isolated mild cough for 2 days; oral salbutamol at home",
+        "Painless extensor nodules only; every-21-day penicillin",
+        "White pupillary reflex only; patching the healthy eye",
+        "Hyperglycemia alone with normal abdomen; no TPN or antibiotics"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: NEC presents with feeding intolerance, abdominal distension, bloody stool, and bilious gastric aspirates, and is managed by stopping enteral feeds with TPN, antibiotics, and surgery if perforation occurs.",
+        "Incorrect: not NEC.",
+        "Incorrect: describes ARF subcutaneous nodules.",
+        "Incorrect: describes leukocoria/retinoblastoma.",
+        "Incorrect: NEC is a serious gastrointestinal emergency requiring NPO/TPN, antibiotics, and surgical evaluation for perforation."
+      ],
+      "g": "NEC presentation & management",
+      "one": "NEC: feeding intolerance, distension, bloody stool, bilious aspirates → NPO + TPN, antibiotics, surgery if perforated.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
