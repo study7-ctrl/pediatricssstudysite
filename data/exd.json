@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "exd",
+    "s": "inf",
+    "dr": "zeynep",
+    "dn": 8,
+    "sn": "Exanthematous Diseases",
+    "c": "#c62828",
+    "n": "Exanthematous Diseases of Children, Scarlet Fever, Meningococcemia & MIS-C",
+    "see": [
+      [
+        "iui",
+        "Intrauterine Infections"
+      ],
+      [
+        "cvi",
+        "CV Infections"
+      ]
+    ],
+    "kn": [
+      [
+        "10–11 d",
+        "Measles incubation",
+        "Koplik spots; ↑IgM >d 2; Vit A"
+      ],
+      [
+        "14–21 d",
+        "Rubella incubation",
+        "3-d discrete rash; postauric./suboccip. LAP"
+      ],
+      [
+        "3–5 d fever",
+        "Roseola (HHV-6)",
+        "fever drops abruptly as trunk rash starts"
+      ],
+      [
+        "10–21 d",
+        "Chickenpox (VZV)",
+        "polymorphic vesicles; VZIG 1.25 mL/10 kg"
+      ],
+      [
+        "<27 / >27 kg",
+        "Scarlet fever Pen G",
+        "600k / 1.2M U IM; Pastia & strawberry tongue"
+      ],
+      [
+        "1–2 g/kg",
+        "MIS-C IVIG",
+        "≥38°C ≥24 h, ≥2 organs, SARS-CoV-2"
+      ]
+    ],
+    "o": "Differentiate pediatric exanthems (Measles, Rubella, Erythema Infectiosum/5th disease, Roseola infantum/6th disease, Chickenpox/VZV) from Scarlet Fever, Meningococcemia, and MIS-C, and apply isolation, prophylaxis, and treatment rules.",
+    "a": "Analogy: rashes in kids follow telltale timing and patterns—measles brings high fever + cough/coryza/conjunctivitis + Koplik spots + descending confluent rash; roseola (HHV-6) has 3–5 days of high fever that vanishes as a playful baby's trunk rash appears; slapped cheek + lacy rash is 5th disease (Parvovirus B19); itchy crops in all stages at once is chickenpox; sandpaper rash + Pastia lines + strawberry tongue is scarlet fever; and petechiae/purpura in a febrile child is a race against meningococcemia.",
+    "one": [
+      "*Measles (Morbillivirus / Paramyxoviridae, ssRNA): incubation 10–11 d; high fever (38–40°C) + cough, coryza, conjunctivitis + pathognomonic Koplik spots (buccal mucosa); descending maculopapular rash (confluent on face/neck, discrete on extremities, spares palms/soles, fine desquamation); complications = otitis media, pneumonia, croup/laryngotracheitis, acute encephalomyelitis (d 2–6), SSPE (months–years later), tuberculin anergy (2–6 wk); vaccine at 15 mo & 4–6 y (12 mo in high-risk; 6–9 mo in outbreaks, 2nd at 15 mo; within 72 h post-exposure >1 y; live vaccine contraindicated in pregnancy/immunocompromised)",
+      "*Rubella (Togaviridae, ssRNA): incubation 14–21 d; suboccipital/postauricular/cervical LAP (up to 7 d pre-rash), palatal reddish spots, 3-day discrete descending maculopapular rash, mild/no fever; IgM by day 3; infectious 7 d before to 3 d after rash; avoid pregnancy for 3 mo post-vaccination",
+      "*Erythema Infectiosum / 5th Disease (Parvovirus B19, DNA): afebrile 'slapped cheek' facial erythema followed by lacy/reticular maculopapular rash lasting weeks; droplet spread, self-limited",
+      "*Roseola Infantum / 6th Disease (HHV-6): >95% at 3 mo–3 y (<2 y commonest exanthem); abrupt high fever (40–40.5°C) for 3–5 d, then fever drops abruptly as trunk maculopapular rash appears for 1–2 d while child is playful; occipital/postauricular LAP",
+      "*Chickenpox (VZV, DNA herpesvirus): incubation 10–21 d; contagious 1–2 d before rash until all vesicles crust; central/trunk-predominant polymorphic rash (macules, papules, vesicles, pustules, crusts simultaneously); complications = secondary GAS/Staph skin infection, cerebellar ataxia (most common encephalitis, d 3–8), varicella pneumonia (d 1–5), Reye syndrome (aspirin contraindicated!); VZIG 1.25 mL/10 kg IM within 3 d for high-risk groups (immunocompromised, susceptible adolescents, maternal rash −5 d to +2 d delivery, preterm >28 wk if mom non-immune, preterm <1,000 g); live vaccine ~90% efficacy",
+      "*Scarlet Fever (GABHS erythrogenic toxin, ages 6–15 y): incubation 1–7 d; abrupt fever, sore throat, vomiting; white strawberry tongue → red strawberry tongue (d 4–5); blanching erythematous rash within 24 h, circumoral pallor, Pastia lines in skin folds, desquamation; Rx = Benzathine Pen G IM (600,000 U <27 kg; 1,200,000 U >27 kg) or Penicillin V / amoxicillin ×10 d (macrolides if allergic); late sequelae = ARF, APSGN",
+      "*Meningococcemia (N. meningitidis, <1 y & winter): petechial/purpuric rash in a febrile child is an emergency (purpura fulminans = poor prognosis; starting therapy within 12 h sharply cuts mortality/morbidity); Rx = Penicillin G 250,000–400,000 U/kg/d IV q4–6 h (or cefotaxime 200 mg/kg/d or ceftriaxone 100 mg/kg/d) ×5–7 d + ICU shock/DIC/edema care; close-contact prophylaxis = rifampin 10 mg/kg PO q12h ×2 d or single IM ceftriaxone (125 mg <15 y; 250 mg >15 y)",
+      "*MIS-C (CDC <21 y, SARS-CoV-2): fever ≥38°C for ≥24 h, severe illness needing hospitalization, ≥2 organ systems involved, elevated inflammatory markers (CRP, ESR, ferritin, D-dimer, fibrinogen, IL-6, PCT, LDH), SARS-CoV-2 RT-PCR/serology or exposure within 4 wk, no alternative diagnosis; Rx = IVIG 1–2 g/kg IV single dose (over 12 h) for moderate-severe / cardiac / Kawasaki-like MIS-C, glucocorticoids for severe/refractory shock or IVIG resistance/age ≤12 mo/CA enlargement, empirical ceftriaxone + vancomycin (± clindamycin if TSS erythroderma) in shock until bacterial sepsis excluded, plus antithrombotic therapy"
+    ],
+    "tr": [
+      "Tempting wrong answer: giving aspirin for fever in a child with chickenpox (VZV). Aspirin is contraindicated in chickenpox because of Reye syndrome risk!",
+      "Look-alike: Roseola (HHV-6) has 3–5 days of high fever that drops abruptly when the trunk rash starts (child looks playful), whereas Measles has rising fever + cough/coryza/conjunctivitis + Koplik spots + descending confluent rash, and Meningococcemia with petechiae/purpura requires immediate IV antibiotics within hours."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the VZIG dose and high-risk indications in Chickenpox, and why is aspirin avoided?",
+        "VZIG 1.25 mL/10 kg IM within 3 days of exposure for high-risk groups (immunocompromised, susceptible adolescents, maternal rash −5 d to +2 d delivery, preterm >28 wk if mom non-immune, preterm <1,000 g); aspirin is contraindicated due to Reye syndrome risk"
+      ],
+      [
+        "What are the antibiotic treatment and close-contact prophylaxis regimens for Meningococcemia?",
+        "Treatment (5–7 d): IV Penicillin G 250,000–400,000 U/kg/d q4–6 h (or cefotaxime 200 mg/kg/d or ceftriaxone 100 mg/kg/d). Close-contact prophylaxis: oral rifampin 10 mg/kg q12h ×2 d OR single IM ceftriaxone (125 mg <15 y; 250 mg >15 y)"
+      ]
+    ],
+    "at": [
+      [
+        "Koplik Spots & Descending Measles Exanthem",
+        "Pathognomonic white buccal mucosal spots during prodrome + high fever, cough, coryza, conjunctivitis, and descending maculopapular rash (confluent on face/neck).",
+        "",
+        "4-year-old unimmunized child with 4 days of high fever, cough, conjunctivitis, tiny white spots on the buccal mucosa, and a maculopapular rash starting on the face/neck. Name the virus & late CNS complication.",
+        "koplik spots measles rash"
+      ],
+      [
+        "Pastia Lines, Strawberry Tongue & Purpura Fulminans",
+        "Scarlet fever shows blanching rash, circumoral pallor, Pastia lines in skin folds, and white→red strawberry tongue; meningococcemia presents with petechiae/purpura and purpura fulminans.",
+        "",
+        "Febrile child with petechial and purpuric lesions progressing to purpura fulminans vs. a school-age child with sore throat, circumoral pallor, and Pastia lines. Contrast diagnoses & urgent treatments.",
+        "pastia lines strawberry tongue purpura fulminans"
+      ]
+    ],
+    "mc": [
+      [
+        "Exanthem & Febrile Rash Triage",
+        [
+          "Check fever/rash timing & prodrome: Measles (3–4 d prodrome + Koplik + descending rash), Roseola (3–5 d high fever → drops as trunk rash starts), 5th disease (slapped cheek + reticular rash), VZV (polymorphic vesicles)",
+          "Rule out life-threatening bacterial/inflammatory mimics immediately: Meningococcemia (petechiae/purpura/purpura fulminans) and MIS-C (fever ≥38°C ≥24 h, ≥2 organs, recent/current SARS-CoV-2)",
+          "Give targeted therapy: IV Penicillin G/ceftriaxone/cefotaxime + contact prophylaxis for meningococcemia; penicillin/amoxicillin for scarlet fever; IVIG 1–2 g/kg ± steroids/antibiotics in MIS-C",
+          "Avoid aspirin in VZV (Reye syndrome) and follow vaccine/pregnancy precautions (e.g., avoid pregnancy 3 mo post-rubella vaccine)"
+        ],
+        1,
+        "Treat suspected meningococcemia immediately (ideally within the first 12 hours) to reduce mortality and sequelae."
+      ]
+    ],
+    "cd": [
+      [
+        "Pathognomonic oral lesion and incubation period of Measles?",
+        "Koplik spots on buccal mucosa; incubation period 10–11 days"
+      ],
+      [
+        "Roseola infantum (6th disease) agent, age & fever-rash pattern?",
+        "HHV-6; >95% at 3 mo–3 y (<2 y commonest exanthem); high fever 3–5 d drops abruptly as trunk rash appears"
+      ],
+      [
+        "5th disease (erythema infectiosum) agent & rash hallmark?",
+        "Parvovirus B19; afebrile 'slapped cheek' facial erythema followed by reticular/lacy rash"
+      ],
+      [
+        "Chickenpox infectivity window & VZIG dose/timing?",
+        "Infectious 1–2 d before rash until all vesicles crust; VZIG 1.25 mL/10 kg IM within 3 days of exposure"
+      ],
+      [
+        "Scarlet fever rash signs and first-line antibiotics?",
+        "Circumoral pallor, Pastia lines, white→red strawberry tongue, desquamation; Benzathine Pen G IM (600k <27 kg, 1.2M >27 kg) or Penicillin V / amoxicillin ×10 d"
+      ],
+      [
+        "Meningococcemia treatment duration & contact prophylaxis?",
+        "5–7 d IV Penicillin G (250k–400k U/kg/d q4–6h), cefotaxime, or ceftriaxone; prophylaxis = rifampin 10 mg/kg PO q12h ×2 d or IM ceftriaxone (125 mg <15 y, 250 mg >15 y)"
+      ],
+      [
+        "CDC MIS-C age & core clinical/virologic criteria?",
+        "<21 y; fever ≥38°C ≥24 h, severe illness needing hospitalization, ≥2 organ systems, elevated inflammatory markers, SARS-CoV-2 RT-PCR/serology or exposure ≤4 wk, no alternative diagnosis"
+      ],
+      [
+        "MIS-C IVIG dose and glucocorticoid indications?",
+        "IVIG 1–2 g/kg IV single dose (over 12 h); glucocorticoids added in severe/refractory shock, IVIG resistance, age ≤12 mo, or coronary artery enlargement"
+      ]
+    ],
+    "rp": [
+      "Dr. Zeynep's slides stress: Measles Koplik spots & SSPE/anergy, Rubella 3-d rash & 3-mo pregnancy delay post-vaccine, 5th disease slapped cheek, Roseola fever drop → rash, VZV polymorphic crops + no aspirin + VZIG 1.25 mL/10 kg within 3 d, Scarlet fever Pastia/strawberry tongue, Meningococcemia <12 h start + prophylaxis, and MIS-C IVIG 1–2 g/kg + steroids.",
+      "Koplik · HHV-6 fever drop · slapped cheek · VZIG 1.25 mL/10 kg · Pastia · <12 h meningococcemia · MIS-C IVIG",
+      "🧠 Invented: Roseola = Fever Drops, Rash Pops; VZV = Crops in All Stages, No Aspirin."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Exanthematous Diseases of Children (Assoc. Prof. Dr. Zeynep Cerit)\n1. Viral Exanthems (Measles, Rubella, 5th Disease, Roseola, Chickenpox)\n• Measles (Morbillivirus, ssRNA): 10–11 d incubation; fever 38–40°C, cough, coryza, conjunctivitis, pathognomonic Koplik spots; descending maculopapular rash (confluent face/neck, discrete limbs, spares palms/soles, fine desquamation); complications = otitis media, pneumonia, laryngotracheitis, acute encephalomyelitis (d 2–6), SSPE, tuberculin anergy (2–6 wk); vaccine at 15 mo & 4–6 y (12 mo high-risk; 6–9 mo in outbreaks with 2nd at 15 mo; within 72 h post-exposure >1 y; live vaccine contraindicated in pregnancy/immunocompromised).\n• Rubella (Togaviridae, ssRNA): 14–21 d incubation; suboccipital/postauricular/cervical LAP (up to 7 d pre-rash), palatal spots, 3-d discrete rash; IgM by d 3; infectious 7 d before to 3 d after rash; avoid pregnancy for 3 mo post-vaccine.\n• Erythema Infectiosum / 5th Disease (Parvovirus B19): afebrile 'slapped cheek' + reticular/lacy rash lasting weeks; self-limited.\n• Roseola Infantum / 6th Disease (HHV-6): >95% at 3 mo–3 y; abrupt fever 40–40.5°C for 3–5 d drops suddenly as trunk rash appears (1–2 d) while child is playful; occipital/postauricular LAP.\n• Chickenpox (VZV): 10–21 d incubation; contagious 1–2 d before rash until all vesicles crust; central polymorphic lesions (macules, papules, vesicles, pustules, crusts); complications = GAS/Staph skin infection, cerebellar ataxia (d 3–8), varicella pneumonia (d 1–5), Reye syndrome (aspirin contraindicated!); VZIG 1.25 mL/10 kg IM within 3 d in high-risk groups; live vaccine ~90% efficacy.\n\n2. Scarlet Fever, Meningococcemia & MIS-C\n• Scarlet Fever (GABHS erythrogenic toxin, 6–15 y): 1–7 d incubation; abrupt fever, sore throat, vomiting; white→red strawberry tongue; blanching rash within 24 h, circumoral pallor, Pastia lines, desquamation; Benzathine Pen G IM (600,000 U <27 kg; 1,200,000 U >27 kg) or Penicillin V / amoxicillin ×10 d (macrolides if allergic); late ARF/APSGN.\n• Meningococcemia (N. meningitidis, <1 y & winter): petechial/purpuric rash in febrile child; purpura fulminans = poor prognosis; starting treatment within 12 h reduces mortality/morbidity; Penicillin G 250,000–400,000 U/kg/d IV q4–6h (or cefotaxime 200 mg/kg/d or ceftriaxone 100 mg/kg/d) ×5–7 d + ICU care; contact prophylaxis = rifampin 10 mg/kg PO q12h ×2 d or IM ceftriaxone (125 mg <15 y; 250 mg >15 y).\n• MIS-C (CDC <21 y, SARS-CoV-2): fever ≥38°C ≥24 h, severe illness needing hospitalization, ≥2 organs involved, elevated inflammatory markers, SARS-CoV-2 RT-PCR/serology or exposure ≤4 wk, no alternative diagnosis; IVIG 1–2 g/kg IV single dose (over 12 h), glucocorticoids in severe/refractory shock or IVIG resistance/≤12 mo/CA enlargement, empirical ceftriaxone + vancomycin (± clindamycin if TSS erythroderma) in shock until bacterial sepsis ruled out, plus antithrombotic therapy."
+  },
+  "questions": [
+    {
+      "id": "exd_m1",
+      "l": "exd",
+      "v": "Which fever-and-rash sequence is classic for Roseola infantum (6th disease / exanthem subitum), and which virus causes it?",
+      "o": [
+        "HHV-6; abrupt high fever (40–40.5°C) for 3–5 days that drops suddenly as a trunk maculopapular rash appears while the child is playful",
+        "Parvovirus B19; afebrile slapped-cheek rash that never involves the trunk",
+        "GABHS; sandpaper rash starting 12–48 hours after fever with circumoral pallor and Pastia lines",
+        "VZV; crops of vesicles appearing first on the soles and palms with no fever",
+        "Rubella; high fever for 10 days followed by generalized peeling of all skin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: roseola infantum is caused by HHV-6 (>95% at 3 mo–3 y) and classically features 3–5 days of high fever that falls abruptly as a trunk maculopapular rash appears for 1–2 days while the infant remains playful.",
+        "Incorrect: describes 5th disease (erythema infectiosum).",
+        "Incorrect: describes scarlet fever.",
+        "Incorrect: describes chickenpox (VZV).",
+        "Incorrect: not the roseola infantum course."
+      ],
+      "g": "Roseola infantum (HHV-6) fever-rash pattern",
+      "one": "Roseola (HHV-6): 3–5 d high fever drops abruptly as trunk rash appears; child is playful.",
+      "src": "mat"
+    },
+    {
+      "id": "exd_m2",
+      "l": "exd",
+      "v": "Which medication is contraindicated in chickenpox due to risk of Reye syndrome, and what is the VZIG dose and timing window?",
+      "o": [
+        "Aspirin is contraindicated; VZIG is 1.25 mL/10 kg IM within 3 days of exposure for high-risk individuals",
+        "Acetaminophen is contraindicated; VZIG is 500 mL IV 6 months later",
+        "Oral antihistamines are contraindicated; VZIG is given only after vesicles crust",
+        "No medication is contraindicated in chickenpox",
+        "Aspirin is first-line therapy for all children with chickenpox"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: aspirin is contraindicated in chickenpox because of Reye syndrome risk, and VZIG is given at 1.25 mL/10 kg IM within 3 days of exposure in high-risk groups.",
+        "Incorrect: acetaminophen is used for high fever in chickenpox, whereas aspirin is avoided.",
+        "Incorrect: VZIG is given within 3 days of exposure to high-risk contacts.",
+        "Incorrect: aspirin is contraindicated in chickenpox.",
+        "Incorrect: aspirin is contraindicated in chickenpox."
+      ],
+      "g": "Chickenpox aspirin contraindication & VZIG prophylaxis",
+      "one": "Chickenpox: avoid aspirin (Reye syndrome); give VZIG 1.25 mL/10 kg IM within 3 days of exposure if high-risk.",
+      "src": "mat"
+    },
+    {
+      "id": "exd_m3",
+      "l": "exd",
+      "v": "Which antibiotic regimens are recommended for treating Meningococcemia (5–7 days) and for close-contact prophylaxis?",
+      "o": [
+        "Treatment: IV Penicillin G 250,000–400,000 U/kg/d q4–6h (or cefotaxime 200 mg/kg/d or ceftriaxone 100 mg/kg/d); Prophylaxis: oral rifampin 10 mg/kg q12h ×2 d or single IM ceftriaxone (125 mg <15 y, 250 mg >15 y)",
+        "Treatment: oral nystatin ×1 day; Prophylaxis: no prophylaxis needed for close contacts",
+        "Treatment: IVIG 2 g/kg alone; Prophylaxis: high-dose aspirin",
+        "Treatment: oral amoxicillin for 2 hours; Prophylaxis: topical acyclovir",
+        "Treatment: delay antibiotics for 48 hours until rash fades"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: meningococcemia is treated for 5–7 days with IV Penicillin G (250,000–400,000 U/kg/d q4–6h), cefotaxime (200 mg/kg/d), or ceftriaxone (100 mg/kg/d), while close contacts receive oral rifampin (10 mg/kg q12h ×2 d) or single-dose IM ceftriaxone (125 mg <15 y; 250 mg >15 y).",
+        "Incorrect: meningococcemia is a life-threatening bacterial infection requiring prompt IV antibiotics and contact prophylaxis.",
+        "Incorrect: not the meningococcemia antibiotic or prophylaxis regimen.",
+        "Incorrect: not the meningococcemia regimen.",
+        "Incorrect: starting treatment within the first 12 hours significantly reduces mortality and morbidity."
+      ],
+      "g": "Meningococcemia treatment & contact prophylaxis",
+      "one": "Meningococcemia: IV Pen G / cefotaxime / ceftriaxone ×5–7 d; contact prophylaxis = rifampin (2 d) or single IM ceftriaxone.",
+      "src": "mat"
+    },
+    {
+      "id": "exd_m4",
+      "l": "exd",
+      "v": "Which clinical, laboratory, and SARS-CoV-2 criteria define MIS-C in a patient <21 years old according to the CDC definition in the slides?",
+      "o": [
+        "Fever ≥38°C for ≥24 h, severe illness needing hospitalization, ≥2 organ systems involved, elevated inflammatory markers, SARS-CoV-2 RT-PCR/serology or exposure within 4 weeks, and no alternative diagnosis",
+        "Afebrile isolated mild runny nose for 1 day with normal CRP/ESR",
+        "Chronic progressive muscle weakness since birth with negative COVID-19 history and no inflammation",
+        "Isolated unilateral otitis media without systemic involvement",
+        "Congenital 4-gene alpha-globin deletion"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the CDC MIS-C criteria (<21 y) require fever ≥38°C for ≥24 h, severe illness requiring hospitalization, ≥2 organ systems involved, laboratory inflammation (elevated CRP, ESR, ferritin, D-dimer, fibrinogen, IL-6, PCT, LDH, etc.), SARS-CoV-2 test positivity or exposure within 4 weeks, and no alternative diagnosis.",
+        "Incorrect: does not meet MIS-C criteria.",
+        "Incorrect: not MIS-C.",
+        "Incorrect: not MIS-C.",
+        "Incorrect: describes Bart's hydrops fetalis."
+      ],
+      "g": "CDC MIS-C diagnostic criteria (<21 years)",
+      "one": "MIS-C (<21 y): fever ≥38°C ≥24 h, ≥2 organs, severe illness/hospitalization, ↑inflammatory markers + SARS-CoV-2/exposure ≤4 wk.",
+      "src": "mat"
+    },
+    {
+      "id": "exd_m5",
+      "l": "exd",
+      "v": "Which cutaneous and oral features are classic in Scarlet Fever?",
+      "o": [
+        "Blanching erythematous rash within 24 h, circumoral pallor, Pastia lines in skin folds, white→red strawberry tongue, and desquamation",
+        "Slapped-cheek erythema with reticular limb rash and no tongue changes",
+        "Painful vesicular clusters on an erythematous base along a single dermatome only",
+        "Non-tender hemorrhagic macules on palms and soles only",
+        "Café-au-lait spots and Lisch nodules"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: scarlet fever (GABHS erythrogenic toxin) classically presents with a blanching rash within 24 h, circumoral pallor, Pastia lines, white strawberry tongue early followed by red strawberry tongue (days 4–5), and desquamation.",
+        "Incorrect: describes erythema infectiosum (5th disease).",
+        "Incorrect: describes herpes zoster.",
+        "Incorrect: describes Janeway lesions in infective endocarditis.",
+        "Incorrect: describes neurofibromatosis type 1."
+      ],
+      "g": "Scarlet fever exanthem, Pastia lines & strawberry tongue",
+      "one": "Scarlet fever: blanching rash, circumoral pallor, Pastia lines, white→red strawberry tongue, desquamation; treat with penicillin.",
+      "src": "mat"
+    },
+    {
+      "id": "exd_m6",
+      "l": "exd",
+      "v": "What is the IVIG dose for moderate-to-severe or cardiac/Kawasaki-like MIS-C, and when are glucocorticoids added?",
+      "o": [
+        "IVIG 1–2 g/kg IV single dose (over 12 hours); glucocorticoids are added in severe/refractory shock, IVIG resistance, age ≤12 months, or coronary artery enlargement",
+        "IVIG 0.01 mg/kg IM once; glucocorticoids are strictly contraindicated in all MIS-C cases",
+        "Oral penicillin only for 2 days with no IVIG or steroids",
+        "Immediate bone marrow transplantation on day 1",
+        "No treatment is used in hospitalized MIS-C"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: moderate-to-severe or cardiac/Kawasaki-like MIS-C is treated with IVIG 1–2 g/kg IV single dose (over 12 hours), and glucocorticoids are added in severe/refractory shock, IVIG resistance, age ≤12 months, or coronary artery enlargement.",
+        "Incorrect: IVIG is dosed at 1–2 g/kg IV (over 12 h), and glucocorticoids have defined roles in severe/refractory or high-risk MIS-C.",
+        "Incorrect: moderate-to-severe MIS-C requires immunomodulatory therapy (IVIG ± glucocorticoids) and supportive/empirical care as indicated.",
+        "Incorrect: not indicated for MIS-C.",
+        "Incorrect: hospitalized MIS-C requires structured immunomodulatory and supportive management."
+      ],
+      "g": "MIS-C IVIG & glucocorticoid therapy",
+      "one": "MIS-C: IVIG 1–2 g/kg IV (over 12 h); add glucocorticoids for severe/refractory shock, IVIG resistance, ≤12 mo, or CA enlargement.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

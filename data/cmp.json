@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "cmp",
+    "s": "card",
+    "dr": "zeynep",
+    "dn": 9,
+    "sn": "Cardiomyopathies",
+    "c": "#8e24aa",
+    "n": "Cardiomyopathies in Childhood (DCM, HCM, RCM & LVNC)",
+    "see": [
+      [
+        "cvi",
+        "CV Infections"
+      ],
+      [
+        "iem",
+        "Inborn Errors of Metabolism"
+      ]
+    ],
+    "kn": [
+      [
+        "1.13 / 100k",
+        "Pediatric incidence",
+        "highest <1 y (8.34/100k); #1 transplant >1 y"
+      ],
+      [
+        "51% / 42% / 3%",
+        "Phenotype share",
+        "DCM 51% · HCM 42% · RCM 3% · mixed/other 4%"
+      ],
+      [
+        "EF <45%",
+        "DCM definition",
+        "LVEDD >120%, systolic dysfunction; ~50% Tx/death 5 y"
+      ],
+      [
+        "75% genetic",
+        "HCM profile",
+        "#1 sudden death; β-blockers/CCB prolong diastole"
+      ],
+      [
+        "Rarest / Worst",
+        "RCM prognosis",
+        "diastolic stiffness, ↑LAE, Kussmaul sign, TNNI3"
+      ],
+      [
+        "MOGE(S)",
+        "2013 WHF model",
+        "Morpho-functional · Organ · Genetics · Etiology · Stage"
+      ]
+    ],
+    "o": "Classify childhood cardiomyopathies (ESC, AHA, MOGE(S)) and compare Dilated (DCM), Hypertrophic (HCM), Restrictive (RCM), and Left Ventricular Noncompaction (LVNC) cardiomyopathies in epidemiology, pathophysiology, diagnostics, and management.",
+    "a": "Analogy: think of the heart muscle as having three main ways to fail—DCM is a stretched-out, baggy balloon with weak squeeze; HCM is a thick, stiff-walled pump with a tiny cavity (sometimes blocking the outflow door); and RCM is a rigid, non-stretchy room that can't relax to fill easily in diastole.",
+    "one": [
+      "*Pediatric cardiomyopathy incidence is ~1.13/100,000 children <18 y (highest <1 y at 8.34/100,000); #1 cause of heart transplant in children >1 y; ~40% of symptomatic children undergo transplant or die within 2 years",
+      "*Classifications: ESC (HCM, DCM, ARVC, RCM, unclassified; familial/genetic vs non-familial/non-genetic), AHA (genetic, mixed, acquired), and WHF MOGE(S) (Morpho-functional phenotype, Organ involvement, Genetic inheritance, Etiology, Functional Stage)",
+      "*Distribution: Dilated (DCM) ~51%, Hypertrophic (HCM) ~42%, Restrictive (RCM) ~3%, others/mixed ~4%",
+      "*Dilated Cardiomyopathy (DCM): LV dilatation (LVEDD >120%) and systolic dysfunction (EF <45%) without coronary/loading cause; ~50% transplant or death by 5 years; ~66% idiopathic, ~34% known (myocarditis ~46% of known, neuromuscular ~26% [Duchenne/Becker MD], familial ~14%, mitochondrial/FAOD, LVNC ~10%, malformation syndromes ~3%); diagnosed by echo and cardiac MRI (most sensitive for myocarditis edema/fibrosis within 14 days of symptom onset)",
+      "*Hypertrophic Cardiomyopathy (HCM): unexplained LV hypertrophy with nondilated chambers (~75% familial/genetic, ~69% male, peak <1 y; ~35% syndromic/metabolic in children such as RASopathies/Noonan/LEOPARD, Pompe/GSD II, VLCAD, mitochondrial); leading cause of sudden cardiac death; β-blockers and calcium channel blockers prolong diastole to improve LV filling and reduce LVOTO; septal myectomy for severe refractory LVOTO; AICD for high SCD risk",
+      "*Restrictive Cardiomyopathy (RCM): least common (~3%) with poorest prognosis (higher risk of sudden death even when initially mild/asymptomatic); impaired ventricular filling & diastolic dysfunction with marked LA enlargement, ↑LVEDP, pulmonary hypertension, and right-sided HF (JVD, hepatomegaly, Kussmaul sign); linked to TNNI3, amyloidosis, sarcoidosis, hemochromatosis, IEMs, scleroderma; early transplant considered if HF/pulmonary congestion, low FS, age <2 y, thrombosis, or ↑PVR",
+      "*LV Noncompaction (LVNC): prominent LV trabeculations, deep intertrabecular recesses, and two myocardial layers (compacted & noncompacted) on echo; overlaps with DCM (~59%); ACEi/β-blockers (carvedilol) for systolic dysfunction, β-blockers (propranolol/atenolol) for diastolic dysfunction; routine EMB is not recommended unless specific diagnostic/transplant surveillance need exists"
+    ],
+    "tr": [
+      "Tempting wrong answer: ordering routine endomyocardial biopsy (EMB) in every suspected cardiomyopathy or giving positive inotropes/vasodilators to worsen outflow obstruction in obstructive HCM. Guidelines do NOT recommend routine EMB (reserve for select cases/transplant surveillance), and in HCM β-blockers/CCBs prolong diastole and reduce LVOTO.",
+      "Look-alike: Restrictive cardiomyopathy (RCM) has normal or near-normal systolic function with severe DIASTOLIC stiffness, marked LA enlargement, and right-sided HF signs (Kussmaul sign), whereas Dilated cardiomyopathy (DCM) has LV dilatation (LVEDD >120%) and SYSTOLIC dysfunction (EF <45%)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do Dilated (DCM), Hypertrophic (HCM), and Restrictive (RCM) cardiomyopathies differ in chamber size/function and prognosis?",
+        "DCM: LV dilatation (LVEDD >120%) + systolic dysfunction (EF <45%), ~50% transplant/death by 5 y. HCM: LV hypertrophy with nondilated chambers, #1 cause of sudden cardiac death, β-blockers/CCBs prolong diastole. RCM: least common (~3%) with poorest prognosis, diastolic dysfunction, marked LAE, right HF/Kussmaul sign"
+      ],
+      [
+        "What are the 5 letters of the WHF MOGE(S) classification, and when is cardiac MRI most sensitive in myocarditis?",
+        "MOGE(S) = Morpho-functional phenotype, Organ involvement, Genetic inheritance, Etiology, Functional Stage. Cardiac MRI is more sensitive for myocarditis edema/injury/fibrosis when performed within 14 days of symptom onset"
+      ]
+    ],
+    "at": [
+      [
+        "Dilated vs. Hypertrophic vs. Restrictive Heart Anatomy",
+        "DCM shows dilated LV with thin walls & reduced EF (<45%); HCM shows thickened septum/LV wall with small LV cavity; RCM shows stiff noncompliant ventricles with marked LA enlargement.",
+        "",
+        "Compare the chamber geometry and hemodynamic hallmark of Dilated Cardiomyopathy, Hypertrophic Cardiomyopathy, and Restrictive Cardiomyopathy.",
+        "dilated hypertrophic restrictive cardiomyopathy diagram"
+      ],
+      [
+        "Left Ventricular Noncompaction (LVNC) Trabeculations",
+        "Echo shows prominent LV trabeculations, deep intertrabecular recesses, and two myocardial layers (compacted & noncompacted), often associated with DCM (~59%).",
+        "",
+        "Apical 4-chamber echocardiogram showing prominent LV trabeculations and deep intertrabecular recesses. Name the condition & common associated cardiomyopathy.",
+        "left ventricular noncompaction echo trabeculations"
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric Cardiomyopathy Phenotyping & Care",
+        [
+          "Exclude coronary/valvar/loading causes & classify phenotype (DCM ~51%, HCM ~42%, RCM ~3%, LVNC/mixed)",
+          "Evaluate with ECG, BNP/troponin, echocardiography, cardiac MRI (within 14 d if myocarditis suspected), metabolic/neuromuscular work-up & genetic/family screening",
+          "Tailor medical therapy: HF/transplant pathway for DCM/RCM; β-blockers/CCBs/myectomy/AICD for HCM",
+          "Support nutrition/micronutrients and monitor for transplant/sudden death risk"
+        ],
+        1,
+        "Children with cardiomyopathies have high morbidity/mortality and are the leading heart-transplant group over age 1 year."
+      ]
+    ],
+    "cd": [
+      [
+        "Pediatric cardiomyopathy incidence (<18 y and <1 y) & transplant role?",
+        "1.13/100,000 (<18 y); highest <1 y (8.34/100,000); #1 cause of heart transplant in children >1 year"
+      ],
+      [
+        "Approximate share of DCM, HCM, and RCM in children?",
+        "DCM ~51%, HCM ~42%, RCM ~3% (others/mixed ~4%)"
+      ],
+      [
+        "Echocardiographic cutoffs highlighted for DCM?",
+        "LVEDD >120% and systolic dysfunction with EF <45%"
+      ],
+      [
+        "Most common known cause of pediatric DCM and share of HCM that is genetic?",
+        "Myocarditis (~46% of known DCM causes); ~75% of HCM is familial/genetic (~35% syndromic/metabolic in children)"
+      ],
+      [
+        "Why are β-blockers and calcium channel blockers used in HCM?",
+        "They prolong diastole to allow greater LV filling and reduce LV outflow tract obstruction (LVOTO)"
+      ],
+      [
+        "Prognosis and key physical sign of Restrictive Cardiomyopathy (RCM)?",
+        "Least common (~3%) with poorest prognosis & sudden-death risk; right-sided HF with Kussmaul sign (↑JVP on inspiration) & marked LA enlargement"
+      ],
+      [
+        "Optimal timing for cardiac MRI in suspected myocarditis?",
+        "Within 14 days of symptom onset for greater sensitivity"
+      ],
+      [
+        "What does MOGE(S) stand for?",
+        "Morpho-functional phenotype, Organ involvement, Genetic inheritance pattern, Etiology, Functional Stage"
+      ]
+    ],
+    "rp": [
+      "Dr. Zeynep's slides stress: DCM (~51%, EF <45%, LVEDD >120%), HCM (~42%, #1 sudden death, β-blockers/CCBs prolong diastole), RCM (~3%, poorest prognosis, Kussmaul sign, TNNI3), LVNC (trabeculations/recesses), MOGE(S), and CMR within 14 days.",
+      "DCM EF <45% · HCM β-blockers · RCM Kussmaul/TNNI3 · LVNC recesses · MOGE(S)",
+      "🧠 Invented: D = Dilated/Baggy; H = Hypertrophic/Thick/SCD; R = Rigid/Restrictive/Diastolic."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Cardiomyopathies in Childhood (Assoc. Prof. Dr. Zeynep Cerit)\n1. Epidemiology, Classifications & DCM\n• Incidence 1.13/100,000 (<18 y), highest <1 y (8.34/100,000); #1 heart transplant indication in children >1 y; ~40% of symptomatic children undergo transplant or die within 2 years.\n• Classifications: ESC (HCM, DCM, ARVC, RCM, unclassified; familial/genetic vs non-familial/non-genetic), AHA (genetic, mixed, acquired), WHF MOGE(S) (Morpho-functional phenotype, Organ involvement, Genetic inheritance, Etiology, Functional Stage).\n• Proportions: DCM ~51%, HCM ~42%, RCM ~3%, others/mixed ~4%.\n• DCM: LVEDD >120% and systolic dysfunction (EF <45%); ~50% transplant or death by 5 years; ~66% idiopathic, ~34% known (myocarditis ~46% of known, neuromuscular ~26%, familial ~14%, mitochondrial/FAOD, LVNC ~10%, malformation syndromes ~3%); echo & cardiac MRI (more sensitive within 14 days of symptom onset in myocarditis); routine EMB not recommended.\n\n2. HCM, RCM & LVNC\n• HCM: unexplained LV hypertrophy with nondilated chambers (~75% familial/genetic, ~69% male, highest incidence <1 y; ~35% syndromic/metabolic in children); leading cause of sudden cardiac death; β-blockers & CCBs prolong diastole and reduce LVOTO; septal myectomy for severe refractory LVOTO; AICD for SCD risk.\n• RCM: least common (~3%) with poorest prognosis & sudden-death risk; impaired diastolic filling/compliance, marked LA enlargement, ↑LVEDP, pulmonary hypertension, right HF (JVD, hepatomegaly, Kussmaul sign); linked to TNNI3, amyloidosis, sarcoidosis, hemochromatosis, IEMs, scleroderma; early transplant considered if HF/pulmonary congestion, low FS, age <2 y, thrombosis, or ↑PVR.\n• LVNC: prominent LV trabeculations, deep intertrabecular recesses, compacted & noncompacted layers on echo; associated with DCM (~59%); ACEi/β-blockers (carvedilol) for systolic dysfunction, β-blockers (propranolol/atenolol) for diastolic dysfunction."
+  },
+  "questions": [
+    {
+      "id": "cmp_m1",
+      "l": "cmp",
+      "v": "Which approximate distribution of major cardiomyopathy phenotypes is reported in childhood, and which phenotype has the poorest prognosis?",
+      "o": [
+        "DCM ~51%, HCM ~42%, RCM ~3% (others/mixed ~4%); Restrictive cardiomyopathy (RCM) has the poorest prognosis",
+        "RCM ~80%, HCM ~15%, DCM ~5%; DCM has zero mortality",
+        "HCM ~90%, DCM ~5%, RCM ~5%; RCM always resolves spontaneously in 1 week",
+        "All phenotypes occur equally at 25% each",
+        "Cardiomyopathies never occur under 1 year of age"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: childhood cardiomyopathies are predominantly DCM (~51%) and HCM (~42%), with RCM (~3%) and others/mixed (~4%), and RCM is the least common with the poorest prognosis (and high sudden-death risk).",
+        "Incorrect: DCM and HCM account for the vast majority of cases, and morbidity/mortality are substantial.",
+        "Incorrect: RCM carries the poorest prognosis in childhood.",
+        "Incorrect: DCM and HCM are much more frequent than RCM.",
+        "Incorrect: incidence is highest in children under 1 year of age (8.34/100,000)."
+      ],
+      "g": "Pediatric cardiomyopathy phenotype share & RCM prognosis",
+      "one": "Pediatric CMP: DCM ~51%, HCM ~42%, RCM ~3%, mixed/other ~4%; RCM has the poorest prognosis.",
+      "src": "mat"
+    },
+    {
+      "id": "cmp_m2",
+      "l": "cmp",
+      "v": "Why are β-blockers and calcium channel blockers used in Hypertrophic Cardiomyopathy (HCM)?",
+      "o": [
+        "They prolong diastole to allow greater LV filling and decrease LV outflow tract obstruction (LVOTO)",
+        "They acutely dilate the left ventricle and abolish the septum",
+        "They dissolve coronary thrombi within 5 minutes",
+        "They replace the need for sudden-death risk assessment in all patients",
+        "They increase heart rate above 220 bpm to empty the LV"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in HCM, β-blockers and calcium channel blockers prolong diastole, permitting better LV filling and reducing LV outflow tract obstruction (and β-blockers can help prevent sudden cardiac death).",
+        "Incorrect: HCM features a nondilated LV with wall/septal hypertrophy.",
+        "Incorrect: not a thrombolytic mechanism.",
+        "Incorrect: SCD risk still requires evaluation (including AICD consideration when indicated).",
+        "Incorrect: tachycardia shortens diastole and worsens filling/LVOTO."
+      ],
+      "g": "HCM mechanism of β-blockers & CCBs",
+      "one": "HCM: β-blockers & CCBs prolong diastole → improved LV filling and reduced LVOTO.",
+      "src": "mat"
+    },
+    {
+      "id": "cmp_m3",
+      "l": "cmp",
+      "v": "Which echocardiographic parameters are highlighted for Dilated Cardiomyopathy (DCM)?",
+      "o": [
+        "LV dilatation (LVEDD >120%) and systolic dysfunction (EF <45%) in the absence of coronary or abnormal loading causes",
+        "Normal LV size with EF >85% and absent LA enlargement in all cases",
+        "Isolated right-sided pericardial calcification without myocardial involvement",
+        "Bicuspid aortic valve gradient >100 mmHg only",
+        "Left-to-right shunt Qp/Qs >3.0 only"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: DCM is characterized by LV dilatation (LVEDD >120%) and systolic dysfunction (EF <45%) without coronary disease or abnormal loading conditions explaining it.",
+        "Incorrect: DCM involves LV dilatation and reduced systolic ejection fraction (<45%).",
+        "Incorrect: describes pericardial disease rather than DCM.",
+        "Incorrect: describes aortic stenosis.",
+        "Incorrect: describes a large left-to-right shunt."
+      ],
+      "g": "DCM echocardiographic criteria (LVEDD & EF)",
+      "one": "DCM: LVEDD >120% and systolic dysfunction (EF <45%) without coronary/loading cause.",
+      "src": "mat"
+    },
+    {
+      "id": "cmp_m4",
+      "l": "cmp",
+      "v": "What are the five components of the WHF MOGE(S) cardiomyopathy classification?",
+      "o": [
+        "Morpho-functional phenotype, Organ involvement, Genetic inheritance pattern, Etiology, and Functional Stage",
+        "Murmur, Oxygenation, Glucose, Electrolytes, and Survival",
+        "Mitral valve, Ostium primum, Great vessels, Ebstein, and Shunt",
+        "Myocarditis, Osteopenia, Glaucoma, Encephalopathy, and Seizures",
+        "Mediastinum, Ovary, Gut, Eyes, and Skin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the 2013 WHF MOGE(S) classification integrates Morpho-functional phenotype (M), Organ/system involvement (O), Genetic inheritance pattern (G), Etiology (E), and Functional Stage (S).",
+        "Incorrect: not the MOGE(S) components.",
+        "Incorrect: not the MOGE(S) components.",
+        "Incorrect: not the MOGE(S) components.",
+        "Incorrect: not the MOGE(S) components."
+      ],
+      "g": "MOGE(S) classification components",
+      "one": "MOGE(S): Morpho-functional phenotype, Organ involvement, Genetic inheritance, Etiology, Functional Stage.",
+      "src": "mat"
+    },
+    {
+      "id": "cmp_m5",
+      "l": "cmp",
+      "v": "Within what timeframe after symptom onset is cardiac MRI more sensitive for evaluating myocarditis?",
+      "o": [
+        "Within 14 days of symptom onset",
+        "Only after 10 years of symptom onset",
+        "Only during fetal life before 12 weeks gestation",
+        "Cardiac MRI is never useful in myocarditis",
+        "Only after heart transplantation"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: cardiac MRI assesses LVEF, cavity size, wall thickness, edema/injury, fibrosis, and hyperemia, and is more sensitive in myocarditis when performed within 14 days of symptom onset.",
+        "Incorrect: acute edema/inflammation is best captured earlier (within 14 days of symptom onset).",
+        "Incorrect: performed postnatally in patients with symptoms/indications.",
+        "Incorrect: cardiac MRI is a valuable non-invasive imaging tool in myocarditis and DCM.",
+        "Incorrect: useful in initial/subacute evaluation as well."
+      ],
+      "g": "Cardiac MRI timing in myocarditis",
+      "one": "Cardiac MRI in myocarditis: higher sensitivity when done within 14 days of symptom onset.",
+      "src": "mat"
+    },
+    {
+      "id": "cmp_m6",
+      "l": "cmp",
+      "v": "Which physical sign and chamber finding are characteristic of Restrictive Cardiomyopathy (RCM)?",
+      "o": [
+        "Marked left atrial enlargement with impaired ventricular filling/diastolic dysfunction and right-sided HF signs including Kussmaul sign",
+        "Absent left atrium and hyperdynamic ejection fraction >90% in all patients",
+        "Slapped-cheek rash and strawberry tongue",
+        "Widened wrists with metaphyseal cupping and fraying",
+        "Bilateral absence of femoral pulses with upper-limb hypertension"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: RCM features impaired ventricular filling/diastolic dysfunction with marked left atrial enlargement, elevated LVEDP, pulmonary hypertension, and right-sided HF signs (including Kussmaul sign—rise in JVP on inspiration).",
+        "Incorrect: does not describe RCM physiology.",
+        "Incorrect: describes exanthematous/streptococcal findings.",
+        "Incorrect: describes rickets.",
+        "Incorrect: describes coarctation of the aorta."
+      ],
+      "g": "Restrictive cardiomyopathy physiology & Kussmaul sign",
+      "one": "RCM: impaired diastolic filling, marked LA enlargement, pulmonary hypertension, right HF & Kussmaul sign.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

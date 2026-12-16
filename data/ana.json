@@ -1,411 +1,289 @@
 {
   "lesson": {
     "id": "ana",
-    "s": "fun",
-    "dr": "bank",
+    "s": "inf",
+    "dr": "nerin",
     "dn": 2,
+    "sn": "Anaphylaxis",
+    "c": "#d81b60",
+    "n": "Anaphylaxis in Children (Prof. Dr. Nerin N. Bahçeciler Önder)",
     "see": [
       [
-        "imm",
-        "Immunodeficiency"
+        "ast",
+        "Asthma"
+      ],
+      [
+        "bls",
+        "Paediatric BLS"
       ]
     ],
-    "sn": "Anaphylaxis",
-    "c": "#d6336c",
-    "src": "⚠️ supplemental",
-    "n": "Allergy, anaphylaxis and hypersensitivity",
     "kn": [
       [
-        "IM",
-        "Epinephrine",
-        "first drug, always"
+        "0.01 mL/kg",
+        "IM Adrenaline",
+        "1:1000 IM (may repeat ×3 / 15–20 min)"
       ],
       [
-        "0.01",
-        "mg/kg",
-        "max 0.5 mg, thigh"
+        "30 mL/kg",
+        "IV 0.9% NaCl",
+        "if BP <50 mmHg in children"
       ],
       [
-        "≥2",
-        "Organ systems",
-        "clinical diagnosis"
+        "2–32 h",
+        "Biphasic / Protracted",
+        "biphasic 4–12 h · protracted up to 32 h"
       ],
       [
-        "10–20",
-        "Minutes",
-        "onset after exposure"
+        "Penicillin / Bee",
+        "Top triggers",
+        "penicillin & bee-venom sting highlighted"
       ],
       [
-        "Type I",
-        "IgE",
-        "anaphylaxis"
+        "β-blocker / ACEi",
+        "High-risk drugs",
+        "worsen prognosis / fatal reactions"
       ],
       [
-        "Type III",
-        "Immune complex",
-        "serum sickness, PSGN"
+        "No adrenaline",
+        "Hereditary angioedema",
+        "no urticaria/pruritus; not helped by epi/anti-H1"
       ]
     ],
-    "o": "Recognise anaphylaxis, treat it in the right order, and sort the four hypersensitivity types.",
-    "a": "Analogy: a false fire alarm. IgE on mast cells trips on a harmless allergen and floods the body with histamine. Epinephrine shuts the alarm fast; antihistamines are the slow follow-up.",
+    "o": "Recognize anaphylaxis mechanisms (IgE vs non-IgE/anaphylactoid), organ manifestations and severity grades, differential diagnosis (shock, vasovagal, hereditary angioedema), and immediate intramuscular epinephrine + supportive management.",
+    "a": "Analogy: anaphylaxis is a sudden, body-wide mast-cell alarm that opens blood vessels, leaks fluid, and tightens airways all at once—intramuscular adrenaline (epinephrine) is the emergency brake that tightens vessels back up, opens airways, and stops mediator release, so give it immediately rather than waiting on antihistamines or steroids.",
     "one": [
-      "*Anaphylaxis = type I (IgE) reaction on repeat exposure, usually within 10–20 minutes",
-      "*Diagnosis is clinical: ≥2 organ systems (skin, respiratory, cardiovascular, GI)",
-      "*First treatment is ALWAYS IM epinephrine 0.01 mg/kg (max 0.5 mg), anterolateral thigh. Never wait for tryptase/histamine",
-      "*Then oxygen, IV fluids, H1 blocker, corticosteroid, nebulized β2-agonist; antihistamine alone is too slow",
-      "*Hypersensitivity: I IgE · II antibody on cells (hemolytic anemia, rheumatic fever, myasthenia, Goodpasture) · III immune complex (serum sickness, SLE, PSGN, HSP) · IV T-cell (contact dermatitis, PPD, graft rejection)",
-      "Common triggers: foods (peanut), insect stings, penicillin",
-      "Food allergy: food challenge is the gold standard; commonest allergens cow’s milk, egg, peanut",
-      "Cow’s milk allergy: extensively hydrolyzed formula (amino-acid formula if severe)",
-      "Hereditary angioedema: C1-inhibitor deficiency, swelling without urticaria",
-      "Serum sickness: fever, rash, arthralgia 1–2 weeks after drug or antivenom",
-      "Anaphylaxis to a vaccine component → do not give that vaccine^",
-      "Allergy or asthma is not a vaccine contraindication (except a known component allergy)^"
+      "*Anaphylaxis is a life-threatening systemic reaction (IgE-mediated Type I hypersensitivity via FcεRI or non-IgE/anaphylactoid mechanisms; clinical presentation and acute treatment are similar); penicillin and bee-venom sting are highlighted as common causes",
+      "*Mediators & target organs: preformed (histamine, tryptase) and newly formed (leukotrienes, prostaglandins, PAF) + cytokines cause vasodilation, increased permeability, bronchoconstriction, mucus, and edema across skin/mucosa (urticaria, angioedema, flushing, periorbital edema), upper/lower airway (stridor, hoarseness, laryngeal edema, wheezing, bronchospasm, air trapping), GI (vomiting, cramps, diarrhea, dysphagia), CV (tachycardia, hypotension, shock, arrest, ST-T ischemia), and CNS (anxiety, seizures)",
+      "*Severity & course: mild (tingling/warmth, mouth/throat fullness, nasal/periorbital swelling, pruritus), moderate (+ bronchospasm, wheezing, dyspnea, angioedema/urticaria, nausea/vomiting, anxiety), severe (rapid laryngeal edema/stridor, cyanosis/respiratory arrest, CV collapse/shock/arrhythmia/coma); usually resolves in 24 h, biphasic recurrence in 4–12 h, protracted up to 32 h",
+      "*Differential diagnosis: hypovolemic/cardiogenic/septic shock (no urticaria/angioedema), vasovagal syncope (pallor, nausea, syncope, BRADYCARDIA, normal BP, no rash/respiratory distress), and Hereditary Angioedema (autosomal dominant, family hx +, painful non-pruritic angioedema without urticaria lasting 1–4 d, NOT treated with adrenaline or antihistamines)",
+      "*Immediate treatment: ABCs + recumbent position with legs elevated + IM Adrenaline (epinephrine) 1:1,000 at 0.01 mL/kg IM (may repeat up to 3 times every 15–20 min; if sting/injection, second injection may be given at that site except head/neck/hands/feet); O₂, inhaled β₂-agonist for wheezing, IV 0.9% NaCl (30 mL/kg if BP <50 mmHg in children), vasopressors (dopamine/dobutamine) or IV adrenaline infusion if persistent hypotension/collapse, intubation/tracheostomy if needed; H1/H2 antihistamines and corticosteroids do NOT replace acute adrenaline (steroids help prevent protracted/biphasic symptoms)",
+      "*Prognosis & prevention: worse with immediate systemic symptoms, delayed treatment, or β-blockers and ACE inhibitors (avoid β-blockers/ACEi); trigger avoidance, prefer oral route when possible, medical ID/alert, drug/venom immunotherapy or desensitization where indicated, and prescribe self-injectable adrenaline"
     ],
     "tr": [
-      "Tempting wrong answer: wait for tryptase/histamine levels, or give an antihistamine first. Epinephrine IM comes first.",
-      "Look-alike: rheumatic fever is type II; PSGN is type III."
+      "Tempting wrong answer: giving antihistamines or corticosteroids first and delaying IM adrenaline (epinephrine), or giving adrenaline/antihistamines for Hereditary Angioedema. IM adrenaline (0.01 mL/kg of 1:1,000) is the immediate first-line lifesaving treatment in anaphylaxis, whereas Hereditary Angioedema lacks urticaria/pruritus and does not respond to adrenaline or antihistamines.",
+      "Look-alike: Vasovagal syncope causes pallor, nausea, and BRADYCARDIA with normal BP and no rash/wheezing, whereas anaphylaxis typically causes TACHYCARDIA, HYPOTENSION, urticaria/angioedema, and/or respiratory compromise."
     ],
-    "cf": [
-      "🚩 No allergy lecture uploaded: sources are bank notes (⚠️). Vaccine-component rules come from your vaccination lecture (✅)."
-    ],
+    "cf": [],
     "ck": [
       [
-        "First drug and route?",
-        "Epinephrine IM, 0.01 mg/kg"
+        "What is the IM adrenaline (1:1,000) dose in anaphylaxis, how often can it be repeated, and what IV saline volume is noted if BP <50 mmHg in children?",
+        "0.01 mL/kg of 1:1,000 IM (may be repeated up to 3 times every 15–20 min); IV 0.9% NaCl 30 mL/kg if BP <50 mmHg in children"
       ],
       [
-        "Hypersensitivity type of PSGN?",
-        "Type III (immune complex)"
+        "How do you distinguish Vasovagal Syncope and Hereditary Angioedema from Anaphylaxis?",
+        "Vasovagal syncope presents with pallor, nausea, syncope, BRADYCARDIA, normal BP, and no rash/wheezing; Hereditary angioedema has painful non-pruritic angioedema WITHOUT urticaria (1–4 d, AD/family hx) and does NOT respond to adrenaline or antihistamines"
       ]
     ],
     "at": [
       [
-        "Acute Urticaria & Angioedema in Anaphylaxis",
-        "Raised pruritic wheals + mucosal/lip swelling + wheezing or hypotension within 10–20 min of exposure → inject IM Epinephrine 0.01 mg/kg (max 0.5 mg) into anterolateral thigh immediately.",
+        "IgE & Mast-Cell Mediator Cascade in Anaphylaxis",
+        "Allergen cross-links IgE on FcεRI (or triggers non-IgE mast-cell release) → histamine, tryptase, leukotrienes, prostaglandins, and PAF cause vasodilation, leakage, edema, and bronchospasm.",
         "",
-        "Child develops generalized hives, lip swelling, and wheezing 15 minutes after eating peanuts. Name the 1st drug, route, dose, and injection site.",
-        "acute urticaria hives angioedema"
+        "Child develops urticaria, laryngeal stridor/wheezing, and hypotension minutes after a bee sting or penicillin dose. Name the immediate 1st-line medication & dose.",
+        "anaphylaxis mast cell histamine epinephrine"
       ],
       [
-        "Type IV Delayed Hypersensitivity (Positive PPD Skin Test)",
-        "T-cell mediated induration read at 48–72 hours (same mechanism as allergic contact dermatitis and graft rejection).",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mantoux_tuberculin_skin_test.jpg?width=640",
-        "Indurated erythematous skin reaction 48 hours after intradermal antigen injection. Which Gell-Coombs hypersensitivity type (I–IV) is this?",
-        "Type IV Delayed Hypersensitivity"
+        "Cyclooxygenase vs. Lipoxygenase Arachidonic Acid Shift",
+        "Inhibition of cyclooxygenase by aspirin/NSAIDs/additives can shunt arachidonic acid toward leukotrienes with histamine-like airway/vascular effects.",
+        "",
+        "Explain how NSAID/aspirin or additive exposure and β-blockers/ACE inhibitors affect anaphylaxis risk and prognosis.",
+        "arachidonic acid leukotrienes NSAID anaphylaxis"
       ]
     ],
     "mc": [
       [
-        "Allergen to shock",
+        "Emergency Anaphylaxis Action Sequence",
         [
-          "Sensitization: IgE on mast cells",
-          "Re-exposure cross-links IgE",
-          "Degranulation (histamine, tryptase)",
-          "Vasodilation, bronchospasm, edema",
-          "Hypotension, airway obstruction"
+          "Assess ABCs immediately, lay patient recumbent with legs elevated, and administer IM Adrenaline (1:1,000) 0.01 mL/kg IM",
+          "Give O₂, inhaled β₂-agonist for wheezing, and IV 0.9% NaCl (30 mL/kg if BP <50 mmHg in children); repeat IM adrenaline (up to 3× / 15–20 min) or start IV adrenaline/vasopressors if refractory",
+          "Use H1/H2 blockers and corticosteroids as adjuncts (steroids help prevent biphasic/protracted symptoms over 4–32 h, not acute rescue)",
+          "Prescribe self-injectable adrenaline, medical ID, and avoid β-blockers/ACE inhibitors"
         ],
-        2,
-        "Epinephrine counters these mediator effects within minutes."
-      ]
-    ],
-    "lk": [
-      [
-        "Hypersensitivity types",
-        [
-          "Type",
-          "Mediator",
-          "Examples"
-        ],
-        [
-          [
-            "I",
-            "IgE",
-            "Anaphylaxis, urticaria, asthma, food allergy"
-          ],
-          [
-            "II",
-            "IgG/IgM on cells",
-            "Hemolytic anemia, rheumatic fever, myasthenia, Goodpasture"
-          ],
-          [
-            "III",
-            "Immune complexes",
-            "Serum sickness, SLE, PSGN, HSP"
-          ],
-          [
-            "IV",
-            "T cells",
-            "Contact dermatitis, PPD, graft rejection"
-          ]
-        ]
+        0,
+        "Immediate IM adrenaline is critical—delayed treatment and β-blockers/ACE inhibitors worsen prognosis."
       ]
     ],
     "cd": [
       [
-        "Anaphylaxis diagnosis rule?",
-        "Clinical: ≥2 organ systems"
+        "First-line emergency drug, concentration & IM dose in anaphylaxis?",
+        "Adrenaline (epinephrine) 1:1,000 at 0.01 mL/kg IM (may repeat up to 3 times every 15–20 min)"
       ],
       [
-        "First-line drug?",
-        "IM epinephrine 0.01 mg/kg (max 0.5 mg)"
+        "Fluid bolus noted for children with anaphylactic hypotension (BP <50 mmHg)?",
+        "IV 0.9% NaCl (saline) 30 mL/kg"
       ],
       [
-        "Which hypersensitivity is anaphylaxis?",
-        "Type I, IgE"
+        "Time windows for biphasic and protracted anaphylaxis?",
+        "Biphasic recurrence: 4–12 hours; Protracted symptoms: up to 32 hours"
       ],
       [
-        "Type III examples?",
-        "Serum sickness, SLE, PSGN, HSP"
+        "Key pulse & BP contrast between Vasovagal reaction and Anaphylaxis?",
+        "Vasovagal reaction typically has bradycardia and normal BP (no rash/respiratory distress); anaphylaxis has tachycardia and hypotension"
       ],
       [
-        "Gold standard for food allergy?",
-        "Food challenge"
+        "Key features of Hereditary Angioedema vs. anaphylaxis?",
+        "Angioedema without urticaria or pruritus (painful, lasts 1–4 d, family hx/AD); does NOT respond to adrenaline or antihistamines"
       ],
       [
-        "Type IV examples?",
-        "Contact dermatitis, PPD, graft rejection"
+        "Role of corticosteroids in anaphylaxis management?",
+        "Not helpful alone in immediate acute rescue; given to prevent protracted or recurring/biphasic symptoms"
+      ],
+      [
+        "Drug classes that worsen prognosis / should be avoided?",
+        "β-blockers and ACE inhibitors"
+      ],
+      [
+        "Two most common causes highlighted on the slides?",
+        "Penicillin and bee-venom sting"
       ]
     ],
     "rp": [
-      "No lecture file, so no professor emphasis to report. Past paper: epinephrine first, never wait for lab levels.",
-      "tryptase · IgE · epinephrine · serum sickness",
-      "🧠 Invented: EPI first, everything else second."
+      "Prof. Nerin's slides stress: IM adrenaline 1:1,000 (0.01 mL/kg, up to 3× / 15–20 min), IV 0.9% NaCl 30 mL/kg if BP <50 mmHg, biphasic (4–12 h) & protracted (up to 32 h) windows, bradycardia in vasovagal vs hypotension/urticaria in anaphylaxis, hereditary angioedema non-response to adrenaline/antihistamines, and avoiding β-blockers/ACEi.",
+      "0.01 mL/kg IM epi · 30 mL/kg saline · biphasic 4–12 h · hereditary angioedema · no β-blocker/ACEi",
+      "🧠 Invented: Epi First (0.01 mL/kg IM); Vasovagal = Slow Pulse (Bradycardia), Anaphylaxis = Low BP."
     ]
   },
   "note": {
     "exact": true,
-    "t": "Anaphylaxis\nDefinition & Pathophysiology\n• Acute, life-threatening, systemic Type I (IgE-mediated) hypersensitivity reaction (or non-IgE anaphylactoid direct mast cell degranulation).\n• IL-4, IL-13 → B-cell IgE class switching → re-exposure triggers mast cell/basophil release of histamine, tryptase, leukotrienes, prostaglandins, PAF → vasodilation, ↑ permeability, bronchospasm.\n\nClinical Presentation & Diagnosis\n• Clinical diagnosis: Sudden multisystem involvement (≥2 organ systems: dermal hives/angioedema, mucosal, upper/lower airway stridor/wheeze, GI cramps/vomiting, CV hypotension/shock) within 10-20 minutes.\n• Differential: Shock (no rash), Vasovagal (bradycardia, pallor, no rash/bronchospasm), Hereditary Angioedema (C1-inhibitor def., no urticaria, poor response to adrenaline).\n\nManagement\n• First-line (immediate): Epinephrine (adrenaline) IM 0.01 mg/kg of 1:1000 (max 0.5 mg) in anterolateral thigh — repeat q5-15 mins if needed. NEVER wait for tryptase/histamine labs!\n• ABCs: Airway support, O₂, 30 mL/kg isotonic saline bolus, nebulized β₂-agonists, H1 + H2 antihistamines, corticosteroids (to prevent biphasic recurrence), Glucagon if on beta-blockers."
+    "t": "Anaphylaxis (Prof. Dr. Nerin N. Bahçeciler, NEU Pediatric Allergy Immunology)\n1. Mechanisms, Clinical Features & Differential Diagnosis\n• Life-threatening systemic reaction (IgE-mediated Type I hypersensitivity or non-IgE/anaphylactoid mechanisms; acute presentation and treatment are similar); penicillin and bee-venom sting highlighted as common causes.\n• Mediators (histamine, tryptase, leukotrienes, prostaglandins, PAF, cytokines) affect skin/mucosa (urticaria, angioedema, flushing, periorbital swelling), upper/lower airway (stridor, hoarseness, laryngeal edema, wheezing, bronchospasm, air trapping), GI (vomiting, cramps, diarrhea, dysphagia), CV (tachycardia, hypotension, shock, arrest, ST-T changes), and CNS (anxiety, seizures).\n• Usually resolves in 24 h; biphasic recurrence in 4–12 h; protracted symptoms up to 32 h.\n• Differential: shock (no urticaria/angioedema), vasovagal reaction (pallor, nausea, syncope, bradycardia, normal BP, no rash/respiratory distress), and hereditary angioedema (AD/family hx, painful non-pruritic angioedema without urticaria lasting 1–4 d; not treated with adrenaline or antihistamines).\n\n2. Acute Management & Long-Term Prevention\n• ABCs + recumbent position with legs elevated + Adrenaline 1:1,000 at 0.01 mL/kg IM (may repeat up to 3 times every 15–20 min; if sting/injection, second injection may be given at site except head/neck/hands/feet).\n• O₂, inhaled β₂-agonist for wheezing, IV 0.9% NaCl (30 mL/kg if BP <50 mmHg in children), vasopressors (dopamine/dobutamine) or IV adrenaline infusion if persistent hypotension/shock, intubation/tracheostomy if needed; H1/H2 antihistamines and corticosteroids are adjunctive (steroids help prevent protracted/recurring symptoms rather than acute rescue alone).\n• Prognosis worse with immediate systemic symptoms, delayed treatment, or β-blockers/ACE inhibitors (avoid β-blockers/ACEi); avoidance, prefer oral route, medical ID/alert, immunotherapy/desensitization, and self-injectable adrenaline."
   },
   "questions": [
     {
-      "id": "q17",
+      "id": "ana_m1",
       "l": "ana",
-      "v": "Which is NOT true for an anaphylactic reaction?",
+      "v": "What is the intramuscular dose of 1:1,000 adrenaline (epinephrine) in pediatric anaphylaxis, and how frequently may it be repeated?",
       "o": [
-        "Develops 10–20 minutes after antigen exposure",
-        "Treatment starts after high serum tryptase and histamine results",
-        "First medical treatment is always IM adrenaline",
-        "Occurs on repeated exposure",
-        "Type I hypersensitivity"
-      ],
-      "a": 1,
-      "r": [
-        "True.",
-        "Right: never wait for labs; treat on clinical grounds.",
-        "True.",
-        "True: needs prior sensitization.",
-        "True: IgE-mediated."
-      ],
-      "g": "Anaphylaxis is a clinical diagnosis",
-      "one": "Epinephrine IM first, labs never first.",
-      "src": "bank"
-    },
-    {
-      "id": "ana_b1",
-      "l": "ana",
-      "v": "Which one is not true for an anaphylactic reaction?",
-      "o": [
-        "Develops 10-20 minutes following antigen exposure",
-        "Treatment should be initiated following results of high serum tryptase and histamine levels",
-        "First medical treatment should always be intramuscular adrenaline",
-        "The reaction occurs on repeated exposure to allergen",
-        "Represents type 1 Hypersensitivity reaction"
+        "0.01 mL/kg IM of 1:1,000 adrenaline (may be repeated up to 3 times every 15–20 minutes)",
+        "1.0 mL/kg IV push once every 4 hours",
+        "0.001 mL/kg PO once a week",
+        "10 mL/kg IM once with no repeat dosing ever",
+        "Adrenaline is contraindicated in all anaphylaxis cases"
       ],
       "a": 0,
       "r": [
-        "Correct (Anaphylaxis): 'Develops 10-20 minutes following antigen exposure' matches the diagnostic/management criterion in Allergy, anaphylaxis and hypersensitivity.",
-        "Incorrect here: 'Treatment should be initiated following results of high serum tryptase and histamine levels' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
-        "Incorrect here: 'First medical treatment should always be intramuscular adrenaline' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
-        "Incorrect here: 'The reaction occurs on repeated exposure to allergen' applies to a different clinical situation or entity rather than this Anaphylaxis criterion.",
-        "Incorrect here: 'Represents type 1 Hypersensitivity reaction' applies to a different clinical situation or entity rather than this Anaphylaxis criterion."
+        "Correct: the slides specify 0.01 mL/kg of 1:1,000 adrenaline IM, which can be repeated up to 3 times (every 15–20 minutes) alongside ABCs, positioning, O₂, inhaled β₂-agonist, and IV saline/vasopressors as needed.",
+        "Incorrect: inaccurate dose and route.",
+        "Incorrect: inaccurate dose and route.",
+        "Incorrect: repeat IM doses (up to 3× / 15–20 min) or IV infusion/vasopressors may be needed if not stabilized.",
+        "Incorrect: IM adrenaline is the immediate emergency treatment of choice in anaphylaxis."
       ],
-      "g": "Anaphylaxis past-paper application",
-      "one": "Anaphylaxis: Develops 10-20 minutes following antigen exposure.",
-      "src": "bank"
-    },
-    {
-      "id": "ana_m1",
-      "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), first drug and route?",
-      "o": [
-        "≥2 (Pneumonias: per year = red flag)",
-        "IVIG (XLA and CVID: replacement)",
-        "Epinephrine IM, 0.01 mg/kg",
-        "BCG, OPV, MMR, varicella, rotavirus, yellow fever",
-        "Within 96–120 h"
-      ],
-      "a": 2,
-      "r": [
-        "Incorrect: this applies to Immunodeficiency (Key benchmark for Pneumonias), not Anaphylaxis.",
-        "Incorrect: this applies to Immunodeficiency (Key benchmark for XLA and CVID), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (First drug and route).",
-        "Incorrect: this applies to Vaccinations (Live vaccines), not Anaphylaxis.",
-        "Incorrect: this applies to Vaccinations (Post-exposure varicella), not Anaphylaxis."
-      ],
-      "g": "Anaphylaxis: First drug and route",
-      "one": "Anaphylaxis — First drug and route: Epinephrine IM, 0.01 mg/kg.",
+      "g": "Pediatric anaphylaxis IM adrenaline dose & repeat interval",
+      "one": "Anaphylaxis 1st-line: 1:1,000 adrenaline 0.01 mL/kg IM (up to 3× / 15–20 min).",
       "src": "mat"
     },
     {
       "id": "ana_m2",
       "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), hypersensitivity type of PSGN?",
+      "v": "Which clinical features help differentiate a Vasovagal reaction from Anaphylaxis?",
       "o": [
-        "+2–8 °C",
-        "≥3 months",
-        "Wait 4 weeks",
-        "4 wk (After measles: before BCG)",
-        "Type III (immune complex)"
+        "Vasovagal reaction presents with pallor, nausea, syncope, bradycardia, normal BP, and no rash or respiratory distress",
+        "Vasovagal reaction presents with generalized urticaria, laryngeal stridor, and shock",
+        "Vasovagal reaction always causes high fever >40.5°C and Koplik spots",
+        "Vasovagal reaction is treated with lifelong monthly benzathine penicillin",
+        "Vasovagal reaction causes periorbital edema and Pastia lines"
       ],
-      "a": 4,
+      "a": 0,
       "r": [
-        "Incorrect: this applies to Vaccinations (Cold chain), not Anaphylaxis.",
-        "Incorrect: this applies to Vaccinations (After immunosuppressive therapy), not Anaphylaxis.",
-        "Incorrect: this applies to Vaccinations (Measles then BCG), not Anaphylaxis.",
-        "Incorrect: this applies to Vaccinations (Key benchmark for After measles), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (Hypersensitivity type of PSGN)."
+        "Correct: vasovagal syncope (often after pain or injection) causes pallor, nausea, syncope, and BRADYCARDIA with normal blood pressure and no rash or respiratory distress.",
+        "Incorrect: urticaria, stridor, and shock point to anaphylaxis.",
+        "Incorrect: not a feature of vasovagal syncope.",
+        "Incorrect: not a streptococcal condition.",
+        "Incorrect: not vasovagal syncope."
       ],
-      "g": "Anaphylaxis: Hypersensitivity type of PSGN",
-      "one": "Anaphylaxis — Hypersensitivity type of PSGN: Type III (immune complex).",
+      "g": "Vasovagal reaction vs anaphylaxis",
+      "one": "Vasovagal reaction: pallor, nausea, syncope, bradycardia, normal BP, no rash/wheezing.",
       "src": "mat"
     },
     {
       "id": "ana_m3",
       "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), anaphylaxis diagnosis rule?",
+      "v": "Which statement about Hereditary Angioedema is accurate according to the lecture?",
       "o": [
-        "+2–8 °C (Cold chain: never freeze toxoids)",
-        "Clinical: ≥2 organ systems",
-        "≥3 mo (After IG / immunosuppression)",
-        "5 months",
-        "PKU, biotinidase, CF, CAH (+ TSH, SMA)"
+        "It presents with painful non-pruritic angioedema without urticaria (lasting 1–4 days, often with family history/AD) and cannot be treated with adrenaline or antihistamines",
+        "It always presents with generalized itchy hives and resolves within 5 seconds of oral antihistamine",
+        "It is caused by Group A beta-hemolytic streptococcal pharyngitis",
+        "It is diagnosed by 3-Hz spike-wave EEG",
+        "It is a contraindication to all vaccines in childhood"
       ],
-      "a": 1,
+      "a": 0,
       "r": [
-        "Incorrect: this applies to Vaccinations (Key benchmark for Cold chain), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (Anaphylaxis diagnosis rule).",
-        "Incorrect: this applies to Vaccinations (Key benchmark for After IG / immunosuppression), not Anaphylaxis.",
-        "Incorrect: this applies to Healthy kids check (Weight doubles when), not Anaphylaxis.",
-        "Incorrect: this applies to Healthy kids check (Guthrie screens), not Anaphylaxis."
+        "Correct: hereditary angioedema causes angioedema without urticaria or pruritus (painful swelling of face, larynx, GI tract, extremities lasting 1–4 days; AD/family history) and is not treated with adrenaline or antihistamines.",
+        "Incorrect: hereditary angioedema occurs without urticaria or pruritus and does not respond to antihistamines/adrenaline.",
+        "Incorrect: not caused by GABHS.",
+        "Incorrect: EEG is an epilepsy test.",
+        "Incorrect: not a general childhood vaccine contraindication."
       ],
-      "g": "Anaphylaxis: Anaphylaxis diagnosis rule",
-      "one": "Anaphylaxis — Anaphylaxis diagnosis rule: Clinical: ≥2 organ systems.",
+      "g": "Hereditary angioedema features & non-response to adrenaline/antihistamines",
+      "one": "Hereditary angioedema: angioedema without urticaria/pruritus (1–4 d); does NOT respond to adrenaline or antihistamines.",
       "src": "mat"
     },
     {
       "id": "ana_m4",
       "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), first-line drug?",
+      "v": "What IV 0.9% NaCl (saline) volume is specified for a child with anaphylaxis when BP is <50 mmHg, and what time windows define biphasic and protracted reactions?",
       "o": [
-        "~75 cm",
-        "OAE; repeat at 2 mo, then ABR",
-        "48–72 h, after feeding starts",
-        "IM epinephrine 0.01 mg/kg (max 0.5 mg)",
-        "75 (cm at 1 y: birth ~50 cm)"
+        "IV 0.9% NaCl 30 mL/kg if BP <50 mmHg; biphasic recurrence in 4–12 hours and protracted symptoms up to 32 hours",
+        "IV 0.9% NaCl 200 mL/kg; biphasic in 10 years and protracted up to 20 years",
+        "IV 0.9% NaCl 1 mL/kg; biphasic only after 90 days",
+        "No IV fluids are used in anaphylactic hypotension",
+        "Biphasic reactions never occur after anaphylaxis"
       ],
-      "a": 3,
+      "a": 0,
       "r": [
-        "Incorrect: this applies to Healthy kids check (Height at 1 y), not Anaphylaxis.",
-        "Incorrect: this applies to Healthy kids check (Hearing screen), not Anaphylaxis.",
-        "Incorrect: this applies to Healthy kids check (Newborn blood sample timing), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (First-line drug).",
-        "Incorrect: this applies to Healthy kids check (Key benchmark for cm at 1 y), not Anaphylaxis."
+        "Correct: the slides note IV 0.9% NaCl 30 mL/kg if BP <50 mmHg in children, with biphasic recurrence in 4–12 hours and protracted symptoms lasting up to 32 hours.",
+        "Incorrect: inaccurate fluid volume and time windows.",
+        "Incorrect: inaccurate fluid volume and timing.",
+        "Incorrect: IV normal saline and vasopressors are used for hypotension/CV collapse.",
+        "Incorrect: biphasic recurrence can occur in 4–12 hours."
       ],
-      "g": "Anaphylaxis: First-line drug",
-      "one": "Anaphylaxis — First-line drug: IM epinephrine 0.01 mg/kg (max 0.5 mg).",
+      "g": "Anaphylaxis fluid bolus & biphasic/protracted windows",
+      "one": "Anaphylaxis: IV 0.9% NaCl 30 mL/kg if BP <50 mmHg; biphasic 4–12 h, protracted up to 32 h.",
       "src": "mat"
     },
     {
       "id": "ana_m5",
       "l": "ana",
-      "v": "Which hypersensitivity is anaphylaxis?",
+      "v": "Which medication classes are associated with worse outcomes / fatal reactions and should be avoided in patients at risk of anaphylaxis?",
       "o": [
-        "Type I, IgE",
-        "20–30 (g/day: weight gain, 0–6 mo)",
-        "33–35 (Head circ.: cm at birth)",
-        "6 months",
-        "One at a time, gradually"
+        "β-blockers and ACE inhibitors",
+        "Oral vitamin D and calcium",
+        "Inhaled oxygen and normal saline",
+        "Folic acid and riboflavin",
+        "Topical emollients alone"
       ],
       "a": 0,
       "r": [
-        "Correct: directly matches Anaphylaxis (Which hypersensitivity is anaphylaxis).",
-        "Incorrect: this applies to Healthy kids check (Key benchmark for g/day), not Anaphylaxis.",
-        "Incorrect: this applies to Healthy kids check (Key benchmark for Head circ.), not Anaphylaxis.",
-        "Incorrect: this applies to Nutrition (Exclusive BF duration), not Anaphylaxis.",
-        "Incorrect: this applies to Nutrition (One new food how often), not Anaphylaxis."
+        "Correct: the slides highlight that β-blockers and ACE inhibitors worsen prognosis / are linked to fatal reactions and should be avoided.",
+        "Incorrect: not the high-risk drugs noted for worsening anaphylaxis.",
+        "Incorrect: oxygen and IV normal saline are supportive treatments.",
+        "Incorrect: vitamins/cofactors.",
+        "Incorrect: skin barrier care."
       ],
-      "g": "Anaphylaxis: Which hypersensitivity is anaphylaxis",
-      "one": "Anaphylaxis — Which hypersensitivity is anaphylaxis: Type I, IgE.",
+      "g": "Drugs worsening anaphylaxis prognosis (β-blockers & ACEi)",
+      "one": "Avoid β-blockers and ACE inhibitors in anaphylaxis-prone patients—linked to worse outcomes/fatal reactions.",
       "src": "mat"
     },
     {
       "id": "ana_m6",
       "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), type III examples?",
+      "v": "What is the role of corticosteroids in treating acute anaphylaxis according to the slides?",
       "o": [
-        "None before 1 year",
-        "Absolute contraindication",
-        "Serum sickness, SLE, PSGN, HSP",
-        "End of 6th month",
-        "<1 y (No honey: botulism)"
+        "They are not helpful alone in immediate acute rescue, but are given to prevent protracted or recurring/biphasic symptoms",
+        "They act within 2 seconds and replace intramuscular adrenaline",
+        "They are used solely to treat hereditary angioedema",
+        "They are contraindicated at all times in anaphylaxis",
+        "They are given only as a single oral dose 3 weeks later"
       ],
-      "a": 2,
+      "a": 0,
       "r": [
-        "Incorrect: this applies to Nutrition (Honey rule), not Anaphylaxis.",
-        "Incorrect: this applies to Nutrition (Galactosemia and BF), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (Type III examples).",
-        "Incorrect: this applies to Nutrition (When start solids), not Anaphylaxis.",
-        "Incorrect: this applies to Nutrition (Key benchmark for No honey), not Anaphylaxis."
+        "Correct: corticosteroids are not helpful in immediate acute management alone, but are given following primary treatment to help prevent protracted or recurring symptoms.",
+        "Incorrect: adrenaline is the immediate acute lifesaving medication.",
+        "Incorrect: hereditary angioedema does not respond to standard anaphylaxis drugs.",
+        "Incorrect: corticosteroids are used to help prevent protracted/biphasic symptoms.",
+        "Incorrect: given in the acute/post-initial phase to prevent recurrence/protracted course."
       ],
-      "g": "Anaphylaxis: Type III examples",
-      "one": "Anaphylaxis — Type III examples: Serum sickness, SLE, PSGN, HSP.",
-      "src": "mat"
-    },
-    {
-      "id": "ana_m7",
-      "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), gold standard for food allergy?",
-      "o": [
-        "6 mo (Exclusive BF: then weaning)",
-        "6–9 (Feeds/day: week 1)",
-        "Viral, fungal, mycobacterial; fatal live-vaccine reactions",
-        "LAD-1 (CD18)",
-        "Food challenge"
-      ],
-      "a": 4,
-      "r": [
-        "Incorrect: this applies to Nutrition (Key benchmark for Exclusive BF), not Anaphylaxis.",
-        "Incorrect: this applies to Nutrition (Key benchmark for Feeds/day), not Anaphylaxis.",
-        "Incorrect: this applies to Immunodeficiency (T-cell infections), not Anaphylaxis.",
-        "Incorrect: this applies to Immunodeficiency (Late cord separation), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (Gold standard for food allergy)."
-      ],
-      "g": "Anaphylaxis: Gold standard for food allergy",
-      "one": "Anaphylaxis — Gold standard for food allergy: Food challenge.",
-      "src": "mat"
-    },
-    {
-      "id": "ana_m8",
-      "l": "ana",
-      "v": "In Allergy, anaphylaxis and hypersensitivity (Anaphylaxis), type IV examples?",
-      "o": [
-        "IVIG",
-        "Contact dermatitis, PPD, graft rejection",
-        "Maternal IgG wanes",
-        "≥2 (Serious sinus infections: per year)",
-        "No live (SCID / immunodeficiency: vaccines)"
-      ],
-      "a": 1,
-      "r": [
-        "Incorrect: this applies to Immunodeficiency (XLA / CVID treatment), not Anaphylaxis.",
-        "Correct: directly matches Anaphylaxis (Type IV examples).",
-        "Incorrect: this applies to Immunodeficiency (Why do B-cell diseases start at 5–6 months), not Anaphylaxis.",
-        "Incorrect: this applies to Immunodeficiency (Key benchmark for Serious sinus infections), not Anaphylaxis.",
-        "Incorrect: this applies to Immunodeficiency (Key benchmark for SCID / immunodeficiency), not Anaphylaxis."
-      ],
-      "g": "Anaphylaxis: Type IV examples",
-      "one": "Anaphylaxis — Type IV examples: Contact dermatitis, PPD, graft rejection.",
+      "g": "Role of corticosteroids in anaphylaxis",
+      "one": "Corticosteroids in anaphylaxis: not for immediate acute rescue alone; help prevent protracted/recurring symptoms.",
       "src": "mat"
     }
   ],

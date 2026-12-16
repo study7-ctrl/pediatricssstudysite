@@ -1,0 +1,291 @@
+{
+  "lesson": {
+    "id": "ast",
+    "s": "resp",
+    "dr": "nerin",
+    "dn": 3,
+    "sn": "Asthma",
+    "c": "#00897b",
+    "n": "Asthma in Children & Wheezing Phenotypes (GINA / Pediatric Allergy)",
+    "see": [
+      [
+        "ana",
+        "Anaphylaxis"
+      ],
+      [
+        "rdc",
+        "RD in Children"
+      ]
+    ],
+    "kn": [
+      [
+        "<5 y / <3 y",
+        "Asthma & wheeze",
+        "60% <5 y; <3 y transient vs persistent"
+      ],
+      [
+        "≥12% FEV1",
+        "Bronchodilator test",
+        "obstruction: FEV1/FVC or FEV1 <80%"
+      ],
+      [
+        "1–2 mg/kg/d",
+        "Attack steroids",
+        "IV/PO ×3–5 days in acute attack"
+      ],
+      [
+        "100–400 mcg",
+        "Step 2 ICS budesonide",
+        "mild persistent (fluticasone 100–500 mcg)"
+      ],
+      [
+        "400–800 mcg",
+        "Step 3 ICS budesonide",
+        "+ LABA or LTRA (mod. persistent)"
+      ],
+      [
+        ">800 mcg",
+        "Step 4 high ICS",
+        "budesonide (>500 mcg flu.) + LABA ± OCS"
+      ]
+    ],
+    "o": "Recognize asthma pathophysiology (inflammation, BHR, airway remodeling), wheezing phenotypes in children <3 years, spirometry reversibility/obstruction criteria, severity steps, and controller vs. reliever therapy.",
+    "a": "Analogy: asthmatic airways have two intertwined problems—a twitchy, inflamed lining that swells and makes mucus (chronic inflammation + BHR) and muscle around the tubes that squeezes shut during triggers (bronchospasm)—so relievers (SABAs) quickly relax the squeeze while controllers (ICS) calm the underlying inflammation.",
+    "one": [
+      "*Asthma features chronic airway inflammation, airway obstruction, bronchial hyperreactivity (BHR), and airway remodeling (basement-membrane collagen/fibrosis → irreversible LFT changes if unchecked); childhood M>F (~2:1), adolescence M=F, adult F>M; parental atopy risk = 25–40% (1 parent) and 50–75% (both parents)",
+      "*Wheezing in <3 years: Transient wheezer (wheeze <3 y, resolved by 6 y; maternal smoking, no maternal asthma, low infant/6-y LFTs, IgE normal, prick −) vs Persistent wheezer (wheeze <3 y and still at 6 y; maternal asthma, ↑IgE, prick +, 6-y low LFTs) vs Late-onset wheezer (wheeze starts after 3 y); rule out CF (sweat test), GERD, immunodeficiency, BPD, congenital anomalies if atypical/from birth/FTT",
+      "*Diagnosis: in <5 years, typical history (>3 wheezing episodes), attack findings (wheezing, prolonged expiration, tachypnea, retractions, silent chest), and response to β₂-agonist / inhaled steroids; in >5 years, add spirometry (obstruction: FEV1/FVC <80%, FEV1 <80%, FVC <80%, PEF <80%, or FEF25–75 <70%; reversibility: ≥12% FEV1 increase pre- to post-bronchodilator) or bronchial provocation (exercise, methacholine, histamine)",
+      "*Severity steps before treatment: Step 1 Intermittent (symptoms <1/wk, nocturnal ≤2/mo, PEF/FEV1 ≥80%, variability <20%); Step 2 Mild persistent (>1/wk day, >2/mo night, PEF/FEV1 ≥80%, variability 20–30%); Step 3 Moderate persistent (daily symptoms, >1/wk night, daily β₂-agonist, FEV1/PEF 60–80%, variability >30%); Step 4 Severe persistent (continuous/daily symptoms, frequent attacks/night symptoms, limited activity, FEV1/PEF ≤60%, variability >30%)",
+      "*Controllers vs Relievers: Controllers (daily) = Inhaled Corticosteroids (ICS—most effective anti-inflammatory), leukotriene modifiers (montelukast, zafirlukast), LABAs (formoterol, salmeterol—always add-on to ICS, never monotherapy), theophylline; Relievers (as-needed) = SABAs (salbutamol, terbutaline—used across all steps, not >3–7 days without controller/review), add-on inhaled ipratropium bromide in attacks, and systemic corticosteroids (1–2 mg/kg/day IV/PO ×3–5 days for attacks)",
+      "*Stepwise therapy & environmental control: Step 1 = SABA as needed; Step 2 = low-dose ICS (e.g., budesonide 100–400 mcg or fluticasone 100–500 mcg) or LTRA; Step 3 = medium-dose ICS (budesonide 400–800 mcg or fluticasone 250–500 mcg) + LABA or LTRA; Step 4 = high-dose ICS (>800 mcg budesonide or >500 mcg fluticasone) + LABA ± oral steroid; environmental control = avoid smoke, indoor/outdoor allergens (mites, dander, cockroach, molds, pollen), pollution, and aspirin/NSAIDs/β-blockers"
+    ],
+    "tr": [
+      "Tempting wrong answer: using a Long-Acting β₂-Agonist (LABA such as formoterol or salmeterol) alone without an Inhaled Corticosteroid (ICS), or ignoring a 'silent chest' during an asthma attack. LABAs are add-on controllers with ICS, and a silent chest/cyanosis signals severe airflow obstruction/impending respiratory failure!",
+      "Look-alike: Transient infant wheezers (<3 y) often link to maternal smoking and resolve by age 6 (IgE normal, prick −), whereas Persistent wheezers continue past age 6 and are associated with maternal atopy, elevated IgE, and positive allergy testing."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What spirometry changes indicate airway obstruction and bronchodilator reversibility in children >5 years?",
+        "Obstruction: FEV1/FVC <80%, FEV1 <80%, FVC <80%, PEF <80%, or FEF25–75 <70%; Reversibility: ≥12% increase in FEV1 pre- to post-bronchodilator"
+      ],
+      [
+        "How do Transient vs. Persistent wheezers in <3-year-olds differ, and what is the systemic steroid dose in an acute asthma attack?",
+        "Transient wheezers wheeze <3 y and stop by 6 y (linked to maternal smoking, normal IgE, negative prick); Persistent wheezers continue at 6 y (maternal asthma, ↑IgE, positive prick). Acute attack systemic steroid = 1–2 mg/kg/day IV or PO for 3–5 days"
+      ]
+    ],
+    "at": [
+      [
+        "Allergic Sensitization & Th2 Airway Inflammation",
+        "Allergen sensitization drives Th2 cytokines (IL-4, IL-13, IL-5) and IgE/mast-cell mediators → early bronchospasm/edema and late chronic airway inflammation & remodeling.",
+        "",
+        "6-year-old boy with recurrent nocturnal/exercise cough and wheezing whose spirometry shows FEV1/FVC <80% and ≥12% FEV1 rise after bronchodilator. Name the condition & 1st-line daily controller.",
+        "asthma spirometry reversibility airway inflammation"
+      ],
+      [
+        "Wheezing Infant Phenotypes (<3 Years)",
+        "Compares normal, transient early wheezer (resolves by 6 y; maternal smoking), persistent wheezer (persists at 6 y; maternal asthma/atopy), and late-onset wheezer.",
+        "",
+        "Compare a transient early wheezer (<3 y) with a persistent wheezer in terms of maternal risk factors, IgE/prick testing, and status at age 6.",
+        "wheezy infant transient persistent wheezer"
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric Asthma Diagnosis & Stepwise Control",
+        [
+          "Evaluate wheeze/cough/dyspnea pattern, triggers, atopy history & differential mimics (CF, GERD, immunodeficiency, BPD, anomalies)",
+          "Confirm with clinical attack/treatment response (<5 y) plus spirometry obstruction & ≥12% FEV1 reversibility (>5 y)",
+          "Classify severity (Steps 1–4) and match daily controller (ICS ± LABA/LTRA) with as-needed SABA reliever (systemic steroids 1–2 mg/kg/d ×3–5 d for attacks)",
+          "Enforce environmental trigger avoidance (smoke, allergens, pollution) and regular follow-up"
+        ],
+        2,
+        "Aim to control symptoms and prevent airway remodeling/attacks using the minimum effective controller therapy."
+      ]
+    ],
+    "cd": [
+      [
+        "Key pathophysiologic features of asthma?",
+        "Airway obstruction, chronic airway inflammation, bronchial hyperreactivity (BHR), and airway remodeling"
+      ],
+      [
+        "Spirometry reversibility threshold and obstruction cutoffs?",
+        "≥12% FEV1 change pre- to post-bronchodilator; obstruction if FEV1/FVC <80%, FEV1 <80%, FVC <80%, PEF <80%, or FEF25–75 <70%"
+      ],
+      [
+        "Parental atopy risk of asthma/atopy in offspring?",
+        "25–40% if one parent has atopic disease; 50–75% if both parents have atopic disease"
+      ],
+      [
+        "Systemic corticosteroid dose and duration for acute asthma attack?",
+        "1–2 mg/kg/day IV or PO for 3–5 days"
+      ],
+      [
+        "Step 2 and Step 3 first-line controller regimens?",
+        "Step 2: low-dose ICS (e.g., budesonide 100–400 mcg or fluticasone 100–500 mcg) or LTRA; Step 3: medium-dose ICS + LABA or LTRA"
+      ],
+      [
+        "Atypical features prompting work-up for other causes of wheezing?",
+        "Symptoms since birth, failure to thrive, vomiting, localized chest findings, or cardiac findings"
+      ],
+      [
+        "Sex ratio of asthma in childhood vs. adulthood?",
+        "Male > female (~2:1) in childhood; female > male in adults"
+      ],
+      [
+        "Key environmental triggers listed on slides?",
+        "Tobacco smoke, indoor/outdoor allergens (mites, dander, cockroach, molds, pollen), pollution, and aspirin/NSAIDs/β-blockers"
+      ]
+    ],
+    "rp": [
+      "Prof. Nerin's slides stress: wheeze <3 y (transient vs persistent), spirometry obstruction & ≥12% FEV1 reversibility, Steps 1–4 severity & ICS/LABA/LTRA/SABA steps, attack systemic steroids 1–2 mg/kg/d ×3–5 d, and environmental control.",
+      "≥12% FEV1 reversibility · <3 y wheeze · ICS + LABA · 1–2 mg/kg/d steroids ×3–5 d",
+      "🧠 Invented: Reversibility = ≥12% FEV1; Attack Steroids = 1–2 mg/kg/d ×3–5 d."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Asthma (Prof. Dr. Nerin N. Bahçeciler Önder, NEU Pediatric Allergy-Immunology)\n1. Pathophysiology, Phenotypes & Diagnosis\n• Chronic airway inflammation, airway obstruction, bronchial hyperreactivity (BHR), and airway remodeling (collagen/fibrosis → irreversible LFT changes); childhood M>F (~2:1), adult F>M; parental atopy risk = 25–40% (1 parent) and 50–75% (both parents).\n• Wheezing <3 y: Transient (wheeze <3 y, resolved by 6 y; maternal smoking, no maternal asthma, normal IgE, negative prick) vs Persistent (persists at 6 y; maternal asthma, ↑IgE, positive prick) vs Late-onset; check CF (sweat test), GERD, immunodeficiency, BPD, congenital anomalies if symptoms from birth, FTT, vomiting, or localized/cardiac signs.\n• Diagnosis: <5 y = typical history (>3 wheezing episodes), attack signs (wheezing, prolonged expiration, tachypnea, retractions, silent chest, cyanosis), response to β₂-agonist/ICS; >5 y = spirometry obstruction (FEV1/FVC <80%, FEV1 <80%, FVC <80%, PEF <80%, FEF25–75 <70%) and reversibility (≥12% FEV1 increase pre- to post-bronchodilator) or provocation tests.\n\n2. Severity Steps, Controllers, Relievers & Environmental Control\n• Severity before treatment: Step 1 Intermittent (<1/wk symptoms, ≤2/mo night, PEF/FEV1 ≥80%, variability <20%); Step 2 Mild persistent (>1/wk day, >2/mo night, PEF/FEV1 ≥80%, variability 20–30%); Step 3 Moderate persistent (daily symptoms, >1/wk night, daily β₂-agonist, FEV1/PEF 60–80%, variability >30%); Step 4 Severe persistent (daily symptoms, frequent attacks/night symptoms, limited activity, FEV1/PEF ≤60%, variability >30%).\n• Controllers (daily): ICS (most effective anti-inflammatory), leukotriene modifiers (montelukast, zafirlukast), LABAs (formoterol, salmeterol—add-on to ICS), theophylline.\n• Relievers: SABAs (salbutamol, terbutaline—all steps as needed), add-on inhaled ipratropium in attacks, systemic corticosteroids (1–2 mg/kg/day IV/PO ×3–5 days for attacks).\n• Environmental control: avoid cigarette smoke, allergens (mites, dander, cockroach, molds, pollen), pollution, and aspirin/NSAIDs/β-blockers."
+  },
+  "questions": [
+    {
+      "id": "ast_m1",
+      "l": "ast",
+      "v": "In a child over 5 years old with asthma, what increase in FEV1 pre- to post-bronchodilator demonstrates bronchodilator reversibility?",
+      "o": [
+        "≥12% increase in FEV1",
+        "≥1% increase in FEV1",
+        "Decrease in FEV1 to <20% with zero response",
+        "Reversibility is measured only by serum calcium",
+        "Spirometry cannot show reversibility in children"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: significant reversibility on spirometry is defined in the slides as a ≥12% change in FEV1 pre- to post-bronchodilator.",
+        "Incorrect: ≥12% FEV1 increase is the reversibility threshold noted.",
+        "Incorrect: a drop in FEV1 indicates airflow obstruction/worsening rather than bronchodilator reversibility.",
+        "Incorrect: reversibility is assessed via lung function testing (spirometry).",
+        "Incorrect: spirometry is used in children >5 years to assess obstruction and bronchodilator reversibility."
+      ],
+      "g": "Spirometry bronchodilator reversibility threshold",
+      "one": "Asthma spirometry: reversibility = ≥12% FEV1 increase pre- to post-bronchodilator.",
+      "src": "mat"
+    },
+    {
+      "id": "ast_m2",
+      "l": "ast",
+      "v": "What is the recommended systemic corticosteroid dose and duration for treating an acute asthma attack in children?",
+      "o": [
+        "1–2 mg/kg/day IV or PO for 3–5 days",
+        "50 g/kg IV once for 10 weeks",
+        "0.001 mg/kg PO once a year",
+        "Systemic steroids are never used in acute asthma attacks",
+        "High-dose insulin infusion for 7 days"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: acute asthma attacks are treated with systemic corticosteroids at 1–2 mg/kg/day IV or PO for 3–5 days alongside reliever bronchodilators/oxygen as needed.",
+        "Incorrect: inaccurate dose and duration.",
+        "Incorrect: inaccurate dose and schedule.",
+        "Incorrect: systemic steroids are standard for acute asthma attacks.",
+        "Incorrect: not an asthma treatment."
+      ],
+      "g": "Acute asthma attack systemic steroid regimen",
+      "one": "Acute asthma attack: systemic corticosteroids 1–2 mg/kg/day IV or PO for 3–5 days.",
+      "src": "mat"
+    },
+    {
+      "id": "ast_m3",
+      "l": "ast",
+      "v": "How do Transient early wheezers (<3 years) typically differ from Persistent wheezers at age 6?",
+      "o": [
+        "Transient wheezers stop wheezing by age 6 (linked to maternal smoking, normal IgE, negative prick test); Persistent wheezers continue at age 6 (linked to maternal asthma, ↑IgE, positive prick test)",
+        "Transient wheezers develop lifelong severe emphysema at age 2; Persistent wheezers never have atopy",
+        "Both groups have identical maternal smoking and zero family history of asthma",
+        "Transient wheezing starts only after age 15",
+        "Persistent wheezing never responds to any controller therapy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: transient early wheezers (<3 y) resolve by age 6 (associated with maternal smoking, no maternal asthma, normal IgE, negative prick), whereas persistent wheezers continue at age 6 (associated with maternal asthma, elevated IgE, and positive prick test).",
+        "Incorrect: reversed clinical profiles.",
+        "Incorrect: maternal smoking vs maternal asthma/atopy show distinct associations.",
+        "Incorrect: wheezing infant phenotypes (<3 y) occur in early childhood.",
+        "Incorrect: inhaled corticosteroids are effective controllers for persistent asthma."
+      ],
+      "g": "Transient vs persistent infant wheezing phenotypes",
+      "one": "Wheeze <3 y: Transient resolves by 6 y (maternal smoking, IgE normal); Persistent lasts to 6 y (maternal asthma, ↑IgE/prick+).",
+      "src": "mat"
+    },
+    {
+      "id": "ast_m4",
+      "l": "ast",
+      "v": "Which clinical signs and lung-function range characterize Moderate Persistent asthma before treatment?",
+      "o": [
+        "Daily symptoms, nocturnal symptoms >1/week, daily β₂-agonist need, FEV1/PEF 60–80%, and PEF/FEV1 variability >30%",
+        "Symptoms <1/week, nocturnal symptoms ≤2/month, PEF/FEV1 ≥80%, variability <20%",
+        "Continuous symptoms with FEV1/PEF ≤10% and zero variability",
+        "Asymptomatic with PEF/FEV1 150%",
+        "Only occurs after age 40"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Step 3 (Moderate persistent) asthma features daily symptoms, nocturnal symptoms >1/week, daily β₂-agonist need, FEV1/PEF 60–80%, and PEF/FEV1 variability >30%.",
+        "Incorrect: describes Step 1 (Intermittent) asthma.",
+        "Incorrect: inaccurate lung-function range.",
+        "Incorrect: inaccurate lung-function value.",
+        "Incorrect: occurs in children and adults."
+      ],
+      "g": "Moderate persistent asthma severity criteria",
+      "one": "Moderate persistent (Step 3): daily symptoms, >1/wk night symptoms, daily β₂-agonist, FEV1/PEF 60–80%, variability >30%.",
+      "src": "mat"
+    },
+    {
+      "id": "ast_m5",
+      "l": "ast",
+      "v": "Which medication class is the most effective daily anti-inflammatory controller in asthma?",
+      "o": [
+        "Inhaled corticosteroids (ICS)",
+        "Oral penicillin",
+        "Intravenous calcium gluconate",
+        "Oral sodium benzoate",
+        "Subcutaneous insulin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: inhaled corticosteroids (ICS) are the most effective daily anti-inflammatory controller therapy for persistent asthma.",
+        "Incorrect: antibiotic for bacterial infection.",
+        "Incorrect: mineral therapy for hypocalcemia.",
+        "Incorrect: ammonia scavenger in urea cycle/metabolic disorders.",
+        "Incorrect: glucose/anabolic hormone therapy."
+      ],
+      "g": "Inhaled corticosteroids as primary asthma controller",
+      "one": "Inhaled corticosteroids (ICS): most effective daily anti-inflammatory controller in asthma.",
+      "src": "mat"
+    },
+    {
+      "id": "ast_m6",
+      "l": "ast",
+      "v": "Which atypical findings in a wheezing child should prompt evaluation for alternative diagnoses (such as CF, GERD, immunodeficiency, BPD, or congenital anomalies)?",
+      "o": [
+        "Symptoms present since birth, failure to thrive, vomiting, localized chest findings, or cardiac findings",
+        "Seasonal pollen trigger alone with normal growth and normal exam between attacks",
+        "Mild exercise-induced cough with normal growth and normal exam",
+        "Single brief wheeze after age 10 with no FTT or cardiac signs",
+        "Complete absence of any respiratory or GI symptoms"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: symptoms since birth, failure to thrive, vomiting, localized chest findings, or cardiac findings warrant investigation for differential diagnoses such as cystic fibrosis, GERD, immunodeficiency, BPD, or congenital anomalies.",
+        "Incorrect: classic allergic asthma history.",
+        "Incorrect: common asthma trigger pattern.",
+        "Incorrect: does not show red flags of FTT/congenital/cardiac disease.",
+        "Incorrect: no differential red flags present."
+      ],
+      "g": "Red flags for alternative causes of wheezing",
+      "one": "Wheezing red flags (work up CF, GERD, immune def., BPD, anomalies): onset since birth, FTT, vomiting, localized/cardiac signs.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
