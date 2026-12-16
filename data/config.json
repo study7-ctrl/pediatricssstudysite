@@ -9,19 +9,21 @@
     "neo": "Neonatology",
     "emg": "Emergency",
     "card": "Cardiology",
-    "rheum": "Rheumatology"
+    "rheum": "Rheumatology",
+    "inf": "Infectious Diseases"
   },
   "doctors": {
-    "ipek": "Dr. İpek Özunan",
-    "ceyhun": "Prof. Ceyhun Dalkan",
-    "arzu": "Prof. Arzu Babayiğit",
-    "nese": "Dr. Neşe Akcan Özlük",
-    "zeynep": "Doç. Zeynep Cerit",
-    "selman": "Prof. Selman Vefa Yıldırım",
-    "mustafa": "Dr. Mustafa",
-    "isil": "Dr. Işıl İnan Erdoğan",
     "nerin": "Prof. Nerin Bahçeciler",
+    "ceyhun": "Prof. Ceyhun Dalkan",
+    "nese": "Dr. Neşe Akcan Özlük",
+    "mustafa": "Dr. Mustafa",
     "neuro": "Pediatric Neurology",
+    "arzu": "Prof. Arzu Babayiğit",
+    "ipek": "Dr. İpek Özunan",
+    "zeynep": "Doç. Zeynep Cerit",
+    "isil": "Dr. Işıl İnan Erdoğan",
+    "selman": "Prof. Selman Vefa Yıldırım",
+    "ilke": "Doç. İlke Beyitler",
     "bank": "Question Bank / Supplemental"
   },
   "notebooks": {

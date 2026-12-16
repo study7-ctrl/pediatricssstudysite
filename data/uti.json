@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "uti",
+    "s": "neph",
+    "dr": "ilke",
+    "dn": 1,
+    "sn": "Urinary Tract Infections",
+    "c": "#0277bd",
+    "n": "Urinary Tract Infections & Vesicoureteral Reflux in Children",
+    "see": [
+      [
+        "ckd",
+        "Chronic Kidney Disease"
+      ],
+      [
+        "htn",
+        "Pediatric Hypertension"
+      ]
+    ],
+    "kn": [
+      [
+        "1–3% / 1%",
+        "UTI prevalence",
+        "girls (1–3%) vs boys (1%); <1 y M:F 2.8–5.4:1, >1–2 y 1:10"
+      ],
+      [
+        "90% w/ VUR III–V",
+        "Febrile UTI + VUR",
+        "acute pyelonephritis on scan; 3× renal injury risk"
+      ],
+      [
+        "3–5 d / 10–14 d",
+        "Treatment duration",
+        "3–5 d cystitis · 10–14 d acute pyelonephritis"
+      ],
+      [
+        "25–30% dose",
+        "Daily prophylaxis",
+        "once daily TMP-SMX, TMP, nitrofurantoin, cephalexin"
+      ],
+      [
+        "50% / 50%",
+        "DMSA scan & scar",
+        "~50% febrile UTI DMSA+; ~50% of those scar"
+      ],
+      [
+        "25% / 50% / 35%",
+        "Reflux associations",
+        "neuropathic bladder 25%, PUV 50%, siblings ~35%"
+      ]
+    ],
+    "o": "Differentiate pyelonephritis, cystitis, and asymptomatic bacteriuria, interpret urine/blood/imaging work-up (bagged vs catheterized urine, DMSA, renal/bladder ultrasound, VCUG), and apply treatment and VUR/bladder-bowel management.",
+    "a": "Analogy: think of the urinary tract like a plumbing system with a one-way check valve—most UTIs start when colonic bacteria climb upward from the perineum or under the prepuce into the bladder (cystitis), but if a short ureteral tunnel lets urine wash backward (vesicoureteral reflux) into compound papillae, infection can reach the kidney (pyelonephritis) and leave scars.",
+    "one": [
+      "*Epidemiology & pathogens: occurs in 1–3% of girls (first UTI usually by age 5 y, peaks in infancy & toilet training) and 1% of boys (mainly 1st year, much higher in uncircumcised boys); M:F ratio is 2.8–5.4:1 in 1st year and 1:10 beyond 1–2 years; mainly colonic bacteria (E. coli, Klebsiella, Proteus, Enterobacter, Pseudomonas, Serratia) plus Gram-positives (Enterococcus, Staph. saprophyticus/epidermidis) and viruses (adenovirus types 11 & 21 in hemorrhagic cystitis, BK virus)",
+      "*Forms & clinical features: (1) Pyelonephritis — most common serious bacterial infection in infants <24 mo with fever without obvious focus; fever, flank/back/abdominal pain, malaise, vomiting/diarrhea; neonates may show poor feeding, irritability, jaundice, weight loss; can cause pyelonephritic scarring; (2) Cystitis — bladder involvement with dysuria, urgency, frequency, suprapubic pain, incontinence, malodorous urine; NO fever and NO renal injury; adenovirus cystitis is more common in boys and self-limiting (~4 days hematuria); (3) Asymptomatic bacteriuria — positive culture without symptoms, <1% in preschool/school girls, benign (except in pregnant women), does NOT cause renal injury",
+      "*Pathogenesis & risk factors: predominantly ascending (fecal flora → perineum/prepuce → urethra → bladder → kidney; rare hematogenous spread in endocarditis or some neonates); intrarenal reflux occurs in compound papillae (upper/lower poles); 90% of children with febrile UTI and Grade III–V VUR show acute pyelonephritis; key risk factors = female sex, uncircumcised male, VUR, voiding dysfunction/infrequent voiding/school toilet holding, constipation/fecal impaction, obstructive uropathy, instrumentation, P-fimbriated bacteria, labial adhesion, neuropathic bladder",
+      "*Specimen collection & urinalysis/culture: toilet-trained = cleaned midstream urine; uncircumcised boys = retract prepuce (non-retractable makes voided sample unreliable); non-toilet-trained = catheterized urine (or suprapubic aspirate if immediate therapy planned); bag sample useful only if negative or single pathogen, or in symptomatic + positive UA + single organism >100,000 colonies (otherwise confirm by catheterization); UTI criteria = >100,000 colonies of single pathogen, or ≥10,000 colonies if symptomatic; sterile pyuria = partially treated UTI, viral infection, renal TB, renal abscess, obstruction, STI, appendicitis/Crohn, interstitial nephritis; consider blood cultures in pyelonephritis/infants/obstruction before antibiotics",
+      "*Acute antibiotic therapy: Cystitis = 3–5 days (TMP-SMX or trimethoprim, nitrofurantoin 5–7 mg/kg/24 h in 3–4 doses, or amoxicillin 50 mg/kg/24 h); Acute febrile pyelonephritis = 10–14 days with broad-spectrum agents reaching renal tissue (IV ceftriaxone 50–75 mg/kg/24 h [max 2 g], cefotaxime 100 mg/kg/24 h, or ampicillin 100 mg/kg/24 h + gentamicin 3–5 mg/kg/24 h in 1–3 doses; oral cefixime effective outpatient option; avoid routine nitrofurantoin in febrile UTI due to poor renal tissue levels); admit if dehydrated, vomiting/unable to drink, ≤1 mo old, or possible urosepsis",
+      "*Imaging & VUR work-up: 1st febrile UTI / systemic infant illness with positive culture → renal & bladder ultrasound (hydronephrosis, ureteral dilation, duplication, bladder anatomy) + DMSA scan (~50% of febrile UTIs positive; ~50% of DMSA+ develop scarring, which can cause renin-mediated HTN & CKD); if DMSA shows acute pyelonephritis or scarring → VCUG (Grades I–V); in lower-tract cystitis imaging is usually unnecessary unless numerous UTIs (renal US, VCUG rarely helpful); VUR occurs in ~1% of children, 3× renal injury risk in febrile UTI, 25% of neuropathic bladder, 50% of posterior urethral valves, ~35% of siblings (~50% of newborn siblings)",
+      "*Long-term prevention & VUR repair: address voiding dysfunction & constipation (normal voiding and bowel habits); daily antibiotic prophylaxis (25–30% of therapeutic dose once daily: TMP-SMX, trimethoprim, nitrofurantoin, or cephalexin) until reflux resolves or risk is low; open surgery creates a 4:1 to 5:1 intramural tunnel length-to-diameter ratio (with tapering & psoas hitch for megaureter), or endoscopic subureteral bulking agent (e.g., dextranomer microspheres) creates an artificial flap-valve"
+    ],
+    "tr": [
+      "Tempting wrong answer: using nitrofurantoin for a child with acute febrile pyelonephritis or ordering a routine VCUG after simple lower-tract cystitis without upper-tract involvement. Nitrofurantoin does not achieve significant renal tissue levels for febrile pyelonephritis, and imaging is usually unnecessary for simple cystitis (focus on voiding and constipation).",
+      "Look-alike: Cystitis causes dysuria, frequency, urgency, or suprapubic pain WITHOUT fever or renal injury, whereas pyelonephritis involves the upper tract/renal parenchyma (fever, flank/back/abdominal pain, vomiting, or nonspecific signs in infants <24 mo) and risks renal scarring."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do Cystitis, Acute Pyelonephritis, and Asymptomatic Bacteriuria differ in fever, symptoms, and renal-scarring risk?",
+        "Cystitis: lower-tract symptoms (dysuria, urgency, frequency, suprapubic pain) with NO fever and NO renal injury. Pyelonephritis: upper-tract/parenchymal involvement (fever, flank/back/abdominal pain, vomiting, or nonspecific signs in infants <24 mo) with risk of pyelonephritic scarring. Asymptomatic bacteriuria: positive culture without symptoms, benign (except pregnancy), no renal injury"
+      ],
+      [
+        "Why is nitrofurantoin avoided routinely in febrile pyelonephritis, and what is the imaging sequence after a first febrile UTI?",
+        "Nitrofurantoin does not achieve significant renal tissue levels (use 10–14 d broad-spectrum therapy such as ceftriaxone, cefotaxime, ampicillin + gentamicin, or cefixime). After a 1st febrile UTI, perform renal/bladder ultrasound and DMSA scan, followed by VCUG if DMSA is positive for acute pyelonephritis or scarring"
+      ]
+    ],
+    "at": [
+      [
+        "DMSA Renal Scan Photopenic Scarring & Reflux Nephropathy",
+        "DMSA scan detects acute pyelonephritis and renal scarring as photopenic defects; reflux-related renal scarring can lead to renin-mediated hypertension and chronic kidney disease.",
+        "",
+        "3-year-old girl with prior febrile UTIs and bilateral Grade III VUR develops calyceal clubbing, photopenic defects on DMSA scan, and hypertension. Name the imaging modality & mechanism of hypertension.",
+        "DMSA renal scan scarring vesicoureteral reflux"
+      ],
+      [
+        "VCUG Grade IV Vesicoureteral Reflux & Endoscopic Bulking",
+        "VCUG grades VUR from Grade I (nondilated ureter) to Grade V (massive tortuous dilatation with loss of papillary impression); endoscopic therapy injects a bulking agent submucosally beneath the ureteral orifice.",
+        "",
+        "Voiding cystourethrogram showing contrast refluxing into a dilated right ureter and pelvicalyceal system. Name the grade & surgical/endoscopic repair principles.",
+        "VCUG vesicoureteral reflux grade IV"
+      ]
+    ],
+    "mc": [
+      [
+        "Pediatric UTI Evaluation, Imaging & Reflux Management",
+        [
+          "Obtain reliable urine specimen (midstream if toilet-trained; catheterization/SPA if not toilet-trained) + culture (confirm >100,000 single-organism colonies, or ≥10,000 if symptomatic)",
+          "Treat cystitis (3–5 d) vs acute pyelonephritis (10–14 d parenteral/oral broad-spectrum antibiotic; admit if ≤1 mo, vomiting/dehydrated, or urosepsis)",
+          "For 1st febrile UTI, obtain renal/bladder US and DMSA scan; perform VCUG if DMSA shows acute pyelonephritis or scarring",
+          "Manage bladder/bowel dysfunction (constipation & infrequent voiding) and consider low-dose daily prophylaxis (25–30% dose) or surgical/endoscopic VUR correction"
+        ],
+        1,
+        "Prompt recognition and treatment of febrile UTI plus correction of voiding dysfunction and constipation help protect against renal scarring and hypertension."
+      ]
+    ],
+    "cd": [
+      [
+        "Male-to-female UTI ratio in the 1st year of life vs. beyond 1–2 years?",
+        "1st year: M:F 2.8–5.4:1; Beyond 1–2 years: M:F 1:10 (female preponderance)"
+      ],
+      [
+        "Most common serious bacterial infection in infants <24 mo with fever without obvious focus?",
+        "Pyelonephritis (urinary tract infection)"
+      ],
+      [
+        "Treatment duration for acute cystitis vs. acute pyelonephritis?",
+        "Acute cystitis: 3–5 days; Acute pyelonephritis: 10–14 days"
+      ],
+      [
+        "Percentage of children with febrile UTI + Grade III–V VUR who show acute pyelonephritis?",
+        "90%"
+      ],
+      [
+        "DMSA scan positivity & scarring rate in febrile UTI?",
+        "~50% of febrile UTIs have a positive DMSA scan; ~50% of those with a positive scan develop renal scarring"
+      ],
+      [
+        "Daily antibiotic prophylaxis dose percentage and examples?",
+        "25–30% of normal therapeutic dose once daily (TMP-SMX, trimethoprim, nitrofurantoin, or cephalexin)"
+      ],
+      [
+        "VUR prevalence in neuropathic bladder, posterior urethral valves & siblings?",
+        "Neuropathic bladder: 25%; Posterior urethral valves: 50%; Siblings: ~35% (~50% of newborn siblings)"
+      ],
+      [
+        "Target intramural tunnel length-to-diameter ratio in open VUR surgery?",
+        "4:1 to 5:1 (with ureteral tapering and psoas hitch if megaureter is present)"
+      ]
+    ],
+    "rp": [
+      "UTI slides stress: 1st-year M:F 2.8–5.4:1 vs >1–2 y 1:10, cystitis (no fever/renal injury; 3–5 d) vs pyelonephritis (10–14 d; avoid nitrofurantoin routinely in febrile UTI), 1st febrile UTI work-up (US + DMSA → VCUG if DMSA+), VUR (25% neuropathic bladder, 50% PUV, ~35% siblings), and bladder/bowel habit correction.",
+      "M:F 2.8–5.4:1 vs 1:10 · 3–5 d vs 10–14 d · US + DMSA → VCUG · 25–30% prophylaxis",
+      "🧠 Invented: Cystitis = No Fever, No Renal Scar; Febrile UTI = US + DMSA → VCUG if Positive."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Urinary Tract Infections in Children\n1. Epidemiology, Forms, Pathogenesis & Diagnosis\n• Occurs in 1–3% of girls (first UTI usually by age 5 y, peaks in infancy & toilet training) and 1% of boys (mainly 1st year, higher in uncircumcised boys); M:F ratio 2.8–5.4:1 in 1st year and 1:10 beyond 1–2 years; mainly colonic bacteria (E. coli, Klebsiella, Proteus, Enterobacter, Pseudomonas, Serratia), Gram-positives, and viruses (adenovirus types 11 & 21 in hemorrhagic cystitis).\n• Forms: Pyelonephritis (#1 serious bacterial infection in febrile infants <24 mo without obvious focus; fever, flank/back/abdominal pain, vomiting/diarrhea, or nonspecific signs in neonates; risks pyelonephritic scarring), Cystitis (dysuria, urgency, frequency, suprapubic pain, incontinence; NO fever and NO renal injury), Asymptomatic bacteriuria (positive culture without symptoms, <1% in preschool/school girls, benign except in pregnancy).\n• Ascending spread from perineum/prepuce; intrarenal reflux in compound papillae; 90% of febrile UTIs with Grade III–V VUR have acute pyelonephritis; risk factors include female sex, uncircumcised male, VUR, voiding dysfunction, constipation, obstruction, instrumentation, labial adhesion, neuropathic bladder.\n• Obtain midstream (toilet-trained) or catheterized/SPA urine (non-toilet-trained; retract prepuce in uncircumcised boys); >100,000 single-organism colonies (or ≥10,000 if symptomatic); sterile pyuria has multiple causes; check blood cultures in pyelonephritis/infants/obstruction before antibiotics.\n\n2. Treatment, Imaging & Vesicoureteral Reflux (VUR)\n• Cystitis: 3–5 days (TMP-SMX, trimethoprim, nitrofurantoin 5–7 mg/kg/24 h in 3–4 doses, or amoxicillin 50 mg/kg/24 h). Acute pyelonephritis: 10–14 days (ceftriaxone 50–75 mg/kg/24 h [max 2 g], cefotaxime 100 mg/kg/24 h, or ampicillin 100 mg/kg/24 h + gentamicin 3–5 mg/kg/24 h; oral cefixime option; avoid routine nitrofurantoin in febrile UTI); admit if ≤1 mo, vomiting/dehydrated, or urosepsis.\n• 1st febrile UTI: renal/bladder ultrasound + DMSA scan (~50% positive; ~50% of positive scar → renin-mediated HTN & CKD); VCUG if DMSA shows pyelonephritis or scarring.\n• VUR (~1% of children; 3× renal injury risk in febrile UTI; 25% neuropathic bladder, 50% PUV, ~35% siblings): treat voiding dysfunction & constipation, daily antibiotic prophylaxis (25–30% therapeutic dose: TMP-SMX, trimethoprim, nitrofurantoin, or cephalexin), or open repair (4:1–5:1 tunnel ratio) / endoscopic subureteral bulking."
+  },
+  "questions": [
+    {
+      "id": "uti_m1",
+      "l": "uti",
+      "v": "How do acute cystitis and acute pyelonephritis typically differ in clinical features, treatment duration, and renal-scarring risk?",
+      "o": [
+        "Cystitis causes lower-tract symptoms (dysuria, urgency, frequency, suprapubic pain) without fever or renal injury (3–5 d therapy); pyelonephritis involves the upper tract/kidney (fever, flank/back/abdominal pain, vomiting, or nonspecific signs in infants <24 mo) with 10–14 d therapy and risk of renal scarring",
+        "Cystitis always causes high fever and permanent renal failure within 24 hours; pyelonephritis never causes fever",
+        "Both are treated with a single 5-minute dose of oral vitamin D and never involve bacteria",
+        "Pyelonephritis occurs only in adults over age 65",
+        "Cystitis is diagnosed only by bone marrow biopsy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: cystitis presents with lower urinary tract symptoms without fever or renal injury (treated 3–5 days), whereas pyelonephritis involves upper-tract/renal parenchymal infection (treated 10–14 days) and carries a risk of pyelonephritic scarring.",
+        "Incorrect: cystitis does not cause fever or renal injury, whereas pyelonephritis commonly causes fever and upper-tract symptoms/signs.",
+        "Incorrect: UTIs are primarily bacterial and treated with targeted antimicrobial courses.",
+        "Incorrect: pyelonephritis is the most common serious bacterial infection in febrile infants <24 months without an obvious focus.",
+        "Incorrect: UTI confirmation requires urine culture."
+      ],
+      "g": "Cystitis vs pyelonephritis presentation, duration & scarring",
+      "one": "Cystitis: lower-tract Sx, no fever/scarring (3–5 d Rx); Pyelonephritis: upper-tract/fever/scarring risk (10–14 d Rx).",
+      "src": "mat"
+    },
+    {
+      "id": "uti_m2",
+      "l": "uti",
+      "v": "Why should nitrofurantoin not be used routinely in a child with acute febrile pyelonephritis?",
+      "o": [
+        "It does not achieve significant renal tissue levels",
+        "It causes immediate permanent deafness in all children",
+        "It is a live attenuated viral vaccine",
+        "It dissolves all urinary tract stones in 1 hour",
+        "It is strictly limited to treating congenital heart defects"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: nitrofurantoin should not be used routinely in children with a febrile UTI/pyelonephritis because it does not achieve significant renal tissue levels (use agents with adequate renal tissue/systemic levels for 10–14 days).",
+        "Incorrect: not the reason nitrofurantoin is avoided in febrile pyelonephritis.",
+        "Incorrect: nitrofurantoin is an antibacterial agent.",
+        "Incorrect: not a stone-dissolving agent.",
+        "Incorrect: unrelated to congenital heart defects."
+      ],
+      "g": "Nitrofurantoin renal tissue level limitation",
+      "one": "Avoid routine nitrofurantoin in febrile pyelonephritis—it does not achieve significant renal tissue levels.",
+      "src": "mat"
+    },
+    {
+      "id": "uti_m3",
+      "l": "uti",
+      "v": "What is the recommended imaging sequence after a child's first episode of clinical pyelonephritis (febrile UTI) according to the slides?",
+      "o": [
+        "Renal and bladder ultrasound, followed by a DMSA renal scan; perform VCUG if the DMSA scan shows acute pyelonephritis or renal scarring",
+        "Immediate cardiac catheterization in every child before urinalysis",
+        "Skull X-ray and electroencephalogram only",
+        "No imaging is ever performed after a febrile UTI",
+        "Upper GI barium swallow only"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: after a first febrile UTI/clinical pyelonephritis, renal and bladder ultrasound and a DMSA scan are performed, and a VCUG is performed if DMSA shows acute pyelonephritis or scarring.",
+        "Incorrect: not the UTI imaging sequence.",
+        "Incorrect: neuroimaging is not the UTI evaluation.",
+        "Incorrect: imaging of the urinary tract and renal parenchyma is used after febrile UTI to evaluate anatomy, pyelonephritis/scarring, and reflux.",
+        "Incorrect: not a urinary-tract imaging study."
+      ],
+      "g": "Post-febrile UTI imaging sequence (US, DMSA, VCUG)",
+      "one": "1st febrile UTI: renal/bladder US + DMSA scan → VCUG if DMSA shows acute pyelonephritis or scarring.",
+      "src": "mat"
+    },
+    {
+      "id": "uti_m4",
+      "l": "uti",
+      "v": "Which urine collection method is appropriate in a non-toilet-trained child, and what colony count thresholds define a UTI on culture?",
+      "o": [
+        "Catheterized urine sample (or suprapubic aspirate if immediate therapy is planned); UTI confirmed with >100,000 colonies of a single pathogen, or ≥10,000 colonies if symptomatic",
+        "Unwashed tap-water sample; UTI confirmed only with >100,000,000 mixed skin organisms",
+        "Saliva swab; UTI confirmed by blood pressure cuff alone",
+        "Bagged urine is the only valid specimen and never needs confirmation",
+        "Urine culture is never needed to diagnose or treat UTI"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: in non-toilet-trained children, a catheterized urine sample should be obtained (or suprapubic aspirate if immediate treatment is planned), and UTI is defined by >100,000 colonies of a single pathogen or ≥10,000 colonies in a symptomatic child.",
+        "Incorrect: contamination from skin/bagged samples is a common pitfall.",
+        "Incorrect: urine culture is required for confirmation.",
+        "Incorrect: positive bag cultures can reflect skin contamination and often require catheter confirmation.",
+        "Incorrect: urine culture is necessary for confirmation and appropriate therapy."
+      ],
+      "g": "Urine collection in non-toilet-trained children & culture thresholds",
+      "one": "Non-toilet-trained: catheterized urine (or SPA if immediate Rx); UTI = >100,000 single-organism colonies (or ≥10,000 if symptomatic).",
+      "src": "mat"
+    },
+    {
+      "id": "uti_m5",
+      "l": "uti",
+      "v": "What percentage of children with a febrile UTI and Grade III–V vesicoureteral reflux have acute pyelonephritis, and what are the VUR prevalence figures in neuropathic bladder and posterior urethral valves?",
+      "o": [
+        "90% with febrile UTI + Grade III–V VUR have acute pyelonephritis; VUR is present in 25% of neuropathic bladder and 50% of posterior urethral valves",
+        "1% with febrile UTI + Grade III–V VUR; 0% in posterior urethral valves",
+        "100% with VUR have zero risk of pyelonephritis ever",
+        "VUR occurs in 95% of normal toilet-trained adults only",
+        "Neuropathic bladder never has VUR"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: 90% of children with a febrile UTI and Grade III–V VUR have evidence of acute pyelonephritis, while VUR is present at birth in 25% of neuropathic bladder cases and in 50% of boys with posterior urethral valves.",
+        "Incorrect: inaccurate percentages.",
+        "Incorrect: VUR predisposes to pyelonephritis and increases renal injury risk 3-fold in febrile UTI.",
+        "Incorrect: VUR is typically congenital and affects ~1% of children overall.",
+        "Incorrect: VUR is present at birth in 25% of children with neuropathic bladder."
+      ],
+      "g": "VUR pyelonephritis rate & associations (neuropathic bladder, PUV)",
+      "one": "Febrile UTI + VUR III–V: 90% acute pyelonephritis; VUR in 25% of neuropathic bladder and 50% of posterior urethral valves.",
+      "src": "mat"
+    },
+    {
+      "id": "uti_m6",
+      "l": "uti",
+      "v": "What daily dose percentage is used for antibiotic prophylaxis against recurrent UTI/VUR, and what non-pharmacologic habits are essential to address?",
+      "o": [
+        "25–30% of the normal therapeutic dose once daily (e.g., TMP-SMX, trimethoprim, nitrofurantoin, or cephalexin), alongside treating voiding dysfunction and constipation",
+        "500% of the therapeutic dose every 2 hours with intentional urine holding",
+        "No daily prophylaxis or bowel/bladder habit counseling is ever used",
+        "Once-yearly oral glucose",
+        "Strict bed rest for 3 years without voiding"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: prophylaxis uses 25–30% of the normal therapeutic dose once daily (TMP-SMX, trimethoprim, nitrofurantoin, or cephalexin), paired with counseling and treatment for voiding dysfunction and constipation.",
+        "Incorrect: unsafe dose and holding urine worsens stasis/UTI risk.",
+        "Incorrect: addressing voiding habits and constipation and using low-dose prophylaxis when indicated are core management steps.",
+        "Incorrect: not UTI prophylaxis.",
+        "Incorrect: not indicated."
+      ],
+      "g": "UTI/VUR antibiotic prophylaxis dose & bowel/bladder habits",
+      "one": "Prophylaxis: 25–30% of therapeutic dose once daily + fix voiding dysfunction and constipation.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

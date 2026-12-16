@@ -354,7 +354,7 @@ const SL=()=>(S.mode=="doc"?L.filter(l=>l.dr==S.doc):L.filter(l=>l.s==S.sub)).so
   return (a.dn||99)-(b.dn||99);
 });
 const LS=()=>SL().filter(l=>S.les=="all"||l.id==S.les);
-const num=l=>l.dn||(SL().indexOf(l)+1);
+const num=l=>{if(S.mode!=="doc"&&l.s===S.sub){const i=SL().indexOf(l);if(i>=0)return i+1;}return l.dn||(SL().indexOf(l)+1);};
 const isDone=id=>{const x=S.chk[id];return !!(x&&x.n&&x.f&&x.r);};
 function toggleChk(id,key){
   S.chk[id]=S.chk[id]||{};
