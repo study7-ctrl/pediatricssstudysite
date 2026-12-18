@@ -1,0 +1,293 @@
+{
+  "lesson": {
+    "id": "uin",
+    "s": "neph",
+    "dr": "ipek",
+    "dn": 3,
+    "sn": "Urinary Incontinence",
+    "c": "#00838f",
+    "n": "Approach to a Child with Urinary Incontinence (Dr. İpek Özunan)",
+    "see": [
+      [
+        "uti",
+        "Urinary Tract Infections"
+      ],
+      [
+        "ckd",
+        "Chronic Kidney Disease"
+      ]
+    ],
+    "kn": [
+      [
+        "≥2×/wk (>5 y)",
+        "Enuresis rule",
+        "DSM-IV: no congenital/acquired CNS disease"
+      ],
+      [
+        "80% / 20%",
+        "Primary vs Secondary",
+        "primary: never dry ≥6 mo · secondary: relapse"
+      ],
+      [
+        "45% / 70%",
+        "Family risk",
+        "1 parent / 2 parents with enuresis"
+      ],
+      [
+        "15%/yr",
+        "Spontaneous cure",
+        "30% at 4 y · 10% at 7 y · 5% at 10 y · 1–2% adult"
+      ],
+      [
+        "(Age×30)+30",
+        "Bladder capacity",
+        "mL; nocturnal polyuria >130% capacity"
+      ],
+      [
+        ">1020",
+        "Urine density",
+        "rules out diabetes insipidus"
+      ]
+    ],
+    "o": "Classify pediatric urinary incontinence (continuous vs. intermittent, monosymptomatic vs. non-monosymptomatic, primary vs. secondary), take a child-centered history, recognize red flags, and apply behavioral, alarm, and desmopressin therapies.",
+    "a": "Analogy: nighttime dryness takes three gears turning together—a bladder that holds enough overnight, kidneys that don't overproduce urine at night, and a brain arousal switch that wakes the child up; when the child also wets or holds during the day, you check for constipation, infection, or structural/neurologic blocks first.",
+    "one": [
+      "*Definitions: urinary incontinence = involuntary voiding ≥2 times/week (day or night); DSM-IV enuresis = incontinence >2×/week in children >5 years without congenital/acquired CNS disease; ICCS separates continuous vs. intermittent (daytime vs. nocturnal enuresis; avoids 'diurnal enuresis')",
+      "*Monosymptomatic vs Non-monosymptomatic: Monosymptomatic = nocturnal incontinence alone; Non-monosymptomatic = nocturnal incontinence plus any LUT symptom (daytime incontinence, urgency, frequency <3 or >8/day, holding maneuvers, intermittent/straining/weak stream — screen for posterior urethral valves / urgent urology consult)",
+      "*Primary (80%) vs Secondary (20%): Primary = never dry for ≥6 months; Secondary = incontinence after ≥6 months of dryness (organic causes more likely: tubulopathy, CKD, DM/DI, neurogenic bladder, spinal lesions, psychosocial stress, epilepsy, sleep apnea/adenotonsillar hypertrophy)",
+      "*Genetics & epidemiology: enuresis risk ~45% with 1 affected parent and ~70% with 2 affected parents (AD heterogeneity across chromosomes 4, 12, 13, 22); prevalence ~30% at age 4, ~10% at 7, ~5% at 10, 1–2% in adults, spontaneous recovery ~15%/year; daytime incontinence ~10% at 5–6 y, ~5% at 6–12 y, ~4% at 12–18 y",
+      "*Constipation link: present in ~1/3 of children with enuresis; treating constipation improves enuresis in ~2/3 due to reduced fecal pressure on the bladder and fewer detrusor triggers",
+      "*History, exam & work-up: take history from the CHILD too (parents often miss daytime accidents); nightly/multiple-times-per-night wetting carries worse prognosis than occasional wetting; exam = growth, BP, genitalia (ectopic ureter), lumbosacral/gluteal asymmetry, lower-limb neurology, fecaloma, tonsils/adenoids; monosymptomatic labs = urinalysis only (glucose, protein, infection, specific gravity >1020 rules out DI); add pre/post-void US (post-void 5–20 mL), bladder capacity = (Age × 30) + 30 mL (nocturnal polyuria >130%, reservoir >70%), MCUG, urodynamics, or spinal MRI if UTI, daytime incontinence, or red flags",
+      "*Red flags & management: red flags = polyuria/polydipsia/weight loss, lower-extremity neurologic signs, concern for sexual abuse, LUT dysfunction; avoid 'wait and see' alone (poor self-esteem, school/family stress, poor sleep quality/PSQI); Rx = reassurance, behavioral therapy, evening fluid/solute reduction, treat constipation/UTI, desmopressin (V2 receptor water reabsorption in collecting ducts), and enuresis alarm (pelvic contraction, voiding inhibition, awakening)"
+    ],
+    "tr": [
+      "Tempting wrong answer: assuming parents accurately report daytime wetting or dismissing secondary enuresis as purely psychological without checking red flags. Always take history from the child as well, and exclude organic causes (DM/DI, CKD, tubulopathy, neurogenic bladder/spinal lesions, UTI, sexual abuse) especially in secondary enuresis.",
+      "Look-alike: Nocturia = waking up to void at night, whereas Enuresis = involuntary nighttime voiding WITHOUT waking up; any urine specific gravity >1020 rules out diabetes insipidus."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do Primary vs. Secondary enuresis and Monosymptomatic vs. Non-monosymptomatic enuresis differ?",
+        "Primary (80%) = never dry for ≥6 months; Secondary (20%) = relapse after ≥6 months of dryness (higher organic suspicion). Monosymptomatic = nocturnal wetting only; Non-monosymptomatic = nocturnal wetting plus any daytime/LUT symptom (urgency, daytime leakage, holding, straining/intermittent stream)"
+      ],
+      [
+        "What is the formula for expected bladder capacity, and what urine specific gravity rules out diabetes insipidus?",
+        "Expected bladder capacity = (Age × 30) + 30 mL (nocturnal polyuria >130% of expected capacity). Any urine specific gravity/density >1020 rules out diabetes insipidus"
+      ]
+    ],
+    "at": [
+      [
+        "Posterior Urethral Valves ('Keyhole' Bladder/Urethra)",
+        "Obstructive posterior urethral valve causes bladder-wall thickening, dilated posterior urethra, pause/straining/thin stream, and requires urgent pediatric urology consultation.",
+        "",
+        "Boy with intermittent/thin urinary stream, straining, thickened bladder wall, and dilated posterior urethra on MCUG. Name the diagnosis & key daytime symptoms to ask about.",
+        "posterior urethral valves MCUG keyhole"
+      ],
+      [
+        "Lumbosacral Cutaneous Stigmata & Spinal Dysraphism",
+        "Sacral dimples, hair tufts, gluteal asymmetry, or lower-extremity neurologic deficits prompt spinal MRI to exclude occult neurogenic bladder/tethered cord.",
+        "",
+        "Child with daytime/nighttime incontinence and a lumbosacral hairy patch or gluteal cleft asymmetry. Which exam & imaging study are essential?",
+        "lumbosacral hair tuft tethered cord occult spinal dysraphism"
+      ]
+    ],
+    "mc": [
+      [
+        "Stepwise Evaluation & Treatment of Pediatric Urinary Incontinence",
+        [
+          "Classify continuous vs. intermittent, monosymptomatic vs. non-monosymptomatic, and primary (80%) vs. secondary (20%)",
+          "Take history from the child + parents; check growth, BP, genitalia, lumbosacral/neuro exam, fecaloma, tonsils, and screen red flags (DM/DI, CKD, neurology, abuse)",
+          "Obtain urinalysis in monosymptomatic cases (SG >1020 rules out DI); add pre/post-void US, MCUG, urodynamics, or spinal MRI for daytime symptoms/UTI/red flags",
+          "Start behavioral therapy, treat constipation/UTI, and use enuresis alarm or desmopressin (V2 receptors) without delaying care"
+        ],
+        1,
+        "Do not rely solely on 'wait and see'—treatment improves self-esteem, family quality of life, and sleep quality (PSQI)."
+      ]
+    ],
+    "cd": [
+      [
+        "DSM-IV frequency and age cutoff for enuresis?",
+        "Involuntary voiding >2 times/week in children >5 years without congenital or acquired CNS disease"
+      ],
+      [
+        "Share of Primary vs. Secondary enuresis?",
+        "Primary: ~80% (never dry ≥6 mo); Secondary: ~20% (dry ≥6 mo then relapsed)"
+      ],
+      [
+        "Parental history recurrence risk for enuresis?",
+        "~45% if one parent had enuresis; ~70% if both parents had enuresis"
+      ],
+      [
+        "Spontaneous annual recovery rate and prevalence at age 7?",
+        "~15% per year; ~10% at age 7 (~30% at 4 y, ~5% at 10 y, 1–2% adults)"
+      ],
+      [
+        "Constipation prevalence and response rate in enuresis?",
+        "Present in ~1/3 of children with enuresis; treating constipation improves enuresis in ~2/3"
+      ],
+      [
+        "Expected bladder capacity formula & nocturnal polyuria threshold?",
+        "(Age × 30) + 30 mL; nocturnal polyuria = nocturnal urine volume >130% of expected capacity"
+      ],
+      [
+        "Urine density/specific gravity cutoff ruling out diabetes insipidus?",
+        "Any urine specific gravity >1020 rules out diabetes insipidus"
+      ],
+      [
+        "Mechanism of desmopressin and enuresis alarm?",
+        "Desmopressin: water reabsorption in collecting ducts via V2 receptors; Alarm: pelvic muscle contraction, inhibition of voiding, and awakening"
+      ]
+    ],
+    "rp": [
+      "Dr. İpek's slides stress: take history from the child, separate monosymptomatic vs non-monosymptomatic & primary (80%) vs secondary (20%), check constipation (1/3 co-occur, 2/3 improve), (Age×30)+30 mL capacity, SG >1020 rules out DI, red flags (DM/DI, neuro, abuse), and alarm/desmopressin + behavioral care.",
+      "Primary 80% / Secondary 20% · (Age×30)+30 mL · SG >1020 · V2 desmopressin · alarm",
+      "🧠 Invented: 1 Parent = 45%, 2 Parents = 70%; Constipation Fix = 2/3 Dry."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Approach to a Child with Urinary Incontinence (Dr. İpek Özunan)\n1. Definitions, Classification, Genetics & Epidemiology\n• Urinary incontinence = involuntary voiding ≥2 times/week (day or night); DSM-IV enuresis = >2×/week in children >5 years without congenital/acquired CNS pathology; ICCS classifies continuous vs. intermittent (daytime vs. nocturnal enuresis; avoids 'diurnal enuresis').\n• Monosymptomatic (nocturnal only) vs. Non-monosymptomatic (+ daytime incontinence, urgency, frequency <3 or >8/d, holding maneuvers, intermittent/straining/weak stream → screen PUV/urgent urology).\n• Primary (80%, never dry ≥6 mo) vs. Secondary (20%, ≥6 mo dryness before relapse; organic causes more likely: tubulopathy, CKD, DM/DI, neurogenic bladder, spinal lesions, psychosocial stress, epilepsy, sleep apnea/adenotonsillar hypertrophy).\n• Genetics & prevalence: 1 parent ~45%, 2 parents ~70% (AD heterogeneity on Chr 4, 12, 13, 22); enuresis ~30% at 4 y, ~10% at 7 y, ~5% at 10 y, 1–2% adults (spontaneous recovery ~15%/yr); daytime incontinence ~10% at 5–6 y, ~5% at 6–12 y, ~4% at 12–18 y.\n• Constipation: present in ~1/3 of enuretic children; treating it improves enuresis in ~2/3.\n\n2. Assessment, Red Flags & Management\n• History from the CHILD as well as parents; nightly/multiple wetting = worse prognosis; exam = growth, BP, genitalia (ectopic ureter), lumbosacral/gluteal asymmetry, lower-limb neurology, fecaloma, tonsils/adenoids.\n• Labs: urinalysis only in monosymptomatic cases (glucose, protein, infection, specific gravity >1020 rules out DI); add pre/post-void US (post-void 5–20 mL), capacity = (Age × 30) + 30 mL (nocturnal polyuria >130%, reservoir >70%), MCUG, urodynamics, or spinal MRI if UTI, daytime symptoms, or red flags (polyuria/polydipsia/weight loss, neurologic signs, sexual abuse concerns).\n• Treatment: avoid 'wait and see' alone (impacts self-esteem, school/family stress, PSQI sleep quality); reassurance, behavioral therapy, reduce evening fluids/solutes, treat constipation/UTI, desmopressin (V2 receptors in collecting ducts), enuresis alarm (pelvic contraction, voiding inhibition, awakening)."
+  },
+  "questions": [
+    {
+      "id": "uin_m1",
+      "l": "uin",
+      "v": "How do primary and secondary enuresis differ in frequency and clinical suspicion for organic disease?",
+      "o": [
+        "Primary (~80%) = never dry for ≥6 months; Secondary (~20%) = relapse after ≥6 months of dryness, with higher likelihood of organic/systemic causes",
+        "Primary (~20%) = always caused by diabetes insipidus; Secondary (~80%) = never evaluated",
+        "Both require ≥5 years of complete dryness before relapse",
+        "Secondary enuresis is diagnosed only in neonates <28 days old",
+        "Primary enuresis is always caused by posterior urethral valves"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: primary enuresis accounts for ~80% (never dry for ≥6 months), whereas secondary enuresis accounts for ~20% (incontinence after ≥6 months of control) and carries a higher likelihood of organic pathology.",
+        "Incorrect: reversed proportions and inaccurate evaluation rule.",
+        "Incorrect: the cutoff in the slides is ≥6 months of urinary control.",
+        "Incorrect: enuresis applies after toilet-training age (>5 years per DSM-IV).",
+        "Incorrect: PUV is an obstructive uropathy causing LUT/voiding symptoms rather than primary monosymptomatic enuresis."
+      ],
+      "g": "Primary vs secondary enuresis proportions & organic risk",
+      "one": "Primary (~80%): never dry ≥6 mo; Secondary (~20%): relapse after ≥6 mo dryness (higher organic suspicion).",
+      "src": "mat"
+    },
+    {
+      "id": "uin_m2",
+      "l": "uin",
+      "v": "What is the formula for expected bladder capacity in children, and what threshold defines nocturnal polyuria on a voiding-volume chart?",
+      "o": [
+        "Expected capacity = (Age × 30) + 30 mL; nocturnal polyuria = nocturnal urine volume >130% of expected capacity",
+        "Expected capacity = (Age × 2) + 500 mL; nocturnal polyuria = <5% of expected capacity",
+        "Expected capacity = 10 mL at all ages; nocturnal polyuria = >5,000% of capacity",
+        "Expected capacity cannot be estimated by age",
+        "Nocturnal polyuria is defined by serum potassium <2.0 mEq/L"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the slides give expected bladder capacity as (Age × 30) + 30 mL and define nocturnal polyuria when nocturnal urine volume exceeds 130% of expected capacity.",
+        "Incorrect: inaccurate formula and cutoff.",
+        "Incorrect: inaccurate formula and cutoff.",
+        "Incorrect: (Age × 30) + 30 mL is used on the slides.",
+        "Incorrect: defined by urine volume relative to expected capacity."
+      ],
+      "g": "Bladder capacity formula & nocturnal polyuria cutoff",
+      "one": "Bladder capacity = (Age × 30) + 30 mL; nocturnal polyuria >130% of expected capacity.",
+      "src": "mat"
+    },
+    {
+      "id": "uin_m3",
+      "l": "uin",
+      "v": "In evaluating polyuria/enuresis, what urine specific gravity (density) value rules out diabetes insipidus?",
+      "o": [
+        "Any urine specific gravity >1020",
+        "Urine specific gravity <1001 only",
+        "Urine glucose >500 mg/dL only",
+        "Absence of leukocytes on dipstick",
+        "Specific gravity never excludes diabetes insipidus"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the slides state that any urine specific gravity/density >1020 rules out diabetes insipidus.",
+        "Incorrect: dilute urine is seen in DI rather than excluding it.",
+        "Incorrect: glycosuria points to diabetes mellitus, not ruling out DI.",
+        "Incorrect: dipstick leukocytes assess infection/inflammation.",
+        "Incorrect: a concentrated urine sample (>1020) rules out DI."
+      ],
+      "g": "Urine specific gravity ruling out diabetes insipidus",
+      "one": "Any urine specific gravity >1020 rules out diabetes insipidus.",
+      "src": "mat"
+    },
+    {
+      "id": "uin_m4",
+      "l": "uin",
+      "v": "How do desmopressin and enuresis alarms act in treating nocturnal enuresis?",
+      "o": [
+        "Desmopressin promotes water reabsorption in collecting ducts via V2 receptors; alarms trigger pelvic muscle contraction, inhibition of urination, and awakening",
+        "Desmopressin blocks V2 receptors to cause diuresis; alarms induce deep coma",
+        "Both act solely as broad-spectrum antibacterials in the renal pelvis",
+        "Desmopressin removes fecalomas; alarms lower blood pressure",
+        "Neither has any role in nocturnal enuresis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: desmopressin acts on V2 receptors in collecting ducts to increase water reabsorption, while enuresis alarms promote pelvic floor contraction, inhibition of voiding, and awakening.",
+        "Incorrect: reversed mechanism.",
+        "Incorrect: neither is an antibiotic.",
+        "Incorrect: not their mechanisms.",
+        "Incorrect: both are key treatments highlighted in the slides."
+      ],
+      "g": "Desmopressin V2 & enuresis alarm mechanisms",
+      "one": "Desmopressin: V2 water reabsorption in collecting ducts; Alarm: pelvic contraction, voiding inhibition & awakening.",
+      "src": "mat"
+    },
+    {
+      "id": "uin_m5",
+      "l": "uin",
+      "v": "Which red flags in a child with urinary incontinence mandate exclusion of organic, neurologic, or abuse-related pathology?",
+      "o": [
+        "Excessive thirst, polyuria, and weight loss; any neurologic signs (especially lower extremities); concerns/signs of sexual abuse; or lower urinary tract dysfunction",
+        "Normal growth, normal exam, and occasional wetting once every 2 months with one affected parent",
+        "Drinking water only at breakfast with no daytime symptoms",
+        "Isolated benign family history with normal urinalysis",
+        "Having a single dry night per week"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: excessive thirst/polyuria/weight loss, lower-extremity neurologic signs, sexual abuse concerns, and LUT dysfunction are red flags requiring targeted evaluation.",
+        "Incorrect: describes reassuring features rather than red flags.",
+        "Incorrect: not a red flag.",
+        "Incorrect: family history is common in monosymptomatic enuresis.",
+        "Incorrect: not a red flag."
+      ],
+      "g": "Red flags in pediatric urinary incontinence",
+      "one": "Incontinence red flags: polydipsia/polyuria/weight loss, lower-limb neuro signs, sexual abuse concerns, LUT dysfunction.",
+      "src": "mat"
+    },
+    {
+      "id": "uin_m6",
+      "l": "uin",
+      "v": "What is the relationship between constipation and enuresis reported in Dr. İpek's slides?",
+      "o": [
+        "Constipation is present in ~1/3 of children with enuresis, and treating it improves enuresis in ~2/3 of those patients",
+        "Constipation never co-occurs with enuresis and never affects bladder capacity",
+        "Treating constipation always causes permanent renal failure",
+        "Constipation occurs in 100% of monosymptomatic cases and never responds to therapy",
+        "Fecal pressure expands bladder capacity to >300%"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: constipation is present in ~1/3 of children with enuresis, and treating it improves enuresis in ~2/3 (reducing fecal pressure on the bladder and detrusor stimulation).",
+        "Incorrect: constipation is a recognized contributor to LUT dysfunction and enuresis.",
+        "Incorrect: treating constipation improves outcomes.",
+        "Incorrect: inaccurate prevalence and response.",
+        "Incorrect: fecal pressure decreases functional bladder capacity."
+      ],
+      "g": "Constipation prevalence & treatment response in enuresis",
+      "one": "Constipation: ~1/3 of enuretic children; treating it improves enuresis in ~2/3.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
+``` [cite: 1341, 1343, 1345, 1346, 1347, 1348, 1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1375, 1376, 1377, 1378]
