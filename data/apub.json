@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "apub",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 10,
+    "sn": "Abnormal Puberty",
+    "c": "#6a1b9a",
+    "n": "Abnormal Puberty (Precocious Puberty, Variants & Delayed Puberty)",
+    "see": [
+      [
+        "npub",
+        "Normal Puberty"
+      ],
+      [
+        "gf",
+        "Growth Failure"
+      ]
+    ],
+    "kn": [
+      [
+        "<8 / <9 y",
+        "Precocious puberty",
+        "girls <8 y · boys <9 y · menarche <10 y (F:M 10:1)"
+      ],
+      [
+        "95% vs 50–70%",
+        "Central PP etiology",
+        "girls 95% idiopathic · boys 50–70% organic"
+      ],
+      [
+        "10–18%",
+        "Premature thelarche",
+        "may progress to true central PP"
+      ],
+      [
+        "75% / 25%",
+        "Delayed puberty",
+        "75% constitutional delay · 25% hypogonadism"
+      ],
+      [
+        ">15 / <2 mIU/mL",
+        "Basal FSH & LH",
+        "hypergonadotropic (>15) vs central (<2)"
+      ],
+      [
+        "1/2000 / 1/500–1k",
+        "Turner / Klinefelter",
+        "45,X ovarian failure · 47,XXY small testes"
+      ]
+    ],
+    "o": "Differentiate central (GnRH-dependent) vs. peripheral (GnRH-independent) precocious puberty and benign variants, evaluate delayed puberty (constitutional delay vs. hypogonadotropic vs. hypergonadotropic hypogonadism), and apply GnRH analog and sex-steroid replacement regimens.",
+    "a": "Analogy: precocious puberty asks 'is the brain switch on early?' (central/true PP: normal sequence, isosexual, gonads enlarge, treat with continuous GnRH analog) or 'is a gonad/adrenal/external source making sex steroids on its own?' (peripheral/pseudo PP: suppressed LH/FSH, no normal gonad enlargement). Delayed puberty asks the mirror question: 'low LH/FSH (brain/constitutional) or high LH/FSH (gonad failure like Turner or Klinefelter)?'",
+    "one": [
+      "*Precocious puberty (PP) = secondary sexual characteristics >2.5 SD below mean: girls <8 y, boys <9 y, menarche <10 y (incidence 1/5,000–1/10,000; F:M ~10:1)",
+      "*True / Central PP (GnRH-dependent, always isosexual): 95% idiopathic in girls, 50–70% organic in boys (hypothalamic hamartoma, astrocytoma, optic glioma, craniopharyngioma, hydrocephalus, radiation, NF/TS, GPR54 gain-of-function); ALWAYS obtain cranial MRI in diagnosed TPP (especially girls <6 y and ALL boys); treat with depot GnRH analogs q28d (leuprolide, triptorelin) to prevent early epiphyseal closure & short adult height",
+      "*Pseudo / Peripheral PP (GnRH-independent; suppressed LH/FSH, NO normal bilateral gonad enlargement): isosexual or contrasexual (virilizing in girls / feminizing in boys); causes = CAH (most common peripheral PP — check 17-OH progesterone!), gonadal/adrenal/hCG tumors, exogenous steroids, familial testotoxicosis (X-linked LH receptor activating mutation, boys only), and McCune-Albright syndrome (GNAS1 somatic Gsα mutation; triad = polyostotic fibrous dysplasia, jagged café-au-lait spots, pseudo PP)",
+      "*Benign variants (normal growth rate, bone age NOT advanced, no treatment): Premature thelarche (isolated breast, peaks <2 y & 6–8 y; 10–18% can progress to true PP), Premature adrenarche (6–8 y, F>M, DHEAS pubertal, acne/odor), Premature menarche (very rare, cyclic bleeding, spontaneous resolution), Pubertal gynecomastia (30–60% of boys)",
+      "*Delayed puberty = >2.5 SD above mean: boys no testis enlargement by 14 y, girls no breast by 13 y or no menarche by 16 y (or >5 y from onset to completion); 75% = Constitutional delay in growth & puberty (boys > girls, family hx, delayed bone age, reaches target height; reassurance or short 6–12 mo testosterone if distress) and 25% = hypogonadism (12% hypogonadotropic, 13% hypergonadotropic)",
+      "*Hypogonadotropic (LH/FSH <2 mIU/mL, low sex steroids): reversible/functional (chronic disease, malnutrition/anorexia, heavy exercise) vs permanent (Kallmann syndrome — X-linked KAL1 anosmin-1 with anosmia or AD FGFR1 without anosmia; CNS tumors; PROP1/HESX1/LHX3); post-GnRH LH <2.5 suggests permanent HH; MRI brain indicated",
+      "*Hypergonadotropic (basal FSH/LH >15 mIU/mL, low sex steroids): primary gonadal failure — Turner syndrome (1/2,000 girls, 45,X, ovarian failure, short stature, webbed neck, cubitus valgus, cardiac/renal anomalies) and Klinefelter syndrome (1/500–1/1,000 boys, 47,XXY, small testes, azoospermia, tall/eunuchoid, learning issues, ↑breast cancer risk); check karyotype; replace testosterone (IM depot 50 → 100 → 220–300 mg) in boys or estradiol (5 → 10 → 20 µg ethinyl estradiol; add cyclic MPA after breakthrough bleeding) in girls"
+    ],
+    "tr": [
+      "Tempting wrong answer: skipping cranial MRI in a 4-year-old boy or 5-year-old girl with central precocious puberty because there are no neurologic symptoms. Always perform cranial MRI in diagnosed central/true PP—especially in ALL boys (50–70% organic) and girls <6 years!",
+      "Look-alike: McCune-Albright syndrome (GNAS1 postzygotic somatic Gsα mutation, mostly girls) causes café-au-lait spots with irregular borders, polyostotic fibrous dysplasia, and GnRH-INDEPENDENT pseudo PP (LH/FSH <0.1), whereas Familial Testotoxicosis (LH receptor activating mutation) occurs only in boys."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do you distinguish Central (True) PP from Peripheral (Pseudo) PP on clinical exam and labs?",
+        "Central PP is GnRH-dependent, always isosexual, causes gonadal enlargement, and shows pubertal LH/FSH (and LH peak >5 on GnRH/LHRH test). Peripheral PP is GnRH-independent, can be isosexual or contrasexual, has NO normal gonadal enlargement (unless tumor/testotoxicosis), and suppresses LH/FSH"
+      ],
+      [
+        "What are the basal FSH/LH cutoffs in delayed puberty that separate hypergonadotropic from hypogonadotropic hypogonadism?",
+        "Hypergonadotropic (primary gonadal failure, e.g., Turner/Klinefelter): basal FSH and LH >15 mIU/mL. Hypogonadotropic (central/constitutional): basal LH and FSH usually <2.0 mIU/mL (post-GnRH LH <2.5 suggests permanent HH)"
+      ]
+    ],
+    "at": [
+      [
+        "McCune-Albright Syndrome (Café-au-Lait & Fibrous Dysplasia)",
+        "Activating somatic mutation in GNAS1 (Gsα); triad of irregular café-au-lait spots (respecting midline), polyostotic fibrous dysplasia, and GnRH-independent pseudo PP.",
+        "",
+        "7-year-old girl with vaginal bleeding, B2/2, irregular café-au-lait macule on her back not crossing the midline, LH/FSH <0.1, high E2, and polyostotic fibrous dysplasia. Name the syndrome & mutated gene.",
+        "mccune albright syndrome cafe au lait fibrous dysplasia"
+      ],
+      [
+        "Turner (45,X) vs. Klinefelter (47,XXY) Syndrome",
+        "Both cause hypergonadotropic hypogonadism (FSH/LH >15 mIU/mL): Turner = short girl, webbed neck, cubitus valgus, ovarian failure; Klinefelter = tall eunuchoid boy, small testes, azoospermia.",
+        "",
+        "Compare the karyotype, stature, and gonadal findings of Turner syndrome and Klinefelter syndrome in delayed puberty.",
+        "turner syndrome klinefelter syndrome phenotype"
+      ]
+    ],
+    "mc": [
+      [
+        "Precocious Puberty Diagnostic Pathway",
+        [
+          "Confirm onset <8 y (girls) or <9 y (boys) & exclude benign variants (normal growth & non-advanced bone age)",
+          "Obtain left-hand bone age, basal LH/FSH/E2 or T, TSH/FT4/PRL & GnRH stimulation test (LH peak >5 = central PP)",
+          "If Central PP → cranial/pituitary MRI (mandatory in all boys & girls <6 y) → depot GnRH analog q28d",
+          "If Peripheral PP (suppressed LH/FSH) → check 17-OH progesterone (CAH), hCG, tumors, or McCune-Albright (GNAS1) & treat cause"
+        ],
+        1,
+        "Preventing early epiphyseal fusion preserves adult target height and avoids early menarche / psychosocial distress."
+      ]
+    ],
+    "cd": [
+      [
+        "Age cutoffs defining precocious puberty?",
+        "Girls <8 years, Boys <9 years, Menarche <10 years (F:M ~10:1)"
+      ],
+      [
+        "Share of idiopathic vs. organic Central PP in girls and boys?",
+        "Girls: ~95% idiopathic; Boys: 50–70% organic (cranial MRI mandatory in all boys and girls <6 y)"
+      ],
+      [
+        "Triad and gene mutation of McCune-Albright syndrome?",
+        "Polyostotic fibrous dysplasia, irregular café-au-lait spots, and pseudo PP; GNAS1 (Gsα) somatic mutation"
+      ],
+      [
+        "Most common cause of peripheral precocious puberty (check 17-OHP)?",
+        "Congenital adrenal hyperplasia (21-hydroxylase deficiency)"
+      ],
+      [
+        "Premature thelarche progression rate to true central PP?",
+        "Up to 10–18% (despite normal initial growth, bone age, and prepubertal hormones)"
+      ],
+      [
+        "Delayed puberty cutoffs in boys and girls?",
+        "Boys: no testis enlargement by 14 y; Girls: no breast by 13 y or no menarche by 16 y"
+      ],
+      [
+        "Most common cause of delayed puberty (and percentage)?",
+        "Constitutional delay in growth and puberty (~75%; 12% hypogonadotropic, 13% hypergonadotropic)"
+      ],
+      [
+        "Basal FSH/LH levels in hypergonadotropic vs. hypogonadotropic delayed puberty?",
+        "Hypergonadotropic: >15 mIU/mL; Hypogonadotropic/central: usually <2.0 mIU/mL"
+      ]
+    ],
+    "rp": [
+      "Asst. Prof. Neşe Akcan's slides stress: PP (<8 y girls / <9 y boys; girls 95% idiopathic, boys 50–70% organic → MRI!), McCune-Albright (GNAS1 triad), CAH (17-OHP), premature thelarche (10–18% progress), delayed puberty (75% constitutional delay), FSH/LH (>15 vs <2), Turner/Klinefelter, and GnRH analog q28d / sex-steroid replacement.",
+      "<8 / <9 y · boys 50–70% organic · GNAS1 · 17-OHP · 75% constitutional · >15 mIU/mL",
+      "🧠 Invented: Central PP = MRI Every Boy & Girl <6 y; Delayed = 75% Just Late (Constitutional)."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Abnormal Puberty / Aberration of Puberty (Asst. Prof. Dr. Neşe Akcan — #10)\n1. Precocious Puberty & Benign Variants\n• PP = >2.5 SD below mean: girls <8 y, boys <9 y, menarche <10 y (1/5,000–1/10,000; F:M ~10:1).\n• True/Central PP (GnRH-dependent, isosexual): 95% idiopathic in girls, 50–70% organic in boys (hamartoma, astrocytoma, optic glioma, craniopharyngioma, hydrocephalus, radiation, NF/TS, GPR54). Cranial MRI required in ALL diagnosed TPP (especially girls <6 y and ALL boys). Treat with depot GnRH analogs q28d (leuprolide, triptorelin) to prevent early epiphyseal closure.\n• Pseudo/Peripheral PP (GnRH-independent, suppressed LH/FSH): isosexual or contrasexual; CAH (check 17-OHP — most common peripheral PP), tumors, exogenous steroids, familial testotoxicosis (LH receptor activating mutation, boys only), McCune-Albright syndrome (GNAS1 somatic Gsα mutation: polyostotic fibrous dysplasia + irregular café-au-lait spots + pseudo PP).\n• Variants (normal growth & bone age, no treatment): premature thelarche (10–18% can progress to true PP), premature adrenarche (6–8 y, F>M, DHEAS pubertal), premature menarche (rare, spontaneous resolution), pubertal gynecomastia (30–60%).\n\n2. Delayed Puberty & Management\n• Definition: >2.5 SD above mean — boys no testis enlargement by 14 y; girls no breast by 13 y or no menarche by 16 y (or >5 y onset→completion). Etiology: 75% constitutional delay (boys > girls, family hx, delayed BA, reaches target height), 12% hypogonadotropic, 13% hypergonadotropic.\n• Hypogonadotropic (basal LH/FSH <2.0 mIU/mL): functional/reversible (chronic illness, malnutrition, heavy exercise) vs permanent (Kallmann: X-linked KAL1 anosmin-1 w/ anosmia, AD FGFR1 w/o anosmia; CNS tumors; PROP1/HESX1/LHX3). Post-GnRH LH <2.5 suggests permanent HH.\n• Hypergonadotropic (basal FSH/LH >15 mIU/mL): Turner syndrome (1/2,000 girls, 45,X, ovarian failure, short stature, webbed neck, cubitus valgus, cardiac/renal anomalies) and Klinefelter syndrome (1/500–1/1,000 boys, 47,XXY, small testes, azoospermia, tall/eunuchoid, ↑breast cancer risk).\n• Replacement: males = IM depot testosterone (50 → 100 → 220–300 mg q3–4 wk); females = ethinyl estradiol (5 → 10 → 20 µg/d) or conjugated estrogen for 2 y, adding cyclic medroxyprogesterone acetate (days 14–21) once breakthrough bleeding begins."
+  },
+  "questions": [
+    {
+      "id": "apub_m1",
+      "l": "apub",
+      "v": "In Central (True) Precocious Puberty, how do the proportions of idiopathic vs. organic causes compare between girls and boys, and when is cranial MRI indicated?",
+      "o": [
+        "Girls are ~95% idiopathic whereas boys are 50–70% organic; cranial MRI should be obtained in all diagnosed central PP (especially girls <6 y and all boys)",
+        "Boys are 99% idiopathic whereas girls are 90% organic; MRI is never needed",
+        "Both sexes are 100% caused by adrenal carcinoma",
+        "Cranial MRI is indicated only after age 18",
+        "Central PP is caused by GnRH receptor deletion"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: ~95% of central PP in girls is idiopathic, while 50–70% in boys has an organic CNS lesion; cranial MRI should be performed in all diagnosed TPP cases (especially girls <6 y and all boys).",
+        "Incorrect: reversed proportions.",
+        "Incorrect: adrenal carcinoma causes peripheral PP.",
+        "Incorrect: MRI is done at diagnosis.",
+        "Incorrect: central PP reflects premature reactivation of the HPG axis (e.g., GPR54 gain-of-function or CNS lesion)."
+      ],
+      "g": "Central PP sex-specific etiology & MRI indication",
+      "one": "Central PP: girls 95% idiopathic, boys 50–70% organic; cranial MRI mandatory (esp. <6 y girls & all boys).",
+      "src": "mat"
+    },
+    {
+      "id": "apub_m2",
+      "l": "apub",
+      "v": "A 7-year-old girl presents with vaginal bleeding, Tanner B2 breasts, an irregular café-au-lait macule that does not cross the midline, LH/FSH <0.1, high E2, and polyostotic fibrous dysplasia. What is the diagnosis and underlying mutation?",
+      "o": [
+        "McCune-Albright syndrome; activating somatic mutation in GNAS1 (α-subunit of Gs protein)",
+        "Kallmann syndrome; X-linked KAL1 (anosmin-1) mutation",
+        "Turner syndrome; 45,X karyotype",
+        "Constitutional delay; normal variant",
+        "Familial testotoxicosis; LH receptor activating mutation"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the classic triad of polyostotic fibrous dysplasia, irregular café-au-lait spots, and GnRH-independent pseudo PP defines McCune-Albright syndrome (GNAS1 somatic mutation).",
+        "Incorrect: Kallmann syndrome causes hypogonadotropic hypogonadism (delayed puberty) with anosmia.",
+        "Incorrect: Turner syndrome causes hypergonadotropic hypogonadism (delayed puberty).",
+        "Incorrect: presents with delayed rather than precocious puberty.",
+        "Incorrect: familial testotoxicosis occurs only in boys."
+      ],
+      "g": "McCune-Albright syndrome triad & GNAS1",
+      "one": "McCune-Albright (GNAS1 Gsα): polyostotic fibrous dysplasia + irregular café-au-lait + pseudo PP (low LH/FSH).",
+      "src": "mat"
+    },
+    {
+      "id": "apub_m3",
+      "l": "apub",
+      "v": "A 3-year-old boy has pubic hair (A1P2) for 6 months, accelerated height (97th percentile vs. 25th target), bone age of 8 years, and bilateral 2 mL testes. Which lab test identifies the most likely cause?",
+      "o": [
+        "Elevated 17-OH progesterone (congenital adrenal hyperplasia / 21-hydroxylase deficiency)",
+        "Low serum ferritin alone",
+        "Positive sweat chloride test",
+        "Elevated serum alpha-fetoprotein",
+        "Decreased urine specific gravity <1001"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: accelerated growth, advanced bone age, and small prepubertal testes (2 mL) with pubic hair point to peripheral precocious puberty, most commonly CAH (21-OH deficiency) diagnosed via elevated 17-OH progesterone (worked Case 2).",
+        "Incorrect: not a cause of peripheral PP.",
+        "Incorrect: cystic fibrosis test.",
+        "Incorrect: hepatoblastoma marker.",
+        "Incorrect: diabetes insipidus feature."
+      ],
+      "g": "Peripheral PP work-up & CAH (17-OH progesterone)",
+      "one": "Boy with pubic hair, advanced BA & small 2 mL testes → peripheral PP → check 17-OH progesterone (CAH).",
+      "src": "mat"
+    },
+    {
+      "id": "apub_m4",
+      "l": "apub",
+      "v": "What is the most common cause of delayed puberty overall, and what basal FSH/LH level indicates primary gonadal failure (hypergonadotropic hypogonadism)?",
+      "o": [
+        "Constitutional delay (~75%); basal FSH and LH >15 mIU/mL indicate hypergonadotropic hypogonadism",
+        "Kallmann syndrome (~90%); basal FSH and LH <0.01 mIU/mL indicate primary gonadal failure",
+        "Craniopharyngioma (~80%); basal FSH and LH are always 2 mIU/mL",
+        "Turner syndrome (~75% in boys); basal FSH and LH are normal",
+        "Klinefelter syndrome (~75% in girls); basal LH is <1 mIU/mL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: constitutional delay accounts for ~75% of delayed puberty (12% hypogonadotropic, 13% hypergonadotropic), and basal FSH/LH >15 mIU/mL is diagnostic of hypergonadotropic hypogonadism (primary gonadal failure).",
+        "Incorrect: Kallmann is a rare cause of hypogonadotropic hypogonadism.",
+        "Incorrect: craniopharyngioma causes central hypogonadism with low gonadotropins.",
+        "Incorrect: Turner syndrome affects females (45,X).",
+        "Incorrect: Klinefelter syndrome affects males (47,XXY)."
+      ],
+      "g": "Delayed puberty etiology & FSH/LH cutoff",
+      "one": "Delayed puberty: 75% constitutional delay; basal FSH/LH >15 mIU/mL = primary gonadal failure.",
+      "src": "mat"
+    },
+    {
+      "id": "apub_m5",
+      "l": "apub",
+      "v": "Which clinical statement about Premature Thelarche is accurate?",
+      "o": [
+        "Isolated breast development with normal growth rate and non-advanced bone age, though up to 10–18% can progress to true central PP",
+        "Always associated with advanced bone age (+5 years) and high LH/FSH",
+        "Occurs equally in boys and girls with virilization",
+        "Always requires immediate depot leuprolide therapy",
+        "Never occurs before age 12 years"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: premature thelarche shows isolated breast development (peaks <2 y and 6–8 y) with normal growth rate, non-advanced bone age, and prepubertal hormones, requiring no treatment—but up to 10–18% can progress to true PP.",
+        "Incorrect: bone age and hormones are prepubertal initially.",
+        "Incorrect: occurs only in girls.",
+        "Incorrect: requires follow-up rather than routine GnRH analog therapy.",
+        "Incorrect: peaks in the first 2 years and ages 6–8 years."
+      ],
+      "g": "Premature thelarche features & progression risk",
+      "one": "Premature thelarche: isolated breast, normal growth/BA, no Rx—but 10–18% may progress to true PP.",
+      "src": "mat"
+    },
+    {
+      "id": "apub_m6",
+      "l": "apub",
+      "v": "Which gene defect and clinical hallmark define classic X-linked Kallmann syndrome?",
+      "o": [
+        "KAL1 gene (anosmin-1 protein); hypogonadotropic hypogonadism with anosmia/hyposmia",
+        "GNAS1 gene; polyostotic fibrous dysplasia and precocious puberty",
+        "PHEX gene; renal phosphate wasting and bowed legs",
+        "RB1 gene (13q14); leukocoria in infancy",
+        "WT1 gene (11p13); aniridia and Wilms tumor"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: X-linked Kallmann syndrome is caused by KAL1 mutations affecting anosmin-1, impairing migration of GnRH and olfactory neurons (causing HH with anosmia/hyposmia; AD FGFR1 lacks anosmia).",
+        "Incorrect: describes McCune-Albright syndrome.",
+        "Incorrect: describes X-linked hypophosphatemic rickets.",
+        "Incorrect: describes retinoblastoma.",
+        "Incorrect: describes WAGR syndrome."
+      ],
+      "g": "Kallmann syndrome KAL1 & anosmia",
+      "one": "X-linked Kallmann (KAL1 / anosmin-1): HH + anosmia/hyposmia (AD FGFR1 lacks anosmia).",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

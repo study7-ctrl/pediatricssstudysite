@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "npub",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 9,
+    "sn": "Normal Puberty",
+    "c": "#8e24aa",
+    "n": "Normal Puberty (Physiology, Tanner Staging & Growth Spurt)",
+    "see": [
+      [
+        "gf",
+        "Growth Failure"
+      ],
+      [
+        "apub",
+        "Abnormal Puberty"
+      ]
+    ],
+    "kn": [
+      [
+        "8–13 / 9–14 y",
+        "Puberty onset",
+        "girls (mean 10 y) · boys (mean 12 y)"
+      ],
+      [
+        "2.5 ± 1 y",
+        "Thelarche→Menarche",
+        "menarche <10 y early · >16 y late"
+      ],
+      [
+        "3–4 mL / 2.5 cm",
+        "Male onset",
+        "Prader orchidometer volume / length"
+      ],
+      [
+        "≥35 mm",
+        "Pubertal uterus",
+        "pelvic US height (ovary ≤4 mm / ≤6 cysts)"
+      ],
+      [
+        "~2 y earlier",
+        "Adrenarche / DHEAS",
+        "precedes gonadarche; pubarche 3–6 mo after"
+      ],
+      [
+        "B2–3 / G3–4",
+        "Peak height spurt",
+        "boys at 10–12 mL testicular volume"
+      ]
+    ],
+    "o": "Explain HPG and HPA neuroendocrine activation (GnRH pulsatility, kisspeptin, GABA/glutamate, leptin), normal timing/secular trends, Tanner staging in girls and boys, pelvic US and orchidometer cutoffs, and pubertal growth spurt milestones.",
+    "a": "Analogy: puberty is like restarting an engine that already idled in fetal life and infancy ('mini-puberty') before pausing during childhood—around 1–2 years before any physical change, sleep-time LH pulses wake up as the childhood GABA brake eases and glutamate + kisspeptin press the gas on GnRH.",
+    "one": [
+      "*Definitions & timing: puberty is the 2–5 year developmental period of reproductive maturation and fertility (first part of adolescence); normal onset = girls 8–13 y (mean ~10 y; Turkish 10.1 [7.8–12.9]), boys 9–14 y (mean ~12 y; Turkish 11.6 [9.7–13.0])",
+      "*Determinants & secular trend: major determinant = genetics; minor = nutrition, general health, geography (urban, lower altitude, closer to equator, mildly obese start earlier); leptin (from adipocytes) reflects fat stores and inhibits NPY (higher leptin → earlier menarche; deficient mice fail puberty until replaced); obesity advances breast/menarche timing; SGA is an independent risk factor for idiopathic central precocious puberty in girls; 20th-century health improvements drove earlier puberty ('tendency of the century')",
+      "*Two axes: (1) HPA axis (adrenarche) — DHEA, DHEA-S, androstenedione rise ~2 y before gonadarche; (2) HPG axis (gonadarche) — pulsatile GnRH (decapeptide; continuous GnRH down-regulates receptors!) stimulates LH/FSH → estradiol/testosterone; GnRH neurons migrate from nasal/olfactory placode (KAL1 X-linked Kallmann, FGFR1 AD Kallmann, NELF, PROKR2); sleep-associated LH pulses appear 1–2 y before physical signs",
+      "*Neuroendocrine reactivation: HPG axis is active in fetal life and neonatal 'mini-puberty', suppressed in childhood (GABA = major inhibitor), and reactivated at puberty (glutamate = major stimulator; KISS-1/GPR54 increases); estrogen exerts negative feedback at low doses and positive LH surge feedback at high doses; progesterone slows LH pulse frequency; inhibin suppresses FSH",
+      "*Female puberty & pelvic US: sequence = thelarche (breast budding, Tanner B2) → pubarche (pubic hair) → axillary hair → menarche (~2.5 ± 1 y after thelarche; <10 y early, >16 y late); first 1–2 y often anovulatory (dysfunctional bleeding, rare dysmenorrhea); pelvic US = uterus height ≥35 mm favors puberty (prepubertal ovary microcysts ≤4 mm, ≤6 cysts)",
+      "*Male puberty & orchidometer: first sign = testicular enlargement (3–4 mL on Prader orchidometer, or ≥2.5 cm length) → pubarche → axillary hair → penile growth/voice change/body hair; Tanner G1 (1–3 mL), G2 (3–6 mL), G3 (8–12 mL), G4 (12–15 mL), G5 (>15 mL)",
+      "*Growth spurt & red flags: peak height velocity occurs at breast stage B2–3 in girls (early puberty) and genital stage G3–4 with 10–12 mL testes in boys (mid-puberty); alert if breast <8 y or none by 13 y in girls, testis <9 y or none by 14 y in boys, no menarche 4–5 y after thelarche or <10 y, testes stuck at same volume >1 y, or no growth acceleration after puberty starts"
+    ],
+    "tr": [
+      "Tempting wrong answer: thinking continuous GnRH stimulates puberty. Episodic/PULSATILE GnRH secretion produces gonadotropins, whereas continuous GnRH down-regulates pituitary GnRH receptors (which is why GnRH analogs suppress central precocious puberty!).",
+      "Look-alike: Adrenarche (DHEAS) starts ~2 years BEFORE gonadarche (LH/FSH), yet clinically pubic hair (pubarche) usually appears 3–6 months AFTER breast budding or testicular enlargement."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the first physical signs and normal age ranges of puberty in girls vs. boys?",
+        "Girls: thelarche (breast budding) at 8–13 years (mean ~10 y); Boys: testicular enlargement (3–4 mL volume or ≥2.5 cm length) at 9–14 years (mean ~12 y)"
+      ],
+      [
+        "What is the difference between pulsatile and continuous GnRH, and what are the major prepubertal inhibitor and stimulator neurotransmitters?",
+        "Pulsatile/episodic GnRH stimulates LH/FSH release, whereas continuous GnRH down-regulates pituitary GnRH receptors. GABA is the major prepubertal inhibitor; glutamate (and KISS-1/GPR54) is the major stimulator"
+      ]
+    ],
+    "at": [
+      [
+        "Prader Orchidometer & Male Tanner Staging",
+        "Measures testicular volume: 3–4 mL (or ≥2.5 cm length) marks pubertal onset; G2 = 3–6 mL, G3 = 8–12 mL, G4 = 12–15 mL, G5 = >15 mL.",
+        "",
+        "Boy with testicular volume of 4 mL (2.5 cm length) on Prader orchidometer. Does this mark pubertal onset, and at what volume does male peak height velocity occur?",
+        "prader orchidometer testicular volume"
+      ],
+      [
+        "Female Tanner Staging & Pelvic Ultrasound Criteria",
+        "Mean interval from thelarche (B2) to menarche is 2.5 ± 1 y; pubertal uterus height is ≥35 mm on pelvic ultrasound.",
+        "",
+        "Girl with breast budding (B2) and pelvic US showing uterine height of 38 mm. What is the expected interval to menarche, and when is menarche considered early vs. late?",
+        "tanner stages female breast pelvic ultrasound"
+      ]
+    ],
+    "mc": [
+      [
+        "Neuroendocrine Reactivation of Puberty",
+        [
+          "HPG axis active in fetal life & neonatal 'mini-puberty', then suppressed in childhood by GABA",
+          "1–2 years before physical signs, GABA brake eases while glutamate & KISS-1/GPR54 stimulate pulsatile GnRH",
+          "Nocturnal sleep-associated LH pulses rise in amplitude/frequency → gonadal enlargement & sex steroids",
+          "Sex steroids + GH drive the pubertal growth spurt (B2–3 girls; G3–4 / 10–12 mL boys)"
+        ],
+        1,
+        "Monitor onset age, progression pace, Tanner stage, and growth velocity to catch early or delayed aberrations."
+      ]
+    ],
+    "cd": [
+      [
+        "Normal age range of puberty onset in girls vs. boys?",
+        "Girls: 8–13 years (mean ~10 y); Boys: 9–14 years (mean ~12 y)"
+      ],
+      [
+        "First clinical sign of puberty in girls vs. boys?",
+        "Girls: thelarche (breast budding); Boys: testicular enlargement (3–4 mL or ≥2.5 cm length)"
+      ],
+      [
+        "Mean interval from breast budding (thelarche) to menarche?",
+        "2.5 years (± ~1 year); <10 y is early, >16 y is late"
+      ],
+      [
+        "Pubertal uterine height cutoff on pelvic ultrasound?",
+        "≥35 mm (prepubertal ovarian microcysts ≤4 mm, ≤6 cysts are normal)"
+      ],
+      [
+        "Effect of pulsatile vs. continuous GnRH on the pituitary?",
+        "Pulsatile stimulates LH/FSH; continuous down-regulates pituitary GnRH receptors"
+      ],
+      [
+        "Major inhibitory vs. stimulatory neurotransmitters for GnRH?",
+        "GABA = major inhibitor; Glutamate = major stimulator (+ kisspeptin / KISS-1/GPR54)"
+      ],
+      [
+        "Peak height velocity Tanner stage in girls vs. boys?",
+        "Girls: breast stage B2–3; Boys: genital stage G3–4 (testes 10–12 mL)"
+      ],
+      [
+        "Red flags requiring evaluation in pubertal timing?",
+        "Girls <8 y or none by 13 y; Boys <9 y or none by 14 y; menarche <10 y or none 4–5 y post-thelarche; testis volume unchanged >1 y; no growth spurt"
+      ]
+    ],
+    "rp": [
+      "Asst. Prof. Neşe Akcan's slides stress: girls 8–13 y / boys 9–14 y, thelarche→menarche 2.5 ± 1 y, testis 3–4 mL (≥2.5 cm), uterus ≥35 mm, pulsatile vs continuous GnRH, GABA inhibitor / glutamate + kisspeptin stimulator, leptin/obesity/SGA, and peak HV at B2–3 (girls) / G3–4 (10–12 mL, boys).",
+      "8–13 / 9–14 y · 3–4 mL · ≥35 mm · GABA vs glutamate · KISS-1/GPR54 · B2–3 / G3–4",
+      "🧠 Invented: GABA = Brake, Glutamate + Kisspeptin = Gas; Boys Start at 4 mL."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Normal Puberty (Asst. Prof. Dr. Neşe Akcan — #9)\n1. Definitions, Timing, Secular Trends & Determinants\n• Puberty lasts 2–5 years (first part of adolescence); normal onset = girls 8–13 y (mean 10 y; Turkish 10.1 [7.8–12.9]), boys 9–14 y (mean 12 y; Turkish 11.6 [9.7–13.0]).\n• Major determinant = genetics; minor = nutrition, health, geography (urban, closer to equator, lower altitude, mild obesity start earlier). Leptin (adipocytes) inhibits NPY; higher leptin → earlier menarche (deficient mice fail puberty until replaced). SGA is an independent risk factor for idiopathic central precocious puberty in girls. 20th-century secular trend = earlier puberty ('tendency of the century').\n\n2. Neuroendocrine Physiology (HPA & HPG Axes)\n• Two axes: HPA (adrenarche — DHEAS/DHEA/androstenedione rise ~2 y before gonadarche) and HPG (gonadarche — pulsatile GnRH decapeptide → LH/FSH → estradiol/testosterone).\n• GnRH neurons migrate from olfactory/nasal placode (KAL1 X-linked Kallmann, FGFR1 AD Kallmann, NELF, PROKR2). Pulsatile GnRH stimulates gonadotropins; continuous GnRH down-regulates pituitary GnRH receptors.\n• HPG axis active in fetal life and neonatal 'mini-puberty', inhibited in childhood (GABA = major inhibitor), reactivated at puberty (glutamate = major stimulator; KISS-1/GPR54 rises). Nocturnal sleep LH pulses appear 1–2 y before physical signs.\n• Feedback: inhibin suppresses FSH; progesterone slows LH pulse frequency; estrogen is negative at low doses and positive (LH surge) at high doses.\n\n3. Staging, Growth Spurt & Red Flags\n• Girls: thelarche (B2) → pubarche → axillary hair → menarche (~2.5 ± 1 y post-thelarche; <10 y early, >16 y late). First 1–2 y often anovulatory (dysfunctional bleeding, rare dysmenorrhea). Pelvic US: uterus height ≥35 mm favors puberty (ovary ≤4 mm / ≤6 microcysts normal).\n• Boys: testicular enlargement first (3–4 mL on Prader orchidometer, or ≥2.5 cm length) → pubarche → axillary hair. G1 (1–3 mL), G2 (3–6 mL), G3 (8–12 mL), G4 (12–15 mL), G5 (>15 mL).\n• Peak height velocity: girls B2–3; boys G3–4 (testes 10–12 mL). Alert if breast <8 y or none by 13 y; testis <9 y or none by 14 y; no menarche 4–5 y post-thelarche or <10 y; testis volume stagnant >1 y; no growth increase after puberty onset."
+  },
+  "questions": [
+    {
+      "id": "npub_m1",
+      "l": "npub",
+      "v": "What are the normal age ranges for puberty onset and the first physical sign in girls vs. boys?",
+      "o": [
+        "Girls: 8–13 years (thelarche / breast budding); Boys: 9–14 years (testicular enlargement ≥3–4 mL or ≥2.5 cm length)",
+        "Girls: 4–6 years (menarche); Boys: 5–7 years (axillary hair)",
+        "Girls: 14–18 years (pubarche); Boys: 16–20 years (voice change)",
+        "Both start identically at 6 years with pubic hair first",
+        "Testicular volume of 1 mL confirms pubertal onset in boys"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: normal puberty starts at 8–13 y in girls (mean ~10 y, first sign = thelarche) and 9–14 y in boys (mean ~12 y, first sign = testicular enlargement of 3–4 mL or ≥2.5 cm length).",
+        "Incorrect: too early; <8 y in girls and <9 y in boys is precocious.",
+        "Incorrect: >13 y in girls and >14 y in boys is delayed puberty.",
+        "Incorrect: girls start earlier and thelarche/testicular enlargement are the typical first signs.",
+        "Incorrect: 1–3 mL is prepubertal (Tanner G1)."
+      ],
+      "g": "Normal puberty onset ages & first signs",
+      "one": "Girls: 8–13 y (thelarche first); Boys: 9–14 y (testes 3–4 mL / ≥2.5 cm first).",
+      "src": "mat"
+    },
+    {
+      "id": "npub_m2",
+      "l": "npub",
+      "v": "How does continuous GnRH exposure affect the anterior pituitary compared with pulsatile (episodic) GnRH secretion?",
+      "o": [
+        "Pulsatile GnRH stimulates LH and FSH release, whereas continuous GnRH down-regulates pituitary GnRH receptors",
+        "Continuous GnRH doubles LH pulse amplitude permanently",
+        "Pulsatile GnRH destroys the pituitary gland",
+        "Both have identical effects on LH and FSH secretion",
+        "GnRH only acts on the adrenal cortex to release DHEAS"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: episodic/pulsatile GnRH drives gonadotropin (LH/FSH) secretion, while continuous GnRH causes down-regulation of pituitary GnRH receptors.",
+        "Incorrect: continuous GnRH suppresses rather than stimulates gonadotropins.",
+        "Incorrect: pulsatile GnRH is the physiologic signal for puberty.",
+        "Incorrect: their effects are opposite.",
+        "Incorrect: DHEAS/adrenarche is driven by the HPA axis."
+      ],
+      "g": "Pulsatile vs continuous GnRH physiology",
+      "one": "Pulsatile GnRH → ↑LH/FSH; Continuous GnRH → down-regulates pituitary GnRH receptors.",
+      "src": "mat"
+    },
+    {
+      "id": "npub_m3",
+      "l": "npub",
+      "v": "What are the major prepubertal inhibitor and major stimulator neurotransmitters controlling GnRH secretion?",
+      "o": [
+        "GABA (major inhibitor) and glutamate (major stimulator), alongside increased KISS-1/GPR54 signaling at puberty",
+        "Insulin (inhibitor) and calcitonin (stimulator)",
+        "Acetylcholine (inhibitor) and histamine (stimulator)",
+        "Dopamine (sole stimulator) and serotonin (sole inhibitor)",
+        "Adrenaline (inhibitor) and thyroid hormone (sole stimulator)"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: GABA and GABA receptors form the major prepubertal inhibitory system, while glutamate is the major stimulatory amino acid alongside kisspeptin (KISS-1/GPR54).",
+        "Incorrect: not the GnRH neurotransmitter pair.",
+        "Incorrect: not the GnRH neurotransmitter pair.",
+        "Incorrect: not the pair highlighted on the slides.",
+        "Incorrect: not the pair highlighted on the slides."
+      ],
+      "g": "GABA vs glutamate & KISS-1/GPR54 in GnRH control",
+      "one": "Prepubertal brake = GABA; Pubertal gas = glutamate + kisspeptin (KISS-1/GPR54).",
+      "src": "mat"
+    },
+    {
+      "id": "npub_m4",
+      "l": "npub",
+      "v": "What is the mean interval from breast budding (thelarche) to menarche, and what pelvic ultrasound uterine height favors puberty in girls?",
+      "o": [
+        "2.5 ± 1 year interval; uterine height ≥35 mm favors puberty",
+        "6 months interval; uterine height ≤10 mm favors puberty",
+        "8 years interval; uterine height ≥120 mm favors puberty",
+        "Menarche always occurs before thelarche",
+        "Ovarian microcysts ≤4 mm (≤6 cysts) confirm central precocious puberty"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the mean interval between breast budding and menarche is 2.5 years (±1 y), and a uterine height ≥35 mm on pelvic US favors puberty.",
+        "Incorrect: inaccurate interval and uterine cutoff.",
+        "Incorrect: >4–5 years without menarche after thelarche is a red flag.",
+        "Incorrect: thelarche typically precedes menarche by ~2.5 years.",
+        "Incorrect: prepubertal microcysts ≤4 mm and ≤6 in number are normal."
+      ],
+      "g": "Thelarche-to-menarche interval & pelvic US cutoff",
+      "one": "Thelarche→menarche = 2.5 ± 1 y; pelvic US uterus height ≥35 mm favors puberty.",
+      "src": "mat"
+    },
+    {
+      "id": "npub_m5",
+      "l": "npub",
+      "v": "At which Tanner stages does peak height velocity occur in girls vs. boys?",
+      "o": [
+        "Girls: breast stage B2–3 (early puberty); Boys: genital stage G3–4 with 10–12 mL testes (mid-puberty)",
+        "Girls: B5 (post-menarche); Boys: G1 (1–2 mL testes)",
+        "Both peak at Tanner stage 1 before puberty starts",
+        "Girls peak at G4; boys peak after age 20",
+        "Growth stops completely before thelarche in girls"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: peak height velocity occurs at breast stage B2–3 in girls (early puberty) and at genital stage G3–4 with 10–12 mL testicular volume in boys (mid-puberty).",
+        "Incorrect: growth slows after menarche / in late puberty.",
+        "Incorrect: the pubertal growth spurt occurs during puberty.",
+        "Incorrect: inaccurate staging and timing.",
+        "Incorrect: growth accelerates during early puberty."
+      ],
+      "g": "Pubertal peak height velocity Tanner stages",
+      "one": "Peak height velocity: girls B2–3; boys G3–4 (testes 10–12 mL).",
+      "src": "mat"
+    },
+    {
+      "id": "npub_m6",
+      "l": "npub",
+      "v": "Which finding is an alert/red flag requiring evaluation of pubertal timing?",
+      "o": [
+        "No menarche 4–5 years after starting breast development, or testicular volume unchanged for >1 year",
+        "Breast budding at age 10.5 years in a girl",
+        "Testicular volume reaching 4 mL at age 12 years in a boy",
+        "Menarche occurring 2.5 years after breast budding at age 12.5",
+        "Anovulatory cycles with rare dysmenorrhea in the first year after menarche"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: lack of menarche 4–5 years after thelarche, menarche <10 y, breast <8 y or none by 13 y, testis <9 y or none by 14 y, or testes stagnant for >1 y all require evaluation.",
+        "Incorrect: normal timing in girls (8–13 y).",
+        "Incorrect: normal timing in boys (9–14 y).",
+        "Incorrect: expected interval and normal age.",
+        "Incorrect: anovulatory cycles with minimal dysmenorrhea are common in the first 1–2 y after menarche."
+      ],
+      "g": "Red flags in normal vs abnormal puberty",
+      "one": "Alert if: B2 <8 y / >13 y; G2 <9 y / >14 y; menarche <10 y or >4–5 y post-B2; testes stagnant >1 y; no growth spurt.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
