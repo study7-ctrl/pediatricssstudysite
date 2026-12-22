@@ -1,0 +1,292 @@
+{
+  "lesson": {
+    "id": "hyp",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 11,
+    "sn": "Hypoglycemia & Adrenal Insufficiency",
+    "c": "#7b1fa2",
+    "n": "Hypoglycemia & Adrenal Insufficiency in Children (Dr. Neşe / Prof. Rüveyde Bundak)",
+    "see": [
+      [
+        "nmp",
+        "Neonatal Metabolic Problems"
+      ],
+      [
+        "gf",
+        "Growth Failure"
+      ]
+    ],
+    "kn": [
+      [
+        "60–140 mg/dL",
+        "Normal glucose",
+        "plasma cutoffs <40/45/47/50 mg/dL"
+      ],
+      [
+        "4 h / 8 h",
+        "Glycogen stores",
+        "infants (4 h) · older children (8 h)"
+      ],
+      [
+        "8–24 h",
+        "Fasting test limits",
+        "<6 mo 8 h · 2–7 y 20 h · >7 y 24 h"
+      ],
+      [
+        "0.03–0.1 mg/kg",
+        "Glucagon test",
+        "max 1 mg; >30 mg/dL = hyperinsulinism"
+      ],
+      [
+        "25/50/100 mg",
+        "HC bolus ages",
+        "0–6 mo 25 · 6 mo–2 y 50 · >2 y 100 mg"
+      ],
+      [
+        "100 mg/m²/d",
+        "HC 24-h infusion",
+        "3 doses; taper 25%/d; 9α-fludrocortisone"
+      ]
+    ],
+    "o": "Differentiate fasting-stage fuel metabolism and hypoglycemia etiologies (hyperinsulinism, glycogenolysis/gluconeogenesis defects, FAOD, ketotic hypoglycemia), apply critical-sample, fasting, and glucagon testing, and manage acute hypoglycemia and primary/secondary adrenal insufficiency.",
+    "a": "Analogy: after a meal, the liver tops off its glycogen tank—which lasts ~4 hours in infants and ~8 hours in older kids—before switching to gluconeogenesis and fat beta-oxidation/ketones. If insulin stays stuck 'on' (hyperinsulinism), ketones stay shut off and sugar crashes fast; if the adrenal cortex fails (primary insufficiency), both cortisol and aldosterone/salt balance are threatened.",
+    "one": [
+      "*Fasting fuel phases: normal plasma glucose 60–140 mg/dL; post-meal (3–4 h) = glycogen/lipid storage; early fasting = glycogenolysis (stores last ~4 h in infants, ~8 h in older children); mid fasting (12–16 h) = gluconeogenesis + brain ketones; prolonged fasting = lipolysis & mitochondrial β-oxidation (carnitine-dependent) → ATP & ketones",
+      "*Timing clues: <4 h post-feeding = glycogenolysis defect or hyperinsulinism; 10–12 h = gluconeogenesis defect or fatty acid oxidation defect (FAOD); prolonged fasting = ketotic hypoglycemia or hormone deficiency",
+      "*Clinical signs: newborns = apnea, pallor, cyanosis, tachypnea, hypothermia, hypotonia, poor feeding, seizures; older kids = autonomic (sweating, hunger, tremor, anxiety, tachycardia) + neuroglycopenic (irritability, lethargy, headache, vision/speech changes, confusion, seizures, coma)",
+      "*Critical sampling & tests: collect blood (before glucose infusion if possible) and urine at hypoglycemia (store extra at −20°C); 1st-step = glucose, acid-base, TG, urea, electrolytes, ALT/AST, β-OHB, FFA, lactate, NH₃, insulin, cortisol, GH, urine ketones; 2nd-step = acylcarnitine (tandem MS) & urine acylglycine BEFORE fasting test to rule out FAOD (prolonged fasting is dangerous in FAOD!); age-based fasting limits (<6 mo 8 h, 6–8 mo 12 h, 8–12 mo 16 h, 1–2 y 18 h, 2–7 y 20 h, >7 y 24 h); Glucagon test (0.03–0.1 mg/kg, max 1 mg): normal +20–30 mg/dL, ketotic <20 mg/dL, hyperinsulinism >30 mg/dL",
+      "*Hyperinsulinism & acute hypoglycemia: non-ketotic hypoglycemia, low FFA (<1.5 mmol/L) & low β-OHB (<2 mmol/L), insulin >5 µU/mL, SUR1/ABCC8, KIR6.2, glucokinase, GDH mutations; acute Rx = D10W bolus 2–4 mL/kg IV + 5–8 mg/kg/min infusion (up to 15–18 mg/kg/min in hyperinsulinism), target BG 70–120 mg/dL; hydrocortisone 5–10 mg/kg/d IV (4 doses) if adrenal insufficiency suspected",
+      "*Adrenal Insufficiency: Primary (high ACTH, low cortisol/aldosterone; congenital = CAH [ambiguous genitalia, hyperpigmentation, hyponatremia, hyperkalemia], adrenal hypoplasia, ACTH unresponsiveness, ALD/Wolman; acquired = hemorrhage, autoimmune, TB/fungal/HIV, ketoconazole, infiltration) vs Secondary (low ACTH & cortisol, usually multiple pituitary hormone deficiency)",
+      "*Adrenal crisis emergency Rx: immediate Na, K, glucose; Hydrocortisone bolus = 25 mg (0–6 mo), 50 mg (6 mo–2 y), 100 mg (>2 y), then 100 mg/m²/day IV in 3 doses for 24 h, tapered 25%/day over 4–5 days; D5W + 0.9% NaCl; add 9α-fludrocortisone after 2–3 days if mineralocorticoid deficiency is present; lifelong replacement as indicated"
+    ],
+    "tr": [
+      "Tempting wrong answer: putting a child with suspected fatty acid oxidation defect (FAOD) into a prolonged fasting test without first checking plasma acylcarnitine (tandem MS) and urine acylglycine. Fasting can trigger life-threatening metabolic decompensation in FAOD!",
+      "Look-alike: Hyperinsulinism causes NON-ketotic hypoglycemia (low FFA <1.5 mmol/L, low β-OHB <2 mmol/L, glucagon Δ >30 mg/dL), whereas Primary Adrenal Insufficiency has high ACTH with glucocorticoid + mineralocorticoid features (hyponatremia, hyperkalemia, acidosis, hyperpigmentation)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How do you interpret the glucagon stimulation test (0.03–0.1 mg/kg, max 1 mg) in hypoglycemia?",
+        "Normal response: +20–30 mg/dL; Ketotic hypoglycemia: <20 mg/dL; Hyperinsulinism: >30 mg/dL"
+      ],
+      [
+        "What are the emergency hydrocortisone bolus doses by age and 24-hour infusion/taper protocol in adrenal insufficiency?",
+        "Bolus: 25 mg (0–6 mo), 50 mg (6 mo–2 y), 100 mg (>2 y); then 100 mg/m²/day IV in 3 doses for 24 h, tapering 25%/day over 4–5 days (plus D5W + 0.9% NaCl and 9α-fludrocortisone after 2–3 d if mineralocorticoid-deficient)"
+      ]
+    ],
+    "at": [
+      [
+        "Fasting Fuel Utilization & Critical Sample Timing",
+        "Glycogenolysis lasts ~4 h in infants / ~8 h in older children before gluconeogenesis and β-oxidation; always draw blood & urine at hypoglycemia before glucose infusion.",
+        "",
+        "Infant with non-ketotic hypoglycemia, insulin 51.4 µU/mL, low FFA, and ABCC8 (SUR1) mutation. Name the diagnosis & expected glucagon test response.",
+        "congenital hyperinsulinism ABCC8 SUR1 hypoglycemia"
+      ],
+      [
+        "Primary vs. Secondary Adrenal Insufficiency",
+        "Primary shows high ACTH with low cortisol/aldosterone (CAH, autoimmune, hemorrhage); secondary shows low ACTH and low cortisol.",
+        "",
+        "Child in adrenal crisis with hyponatremia, hyperkalemia, hyperpigmentation, and hypoglycemia. Give the age-based hydrocortisone bolus & 24-h regimen.",
+        "adrenal crisis hydrocortisone bolus hyponatremia hyperkalemia"
+      ]
+    ],
+    "mc": [
+      [
+        "Hypoglycemia Diagnostic & Rescue Sequence",
+        [
+          "Draw blood (pre-glucose if possible) and urine at hypoglycemia; store extra at −20°C",
+          "Check 1st-step labs (glucose, acid-base, ketones, FFA, β-OHB, lactate, NH₃, insulin, cortisol, GH) and screen acylcarnitine/acylglycine before any fasting test",
+          "Treat acute hypoglycemia with D10W bolus (2–4 mL/kg) + infusion (5–8 mg/kg/min; higher in hyperinsulinism), targeting 70–120 mg/dL",
+          "If adrenal insufficiency is suspected, give hydrocortisone + D5W/0.9% NaCl and evaluate ACTH, cortisol, 17-OHP, electrolytes & karyotype"
+        ],
+        1,
+        "Pair diagnostic sampling with immediate glucose/adrenal rescue so neuroglycopenic damage is minimized."
+      ]
+    ],
+    "cd": [
+      [
+        "Normal plasma glucose range in healthy children?",
+        "60–140 mg/dL"
+      ],
+      [
+        "How long do hepatic glycogen stores last in infants vs. older children?",
+        "~4 hours in infants; ~8 hours in older children"
+      ],
+      [
+        "Maximum allowed fasting test durations for <6 mo, 2–7 y, and >7 y?",
+        "<6 mo: 8 h; 2–7 y: 20 h; >7 y: 24 h (screen acylcarnitine/acylglycine first to exclude FAOD)"
+      ],
+      [
+        "Glucagon stimulation test dose and hyperinsulinism cutoff?",
+        "0.03–0.1 mg/kg (max 1 mg); >30 mg/dL rise suggests hyperinsulinism (<20 mg/dL ketotic, 20–30 mg/dL normal)"
+      ],
+      [
+        "Key lab hallmarks of congenital hyperinsulinism in the case?",
+        "Insulin >5 µU/mL, low FFA (<1.5 mmol/L), low β-OHB (<2 mmol/L), absent urine ketones, high glucose infusion requirement"
+      ],
+      [
+        "Primary vs. Secondary adrenal insufficiency ACTH & cortisol pattern?",
+        "Primary: high ACTH, low cortisol/aldosterone; Secondary: low ACTH and low cortisol"
+      ],
+      [
+        "Emergency IV hydrocortisone bolus doses by age?",
+        "0–6 mo: 25 mg; 6 mo–2 y: 50 mg; >2 y: 100 mg"
+      ],
+      [
+        "24-h hydrocortisone maintenance/taper & mineralocorticoid add-on?",
+        "100 mg/m²/day IV in 3 doses for 24 h, taper 25%/day over 4–5 d; 9α-fludrocortisone after 2–3 d if mineralocorticoid deficient"
+      ]
+    ],
+    "rp": [
+      "Dr. Neşe's #11 slides stress: glycogen ~4 h (infants) / ~8 h (older), critical samples at hypoglycemia (−20°C), acylcarnitine before fasting test (FAOD risk!), glucagon Δ >30 mg/dL in hyperinsulinism, primary vs secondary adrenal insufficiency, and HC bolus 25/50/100 mg + 100 mg/m²/d taper.",
+      "60–140 mg/dL · tandem MS pre-fast · glucagon >30 · SUR1/ABCC8 · HC 25/50/100 mg",
+      "🧠 Invented: Check Acylcarnitine Before Fasting; HC Bolus = 25 / 50 / 100 mg."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Hypoglycemia and Adrenal Insufficiency (Dr. Neşe — Prof. Rüveyde Bundak, #11)\n1. Fuel Metabolism, Etiology, Sampling & Testing\n• Normal plasma glucose 60–140 mg/dL; early fasting glycogenolysis lasts ~4 h (infants) and ~8 h (older children), followed by gluconeogenesis (12–16 h) and β-oxidation/ketones.\n• Timing clues: <4 h post-feed = glycogenolysis defect or hyperinsulinism; 10–12 h = gluconeogenesis defect or FAOD; prolonged fasting = ketotic hypoglycemia or hormone deficiency.\n• Newborns: apnea, pallor, cyanosis, tachypnea, hypothermia, hypotonia, feeding issues, seizures. Older kids: autonomic (sweating, hunger, tremor, anxiety, tachycardia) + neuroglycopenic (irritability, lethargy, headache, vision/speech changes, confusion, seizures, coma).\n• Collect blood (before glucose infusion) & urine at hypoglycemia (store −20°C); 1st-step labs = glucose, acid-base, TG, urea, electrolytes, ALT/AST, β-OHB, FFA, lactate, NH₃, insulin, cortisol, GH, urine ketones; check plasma acylcarnitine (tandem MS) & urine acylglycine BEFORE fasting test (<6 mo 8 h, 6–8 mo 12 h, 8–12 mo 16 h, 1–2 y 18 h, 2–7 y 20 h, >7 y 24 h).\n• Glucagon test (0.03–0.1 mg/kg, max 1 mg): normal +20–30 mg/dL, ketotic <20 mg/dL, hyperinsulinism >30 mg/dL.\n• Acute hypoglycemia: D10W bolus 2–4 mL/kg IV + 5–8 mg/kg/min (15–18 mg/kg/min in hyperinsulinism), target 70–120 mg/dL; hyperinsulinism = non-ketotic, low FFA (<1.5 mmol/L), low β-OHB (<2 mmol/L), insulin >5 µU/mL, SUR1/ABCC8, KIR6.2, glucokinase, GDH mutations.\n\n2. Adrenal Insufficiency\n• Primary (high ACTH, low cortisol/aldosterone): congenital (CAH [ambiguous genitalia, hyperpigmentation, hyponatremia, hyperkalemia], adrenal hypoplasia, ACTH unresponsiveness, ALD/Wolman) vs acquired (hemorrhage, autoimmune, TB/fungal/HIV, ketoconazole, infiltration).\n• Secondary (low ACTH & cortisol): usually part of multiple pituitary hormone deficiency (congenital/acquired hypothalamic or pituitary).\n• Emergency Rx: immediate Na, K, glucose; D5W + 0.9% NaCl; hydrocortisone bolus 25 mg (0–6 mo), 50 mg (6 mo–2 y), 100 mg (>2 y), then 100 mg/m²/day IV in 3 doses ×24 h, taper 25%/day over 4–5 days; add 9α-fludrocortisone after 2–3 days if mineralocorticoid deficiency is present; lifelong replacement as indicated."
+  },
+  "questions": [
+    {
+      "id": "hyp_m1",
+      "l": "hyp",
+      "v": "Which metabolic precaution must be taken before performing a fasting test to avoid dangerous decompensation in a fatty acid oxidation defect (FAOD)?",
+      "o": [
+        "Determine plasma acylcarnitine (tandem MS) and urine acylglycine prior to fasting",
+        "Restrict all fluids and administer insulin before starting the fast",
+        "Skip all blood and urine collection during hypoglycemia",
+        "Fast every infant for 72 hours regardless of glucose",
+        "No precaution is needed before a fasting test"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: prolonged fasting can be dangerous in FAOD, so plasma acylcarnitine (tandem MS) and urine acylglycine should be checked prior to fasting testing.",
+        "Incorrect: insulin would worsen hypoglycemia.",
+        "Incorrect: blood and urine samples must be obtained at hypoglycemia.",
+        "Incorrect: fasting duration is strictly age-limited (<6 mo: 8 h; 2–7 y: 20 h; >7 y: 24 h) and stopped for hypoglycemia/symptoms.",
+        "Incorrect: pre-fast FAOD screening is essential."
+      ],
+      "g": "Pre-fasting FAOD screening precaution",
+      "one": "Before fasting test: check plasma acylcarnitine (tandem MS) & urine acylglycine to exclude FAOD.",
+      "src": "mat"
+    },
+    {
+      "id": "hyp_m2",
+      "l": "hyp",
+      "v": "During a glucagon stimulation test (0.03–0.1 mg/kg, max 1 mg), what glucose rise is characteristic of hyperinsulinism vs. ketotic hypoglycemia?",
+      "o": [
+        "Hyperinsulinism: >30 mg/dL rise; Ketotic hypoglycemia: <20 mg/dL rise (Normal: 20–30 mg/dL)",
+        "Hyperinsulinism: 0 mg/dL rise; Ketotic hypoglycemia: >200 mg/dL rise",
+        "Both show a drop in glucose to <10 mg/dL",
+        "Glucagon test is only used for iron-deficiency anemia",
+        "Normal response is >500 mg/dL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the slides state glucagon increases glucose by 20–30 mg/dL normally, <20 mg/dL in ketotic hypoglycemia, and >30 mg/dL in hyperinsulinism.",
+        "Incorrect: inaccurate glucagon responses.",
+        "Incorrect: inaccurate glucagon responses.",
+        "Incorrect: glucagon test evaluates glycogenolysis/GSD and hyperinsulinism.",
+        "Incorrect: inaccurate reference range."
+      ],
+      "g": "Glucagon test interpretation in hypoglycemia",
+      "one": "Glucagon test: normal +20–30 mg/dL; ketotic <20 mg/dL; hyperinsulinism >30 mg/dL.",
+      "src": "mat"
+    },
+    {
+      "id": "hyp_m3",
+      "l": "hyp",
+      "v": "How long do hepatic glycogen stores typically last during early fasting in infants vs. older children?",
+      "o": [
+        "About 4 hours in infants and 8 hours in older children",
+        "About 30 days in infants and 60 days in older children",
+        "About 5 minutes in both groups",
+        "Glycogen is only stored in the kidneys and never used in fasting",
+        "About 12 years in infants"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: glycogen stores last ~4 hours in infants and ~8 hours in older children before gluconeogenesis and ketones become dominant.",
+        "Incorrect: inaccurate duration.",
+        "Incorrect: inaccurate duration.",
+        "Incorrect: hepatic glycogenolysis is the primary early-fasting glucose source.",
+        "Incorrect: inaccurate duration."
+      ],
+      "g": "Glycogen store duration in infants vs older children",
+      "one": "Glycogen stores last ~4 h in infants and ~8 h in older children.",
+      "src": "mat"
+    },
+    {
+      "id": "hyp_m4",
+      "l": "hyp",
+      "v": "Which findings are characteristic of congenital hyperinsulinism in the lecture case?",
+      "o": [
+        "Non-ketotic hypoglycemia, low FFA (<1.5 mmol/L), low β-OHB (<2 mmol/L), elevated insulin (>5 µU/mL), and ABCC8 (SUR1) / KIR6.2 mutations",
+        "Ketotic hypoglycemia with high urine ketones (+++) and ACTH >500 pg/mL",
+        "Hyperglycemia >400 mg/dL with diabetic ketoacidosis",
+        "Normal glucose with isolated microcytic anemia",
+        "Low insulin <0.01 µU/mL with high β-OHB >10 mmol/L"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hyperinsulinism produces non-ketotic hypoglycemia with suppressed FFA (<1.5 mmol/L) and β-OHB (<2 mmol/L), elevated insulin (>5 µU/mL), and mutations such as SUR1 (ABCC8) or KIR6.2.",
+        "Incorrect: insulin suppresses lipolysis and ketogenesis.",
+        "Incorrect: describes DKA/hyperglycemia.",
+        "Incorrect: unrelated to hyperinsulinism.",
+        "Incorrect: low insulin with high ketones is not hyperinsulinism."
+      ],
+      "g": "Congenital hyperinsulinism biochemical & genetic features",
+      "one": "Hyperinsulinism: non-ketotic hypoglycemia, low FFA/β-OHB, insulin >5 µU/mL; SUR1 (ABCC8) / KIR6.2.",
+      "src": "mat"
+    },
+    {
+      "id": "hyp_m5",
+      "l": "hyp",
+      "v": "What are the emergency IV hydrocortisone bolus doses by age for adrenal insufficiency?",
+      "o": [
+        "25 mg (0–6 mo), 50 mg (6 mo–2 years), and 100 mg (>2 years)",
+        "1 mg (0–6 mo), 2 mg (6 mo–2 years), and 5 mg (>2 years)",
+        "1,000 mg in all infants regardless of weight",
+        "Hydrocortisone is contraindicated in adrenal crisis",
+        "Oral vitamin D is used instead of hydrocortisone"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: the slides specify emergency hydrocortisone boluses of 25 mg (0–6 mo), 50 mg (6 mo–2 y), and 100 mg (>2 y), followed by 100 mg/m²/day IV in 3 doses for 24 h and tapering 25%/day over 4–5 days.",
+        "Incorrect: underdosed for adrenal crisis.",
+        "Incorrect: excessive/inaccurate dose.",
+        "Incorrect: hydrocortisone is emergency treatment for adrenal insufficiency.",
+        "Incorrect: vitamin D does not replace glucocorticoids in adrenal crisis."
+      ],
+      "g": "Adrenal crisis emergency hydrocortisone bolus doses",
+      "one": "HC bolus in adrenal crisis: 25 mg (0–6 mo), 50 mg (6 mo–2 y), 100 mg (>2 y) → 100 mg/m²/d IV ×24 h.",
+      "src": "mat"
+    },
+    {
+      "id": "hyp_m6",
+      "l": "hyp",
+      "v": "How do primary and secondary adrenal insufficiency differ in ACTH and electrolyte/clinical features?",
+      "o": [
+        "Primary has high ACTH with low cortisol/aldosterone (can cause hyperpigmentation, hyponatremia, hyperkalemia, acidosis, CAH); Secondary has low ACTH and low cortisol (often multiple pituitary hormone deficiency)",
+        "Primary has undetectable ACTH with normal electrolytes in all cases; Secondary always causes ambiguous genitalia",
+        "Both have markedly elevated ACTH >1,000 pg/mL and severe hypernatremia",
+        "Secondary adrenal insufficiency is caused only by ovarian cysts",
+        "Neither affects glucose or blood pressure"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: primary adrenal insufficiency has high ACTH with impaired cortisol/aldosterone (hyponatremia, hyperkalemia, acidosis, hyperpigmentation, CAH), whereas secondary insufficiency has low ACTH and low cortisol (usually part of multiple pituitary hormone deficiency).",
+        "Incorrect: reversed/inaccurate hormonal and electrolyte profiles.",
+        "Incorrect: inaccurate ACTH and electrolyte profile.",
+        "Incorrect: hypothalamic/pituitary etiology.",
+        "Incorrect: both can cause hypoglycemia and hypotension/shock."
+      ],
+      "g": "Primary vs secondary adrenal insufficiency",
+      "one": "Primary AI: ↑ACTH, ↓cortisol/aldosterone (Na↓, K↑, pigmentation); Secondary AI: ↓ACTH & ↓cortisol.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

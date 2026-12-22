@@ -1,0 +1,136 @@
+{
+  "lesson": {
+    "id": "jia",
+    "s": "rheum",
+    "dr": "ilke",
+    "dn": 4,
+    "sn": "Juvenile Idiopathic Arthritis",
+    "c": "#ad1457",
+    "n": "Juvenile Idiopathic Arthritis & MAS (Dr. İlke)",
+    "see": [
+      [
+        "arf",
+        "Acute Rheumatic Fever"
+      ]
+    ],
+    "kn": [
+      [
+        "50–60%",
+        "Oligoarticular JIA",
+        "≤4 joints first 6 mo; F:M 3:1; peak 2–4 y"
+      ],
+      [
+        "30–35%",
+        "Polyarticular JIA",
+        "≥5 joints; F:M 5:1; RF/anti-CCP worse"
+      ],
+      [
+        "10–20%",
+        "Systemic JIA (SoJIA)",
+        "quotidian fever ≥39°C, salmon rash, serositis"
+      ],
+      [
+        "↓ESR / ↑Ferritin",
+        "MAS clue",
+        "falls due to hypofibrinogenemia; >10,000 ng/mL"
+      ],
+      [
+        "Slit-lamp",
+        "Uveitis screen",
+        "ANA+ oligoarticular girls <6 y"
+      ],
+      [
+        "6–12 wk",
+        "Methotrexate onset",
+        "1st-line DMARD; anti-TNF / IL-1 biologics"
+      ]
+    ],
+    "o": "Classify JIA subtypes by ILAR criteria, recognize systemic JIA and macrophage activation syndrome (MAS), screen for asymptomatic anterior uveitis, and apply NSAID, intra-articular steroid, DMARD, and biologic therapies.",
+    "a": "Analogy: JIA is a clinical diagnosis of exclusion—like tuning out static before diagnosing the broadcast—where oligoarticular kids need eye checks for silent uveitis, polyarticular kids need early DMARDs to protect joints, and SoJIA kids with a sudden ESR drop need urgent MAS rescue.",
+    "one": [
+      "*Classification & epidemiology: ILAR JIA is the most common pediatric rheumatic disease; oligoarticular (50–60%, ≤4 joints in first 6 mo, F:M 3:1, peak 2–4 y), polyarticular (30–35%, ≥5 joints, F:M 5:1), systemic (10–20%, equal sex ratio, autoinflammatory/IL-1 features)",
+      "*Clinical & uveitis: arthritis = intra-articular swelling or ≥2 of ROM limit, tenderness, heat/erythema; morning stiffness/gelling; ANA+ oligoarticular girls <6 y need periodic slit-lamp exams for asymptomatic anterior uveitis (risk of synechiae, cataract, band keratopathy)",
+      "*Systemic JIA & MAS: quotidian fever ≥39°C for ≥2 wk + evanescent salmon-colored nonpruritic rash (<1 h, Koebner+); MAS (secondary HLH) causes cytopenias, coagulopathy, ↑ferritin (>10,000 ng/mL), and paradoxical FALL in ESR (hypofibrinogenemia/liver dysfunction) → high-dose IV methylprednisolone, cyclosporine, or anakinra",
+      "*Treatment: diagnosis of exclusion (rule out leukemia/neuroblastoma bone pain, septic arthritis, ARF, Lyme); NSAIDs ± intra-articular triamcinolone hexacetonide; methotrexate (6–12 wk onset) + TNF-α or IL-1/IL-6 biologics; limit systemic steroids to severe systemic illness, bridging, or uveitis"
+    ],
+    "tr": [
+      "Trap: missing MAS in a SoJIA flare because ESR drops instead of rising, or missing leukemia/malignancy presenting with nocturnal bone pain and cytopenias."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Why does ESR fall during Macrophage Activation Syndrome (MAS)?",
+        "Hypofibrinogenemia and hepatic dysfunction lower ESR despite severe inflammation (ferritin markedly elevated)."
+      ]
+    ],
+    "at": [
+      [
+        "SoJIA Rash & MAS",
+        "Evanescent salmon rash; cytopenias & ↑ferritin.",
+        "",
+        "Child with SoJIA develops pancytopenia, coagulopathy, and falling ESR.",
+        "macrophage activation syndrome JIA"
+      ]
+    ],
+    "mc": [
+      "JIA Subtypes & Escalation",
+      [
+        "Exclude mimics/malignancy",
+        "NSAIDs / IA steroid",
+        "MTX + anti-TNF or IL-1/IL-6",
+        "Slit-lamp uveitis surveillance"
+      ],
+      2,
+      "Preserve joint function and vision."
+    ],
+    "cd": [
+      [
+        "Most common JIA subtype?",
+        "Oligoarticular (50–60%)"
+      ],
+      [
+        "MAS ferritin clue?",
+        ">10,000 ng/mL with falling ESR"
+      ],
+      [
+        "MTX onset window?",
+        "6–12 weeks"
+      ]
+    ],
+    "rp": [
+      "Dr. İlke #4: Oligo/Poly/Systemic JIA, slit-lamp uveitis, MAS.",
+      "Oligo 50–60% · ↓ESR in MAS · MTX 6–12 wk",
+      "🧠 Static Check: Rule Out Malignancy & Watch the Eyes."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Juvenile Idiopathic Arthritis (Dr. İlke — #4)\n• ILAR subtypes: oligoarticular (50–60%, ≤4 joints, ANA+ uveitis risk), polyarticular (30–35%, ≥5 joints), systemic (10–20%, quotidian fever ≥39°C, salmon rash).\n• MAS: cytopenias, coagulopathy, ferritin >10,000 ng/mL, falling ESR; treat with pulse methylprednisolone, cyclosporine, or anakinra.\n• Therapy: NSAIDs, intra-articular triamcinolone hexacetonide, methotrexate (6–12 wk), TNF-α / IL-1 / IL-6 biologics."
+  },
+  "questions": [
+    {
+      "id": "jia_m1",
+      "l": "jia",
+      "v": "Which laboratory change helps distinguish MAS from a routine SoJIA flare?",
+      "o": [
+        "Falling ESR due to hypofibrinogenemia",
+        "Isolated thrombocytosis >1,500,000",
+        "Negative ferritin",
+        "Zero joint involvement",
+        "Hypernatremia >170"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: hypofibrinogenemia lowers ESR in MAS.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "MAS ESR paradox",
+      "one": "MAS causes falling ESR with very high ferritin.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

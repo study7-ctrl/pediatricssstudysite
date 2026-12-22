@@ -1,0 +1,140 @@
+{
+  "lesson": {
+    "id": "vur",
+    "s": "neph",
+    "dr": "mustafa",
+    "dn": 2,
+    "sn": "VUR & Pediatric UTI",
+    "c": "#01579b",
+    "n": "Vesicoureteral Reflux & UTIs in Children (Dr. Behçet Şimşek)",
+    "see": [
+      [
+        "uti",
+        "Urinary Tract Infections"
+      ],
+      [
+        "uin",
+        "Urinary Incontinence"
+      ]
+    ],
+    "kn": [
+      [
+        "0.4–1.8%",
+        "Normal VUR",
+        "30–50% in UTI · 27.4% sibling · 37.3% parent"
+      ],
+      [
+        ">50,000 CFU",
+        "Cath/SPA UTI",
+        "with pyuria (>5 WBC/HPF centrifuged)"
+      ],
+      [
+        "5% → 50%",
+        "Scar by grade",
+        "Grade 1: 5% · Grade 3: 17% · Grade 5: 50%"
+      ],
+      [
+        "60% / 50%",
+        "USG limits",
+        "misses 60% VUR & 50% DMSA defects"
+      ],
+      [
+        "7–14 days",
+        "Febrile UTI Rx",
+        "parenteral if toxic, switch PO after afebrile"
+      ],
+      [
+        "6–13% / 5–10%",
+        "Scar sequelae",
+        "hypertension / ESRD risk"
+      ]
+    ],
+    "o": "Apply VUR grading (I–V), bladder-bowel dysfunction (BBD) principles, urine sampling/pyuria thresholds, top-down vs. USG screening, and renal-scarring risk factors.",
+    "a": "Analogy: a normal ureter enters the bladder on a diagonal flap-valve; if the tunnel is short or high-pressure voiding pushes urine backward, repeat febrile UTIs stamp scars onto the kidney—especially in Grades III–V.",
+    "one": [
+      "*Epidemiology & BBD: VUR prevalence ~0.4–1.8% in healthy children, 30–50% in UTI, 27.4% in siblings, 37.3% in parents; boys show higher grades young with higher spontaneous resolution; Bladder-Bowel Dysfunction (BBD) strongly drives recurrences and scarring",
+      "*Diagnosis & sampling: genuine UTI requires pyuria (>5 WBC/HPF centrifuged or >10/µL uncentrifuged) + >50,000 CFU/mL (catheter/SPA) or 100,000 CFU cutoffs; E. coli 80–90% uncomplicated; distinguish recurrence (new organism/serotype) vs relapse (same organism)",
+      "*Imaging & grading: USG misses ~60% of VUR and ~50% of DMSA abnormalities; DMSA detects cortical scarring/function; VCUG is gold-standard grading (I–V); scarring rises with VUR grade (I: 5%, II: 6%, III: 17%, IV: 25%, V: 50%) and UTI count",
+      "*Management: prompt 7–14 d antibiotics (parenteral if toxic until afebrile, then PO), treat BBD, selective suppression/prophylaxis, and urologic/surgical repair when indicated"
+    ],
+    "tr": [
+      "Trap: assuming a normal renal ultrasound rules out VUR or DMSA cortical scarring."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "How does renal scarring percentage scale across VUR Grades I, III, and V on the slides?",
+        "Grade I: ~5%, Grade III: ~17%, Grade V: ~50% (increasing with grade and recurrent febrile UTIs)."
+      ]
+    ],
+    "at": [
+      [
+        "VUR Grades I–V & Scarring",
+        "VCUG grades I–V; DMSA maps photopenic scars.",
+        "",
+        "Infant with febrile UTI and normal USG—does that exclude VUR?",
+        "VUR grading VCUG DMSA scarring"
+      ]
+    ],
+    "mc": [
+      "VUR & UTI Risk Stratification",
+      [
+        "Confirm pyuria + culture",
+        "Treat febrile UTI 7–14 d",
+        "Assess BBD & DMSA/VCUG risk",
+        "Prevent recurrent scarring"
+      ],
+      1,
+      "Protect renal parenchyma and monitor BP/renal function."
+    ],
+    "cd": [
+      [
+        "E. coli share in uncomplicated UTI?",
+        "80–90%"
+      ],
+      [
+        "Grade V scar rate on slide?",
+        "~50%"
+      ],
+      [
+        "Cath/SPA pathogen cutoff?",
+        ">50,000 CFU/mL"
+      ]
+    ],
+    "rp": [
+      "Dr. Behçet Şimşek (VUR & UTI): BBD, USG limits, Grades I–V.",
+      ">50k CFU · 60% USG VUR miss · 7–14 d Rx",
+      "🧠 Check the Valve & Bowel: BBD Drives Recurrence."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Vesicoureteral Reflux and UTIs in Children (Dr. Behçet Şimşek)\n• VUR: ~0.4–1.8% normal, 30–50% UTI, 27.4% siblings, 37.3% parents; BBD drives recurrences & resolution.\n• Diagnosis: pyuria + >50,000 CFU/mL (catheter/SPA); E. coli 80–90% uncomplicated.\n• Imaging: USG misses ~60% VUR & ~50% DMSA defects; VCUG grades I–V; scar rates I: 5%, II: 6%, III: 17%, IV: 25%, V: 50%.\n• Therapy: 7–14 d antibiotics (IV if toxic), BBD management, targeted prophylaxis/surgery."
+  },
+  "questions": [
+    {
+      "id": "vur_m1",
+      "l": "vur",
+      "v": "What limitation of renal ultrasound is emphasized in VUR/UTI evaluation?",
+      "o": [
+        "Normal USG does not exclude VUR (misses ~60%) or DMSA defects (~50%)",
+        "USG is 100% sensitive for Grade I–V VUR",
+        "USG replaces culture",
+        "No limitation",
+        "Only for adults"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: USG has low sensitivity for VUR/scarring.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "USG sensitivity in VUR",
+      "one": "Normal USG does not rule out VUR.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

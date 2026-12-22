@@ -1,0 +1,170 @@
+{
+  "lesson": {
+    "id": "deh",
+    "s": "neph",
+    "dr": "ilke",
+    "dn": 2,
+    "sn": "Dehydration",
+    "c": "#0288d1",
+    "n": "Dehydration & Water/Electrolyte Therapy (Dr. İlke)",
+    "see": [
+      [
+        "uti",
+        "UTI & VUR"
+      ],
+      [
+        "uin",
+        "Urinary Incontinence"
+      ]
+    ],
+    "kn": [
+      [
+        "100 / 50 / 20",
+        "Holliday-Segar",
+        "mL/kg up to 10 · +50/kg 10–20 · +20/kg >20"
+      ],
+      [
+        "<5 / 5–10 / >10%",
+        "Severity loss",
+        "mild / moderate / severe weight loss"
+      ],
+      [
+        "10–20 mL/kg",
+        "NS bolus",
+        "over 20 min (avoid LR in alkalosis)"
+      ],
+      [
+        "≤12 mEq/L/24h",
+        "Na correction cap",
+        "prevents CPM (low) & cerebral edema (high)"
+      ],
+      [
+        "2–4 days",
+        "Hypernatremic Rx",
+        "slow correction; 3% NaCl ~1 mEq/L per 1 mL/kg"
+      ],
+      [
+        "After voiding",
+        "KCl rule",
+        "withhold K+ until patient voids"
+      ]
+    ],
+    "o": "Estimate dehydration severity, calculate maintenance and deficit fluids, select isotonic resuscitation vs. 24-hour/slow correction, and prevent osmotic demyelination or cerebral edema in dysnatremic dehydration.",
+    "a": "Analogy: brain cells are like sponges in a saltwater bath—if sodium drops too fast in hypernatremia, water floods in and swells the brain; if sodium rises too fast in hyponatremia, myelin suffers osmotic injury.",
+    "one": [
+      "*Classification & maintenance: isonatremic (130–150 mEq/L), hyponatremic (<130), hypernatremic (>150); maintenance = 100 mL/kg (2.5–10 kg), 1,000 mL + 50 mL/kg >10 kg (10–20 kg), 1,500 mL + 20 mL/kg >20 kg",
+      "*Severity: mild (<5% loss, thirsty, ↓UOP), moderate (5–10%, tachycardia, sunken eyes/fontanel, dry mucosa, cap refill >1.5 s), severe (>10%, weak/absent pulses, hypotension, cap refill >3 s, cold limbs, depressed consciousness; may underestimate in hypernatremia)",
+      "*Lab & renal clues: diarrhea causes metabolic acidosis & K+ loss; vomiting causes metabolic alkalosis & K+ loss; prerenal BUN rises with minimal Cr change; renal vein thrombosis in severe infant dehydration (thrombocytopenia, hematuria); hemoconcentration can mask anemia",
+      "*Resuscitation & 24-h fluids: isotonic bolus 10–20 mL/kg NS over 20 min (avoid LR in isolated vomiting/metabolic alkalosis); 24-h fluid = (maintenance + deficit) − bolus using D5 ½ NS + 20 mEq/L KCl; withhold K+ until voiding",
+      "*Hyponatremic dehydration: do NOT raise Na+ >12 mEq/L in first 24 h or overcorrect >135 mEq/L (CPM risk); acute seizures → 3% NaCl",
+      "*Hypernatremic dehydration: most dangerous; do NOT lower Na+ >12 mEq/L per 24 h (idiogenic osmoles → cerebral edema); correct over 2–4 days at 1.25–1.5× maintenance with D5 ½ NS (avoid LR); 3% NaCl ~1 mEq/L per 1 mL/kg (4 mL/kg for severe edema)"
+    ],
+    "tr": [
+      "Trap: using Lactated Ringer's in isolated vomiting/metabolic alkalosis or correcting hypernatremia in 12 hours.",
+      "Look-alike: Hyponatremia rapid rise risks CPM; hypernatremia rapid drop risks cerebral edema."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What is the 24-hour sodium correction limit in both hyponatremic and hypernatremic dehydration?",
+        "≤12 mEq/L per 24 hours to prevent central pontine myelinolysis (hyponatremia) or cerebral edema (hypernatremia)."
+      ],
+      [
+        "When should potassium (KCl) be withheld during IV rehydration?",
+        "Until the patient voids and hyperkalemia/renal failure are excluded."
+      ]
+    ],
+    "at": [
+      [
+        "Dehydration Bolus & Maintenance",
+        "10–20 mL/kg NS over 20 min; D5 ½ NS + 20 mEq/L KCl.",
+        "",
+        "14 kg child with 10% dehydration: calculate deficit & bolus.",
+        "pediatric dehydration NS bolus"
+      ]
+    ],
+    "mc": [
+      "Fluid Resuscitation & Dysnatremia Guardrails",
+      [
+        "Assess % loss & Na+",
+        "Bolus NS 10–20 mL/kg",
+        "Subtract bolus from 24-h/slow plan",
+        "Cap ΔNa ≤12 mEq/L/24h"
+      ],
+      1,
+      "Monitor UOP, daily weight, and electrolytes."
+    ],
+    "cd": [
+      [
+        "Deficit for 14 kg child at 10% dehydration?",
+        "1,400 mL (1.4 L)"
+      ],
+      [
+        "Max 24-h Na+ change?",
+        "≤12 mEq/L/24h"
+      ],
+      [
+        "Hypernatremic correction window?",
+        "2–4 days"
+      ]
+    ],
+    "rp": [
+      "Dr. İlke #2: NS bolus, withhold K+ until voiding, ≤12 mEq/L/24h Na+ cap.",
+      "10–20 mL/kg NS · ≤12 mEq/L · 2–4 d",
+      "🧠 Osmotic Guard: Slow Both Ways."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Dehydration and water & electrolyte treatments (Dr. İlke — #2)\n• Maintenance: 100 mL/kg (≤10 kg), 1000+50/kg (10–20 kg), 1500+20/kg (≥20 kg).\n• Severity: mild <5%, moderate 5–10%, severe >10%.\n• Resuscitation: NS 10–20 mL/kg over 20 min; 24-h fluid = (maintenance + deficit) − bolus (D5 ½ NS + 20 mEq/L KCl after voiding).\n• Hyponatremia (<130): cap rise ≤12 mEq/L/24h (avoid >135 overcorrection); 3% NaCl for seizures.\n• Hypernatremia (>150): cap drop ≤12 mEq/L/24h, correct over 2–4 d at 1.25–1.5× maintenance (NS bolus, avoid LR)."
+  },
+  "questions": [
+    {
+      "id": "deh_m1",
+      "l": "deh",
+      "v": "What is the fluid deficit in a 14 kg child with 10% dehydration?",
+      "o": [
+        "1,400 mL (1.4 L)",
+        "140 mL",
+        "700 mL",
+        "2,800 mL",
+        "14 mL"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: 14 kg × 10% = 1.4 L.",
+        "Too low.",
+        "Half.",
+        "Double.",
+        "Wrong."
+      ],
+      "g": "Fluid deficit calculation",
+      "one": "14 kg × 10% = 1.4 L.",
+      "src": "mat"
+    },
+    {
+      "id": "deh_m2",
+      "l": "deh",
+      "v": "Why is Lactated Ringer's avoided in hypernatremic resuscitation?",
+      "o": [
+        "More hypotonic than NS; can drop Na+ too fast",
+        "Contains excess potassium",
+        "Causes immediate hypoglycemia",
+        "Blocks ADH",
+        "No reason"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: LR is more hypotonic than NS.",
+        "Not main reason.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "LR in hypernatremia",
+      "one": "Use NS for hypernatremic resuscitation.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

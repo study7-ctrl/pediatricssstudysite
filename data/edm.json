@@ -1,0 +1,134 @@
+{
+  "lesson": {
+    "id": "edm",
+    "s": "neph",
+    "dr": "ilke",
+    "dn": 3,
+    "sn": "Edema in Children",
+    "c": "#0097a7",
+    "n": "Approach to Children with Edema (Dr. İlke)",
+    "see": [
+      [
+        "deh",
+        "Dehydration"
+      ],
+      [
+        "uti",
+        "UTI & VUR"
+      ]
+    ],
+    "kn": [
+      [
+        "↑Hydrostatic",
+        "Nephritic / HF",
+        "periorbital, hematuria, HTN / orthopnea"
+      ],
+      [
+        "↓Oncotic",
+        "Nephrotic / PEM",
+        "albumin ↓, ascites, persistent diarrhea"
+      ],
+      [
+        "↑Leakage",
+        "Allergy / Sepsis",
+        "angioedema, capillary leak"
+      ],
+      [
+        "GB wall / Mucocele",
+        "Case 3 clue",
+        "leg-hanging edema + cholecystitis"
+      ],
+      [
+        "RBC casts",
+        "Case 1 clue",
+        "post-strep acute nephritic syndrome"
+      ],
+      [
+        "Protein 1.5 g/dL",
+        "Case 4 clue",
+        "PEM / kwashiorkor with diarrhea"
+      ]
+    ],
+    "o": "Classify pediatric edema by Starling mechanisms (hydrostatic, oncotic, capillary leak, venous/lymphatic obstruction) and match case clues to renal, nutritional, cardiac, and positional causes.",
+    "a": "Analogy: edema is fluid spilling out of pipes into the yard—either the pump pressure is too high (nephritic/HF), the water-retaining sponges (albumin) are missing (nephrotic/malnutrition), or the fence leaks (sepsis/anaphylaxis).",
+    "one": [
+      "*Mechanisms: ↑hydrostatic pressure (acute nephritic syndrome, CHF), ↓plasma oncotic pressure (protein-calorie malnutrition, nephrotic syndrome, protein-losing enteropathy), ↑capillary leakage (allergy, sepsis, angioedema), impaired venous/lymphatic flow",
+      "*Localized vs generalized: localized = insect bite, trauma, skin infection, SVC/lymphatic obstruction, orthostatic; generalized = renal (periorbital, hematuria, HTN, frothy urine), cardiac (orthopnea, JVP, hepatomegaly), hepatic (jaundice, ascites), PEM (chronic low protein/calorie)",
+      "*Case lessons: Case 1 (4-y girl post-sore throat, periorbital/ankle edema, RBC casts) = acute post-streptococcal nephritis; Case 2 (5-y boy, periorbital edema, ascites, no hepatomegaly) = nephrotic syndrome; Case 3 (12-y boy after bus trip, pedal edema + gallbladder mucocele/cholecystitis) = hydrostatic/gravitational + biliary inflammation; Case 4 (5-y boy, persistent diarrhea, protein 1.5 g/dL) = PEM; Case 5 (6-y girl, dyspnea, ↑JVP, HSM, hematuria) = cardiac/infective process"
+    ],
+    "tr": [
+      "Trap: assuming all bilateral pedal edema is nephrotic syndrome—check urinalysis, albumin, JVP/liver, and history (including prolonged sitting/travel)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which urinalysis finding in Case 1 points to glomerular/nephritic edema?",
+        "RBC casts (2–5/hpf) with hematuria and proteinuria."
+      ]
+    ],
+    "at": [
+      [
+        "Starling Edema Mechanisms",
+        "Hydrostatic, oncotic, capillary leak, venous/lymphatic.",
+        "",
+        "4-year-old girl post-pharyngitis with periorbital edema and RBC casts.",
+        "acute glomerulonephritis RBC casts"
+      ]
+    ],
+    "mc": [
+      "Edema Pathophysiology",
+      [
+        "Classify localized vs generalized",
+        "Check UA, albumin, JVP/liver",
+        "Treat underlying cause"
+      ],
+      1,
+      "Pair Starling mechanism with bedside clues."
+    ],
+    "cd": [
+      [
+        "Case 1 urinalysis hallmark?",
+        "RBC casts"
+      ],
+      [
+        "Main oncotic driver?",
+        "Hypoalbuminemia"
+      ]
+    ],
+    "rp": [
+      "Dr. İlke #3: Starling mechanisms & 5 case patterns.",
+      "RBC casts · ↓albumin · ↑JVP",
+      "🧠 Yard Flood: Pressure, Sponge, or Leak."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Approach to children with edema (Dr. İlke — #3)\n• Mechanisms: ↑hydrostatic pressure (nephritic, HF), ↓oncotic pressure (nephrotic, PEM, PLE), ↑capillary leak (allergy, sepsis, angioedema), venous/lymphatic obstruction.\n• Cases: post-strep nephritis (RBC casts), nephrotic syndrome (periorbital + ascites), positional/biliary edema, PEM (protein 1.5 g/dL), cardiac/systemic (↑JVP, HSM)."
+  },
+  "questions": [
+    {
+      "id": "edm_m1",
+      "l": "edm",
+      "v": "Which finding in Case 1 supports acute nephritic syndrome?",
+      "o": [
+        "RBC casts on microscopy",
+        "Isolated glycosuria",
+        "Negative blood dipstick",
+        "Absent protein",
+        "Normal SG only"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: RBC casts indicate glomerular bleeding.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "Nephritic urine sediment",
+      "one": "RBC casts point to nephritic edema.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
