@@ -1,0 +1,210 @@
+{
+  "lesson": {
+    "id": "cld",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 7,
+    "sn": "Chronic Liver Disease & Cholestasis",
+    "c": "#8d6e63",
+    "n": "Chronic Liver Diseases in Children & Neonatal Cholestasis (Dr. Işıl İnan Erdoğan)",
+    "see": [
+      [
+        "vhp",
+        "Viral Hepatitis"
+      ]
+    ],
+    "kn": [
+      [
+        ">1 mg/dL or >20%",
+        "Neonatal cholestasis",
+        "direct/conjugated bilirubin cutoff"
+      ],
+      [
+        "<8 wk / 60 d",
+        "Biliary atresia window",
+        "Kasai best before 60 days (~80% clear)"
+      ],
+      [
+        "PiZZ / PAS+",
+        "α1-AT deficiency",
+        "#1 inherited neonatal cholestasis"
+      ],
+      [
+        "Low GGT (PFIC3 ↑)",
+        "PFIC lab clue",
+        "pruritus, cholestasis, bile-duct lack"
+      ],
+      [
+        "ATP7B / ↓Ceruloplasmin",
+        "Wilson disease",
+        "Kayser-Fleischer ring · 5–15+ y"
+      ],
+      [
+        "ADEK + MCT",
+        "Cholestasis support",
+        "fat-soluble vitamins & medium-chain fats"
+      ]
+    ],
+    "o": "Define neonatal cholestasis, differentiate extrahepatic (biliary atresia, choledochal cyst) vs. intrahepatic (α1-AT, PFIC, Alagille, galactosemia, TPN) causes, recognize Wilson disease and autoimmune hepatitis, and apply timely Kasai/nutritional care.",
+    "a": "Analogy: when the bile drain is blocked or missing in a newborn, pale 'acholic' stools and dark urine are the alarm bell—you have a narrow window before 60 days to open a Kasai bypass in biliary atresia while feeding ADEK vitamins and MCTs.",
+    "one": [
+      "*Neonatal cholestasis: conjugated bilirubin >1 mg/dL (if total <5 mg/dL) or >20% of total (if total >5 mg/dL) beyond 14 days (onset ≤90 d); monitor stool color cards",
+      "*Biliary atresia: most common cause of neonatal cholestasis; 85% perinatal, 15% embryonic (polysplenia/asplenia, situs inversus, cardiac anomalies); Kasai before 60 days achieves ~80% jaundice clearance (vs 25–35% late)",
+      "*Intrahepatic & metabolic: α1-antitrypsin deficiency (PiZZ, PAS+ diastase-resistant granules), Alagille syndrome (posterior embryotoxon, butterfly vertebrae, CHD, 'elf' facies), PFIC (low GGT in PFIC 1/2; high GGT in PFIC 3), galactosemia (GALT, cataracts, E. coli sepsis), TPN cholestasis",
+      "*CLD & Wilson disease: CLD = ongoing liver injury ≥6 mo; late synthetic failure = ↓albumin, ↑PT, ↓urea/cholesterol; Wilson disease (ATP7B, AR) = low ceruloplasmin, ↑urine Cu, Kayser-Fleischer rings, chelation (penicillamine/trientine) + zinc; autoimmune hepatitis = ANA/anti-LKM, steroids/immunosuppression"
+    ],
+    "tr": [
+      "Trap: assuming PFIC always has low GGT—PFIC type 3 has HIGH GGT; also remember α1-AT is an acute-phase reactant.",
+      "Look-alike: Biliary atresia has persistent acholic stools and requires early Kasai (<60 d), whereas galactosemia causes vomiting, cataracts, and Gram-negative sepsis after milk."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What is the biochemical definition of conjugated hyperbilirubinemia in neonatal cholestasis?",
+        "Direct/conjugated bilirubin >1 mg/dL if total <5 mg/dL, or >20% of total if total >5 mg/dL."
+      ],
+      [
+        "Which GGT exception applies to PFIC, and what is the Wilson disease gene?",
+        "PFIC type 3 has elevated GGT (unlike PFIC 1/2). Wilson disease is caused by ATP7B mutations with low ceruloplasmin."
+      ]
+    ],
+    "at": [
+      [
+        "Biliary Atresia & Stool Color Card",
+        "Acholic stools #1–#3; Kasai <60 days.",
+        "",
+        "6-week-old girl with direct bilirubin 4.2 mg/dL (total 6.0) and acholic stools.",
+        "biliary atresia kasai stool color card"
+      ]
+    ],
+    "mc": [
+      "Neonatal Cholestasis Triage",
+      [
+        "Confirm conjugated hyperbilirubinemia",
+        "Rule out sepsis/galactosemia/treatable causes",
+        "Evaluate for biliary atresia (<60 d Kasai)",
+        "Support ADEK vitamins, MCT & transplant referral"
+      ],
+      2,
+      "Early recognition prevents irreversible cirrhosis."
+    ],
+    "cd": [
+      [
+        "Wilson gene?",
+        "ATP7B (low ceruloplasmin)"
+      ],
+      [
+        "Alagille eye sign?",
+        "Posterior embryotoxon"
+      ],
+      [
+        "Late synthetic labs?",
+        "↓Albumin, ↑PT, ↓urea"
+      ]
+    ],
+    "rp": [
+      "Dr. Işıl #7: Cholestasis cutoffs, Kasai <60d, Alagille, PFIC, Wilson.",
+      "Kasai <60d · ATP7B · ADEK + MCT",
+      "🧠 Pale Stool = Race to 60 Days."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Chronic Liver Diseases in Children & Neonatal Cholestasis (Dr. Işıl İnan Erdoğan — #7)\n• Conjugated cholestasis: >1 mg/dL (total <5) or >20% (total >5).\n• Biliary atresia: Kasai <60 d (~80% clearance); 85% perinatal / 15% embryonic.\n• α1-AT (PiZZ, PAS+ granules), Alagille (posterior embryotoxon, butterfly vertebrae), PFIC (PFIC 3 has ↑GGT).\n• Wilson disease (ATP7B): ↓ceruloplasmin, ↑urine Cu, K-F rings; chelation + zinc; ADEK & MCT support."
+  },
+  "questions": [
+    {
+      "id": "cld_m1",
+      "l": "cld",
+      "v": "Which infant cholestatic disorder typically presents with elevated GGT unlike the other subtypes?",
+      "o": [
+        "Extrahepatic biliary atresia",
+        "PFIC type 2",
+        "PFIC type 3",
+        "Gilbert syndrome (unconjugated)",
+        "PFIC type 1"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect.",
+        "Incorrect.",
+        "Correct: while most PFIC forms have low/normal GGT, PFIC type 3 has elevated GGT.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "PFIC GGT exception",
+      "one": "PFIC 3 has elevated GGT.",
+      "src": "mat"
+    },
+    {
+      "id": "cld_m2",
+      "l": "cld",
+      "v": "What is the single most important timing milestone for Kasai portoenterostomy outcomes in biliary atresia?",
+      "o": [
+        "Performing it only in utero",
+        "No timing effect exists",
+        "Delaying until after portal hypertension develops",
+        "Waiting until 5 years of age",
+        "Performing it before 60 days of age (ideally <8 weeks)"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect.",
+        "Incorrect.",
+        "Too late.",
+        "Too late.",
+        "Correct: Kasai before 60 days achieves ~80% jaundice clearance vs. 25–35% when delayed."
+      ],
+      "g": "Kasai timing",
+      "one": "Kasai <60 days yields best clearance.",
+      "src": "mat"
+    },
+    {
+      "id": "cld_m3",
+      "l": "cld",
+      "v": "Which laboratory profile reflects impaired hepatic synthetic function in late chronic liver disease?",
+      "o": [
+        "Isolated low AST with normal INR",
+        "Decreased albumin, prolonged PT, and decreased urea/cholesterol",
+        "High serum ceruloplasmin with low urine Cu",
+        "Normal bilirubin with polycythemia",
+        "Elevated albumin with shortened PT"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect.",
+        "Correct: failing hepatocytes reduce albumin, coagulation factors (↑PT), urea, and cholesterol synthesis.",
+        "Opposite of Wilson.",
+        "Incorrect.",
+        "Opposite."
+      ],
+      "g": "Synthetic liver failure labs",
+      "one": "↓Albumin, ↑PT, ↓urea/cholesterol.",
+      "src": "mat"
+    },
+    {
+      "id": "cld_m4",
+      "l": "cld",
+      "v": "Which ocular finding is classic for Alagille syndrome?",
+      "o": [
+        "Arcus senilis alone",
+        "Leukocoria",
+        "Posterior embryotoxon",
+        "Kayser-Fleischer ring",
+        "Koplik spots"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect.",
+        "Retinoblastoma.",
+        "Correct: posterior embryotoxon is the classic eye finding in Alagille syndrome.",
+        "Wilson disease.",
+        "Measles."
+      ],
+      "g": "Alagille eye finding",
+      "one": "Posterior embryotoxon.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

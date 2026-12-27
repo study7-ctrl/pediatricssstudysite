@@ -1,0 +1,212 @@
+{
+  "lesson": {
+    "id": "vhp",
+    "s": "gi",
+    "dr": "isil",
+    "dn": 6,
+    "sn": "Viral Hepatitis",
+    "c": "#c62828",
+    "n": "Viral Hepatitis in Children (Dr. Işıl İnan Erdoğan)",
+    "see": [
+      [
+        "cld",
+        "Chronic Liver Disease & Cholestasis"
+      ]
+    ],
+    "kn": [
+      [
+        "Anti-HAV IgM",
+        "HAV acute Dx",
+        "fecal-oral · <1% ALF · no chronicity"
+      ],
+      [
+        "HBIG + HBV <12h",
+        "Neonatal HBV",
+        "vertical risk ~95% if untreated"
+      ],
+      [
+        "95% / 30% / 5%",
+        "HBV chronic risk",
+        "neonates / 1–5 y / >5 y"
+      ],
+      [
+        "Anti-HCV + RNA",
+        "HCV screening",
+        "test infants >12 mo · 60–80% chronic"
+      ],
+      [
+        "HDV RNA/Ag",
+        "HDV check",
+        "defective RNA virus · needs HBsAg"
+      ],
+      [
+        "2–10 wk",
+        "HEV incubation",
+        "fecal-oral · <5% ALF (high in preg.)"
+      ]
+    ],
+    "o": "Differentiate acute, fulminant, and chronic viral hepatitis; interpret HAV, HBV, HCV, HDV, HEV, CMV, and EBV serologies/PCR; and apply neonatal immunoprophylaxis and breastfeeding rules.",
+    "a": "Analogy: HAV and HEV are uninvited guests entering through contaminated food/water who usually leave without unpacking permanently, whereas HBV and HCV can move in long-term—HBV especially when acquired at birth unless HBIG + vaccine arrive within 12 hours.",
+    "one": [
+      "*Patterns: acute (elevated AST/ALT, self-limited), fulminant (massive necrosis, coagulopathy, encephalopathy; falling transaminases + rising bilirubin = ominous), chronic (transaminases ≥4–6 mo; HBV ± HDV, HCV)",
+      "*HAV: fecal-oral, 2–4 wk incubation, ALT/AST often >1,000 U/dL, bilirubin ≤10 mg/dL, NO chronicity, <1% ALF; Dx = anti-HAV IgM (up to 4 mo); vaccine 2–3 doses ≥6 mo apart (12–18 mo in schedule)",
+      "*HBV: DNA hepadnavirus, 45–160 d incubation; 4 phases (immune tolerant, immune clearance, immune control, immune active); chronicity risk = 95% neonates, 30% 1–5 y, 5% >5 y; neonatal prophylaxis = HBIG + HBV vaccine <12 h (test 9–15 mo)",
+      "*HCV: RNA flavivirus, 0.2% children / 0.4% adolescents; maternal transmission 5% (15% with HIV); test infants after 12 mo; 60–80% persistent/chronic; anti-HCV + HCV RNA PCR",
+      "*HDV & HEV: HDV needs HBsAg (~10.58% of carriers); HEV fecal-oral, 2–10 wk incubation, <5% ALF (higher in pregnancy/malnutrition)",
+      "*Breastfeeding & CMV/EBV: HBsAg+ mothers CAN breastfeed if neonate gets HBIG + vaccine <12 h; HCV+ is not a contraindication; CMV/EBV typically cause mild anicteric hepatitis"
+    ],
+    "tr": [
+      "Trap: telling an HBsAg+ mother she cannot breastfeed after her newborn received HBIG and HBV vaccine within 12 hours.",
+      "Look-alike: HBsAg− / anti-HBc− / anti-HBs+ = vaccine immunity; HBsAg− / anti-HBc+ / anti-HBs+ = resolved natural infection."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the chronic HBV risks in neonates, 1–5 year olds, and children >5 years?",
+        "Neonates ~95%, 1–5 years ~30%, and >5 years ~5%."
+      ],
+      [
+        "When should an infant born to an HCV-positive mother be tested for anti-HCV antibody?",
+        "After 12 months of age (to avoid maternal IgG false positives)."
+      ]
+    ],
+    "at": [
+      [
+        "HBV Serology & Neonatal Prophylaxis",
+        "HBIG + vaccine within 12 h; test at 9–15 mo.",
+        "",
+        "Infant of HBsAg+ mother receives HBIG + vaccine at birth; breastfeeding status?",
+        "hepatitis B serology HBIG neonatal"
+      ]
+    ],
+    "mc": [
+      "Viral Hepatitis Work-Up",
+      [
+        "Classify acute vs fulminant vs chronic",
+        "Order targeted serology & PCR",
+        "Apply neonatal/post-exposure prophylaxis",
+        "Monitor LFTs, AFP & HCC surveillance"
+      ],
+      1,
+      "Screen HBsAg+ patients for HDV when worsening."
+    ],
+    "cd": [
+      [
+        "HAV chronicity?",
+        "None (no chronic hepatitis)"
+      ],
+      [
+        "HCV vertical risk?",
+        "5% (15% with HIV)"
+      ],
+      [
+        "Ominous ALF trend?",
+        "Falling AST/ALT + rising bilirubin"
+      ]
+    ],
+    "rp": [
+      "Dr. Işıl #6: HAV, HBV serology/phases, HCV, HDV, HEV, breastfeeding.",
+      "95% neo HBV · HBIG <12h · HCV >12m",
+      "🧠 Falling ALT + Rising Bilirubin = Ominous."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Viral Hepatitis in Children (Dr. Işıl İnan Erdoğan — #6)\n• Acute vs fulminant (falling transaminases + rising bilirubin ominous) vs chronic (≥4–6 mo).\n• HAV: fecal-oral, anti-HAV IgM, no chronicity, <1% ALF.\n• HBV: 95% chronicity in neonates, 30% in 1–5 y, 5% in >5 y; HBIG + vaccine <12 h; test 9–15 mo.\n• HCV: 5% vertical risk (15% HIV+), test anti-HCV >12 mo, 60–80% chronic.\n• HDV needs HBsAg; HEV fecal-oral (2–10 wk); breastfeeding allowed in HBsAg+ (with HBIG/vax) & HCV+."
+  },
+  "questions": [
+    {
+      "id": "vhp_m1",
+      "l": "vhp",
+      "v": "In fulminant viral hepatitis, which laboratory trajectory is particularly ominous?",
+      "o": [
+        "Rising transaminases with falling PT/INR",
+        "Falling transaminases accompanied by rising bilirubin",
+        "Isolated ALP elevation <100 U/L",
+        "Absent jaundice with normal albumin",
+        "Normal ammonia with falling bilirubin"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect.",
+        "Correct: massive hepatocyte loss can lower AST/ALT while bilirubin and synthetic failure worsen.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "Fulminant hepatitis trend",
+      "one": "Falling AST/ALT + rising bilirubin = ominous.",
+      "src": "mat"
+    },
+    {
+      "id": "vhp_m2",
+      "l": "vhp",
+      "v": "What is the approximate risk of developing chronic HBV infection in an untreated infected neonate?",
+      "o": [
+        "Less than 0.1%",
+        "About 95%",
+        "About 5%",
+        "Zero risk in term neonates",
+        "About 15%"
+      ],
+      "a": 1,
+      "r": [
+        "Too low.",
+        "Correct: perinatal/neonatal HBV carries ~95% chronicity risk (~30% at 1–5 y, ~5% >5 y).",
+        "Matches >5 y risk.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "Neonatal HBV chronicity",
+      "one": "Neonatal HBV chronicity ~95%.",
+      "src": "mat"
+    },
+    {
+      "id": "vhp_m3",
+      "l": "vhp",
+      "v": "When should infants born to HCV-infected mothers be tested for anti-HCV antibody?",
+      "o": [
+        "At 24 weeks gestation",
+        "After 12 months of age",
+        "Only after age 18",
+        "Testing is never indicated",
+        "At 12 hours of life"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect.",
+        "Correct: maternal anti-HCV IgG can persist early; testing after 12 months avoids misinterpretation.",
+        "Incorrect.",
+        "Incorrect.",
+        "Too early."
+      ],
+      "g": "HCV infant testing age",
+      "one": "Test anti-HCV after 12 months.",
+      "src": "mat"
+    },
+    {
+      "id": "vhp_m4",
+      "l": "vhp",
+      "v": "Which maternal hepatitis status permits breastfeeding once the newborn receives HBIG and HBV vaccine within 12 hours?",
+      "o": [
+        "Only if infant refuses immunization",
+        "Neither HBV nor HCV mothers may ever breastfeed",
+        "HBsAg-positive mother (and HCV-positive is not a contraindication)",
+        "Only anti-HBs-negative mothers with untreated acute HAV",
+        "Only mothers with active HDV superinfection"
+      ],
+      "a": 2,
+      "r": [
+        "Incorrect.",
+        "Incorrect.",
+        "Correct: HBIG + HBV vaccine <12 h allows breastfeeding in HBsAg+ mothers; HCV+ is not a contraindication.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "Breastfeeding in viral hepatitis",
+      "one": "HBIG + vax <12 h permits breastfeeding.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

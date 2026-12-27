@@ -1,0 +1,216 @@
+{
+  "lesson": {
+    "id": "dys",
+    "s": "card",
+    "dr": "selman",
+    "dn": 6,
+    "sn": "Dysrhythmias",
+    "c": "#5e35b1",
+    "n": "Pediatric Dysrhythmias & ECG Interpretation (Prof. Dr. Selman Vefa Yıldırım)",
+    "see": [
+      [
+        "chf",
+        "Congestive Heart Failure"
+      ],
+      [
+        "cmp",
+        "Cardiomyopathies"
+      ]
+    ],
+    "kn": [
+      [
+        ">200 bpm",
+        "Pediatric SVT",
+        "narrow QRS · reentry most common"
+      ],
+      [
+        "1–2 J/kg",
+        "Unstable VT",
+        "synchronized cardioversion (2 J/kg VF defib)"
+      ],
+      [
+        "240–360/min",
+        "Atrial flutter",
+        "sawtooth F waves in II, III, aVF"
+      ],
+      [
+        "180–240/min",
+        "Postop JET",
+        "AV dissociation · IV amiodarone"
+      ],
+      [
+        "No digoxin/verap.",
+        "WPW SVT rule",
+        "avoid digoxin in WPW; verapamil <1 y"
+      ],
+      [
+        "Pacemaker",
+        "3rd-degree AVB",
+        "complete AV dissociation"
+      ]
+    ],
+    "o": "Identify normal pediatric sinus criteria, premature/escape beats, SVT (including WPW caveats), atrial flutter/fibrillation, JET, VT/torsades/VF, and AV blocks (1st, Wenckebach, Mobitz II, 3rd degree).",
+    "a": "Analogy: treat every wide-complex tachycardia like a locked door until proven otherwise—assume VT first, shock if unstable, and never hand digoxin to a WPW accessory pathway.",
+    "one": [
+      "*Sinus & extrasystoles: P before every QRS (axis 0–90°, + in I & aVF); PAC (narrow, different P), nodal (inverted/absent P), PVC (wide QRS, opposite T, complete pause; treat if symptomatic/multiform/VT/digoxin)",
+      "*SVT & atrial rhythms: SVT usually >200 bpm, narrow QRS (reentry); adenosine causes transient AV block; avoid digoxin in WPW and verapamil <1 y; atrial flutter (240–360/min, sawtooth F waves); AF (350–600/min, irregular); JET (180–240/min postop → IV amiodarone)",
+      "*VT & VF: assume wide-QRS tachycardia is VT until proven otherwise (fusion beats, torsades in long QT); unstable → synchronized cardioversion 1–2 J/kg; stable → lidocaine/amiodarone/MgSO₄; VF → defibrillation 2 J/kg",
+      "*Bradycardia & AV blocks: 1st degree (long PR), 2nd degree type I/Wenckebach (progressive PR → dropped beat, usually benign), 2nd degree type II (fixed PR with dropped beats → pacemaker risk), 3rd degree (AV dissociation → pacemaker)"
+    ],
+    "tr": [
+      "Trap: giving digoxin in WPW-associated SVT or verapamil to an infant <1 year old.",
+      "Look-alike: Wenckebach (Mobitz I) lengthens PR before a drop; Mobitz II has constant PR with sudden drops and higher block progression."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What is the immediate electrical therapy for unstable VT vs. ventricular fibrillation?",
+        "Unstable VT: synchronized cardioversion 1–2 J/kg; VF: defibrillation 2 J/kg."
+      ],
+      [
+        "Which medications are avoided in SVT management and under what conditions?",
+        "Avoid digoxin in WPW syndrome and avoid verapamil before 1 year of age."
+      ]
+    ],
+    "at": [
+      [
+        "Wide-QRS VT & AV Blocks",
+        "Fusion beats in VT; AV dissociation in 3rd-degree block.",
+        "",
+        "Postop child with HR 210/min, narrow QRS, and AV dissociation.",
+        "pediatric SVT AV block ECG"
+      ]
+    ],
+    "mc": [
+      [
+        "Dysrhythmia Triage",
+        [
+          "Assess hemodynamic stability",
+          "Narrow vs wide QRS & AV relation",
+          "Shock if unstable (1–2 J/kg VT / 2 J/kg VF)",
+          "Targeted antiarrhythmic or pacing"
+        ],
+        0,
+        "Correct hypoxia, acidosis, and K+/Mg2+."
+      ]
+    ],
+    "cd": [
+      [
+        "Flutter atrial rate?",
+        "240–360/min (sawtooth)"
+      ],
+      [
+        "AF atrial rate?",
+        "350–600/min (irregular)"
+      ],
+      [
+        "HR formula?",
+        "1500 / small squares"
+      ]
+    ],
+    "rp": [
+      "Dr. Selman #6: SVT, WPW caveats, JET, VT/VF, AV blocks.",
+      "SVT >200 · no digoxin WPW · 1–2 J/kg",
+      "🧠 Wide QRS = VT Until Proven Otherwise."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Dysrhythmias (Prof. Dr. Selman Vefa Yıldırım — #6)\n• SVT (>200 bpm, narrow QRS): vagal, adenosine; avoid digoxin in WPW & verapamil <1 y.\n• Atrial flutter 240–360/min (sawtooth F waves); AF 350–600/min; JET 180–240/min (IV amiodarone).\n• VT: synchronized cardioversion 1–2 J/kg if unstable; VF: defibrillation 2 J/kg.\n• AV blocks: 1st (long PR), Wenckebach (progressive PR), Mobitz II (pacemaker risk), 3rd (complete dissociation)."
+  },
+  "questions": [
+    {
+      "id": "dys_m1",
+      "l": "dys",
+      "v": "Which drug is contraindicated in SVT associated with Wolff-Parkinson-White (WPW) syndrome?",
+      "o": [
+        "Digoxin",
+        "Vagal maneuvers",
+        "Adenosine for stable narrow-QRS reentry",
+        "Oxygen supplementation",
+        "Synchronized cardioversion if unstable"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: digoxin can facilitate accessory-pathway conduction in WPW.",
+        "First-line option.",
+        "Used acutely.",
+        "Supportive.",
+        "Life-saving if unstable."
+      ],
+      "g": "WPW drug caution",
+      "one": "Avoid digoxin in WPW.",
+      "src": "mat"
+    },
+    {
+      "id": "dys_m2",
+      "l": "dys",
+      "v": "What energy is used for defibrillation of ventricular fibrillation in children?",
+      "o": [
+        "500 J/kg",
+        "2 J/kg",
+        "20 J/kg",
+        "0.05 J/kg",
+        "0.01 J/kg"
+      ],
+      "a": 1,
+      "r": [
+        "Lethal.",
+        "Correct: pediatric defibrillation starts at 2 J/kg.",
+        "Too high.",
+        "Too low.",
+        "Too low."
+      ],
+      "g": "Pediatric VF defibrillation",
+      "one": "VF defibrillation = 2 J/kg.",
+      "src": "mat"
+    },
+    {
+      "id": "dys_m3",
+      "l": "dys",
+      "v": "Which rhythm classically shows sawtooth 'F' waves at an atrial rate of 240–360/min in leads II, III, and aVF?",
+      "o": [
+        "Ventricular fibrillation",
+        "Sinus arrhythmia",
+        "Atrial flutter",
+        "Normal sinus rhythm",
+        "First-degree AV block"
+      ],
+      "a": 2,
+      "r": [
+        "Chaotic baseline.",
+        "Inspiratory variation.",
+        "Correct: atrial flutter produces sawtooth F waves at 240–360/min.",
+        "Normal.",
+        "Prolonged PR."
+      ],
+      "g": "Atrial flutter ECG",
+      "one": "Atrial flutter = sawtooth F waves.",
+      "src": "mat"
+    },
+    {
+      "id": "dys_m4",
+      "l": "dys",
+      "v": "Which AV block is characterized by progressively lengthening PR intervals until a P wave is non-conducted?",
+      "o": [
+        "Third-degree complete block",
+        "Normal PR interval",
+        "Second-degree type I (Wenckebach)",
+        "First-degree AV block",
+        "Sinus pause"
+      ],
+      "a": 2,
+      "r": [
+        "Complete AV dissociation.",
+        "Normal.",
+        "Correct: Wenckebach shows progressive PR prolongation before a dropped beat.",
+        "Every P conducts.",
+        "SA arrest."
+      ],
+      "g": "Wenckebach mechanism",
+      "one": "Wenckebach = progressive PR → drop.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

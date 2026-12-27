@@ -1,0 +1,214 @@
+{
+  "lesson": {
+    "id": "imd",
+    "s": "inf",
+    "dr": "nerin",
+    "dn": 4,
+    "sn": "Immune Deficiencies",
+    "c": "#1565c0",
+    "n": "Approach to Primary & Secondary Immune Deficiencies (Prof. Dr. Nerin Bahçeciler Önder)",
+    "see": [
+      [
+        "ana",
+        "Anaphylaxis"
+      ],
+      [
+        "ast",
+        "Asthma"
+      ]
+    ],
+    "kn": [
+      [
+        "50% / 20%",
+        "PID distribution",
+        "antibody (50%) · combined (20%) · phagocytic (18%)"
+      ],
+      [
+        "<10 mg/dL",
+        "Selective IgA def.",
+        "most common PID · transfusion anaphylaxis risk"
+      ],
+      [
+        "Xq21.3–22 (Btk)",
+        "Bruton XLA",
+        "absent B cells/tonsils · infections >4–6 mo"
+      ],
+      [
+        "3rd–4th pouch",
+        "DiGeorge anomaly",
+        "no thymus · hypocalcemia · CHD"
+      ],
+      [
+        "C5–C8",
+        "Terminal complement",
+        "recurrent/diffuse Neisseria infections"
+      ],
+      [
+        "IVIG + no live vax",
+        "SCID / B-cell care",
+        "HSCT in SCID · IFN-γ in CGD"
+      ]
+    ],
+    "o": "Recognize PID warning signs, classify antibody/combined/cellular/phagocytic/complement defects, interpret immunoglobulin and lymphocyte-subset panels, and apply IVIG, prophylaxis, and vaccine precautions.",
+    "a": "Analogy: immunity has four security layers—antibodies (B cells) guard mucosal/encapsulated borders, T cells direct cellular/fungal defense, phagocytes clear abscesses, and complement tags invaders—so the infection pattern tells you which guard is missing.",
+    "one": [
+      "*PID breakdown: antibody (~50%), combined (~20%), phagocytic (~18%), cellular (~10%), complement (~2%); 10 warning signs include ≥8 otitis/yr, ≥2 serious sinusitis/pneumonias, FTT, deep abscesses, family history",
+      "*B-cell disorders (infections >4–6 mo as maternal IgG wanes): Selective IgA deficiency (most common, <10 mg/dL, anti-IgA transfusion risk), XLA/Bruton (Btk Xq21.3–22, absent CD19/CD20 & tonsils), CVID (late onset, low IgG/IgA/IgM)",
+      "*T-cell & SCID: DiGeorge (3rd–4th pharyngeal pouch, absent thymus, hypocalcemia, CHD); SCID (severe T/B/NK phenotypes, ADA/RAG/γc/JAK3/IL-7Rα; avoid live vaccines & irradiate blood products; HSCT)",
+      "*Phagocytic & complement: CGD (NBT/DHR, IFN-γ + prophylaxis); C1/C2/C4 (lupus-like), C3 (sepsis/GN), C5–C8 (Neisseria)"
+    ],
+    "tr": [
+      "Trap: giving live viral or BCG vaccines to suspected T-cell/SCID infants, or overlooking anti-IgA anaphylaxis in IgA deficiency.",
+      "Look-alike: XLA presents after maternal IgG wanes (~4–6 mo) with absent tonsils/CD19, whereas SCID presents earlier with thrush, FTT, and severe lymphopenia/T-cell loss."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which complement components predispose to recurrent or diffuse Neisseria infections?",
+        "Terminal complement components (C5–C8)."
+      ],
+      [
+        "What two immunization/blood-product precautions apply in SCID?",
+        "Avoid live viral/BCG vaccines and use irradiated blood products."
+      ]
+    ],
+    "at": [
+      [
+        "PID Compartment Clues",
+        "Absent tonsils in XLA; absent thymus in DiGeorge.",
+        "",
+        "10-month-old boy with absent tonsils, IgA/IgM 0, CD19 0.2%.",
+        "X-linked agammaglobulinemia SCID"
+      ]
+    ],
+    "mc": [
+      "PID Evaluation",
+      [
+        "Screen warning signs & CBC/Ig panel",
+        "Check CD3/4/8, CD19/20, DHR/NBT, CH50",
+        "Start IVIG & antibiotic prophylaxis",
+        "Enforce live-vaccine & irradiation rules"
+      ],
+      1,
+      "Refer early for HSCT in SCID/severe PID."
+    ],
+    "cd": [
+      [
+        "Most common PID?",
+        "Selective IgA deficiency"
+      ],
+      [
+        "Bruton gene?",
+        "Btk (Xq21.3–22)"
+      ],
+      [
+        "CGD functional test?",
+        "DHR / NBT"
+      ]
+    ],
+    "rp": [
+      "Prof. Nerin #4: PID compartments, XLA, DiGeorge, SCID, complement.",
+      "50% Ab · C5–C8 Neisseria · no live vax",
+      "🧠 Match Germ to Missing Guard."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Approach to Immune Deficiencies (Prof. Dr. Nerin Bahçeciler Önder — #4)\n• PID share: antibody 50%, combined 20%, phagocytic 18%, cellular 10%, complement 2%.\n• B-cell: selective IgA (<10 mg/dL), XLA (Btk Xq21.3–22, absent CD19/tonsils), CVID.\n• T-cell/SCID: DiGeorge (3rd–4th pouch, hypocalcemia, no thymus); SCID (HSCT, avoid live vax, irradiate blood).\n• Complement: C5–C8 = Neisseria; C1/C2/C4 = lupus-like."
+  },
+  "questions": [
+    {
+      "id": "imd_m1",
+      "l": "imd",
+      "v": "Recurrent or diffuse Neisseria infections classically point to deficiency in which complement components?",
+      "o": [
+        "Factor H alone",
+        "C5–C8",
+        "C1-inhibitor excess",
+        "C1q only",
+        "Mannose-binding lectin only"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect.",
+        "Correct: terminal complement (C5–C8) deficiency impairs Neisseria clearance.",
+        "Incorrect.",
+        "Lupus-like.",
+        "Incorrect."
+      ],
+      "g": "Complement & Neisseria",
+      "one": "C5–C8 deficiency → Neisseria.",
+      "src": "mat"
+    },
+    {
+      "id": "imd_m2",
+      "l": "imd",
+      "v": "Which primary immunodeficiency is most common overall and carries risk of anti-IgA transfusion reactions?",
+      "o": [
+        "Ataxia-telangiectasia",
+        "Selective IgA deficiency",
+        "DiGeorge syndrome",
+        "Leukocyte adhesion deficiency",
+        "Wiskott-Aldrich syndrome"
+      ],
+      "a": 1,
+      "r": [
+        "DNA repair/ataxia.",
+        "Correct: selective IgA deficiency (serum IgA <10 mg/dL) is the most common PID.",
+        "3rd–4th pouch.",
+        "Phagocytic.",
+        "Combined/platelet."
+      ],
+      "g": "Most common PID",
+      "one": "Selective IgA deficiency (<10 mg/dL).",
+      "src": "mat"
+    },
+    {
+      "id": "imd_m3",
+      "l": "imd",
+      "v": "In X-linked agammaglobulinemia (Bruton disease), infections typically emerge after 4–6 months because:",
+      "o": [
+        "Live vaccines trigger B cells",
+        "Thymic hyperplasia occurs",
+        "Neutrophils exceed 100,000",
+        "Complement C3 doubles",
+        "Maternal IgG wanes"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Correct: transplacental maternal IgG protects infants initially until it wanes."
+      ],
+      "g": "XLA onset timing",
+      "one": "Maternal IgG wanes at 4–6 mo.",
+      "src": "mat"
+    },
+    {
+      "id": "imd_m4",
+      "l": "imd",
+      "v": "Which intervention is specifically highlighted for chronic granulomatous disease (CGD) alongside prophylaxis?",
+      "o": [
+        "Routine BCG vaccination",
+        "Oral iron overload",
+        "Plasmapheresis alone",
+        "Gamma interferon (IFN-γ)",
+        "High-dose aspirin"
+      ],
+      "a": 3,
+      "r": [
+        "Contraindicated/harmful.",
+        "Incorrect.",
+        "Incorrect.",
+        "Correct: IFN-γ and prophylactic antimicrobials (plus HSCT in select cases) are used in CGD.",
+        "Incorrect."
+      ],
+      "g": "CGD therapy",
+      "one": "CGD: prophylaxis + IFN-γ.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}

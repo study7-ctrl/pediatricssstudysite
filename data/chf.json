@@ -1,0 +1,214 @@
+{
+  "lesson": {
+    "id": "chf",
+    "s": "card",
+    "dr": "selman",
+    "dn": 5,
+    "sn": "Congestive Heart Failure",
+    "c": "#d32f2f",
+    "n": "Congestive Heart Failure in Children (Prof. Dr. Selman Vefa Yıldırım)",
+    "see": [
+      [
+        "cmp",
+        "Cardiomyopathies"
+      ],
+      [
+        "dys",
+        "Dysrhythmias"
+      ]
+    ],
+    "kn": [
+      [
+        ">0.55 / >0.50",
+        "CTR cutoffs",
+        "infants (>0.55) · older children (>0.50)"
+      ],
+      [
+        "6–8 wk",
+        "L→R shunt CHF",
+        "VSD/PDA (earlier in preterms)"
+      ],
+      [
+        "3–5 mg/kg/d",
+        "Furosemide daily",
+        "1 mg/kg/dose q8–12h; watch K+/Na+"
+      ],
+      [
+        "75% of PO",
+        "IV digoxin dose",
+        "lower threshold in myocarditis/postop"
+      ],
+      [
+        "2–5 / 5–15",
+        "Dopamine mcg/kg/min",
+        "renal vs β-adrenergic (>20 vasoconstricts)"
+      ],
+      [
+        "10% reduction",
+        "Fluid restriction",
+        "reduce daily maintenance by ~10%"
+      ]
+    ],
+    "o": "Identify age-specific causes of pediatric CHF, recognize sympathetic/contractile/pulmonary/venous signs and CTR thresholds, and apply diuretics, digoxin precautions, inotropes, and vasodilators.",
+    "a": "Analogy: when a pump falls behind, two backups kick in—adrenaline speeds it up and the RAAS system holds salt and water—which helps briefly, but over time fluid floods the lungs and liver unless you relieve preload, afterload, and contractility.",
+    "one": [
+      "*Age clues: fetus (arrhythmias, hydrops/anemia), day 1 (HLHS, Ebstein, myocarditis, asphyxia), week 1 (ductal-dependent left lesions), 3 wk–2 mo (L→R shunts like VSD/PDA at 6–8 wk, earlier in preterms); Tetralogy of Fallot does NOT cause CHF by itself",
+      "*Signs & CXR: feeding fatigue/sweating in infants, orthopnea/dyspnea in older kids; tachycardia, S3/S4, hepatomegaly/JVP, rales; CTR >0.55 (infants) and >0.50 (older children)",
+      "*Diuretics: furosemide (1 mg/kg/dose q8–12h, 3–5 mg/kg/d) → hypokalemia, hyponatremia, metabolic alkalosis (monitor K+ especially with digoxin; add spironolactone)",
+      "*Digoxin & vasoactive therapy: IV loading is 75% of oral; heightened toxicity risk in myocarditis and postop hearts; dopamine (2–5 renal, 5–15 β, >20 α), dobutamine, milrinone, ACE inhibitors (captopril/enalapril)"
+    ],
+    "tr": [
+      "Trap: assuming Tetralogy of Fallot causes CHF on its own, or giving full-dose digoxin without caution in myocarditis.",
+      "Look-alike: Dopamine >20 mcg/kg/min shifts to α-vasoconstriction and can reduce renal perfusion."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the cardiothoracic ratio (CTR) thresholds for cardiomegaly in infants vs. older children?",
+        ">0.55 in infants and >0.50 in older children."
+      ],
+      [
+        "Why is digoxin dosing especially hazardous in myocarditis and postoperative hearts?",
+        "Sensitized myocardium lowers the intoxication threshold; hypokalemia from loop diuretics further increases arrhythmia risk."
+      ]
+    ],
+    "at": [
+      [
+        "CTR & Pulmonary Congestion",
+        "CTR >0.55 infant / >0.50 older; S3/S4 & hepatomegaly.",
+        "",
+        "6-week-old infant with large VSD, tachypnea, feeding sweat, and CTR 0.62.",
+        "pediatric CHF cardiomegaly CXR"
+      ]
+    ],
+    "mc": [
+      "Pediatric CHF Management",
+      [
+        "Stabilize airway/O₂ & ~10% fluid cut",
+        "Diuretics (monitor K+/digoxin)",
+        "Inotropes/vasodilators (ACEi/milrinone)",
+        "Treat underlying/precipitating cause"
+      ],
+      1,
+      "Correct anemia, fever, infection, or arrhythmia."
+    ],
+    "cd": [
+      [
+        "TOF alone causes CHF?",
+        "No"
+      ],
+      [
+        "IV vs PO digoxin?",
+        "IV = 75% of PO"
+      ],
+      [
+        "Loop diuretic acid-base?",
+        "Metabolic alkalosis + K+↓"
+      ]
+    ],
+    "rp": [
+      "Prof. Selman #5: CTR cutoffs, L→R shunt timing, digoxin & diuretics.",
+      "CTR >0.55/0.50 · 75% IV digoxin · 6–8 wk L→R",
+      "🧠 Watch K+ Before Digoxin."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Congestive Heart Failure (Prof. Dr. Selman Vefa Yıldırım — #5)\n• L→R shunts (VSD/PDA) typically cause CHF at 6–8 wk (earlier in preterms); TOF does not cause CHF alone.\n• CTR >0.55 (infants), >0.50 (older children).\n• Furosemide 3–5 mg/kg/d (K+↓, Na+↓, metabolic alkalosis); IV digoxin = 75% PO (caution in myocarditis/postop).\n• Dopamine: 2–5 renal, 5–15 β, >20 α; ACEi (captopril/enalapril) & PDE inhibitors (milrinone)."
+  },
+  "questions": [
+    {
+      "id": "chf_m1",
+      "l": "chf",
+      "v": "Which congenital heart defect does NOT cause congestive heart failure by itself?",
+      "o": [
+        "Complete AV septal defect",
+        "Severe aortic regurgitation",
+        "Patent ductus arteriosus",
+        "Large ventricular septal defect",
+        "Tetralogy of Fallot"
+      ],
+      "a": 4,
+      "r": [
+        "Volume overload L→R.",
+        "Volume overload.",
+        "Volume overload L→R.",
+        "Volume overload L→R.",
+        "Correct: TOF typically presents with cyanosis/spells rather than isolated CHF."
+      ],
+      "g": "TOF & CHF",
+      "one": "TOF does not cause CHF on its own.",
+      "src": "mat"
+    },
+    {
+      "id": "chf_m2",
+      "l": "chf",
+      "v": "What cardiothoracic ratio (CTR) indicates cardiomegaly in infants on chest radiograph?",
+      "o": [
+        "Exactly 0.50 in all neonates",
+        "Under 0.25",
+        ">0.40",
+        ">0.30",
+        ">0.55"
+      ],
+      "a": 4,
+      "r": [
+        "Incorrect cutoff.",
+        "Incorrect.",
+        "Too low.",
+        "Too low.",
+        "Correct: CTR >0.55 in infants and >0.50 in older children."
+      ],
+      "g": "Infant CTR cutoff",
+      "one": "Infant CTR >0.55.",
+      "src": "mat"
+    },
+    {
+      "id": "chf_m3",
+      "l": "chf",
+      "v": "Which electrolyte disturbance from loop diuretics most worsens digoxin toxicity risk?",
+      "o": [
+        "Isolated hypernatremia",
+        "Severe polycythemia",
+        "Hypercalcemia",
+        "Hypokalemia",
+        "Hypermagnesemia"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect.",
+        "Incorrect.",
+        "Incorrect.",
+        "Correct: loop diuretic-induced hypokalemia sensitizes myocardium to digoxin arrhythmias.",
+        "Incorrect."
+      ],
+      "g": "Diuretic-digoxin interaction",
+      "one": "Hypokalemia + digoxin = arrhythmia risk.",
+      "src": "mat"
+    },
+    {
+      "id": "chf_m4",
+      "l": "chf",
+      "v": "At which infusion range does dopamine exert predominantly α-adrenergic vasoconstriction?",
+      "o": [
+        "5–10 mcg/kg/min",
+        ">20 mcg/kg/min",
+        "0.01 mcg/kg/min",
+        "0.5–1 mcg/kg/min",
+        "2–5 mcg/kg/min"
+      ],
+      "a": 1,
+      "r": [
+        "β-adrenergic.",
+        "Correct: >20 mcg/kg/min causes vasoconstriction and can reduce renal perfusion.",
+        "Too low.",
+        "Sub-renal.",
+        "Renal/dopaminergic."
+      ],
+      "g": "Dopamine dose zones",
+      "one": "Dopamine >20 mcg/kg/min = α effect.",
+      "src": "mat"
+    }
+  ],
+  "written": []
+}
