@@ -1,0 +1,232 @@
+{
+  "lesson": {
+    "id": "ch",
+    "s": "endo",
+    "dr": "nerin",
+    "dn": 12,
+    "sn": "Congenital Hypothyroidism",
+    "c": "#5d4037",
+    "n": "Congenital Hypothyroidism (12- Congenital Hypothyroidism.pdf — Dr. Nerin deck)",
+    "see": [
+      [
+        "gf",
+        "Growth Failure"
+      ],
+      [
+        "hyp",
+        "Hypoglycemia"
+      ]
+    ],
+    "kn": [
+      [
+        "~80% / ~15%",
+        "Primary CH causes",
+        "dysgenesis (80%) · dyshormonogenesis (15%)"
+      ],
+      [
+        "3–5 days",
+        "Heel-prick screen",
+        "TSH filter paper (misses central CH)"
+      ],
+      [
+        "<14 days",
+        "Start L-T4",
+        "10–15 µg/kg/d neonate; target sT4 high-normal"
+      ],
+      [
+        "35×",
+        "Down syndrome risk",
+        "increased CH incidence"
+      ],
+      [
+        "3 years",
+        "Re-evaluation",
+        "off L-T4 4 wk if transient suspected"
+      ],
+      [
+        "TPN / Preterm",
+        "False positives",
+        "check fT4/TSH confirmation"
+      ]
+    ],
+    "o": "Recognize primary vs. central congenital hypothyroidism, neonatal screening limits (TSH vs. T4), clinical signs, and urgent levothyroxine dosing.",
+    "a": "Analogy: thyroid hormone is the spark plug for infant brain wiring—starting L-T4 in the first two weeks prevents preventable intellectual disability.",
+    "one": [
+      "*Most common preventable cause of intellectual disability; thyroid dysgenesis (~80%) is the leading permanent cause.",
+      "*Screening: heel-prick TSH on days 3–5; misses central hypothyroidism and delayed TSH rise; confirm with serum fT4/TSH.",
+      "*Clinical signs: prolonged jaundice, constipation, large posterior fontanelle, umbilical hernia, macroglossia, hypotonia, delayed bone age.",
+      "*Treatment: L-thyroxine (10–15 µg/kg/d in newborns) started within 14 days; re-evaluate transient cases around age 3."
+    ],
+    "tr": [
+      "Trap: assuming TSH-only screening catches central hypothyroidism or waiting past 2 weeks to start L-T4."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Most common cause of congenital primary hypothyroidism?",
+        "Thyroid dysgenesis (~80%)."
+      ]
+    ],
+    "at": [
+      [
+        "Congenital Hypothyroidism Facies",
+        "Macroglossia, umbilical hernia, open posterior fontanelle.",
+        "",
+        "25-day-old term boy with prolonged jaundice and large fontanelles.",
+        "congenital hypothyroidism macroglossia"
+      ]
+    ],
+    "mc": [
+      "CH Screening & Therapy",
+      [
+        "Heel-prick TSH d 3–5",
+        "Confirm serum fT4 & TSH",
+        "Start L-T4 <14 days",
+        "Re-evaluate at 3 y if transient"
+      ],
+      2,
+      "Early therapy preserves neurodevelopment."
+    ],
+    "cd": [
+      [
+        "Start L-T4 window?",
+        "First 14 days"
+      ],
+      [
+        "Down syndrome risk?",
+        "35× higher"
+      ],
+      [
+        "Screening pitfall?",
+        "TSH misses central CH"
+      ]
+    ],
+    "rp": [
+      "CH: dysgenesis ~80%, TSH d 3–5, L-T4 <14 d.",
+      "Dysgenesis · TSH · <14 d L-T4",
+      "🧠 Spark Plug for Brain Wiring."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Congenital Hypothyroidism (12- Congenital Hypothyroidism.pdf — Prof. Dr. Rüveyde Bundak)\n### CONGENITAL HYPOTHYROIDISM\n- Most common cause: Thyroid dysgenesis (80%)\n- Other causes: Dyshormonogenesis, iodine deficiency, central (hypothalamic-pituitary)\n- Screening: TSH (primary); central hypothyroidism can be missed\n- Treatment: Levothyroxine (start ASAP, ideally within 2 weeks)\n- Delayed bone age is a finding\n\n### NEWBORN SCREENING\n- **PKU:** Phenylalanine (Guthrie test)\n- **Congenital hypothyroidism:** TSH (primary); central hypothyroidism can be missed\n- **Galactosemia:** GALT enzyme\n- **Sickle cell disease:** HPLC\n- **Cystic fibrosis:** IRT (immunoreactive trypsinogen)\n- **Congenital adrenal hyperplasia:** 17-OHP\n- **Hearing:** AABR, OAE\n- **Critical congenital heart disease:** Pulse oximetry\n- **Timing:** 48–72 hours after birth (not within first 24 hours)\n\n### NEWBORN SCREENING — FALSE POSITIVES\n- Total parenteral nutrition can cause false positive results\n- Prematurity/stress can elevate IRT"
+  },
+  "questions": [
+    {
+      "id": "ch_m1",
+      "l": "ch",
+      "v": "What is the most common cause of congenital primary hypothyroidism in a newborn?",
+      "o": [
+        "Thyroid dysgenesis",
+        "Thyroid hormone synthesis defect",
+        "Pituitary hypothyroidism",
+        "Hypothalamic hypothyroidism",
+        "Autoimmune thyroiditis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: thyroid dysgenesis (agenesis, ectopy, hypoplasia) accounts for ~80% of permanent primary CH.",
+        "Dyshormonogenesis (~15%).",
+        "Central/secondary.",
+        "Central/tertiary.",
+        "Acquired."
+      ],
+      "g": "Primary CH etiology (Q7)",
+      "one": "Thyroid dysgenesis is #1.",
+      "src": "past"
+    },
+    {
+      "id": "ch_m2",
+      "l": "ch",
+      "v": "Which statement is NOT true for congenital hypothyroidism?",
+      "o": [
+        "The most common cause of congenital primary hypothyroidism in newborn is thyroid dyshormonogenesis",
+        "Central hypothyroidism can be skipped in neonatal screening programme",
+        "A delayed bone age is one of the findings in hypothyroidism",
+        "Thyroid dysgenesis can occur in form of ectopic thyroid, thyroid agenesis, thyroid hypoplasia",
+        "For screening of congenital hypothyroidism, TSH is evaluated in our country"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: thyroid dysgenesis (~80%), not dyshormonogenesis (~15%), is the most common cause.",
+        "True pitfall of TSH screening.",
+        "True.",
+        "True.",
+        "True."
+      ],
+      "g": "CH true/false (Q24)",
+      "one": "Dysgenesis (~80%) > dyshormonogenesis.",
+      "src": "past"
+    },
+    {
+      "id": "ch_m3",
+      "l": "ch",
+      "v": "Which statement is true regarding newborn screening for congenital hypothyroidism and metabolic disorders?",
+      "o": [
+        "Blood samples must be taken within 24 hours of birth",
+        "IRT on Guthrie paper screens for biotinidase deficiency",
+        "Total parenteral nutrition never causes false positives",
+        "By only TSH measurement, diagnosis of central hypothyroidism is skipped",
+        "In a positive PKU screen, diagnosis is definite with no further tests"
+      ],
+      "a": 3,
+      "r": [
+        "Ideal window is 3–5 days (48–72 h).",
+        "IRT screens for CF.",
+        "TPN can cause false positives.",
+        "Correct: TSH-only screening detects primary CH but misses central hypothyroidism.",
+        "Requires confirmation."
+      ],
+      "g": "Newborn screening limits (Q292)",
+      "one": "TSH-only screening misses central CH.",
+      "src": "past"
+    },
+    {
+      "id": "ch_m4",
+      "l": "ch",
+      "v": "A baby has had undiagnosed congenital hypothyroidism for a long time. Which complication is most likely?",
+      "o": [
+        "Diabetes insipidus",
+        "Acute kidney failure",
+        "Precocious puberty",
+        "Permanent neurodevelopmental impairment",
+        "Hypercalcemia"
+      ],
+      "a": 3,
+      "r": [
+        "Incorrect.",
+        "Not the hallmark.",
+        "Delayed growth/puberty is typical.",
+        "Correct: untreated CH is the leading preventable cause of intellectual/neurodevelopmental disability.",
+        "Incorrect."
+      ],
+      "g": "Untreated CH outcome (Q464)",
+      "one": "Untreated CH → neurodevelopmental impairment.",
+      "src": "past"
+    },
+    {
+      "id": "ch_m5",
+      "l": "ch",
+      "v": "Which is NOT a classic clinical finding of congenital hypothyroidism?",
+      "o": [
+        "Hypotonia",
+        "Constipation",
+        "Prolonged jaundice",
+        "Tachycardia",
+        "Macroglossia"
+      ],
+      "a": 3,
+      "r": [
+        "Classic.",
+        "Classic.",
+        "Classic early sign.",
+        "Correct: hypothyroidism causes low metabolic rate (bradycardia/hypothermia), not tachycardia.",
+        "Classic late sign."
+      ],
+      "g": "CH clinical features (Q465)",
+      "one": "Tachycardia is not a CH finding.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}
