@@ -1,0 +1,232 @@
+{
+  "lesson": {
+    "id": "lap",
+    "s": "heme",
+    "dr": "nese",
+    "dn": 15,
+    "sn": "Lymphadenopathies",
+    "c": "#3949ab",
+    "n": "Lymphadenopathies in Children (15 - Lymphadenopathies in Children.pdf — Assoc. Prof. Dr. Neşe Akcan)",
+    "see": [
+      [
+        "ctum",
+        "Childhood Tumors"
+      ],
+      [
+        "onc",
+        "Oncologic Emergencies"
+      ]
+    ],
+    "kn": [
+      [
+        ">1 cm",
+        "LAP definition",
+        "normal: cervical ≤1.5 · axillary ≤0.5 · inguinal ≤1.0 cm"
+      ],
+      [
+        "75% / 25%",
+        "Localized vs generalized",
+        "infections are #1 cause (80–90% generalized)"
+      ],
+      [
+        "Supraclavicular",
+        "Red-flag site",
+        "left = abdomen · right = thorax/mediastinum"
+      ],
+      [
+        ">2.5 cm",
+        "Biopsy threshold",
+        "38% neoplastic risk (vs 8% at 1–2.25 cm)"
+      ],
+      [
+        "Excisional",
+        "HL/NHL diagnosis",
+        "intact capsule; avoid FNAC alone"
+      ],
+      [
+        "t(8;14) c-MYC",
+        "Burkitt lymphoma",
+        "sporadic = abdomen (60–80%)"
+      ]
+    ],
+    "o": "Distinguish normal pediatric palpable nodes from pathologic LAP, identify supraclavicular/epitrochlear/posterior cervical red flags, and apply biopsy precautions and lymphoma basics.",
+    "a": "Analogy: small submandibular or inguinal nodes in kids are normal battle scars from everyday infections—supraclavicular or rock-hard growing nodes are the ones that demand a full search.",
+    "one": [
+      "*Normal size differs by site (cervical ≤1.5 cm, axillary ≤0.5 cm, inguinal ≤1.0 cm); supraclavicular, epitrochlear, and posterior cervical nodes are pathologic.",
+      "*Left supraclavicular suggests abdominal malignancy; right suggests thoracic/mediastinal disease.",
+      "*Biopsy if ≥2.5 cm, firm/fixed, supraclavicular, or failing antibiotics; excise largest lower-cervical/axillary node intact.",
+      "*Hodgkin lymphoma has Reed-Sternberg cells; Burkitt NHL has c-MYC translocation (t(8;14))."
+    ],
+    "tr": [
+      "Trap: calling c-MYC rearrangement the gold standard for Hodgkin lymphoma (it's Burkitt NHL) or using FNAC alone for lymphoma."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which biopsy site and technique are preferred when malignancy is suspected?",
+        "Excise the largest intact lower-cervical or axillary node (avoiding piecemeal removal or FNAC alone)."
+      ]
+    ],
+    "at": [
+      [
+        "Cervical & Supraclavicular LAP",
+        "Left supraclavicular = abdominal; right = thoracic.",
+        "",
+        "3-year-old with fever and 2.5 cm right cervical node.",
+        "cervical lymphadenopathy lymphoma"
+      ]
+    ],
+    "mc": [
+      "LAP Triage",
+      [
+        "Check site, size & red flags",
+        "CBC/smear, ESR, LDH, serologies",
+        "Trial targeted Rx if infectious",
+        "Excisional biopsy if ≥2.5 cm/red flag"
+      ],
+      3,
+      "Avoid blind steroids before diagnosis."
+    ],
+    "cd": [
+      [
+        "Most common LAP cause?",
+        "Viral/bacterial infections"
+      ],
+      [
+        "Neoplastic risk ≥2.5 cm?",
+        "~38%"
+      ],
+      [
+        "HL hallmark cell?",
+        "Reed-Sternberg"
+      ]
+    ],
+    "rp": [
+      "LAP: supraclavicular = red flag, ≥2.5 cm biopsy, HL Reed-Sternberg.",
+      "Supraclavicular · ≥2.5 cm · RS cells",
+      "🧠 Location + Size Decide Biopsy."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Lymphadenopathies in Children (15 - Lymphadenopathies in Children.pdf — Assoc. Prof. Dr. Neşe Akcan)\n### HODGKIN VS NON-HODGKIN LYMPHOMA\n- **Hodgkin:** Reed-Sternberg cells; 80% present with painless cervical/supraclavicular lymphadenopathy; CNS rarely involved; c-myc is NOT diagnostic (that's Burkitt)\n- **Burkitt:** c-myc rearrangement; sporadic form most common site abdomen (60–80%)\n\n### LYMPHOMA — HODGKIN\n- Reed-Sternberg cells\n- Presentation: Painless cervical/supraclavicular lymphadenopathy, B symptoms (fever, night sweats, weight loss)\n- **Diagnosis:** Excisional lymph node biopsy (NOT c-myc)\n- **Staging:** PET-CT, bone marrow biopsy\n- **Treatment:** Chemo, radiation\n- **Prognosis:** Stage, histologic subtype, response to treatment\n\n### LYMPHOMA — NON-HODGKIN\n- **Burkitt:** c-myc rearrangement (t(8;14)); abdominal mass (sporadic), jaw (endemic); rapidly growing; treatment: chemo\n- **Lymphoblastic:** T-cell (mediastinal mass), B-cell; treatment: chemo\n- **Large cell:** Anaplastic, diffuse large B-cell"
+  },
+  "questions": [
+    {
+      "id": "lap_m1",
+      "l": "lap",
+      "v": "Which statement is NOT true for childhood lymphomas?",
+      "o": [
+        "The most common site of sporadic Burkitt lymphoma is the abdomen (60–80%)",
+        "CNS involvement is rare in Hodgkin lymphoma",
+        "About 80% of Hodgkin patients present with painless cervical/supraclavicular LAP",
+        "The pathognomonic cell of Hodgkin disease is the Reed-Sternberg cell",
+        "Cytogenetic evidence of c-MYC rearrangement is the gold standard for diagnosis of Hodgkin lymphoma"
+      ],
+      "a": 4,
+      "r": [
+        "True.",
+        "True.",
+        "Classic.",
+        "Classic.",
+        "Correct: c-MYC rearrangement (t(8;14)) is associated with Burkitt NHL, not Hodgkin lymphoma."
+      ],
+      "g": "Lymphoma facts (Q100)",
+      "one": "Reed-Sternberg = HL; c-MYC = Burkitt.",
+      "src": "past"
+    },
+    {
+      "id": "lap_m2",
+      "l": "lap",
+      "v": "What is the most common cause of lymphadenopathy in children?",
+      "o": [
+        "Viral/bacterial infections",
+        "Leukemia",
+        "Histiocytic sarcoma",
+        "Hodgkin lymphoma",
+        "Tuberculosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: reactive hyperplasia from viral/bacterial infections is by far the most common cause.",
+        "Malignant.",
+        "Rare.",
+        "Malignant.",
+        "Less common."
+      ],
+      "g": "Most common LAP cause (Q67 & Q101)",
+      "one": "Infections are the #1 cause of LAP.",
+      "src": "past"
+    },
+    {
+      "id": "lap_m3",
+      "l": "lap",
+      "v": "Which statement about lymphadenopathy is INCORRECT?",
+      "o": [
+        "Antigenic stimuli and inflammation are major causes",
+        "Posterior cervical, epitrochlear, and supraclavicular LAP are pathologic",
+        "Many healthy children have small palpable submandibular, axillary, or inguinal nodes",
+        "LAP is generally defined as enlarged (>1 cm) palpable lymph nodes",
+        "Enlarged lymph nodes are always an indicator of malignant disease in children"
+      ],
+      "a": 4,
+      "r": [
+        "True.",
+        "Red-flag sites.",
+        "Normal finding.",
+        "Standard definition.",
+        "Correct: most pediatric LAP is benign/reactive, not malignant."
+      ],
+      "g": "LAP misconceptions (Q286)",
+      "one": "Most pediatric LAP is reactive/benign.",
+      "src": "past"
+    },
+    {
+      "id": "lap_m4",
+      "l": "lap",
+      "v": "A child has a 2.5 cm supraclavicular lymph node with fever. What is the most appropriate next step?",
+      "o": [
+        "Excisional biopsy (after appropriate work-up)",
+        "Fine massage of the node",
+        "Long-term steroids without diagnosis",
+        "Skull radiography alone",
+        "Reassurance for 6 months"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: supraclavicular/persistent ≥2.5 cm nodes require prompt evaluation and excisional biopsy.",
+        "Harmful.",
+        "Can mask lymphoma.",
+        "Insufficient.",
+        "Unsafe delay."
+      ],
+      "g": "Supraclavicular LAP step (Q422)",
+      "one": "Supraclavicular/≥2.5 cm → excisional biopsy.",
+      "src": "past"
+    },
+    {
+      "id": "lap_m5",
+      "l": "lap",
+      "v": "Which test is NOT necessary for diagnosis and staging of Hodgkin disease?",
+      "o": [
+        "Serum and urine catecholamines",
+        "Bone marrow biopsy (when indicated)",
+        "CBC, ESR, β2-microglobulin, sIL-2R",
+        "PET-CT",
+        "Excisional lymph node biopsy"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: catecholamines evaluate neuroblastoma, not Hodgkin lymphoma.",
+        "Staging.",
+        "Work-up.",
+        "Staging.",
+        "Diagnostic."
+      ],
+      "g": "Hodgkin staging (Q103)",
+      "one": "Catecholamines are for neuroblastoma.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}

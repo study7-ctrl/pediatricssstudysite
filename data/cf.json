@@ -1,0 +1,233 @@
+{
+  "lesson": {
+    "id": "cf",
+    "s": "resp",
+    "dr": "nese",
+    "dn": 5,
+    "sn": "Cystic Fibrosis",
+    "c": "#00796b",
+    "n": "Cystic Fibrosis (5 - Cystic Fibrosis.pdf — Dr. Neşe)",
+    "see": [
+      [
+        "ast",
+        "Asthma"
+      ],
+      [
+        "cld",
+        "Chronic Liver Disease"
+      ]
+    ],
+    "kn": [
+      [
+        "AR · Chr 7q",
+        "CFTR gene",
+        "ΔF508 most common; 5 classes (I most severe)"
+      ],
+      [
+        ">60 mEq/L",
+        "Sweat chloride",
+        "40–60 borderline/intermediate; <40 normal"
+      ],
+      [
+        "IRT",
+        "Newborn screen",
+        "immunoreactive trypsinogen → DNA → sweat test"
+      ],
+      [
+        "S. aureus → P. aero.",
+        "Lung pathogens",
+        "S. aureus early; P. aeruginosa chronic later"
+      ],
+      [
+        "35–40% fat",
+        "Nutrition",
+        "high-calorie/high-fat + ADEK + NaCl"
+      ],
+      [
+        "DNase + CPT",
+        "Airway care",
+        "chest physiotherapy, 7% NS, abx, enzymes"
+      ]
+    ],
+    "o": "Review CFTR genetics, sweat chloride/IRT diagnostics, age-shifted pulmonary pathogens, GI/hepatobiliary/reproductive manifestations, and multidisciplinary therapy.",
+    "a": "Analogy: defective CFTR channels turn exocrine secretions into thick glue—plugging airways for S. aureus and Pseudomonas, blocking pancreatic ducts (steatorrhea, ADEK loss), and leaving excess salt on the skin.",
+    "one": [
+      "*AR inheritance on chromosome 7 (CFTR); ΔF508 most common; Class I–V mutations (Class I most severe).",
+      "*Diagnosis: newborn IRT screen → DNA/sweat test; sweat chloride >60 mEq/L diagnostic (40–60 borderline).",
+      "*Pulmonary: S. aureus early, P. aeruginosa (mucoid) later, Burkholderia cepacia (cohort isolation), ABPA.",
+      "*GI & GU: meconium ileus, DIOS, rectal prolapse, pancreatic insufficiency, CFRD, CBAVD male infertility.",
+      "*Therapy: CPT, DNase, 7% hypertonic saline, culture-directed antibiotics, pancreatic enzymes before meals, ADEK, NaCl."
+    ],
+    "tr": [
+      "Trap: thinking S. pneumoniae is the classic chronic CF sputum pathogen or skipping sweat-test confirmation after IRT."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Sweat chloride diagnostic cutoff?",
+        ">60 mEq/L (40–60 borderline/intermediate)."
+      ]
+    ],
+    "at": [
+      [
+        "CF Bronchiectasis & Sweat Test",
+        "Pilocarpine iontophoresis >60 mEq/L; chronic bronchiectasis.",
+        "",
+        "3-year-old with recurrent pneumonia, greasy stools, FTT.",
+        "cystic fibrosis sweat test bronchiectasis"
+      ]
+    ],
+    "mc": [
+      "CF Work-Up & Care",
+      [
+        "IRT/sweat test confirmation",
+        "CPT + DNase + 7% NS",
+        "Pancreatic enzymes + ADEK + NaCl",
+        "P. aeruginosa & B. cepacia control"
+      ],
+      1,
+      "Multidisciplinary care extends survival."
+    ],
+    "cd": [
+      [
+        "Gene locus?",
+        "CFTR on chromosome 7"
+      ],
+      [
+        "Most common mutation?",
+        "ΔF508"
+      ],
+      [
+        "Sweat Cl cutoff?",
+        ">60 mEq/L"
+      ]
+    ],
+    "rp": [
+      "CF: AR Chr 7, ΔF508, >60 mEq/L sweat Cl, S. aureus → P. aeruginosa.",
+      "CFTR · >60 mEq/L · ΔF508",
+      "🧠 Thick Mucus, Salty Sweat."
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Cystic Fibrosis (5 - Cystic Fibrosis.pdf — taught by Dr. Neşe in your course)\n### CYSTIC FIBROSIS\n- AR, chromosome 7, CFTR gene, ΔF508 most common\n- **Presentation:** Chronic respiratory infections (S. aureus early, P. aeruginosa later), FTT, steatorrhea, meconium ileus, nasal polyposis, clubbing, fat-soluble vitamin deficiency\n- **Diagnosis:** Sweat chloride >60 mEq/L; newborn screen IRT\n- **Treatment:** Chest physiotherapy, DNase, hypertonic saline, antibiotics, pancreatic enzymes, fat-soluble vitamins, insulin\n\n### CF — NEWBORN SCREENING\n- IRT (immunoreactive trypsinogen)\n- If positive → DNA testing → sweat chloride\n\n### CF — DIAGNOSIS\n- Sweat chloride >60 mEq/L (diagnostic)\n- 40–60 mEq/L (intermediate; repeat)\n- <40 mEq/L (normal)\n\n### CF — PULMONARY\n- **Early:** S. aureus\n- **Later:** P. aeruginosa (most important), Burkholderia cepacia\n- **Allergic bronchopulmonary aspergillosis (ABPA):** Aspergillus\n- **Treatment:** Chest physiotherapy, DNase, hypertonic saline, antibiotics, azithromycin\n\n### CF — GI\n- Meconium ileus (neonate)\n- Pancreatic insufficiency (steatorrhea, FTT)\n- Fat-soluble vitamin deficiency (A, D, E, K)\n- Rectal prolapse\n- **Treatment:** Pancreatic enzymes, fat-soluble vitamins, high-calorie diet\n\n### CF — GENETICS\n- AR, CFTR gene (chromosome 7)\n- ΔF508 most common\n- **Classes I–V:** Class I (no protein), II (misfolding), III (defective regulation), IV (decreased conductance), V (decreased quantity)\n- **Class I most severe**\n\n### CF — SWEAT CHLORIDE\n- **Normal:** <40 mEq/L\n- **Intermediate:** 40–60 mEq/L\n- **Diagnostic:** >60 mEq/L"
+  },
+  "questions": [
+    {
+      "id": "cf_m1",
+      "l": "cf",
+      "v": "Which sweat chloride value supports a diagnosis of cystic fibrosis?",
+      "o": [
+        "10 to 20 mmol/L",
+        "30 to 39 mmol/L",
+        "Below 30 mmol/L",
+        "Below 10 mmol/L",
+        "Above 60 mEq/L"
+      ],
+      "a": 4,
+      "r": [
+        "Normal.",
+        "Below diagnostic threshold.",
+        "Normal.",
+        "Normal.",
+        "Correct: sweat chloride >60 mEq/L is diagnostic (40–60 is intermediate/borderline)."
+      ],
+      "g": "CF sweat chloride cutoff (Q436)",
+      "one": "Sweat Cl >60 mEq/L supports CF.",
+      "src": "past"
+    },
+    {
+      "id": "cf_m2",
+      "l": "cf",
+      "v": "Which test is NOT used for the diagnosis of cystic fibrosis?",
+      "o": [
+        "DNA analysis",
+        "Sweat chloride test",
+        "Sputum culture",
+        "Nasal potential difference measurement test",
+        "Nasal biopsy"
+      ],
+      "a": 4,
+      "r": [
+        "Detects CFTR variants.",
+        "Diagnostic.",
+        "Guides antibiotics.",
+        "Research/clinical tool.",
+        "Correct: sweat chloride, NPD, CFTR DNA analysis, and sputum culture are used; nasal biopsy is not a standard CF diagnostic test."
+      ],
+      "g": "CF diagnostic tests (Q277)",
+      "one": "Nasal biopsy is not a standard CF test.",
+      "src": "past"
+    },
+    {
+      "id": "cf_m3",
+      "l": "cf",
+      "v": "Which mutation class in CFTR typically leads to the most severe clinical symptoms?",
+      "o": [
+        "Class II mutations",
+        "Class V mutations",
+        "Class III mutations",
+        "Class IV mutations",
+        "Class I mutations"
+      ],
+      "a": 4,
+      "r": [
+        "Misfolding (e.g., ΔF508).",
+        "Reduced quantity.",
+        "Gating/regulation defect.",
+        "Reduced conductance.",
+        "Correct: Class I mutations cause absent protein synthesis and generally the most severe phenotype."
+      ],
+      "g": "CFTR mutation classes (Q284)",
+      "one": "Class I = absent protein / most severe.",
+      "src": "past"
+    },
+    {
+      "id": "cf_m4",
+      "l": "cf",
+      "v": "Which statement about cystic fibrosis lung infections is correct?",
+      "o": [
+        "Viruses are the only important pathogens",
+        "S. aureus predominates early and P. aeruginosa later",
+        "P. aeruginosa predominates early and disappears later",
+        "E. coli is the main pathogen at all ages",
+        "S. pneumoniae is the usual chronic colonizer"
+      ],
+      "a": 1,
+      "r": [
+        "Incorrect.",
+        "Correct: S. aureus is prominent in early childhood while mucoid P. aeruginosa becomes the major chronic pathogen later.",
+        "Reversed.",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "g": "CF microbiology (Q375)",
+      "one": "S. aureus early → P. aeruginosa later.",
+      "src": "past"
+    },
+    {
+      "id": "cf_m5",
+      "l": "cf",
+      "v": "Which organism is out of place as a classic chronic CF sputum pathogen in exam questions?",
+      "o": [
+        "Burkholderia cepacia",
+        "Staphylococcus aureus",
+        "Streptococcus pneumoniae",
+        "Pseudomonas aeruginosa",
+        "Stenotrophomonas maltophilia"
+      ],
+      "a": 2,
+      "r": [
+        "Requires cohort separation.",
+        "Early CF pathogen.",
+        "Correct: P. aeruginosa, S. aureus, B. cepacia, and S. maltophilia are classic CF pathogens.",
+        "Not the hallmark CF pathogen.",
+        "CF pathogen."
+      ],
+      "g": "CF sputum organisms (Q266)",
+      "one": "P. aeruginosa & S. aureus are classic CF pathogens.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}
