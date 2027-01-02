@@ -1,0 +1,264 @@
+{
+  "lesson": {
+    "id": "cvs",
+    "s": "card",
+    "dr": "zeynep",
+    "dn": 4,
+    "sn": "CV System Exam",
+    "c": "#c62828",
+    "n": "Examination of the Cardiovascular System",
+    "see": [
+      [
+        "chf",
+        "Congestive Heart Failure"
+      ],
+      [
+        "dys",
+        "Dysrhythmias"
+      ]
+    ],
+    "kn": [
+      [
+        "1% / 6% / 9%",
+        "CHD recurrence",
+        "general · 1 sibling · 2 siblings"
+      ],
+      [
+        "Grade 4–6/6",
+        "Murmur thrill",
+        "grade 4+ palpable thrill; 6 off chest"
+      ],
+      [
+        "<10 mmHg",
+        "Pulsus paradoxus",
+        "inspiratory SBP drop; tamponade/asthma"
+      ],
+      [
+        "S1 / S2",
+        "Valve closure",
+        "AV valves (S1) · semilunar valves (S2)"
+      ],
+      [
+        "PDA / AR",
+        "Bounding pulse",
+        "run-off lesions + wide pulse pressure"
+      ]
+    ],
+    "o": "Systematically take a pediatric cardiovascular history, recognize syndromic CHD associations, inspect/palpate pulses and precordial impulses, and classify murmurs by timing, grade, and radiation.",
+    "a": "Analogy: listening to a pediatric heart is like reading a traffic map—first check the syndromic highway signs (Down, Turner, Noonan, Williams), then check toll booths (femoral pulses & BP), and finally listen for wrong-way flow (murmurs).",
+    "one": [
+      "*History: prenatal infections (rubella, CMV, HSV, Coxsackie B), teratogens/smoking/alcohol, maternal DM (CMP, TGA) & lupus (cAV block), family CHD recurrence (1% → 6% → 9%).",
+      "*Syndromes: Down (cAVSD), Turner (CoAo, AS), Noonan (PS, LVH), Williams (PPS, AS), Holt-Oram (ASD/VSD), Ellis-van Creveld (single atrium), Marfan (aortic root/MVP).",
+      "*Pulses & BP: absent/weak femoral pulses = CoAo; bounding/wide pulse pressure = PDA, AR, AV fistula; pulsus paradoxus >10 mmHg = tamponade/asthma.",
+      "*Auscultation: S1 = AV closure, S2 = semilunar closure; Grade ≥4 has a thrill; continuous PDA murmur left infraclavicular; transmission: MR→axilla, PS→back, AS→neck, AR→mesocardia."
+    ],
+    "tr": [
+      "Trap: calling a Grade 3 murmur 'thrilling' (thrills start at Grade 4) or missing CoAo by skipping femoral pulses and 4-limb BP.",
+      "Look-alike: Venous hum is continuous (supraclavicular, disappears supine/IJ compression) vs. PDA continuous murmur (left infraclavicular, systolic accentuation)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which murmur transmission map is tested on exams?",
+        "MR → axilla; PS → back; AS → neck; AR → mesocardiac area."
+      ],
+      [
+        "How do you distinguish central vs. differential cyanosis on inspection?",
+        "Central affects tongue/lips/mucosa; differential (upper vs. lower body) points to severe CoAo/ductal shunting."
+      ]
+    ],
+    "at": [
+      [
+        "Syndromic CHD Inspection",
+        "Down (cAVSD), Turner (CoAo/AS), Noonan (PS/LVH), Williams (PPS/AS).",
+        "",
+        "Child with syndromic facies and murmur—match syndrome to lesion.",
+        "syndromic congenital heart disease murmur"
+      ],
+      [
+        "Murmur Timing & Radiation",
+        "Holosystolic (VSD/MR), continuous (PDA), ejection (AS/PS/ASD).",
+        "",
+        "Continuous murmur at left clavicle with bounding pulses.",
+        "PDA continuous murmur auscultation"
+      ]
+    ],
+    "mc": [
+      "CV Exam Sequence",
+      [
+        "Gestational/family history & syndrome screen",
+        "Cyanosis, clubbing, chest shape & growth",
+        "4-extremity pulses & BP / precordial thrills",
+        "Auscultation (S1–S4, clicks, murmur grade/radiation) + liver/spleen"
+      ],
+      3,
+      "Always palpate liver/spleen for CHF, endocarditis, or heterotaxy."
+    ],
+    "cd": [
+      [
+        "S1 vs S2 origin?",
+        "S1 = AV valve closure; S2 = semilunar valve closure"
+      ],
+      [
+        "Grade where a thrill appears?",
+        "Grade 4/6 (Grade 3 is loud without thrill)"
+      ],
+      [
+        "CoAo pulse hallmark?",
+        "Absent/diminished femoral pulses + upper-limb HTN"
+      ],
+      [
+        "Most common CHD in Down syndrome?",
+        "Atrioventricular septal defect (cAVSD)"
+      ]
+    ],
+    "rp": [
+      "CV Exam: syndromic CHD, femoral pulses, S1/S2, thrill ≥4/6, transmission.",
+      "cAVSD Down · CoAo femorals · Grade ≥4 thrill",
+      "🧠 Femorals First, Thrill at 4."
+    ],
+    "lk": [
+      [
+        "Look-alikes: how to tell them apart",
+        [
+          "Look-alike pair",
+          "Key difference"
+        ],
+        [
+          [
+            "PDA continuous murmur vs. Venous hum",
+            "PDA: left infraclavicular, systolic accentuation; Venous hum: supraclavicular/neck, obliterated supine or by jugular compression"
+          ],
+          [
+            "CoAo vs. Run-off lesions (PDA/AR)",
+            "CoAo: absent/weak femoral pulses, upper-limb HTN; Run-off: bounding pulses (pulsus celer) & wide pulse pressure"
+          ],
+          [
+            "AS/PS ejection murmur vs. VSD/MR regurgitant",
+            "Ejection: crescendo-decrescendo (AS→neck, PS→back); Regurgitant: holosystolic (MR→axilla)"
+          ]
+        ]
+      ],
+      [
+        "Key finding → mechanism",
+        [
+          "Finding",
+          "Mechanism"
+        ],
+        [
+          [
+            "Bounding pulses / wide pulse pressure",
+            "Rapid diastolic runoff from aorta into pulmonary artery or low-resistance bed (PDA, AR, AV fistula)."
+          ],
+          [
+            "Pulsus paradoxus (>10 mmHg)",
+            "Exaggerated inspiratory drop in systolic BP from ventricular interdependence/tamponade or airway swings."
+          ],
+          [
+            "Absent/weak femoral pulses",
+            "Mechanical aortic narrowing distal to left subclavian artery (CoAo) delaying/blunting lower-body flow."
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Examination of the Cardiovascular System\n• History: prenatal infections (rubella, CMV, HSV, Coxsackie B), teratogens/smoking/alcohol, maternal DM (CMP, TGA) & lupus (cAV block); family CHD risk (1% general, 6% with 1 affected, 9% with 2 affected).\n• Syndromes: Down (cAVSD), Turner (CoAo, AS), Noonan (PS, LVH), Williams (PPS, AS), Holt-Oram (ASD, VSD), Ellis-van Creveld (single atrium), DiGeorge (conotruncal), Marfan (aortic aneurysm/AR, MVP).\n• Inspection & Palpation: central cyanosis (lips/tongue/mucosa) vs differential (CoAo); clubbing; femoral pulses (absent in CoAo); bounding/pulsus celer (PDA, AR, AV fistula); pulsus parvus et tardus (AS); pulsus paradoxus (>10 mmHg: tamponade, asthma).\n• Auscultation: S1 (AV closure), S2 (semilunar closure), S3 (rapid filling), S4 (atrial contraction). Thrill starts at Grade 4/6. Systolic ejection (AS, PS, ASD), holosystolic (VSD, MR, TR), late systolic + click (MVP), early diastolic (AR, PR), diastolic + opening snap (MS), continuous (PDA left infraclavicular; venous hum obliterated supine/compression). Transmission: MR→axilla, PS→back, AS→neck, AR→mesocardia.\n• Complete exam: lungs (rales/wheezing), liver (CHF), spleen (IE), asplenia/situs."
+  },
+  "questions": [
+    {
+      "id": "cvs_m1",
+      "l": "cvs",
+      "v": "Which congenital heart defect is most commonly associated with Down syndrome?",
+      "o": [
+        "Isolated coarctation",
+        "Bicuspid aortic valve without VSD",
+        "Ebstein anomaly",
+        "Atrioventricular septal defect (cAVSD)",
+        "Secundum ASD alone"
+      ],
+      "a": 3,
+      "r": [
+        "Absent femoral pulses is CoAo.",
+        "More classic for Turner.",
+        "More linked to lithium/maternal factors.",
+        "Correct: cAVSD is the classic CHD in Down syndrome.",
+        "Less classic than cAVSD."
+      ],
+      "g": "Down CHD (Q282)",
+      "one": "Down syndrome → cAVSD.",
+      "src": "past"
+    },
+    {
+      "id": "cvs_m2",
+      "l": "cvs",
+      "v": "A continuous murmur heard over the left clavicle is most characteristic of:",
+      "o": [
+        "Patent ductus arteriosus",
+        "Mitral regurgitation",
+        "Ventricular septal defect",
+        "Atrial septal defect",
+        "Pulmonary stenosis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: PDA produces a continuous 'machinery' murmur at the left infraclavicular/clavicular area.",
+        "Holosystolic radiating to axilla.",
+        "Holosystolic.",
+        "Systolic ejection + fixed split S2.",
+        "Systolic ejection."
+      ],
+      "g": "Continuous murmur (Q272)",
+      "one": "PDA = continuous murmur.",
+      "src": "past"
+    },
+    {
+      "id": "cvs_m3",
+      "l": "cvs",
+      "v": "Which statement about heart sounds is INCORRECT?",
+      "o": [
+        "Mitral valve opens after S2",
+        "S3 can be normal in children",
+        "Diastole begins with S2",
+        "Clicks are abnormal sounds",
+        "S1 is the closure of the semilunar valves"
+      ],
+      "a": 4,
+      "r": [
+        "True.",
+        "True in young/healthy kids.",
+        "True.",
+        "True.",
+        "Correct: S1 is AV valve closure; S2 is semilunar valve closure."
+      ],
+      "g": "Heart sounds (Q271)",
+      "one": "S1 = AV closure; S2 = semilunar.",
+      "src": "past"
+    },
+    {
+      "id": "cvs_m4",
+      "l": "cvs",
+      "v": "Which finding is a typical sign of coarctation of the aorta?",
+      "o": [
+        "Bounding pulses in all limbs",
+        "Chest wall asymmetry",
+        "Murmur localized to mesocardia only",
+        "Absent or diminished femoral pulses",
+        "Bradycardia with hypotension"
+      ],
+      "a": 3,
+      "r": [
+        "Run-off lesions cause bounding pulses.",
+        "Not typical.",
+        "Not the hallmark.",
+        "Correct: CoAo causes absent/weak femoral pulses and upper-extremity hypertension.",
+        "Opposite pressure gradient."
+      ],
+      "g": "CoAo exam (Q156 & Q269)",
+      "one": "CoAo → absent/weak femoral pulses.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}

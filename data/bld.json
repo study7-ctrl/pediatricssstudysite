@@ -1,0 +1,265 @@
+{
+  "lesson": {
+    "id": "bld",
+    "s": "heme",
+    "dr": "zeynep",
+    "dn": 10,
+    "sn": "Bleeding Disorders",
+    "c": "#8e0000",
+    "n": "Bleeding Disorders and Differential Diagnosis in Childhood",
+    "see": [
+      [
+        "onc",
+        "Oncologic Emergencies"
+      ],
+      [
+        "lap",
+        "Lymphadenopathies"
+      ]
+    ],
+    "kn": [
+      [
+        "4–9 min",
+        "Bleeding time",
+        "primary hemostasis (platelets/vWF)"
+      ],
+      [
+        "10.1–14 s",
+        "Normal PT",
+        "extrinsic/common (child/adult)"
+      ],
+      [
+        "24–40 s",
+        "Normal aPTT",
+        "intrinsic/common (prolonged <40% factor)"
+      ],
+      [
+        "0.3 mcg/kg",
+        "DDAVP dose",
+        "IV over 30 min; mild/mod hemophilia & vWD"
+      ],
+      [
+        "2% / 1%",
+        "Factor rise",
+        "1 U/kg FVIII ↑2% · 1 U/kg FIX ↑1%"
+      ]
+    ],
+    "o": "Differentiate primary vs. secondary hemostasis defects, interpret PT/aPTT/TT/bleeding-time patterns, recognize DIC and vWD vs. hemophilia, and apply DDAVP, antifibrinolytics, and factor replacement.",
+    "a": "Analogy: primary hemostasis is a quick sandbag wall (platelets + vWF for mucosal/skin cuts), while secondary hemostasis is concrete rebar (clotting factors for deep joints and muscles); DIC burns through both at once.",
+    "one": [
+      "*Primary hemostasis (platelets, vWF): early mucocutaneous bleeding (petechiae, epistaxis, menorrhagia); local measures often help.",
+      "*Secondary hemostasis (factors): delayed deep bleeding (hemarthrosis, psoas/muscle hematoma, post-circumcision); FVIII 85% vs FIX 15% of hemophilia (X-linked).",
+      "*Coagulation screening: prolonged PT = FVII/early vit K/warfarin; prolonged aPTT = hemophilia, vWD, inhibitors; prolonged PT+aPTT = common pathway/liver/DIC; FXIII deficiency has NORMAL PT & aPTT (umbilical cord bleed).",
+      "*DIC: ↑PT, ↑aPTT, ↑TT, ↑D-dimer, ↓fibrinogen, ↓platelets, burr cells, puncture-site bleeding.",
+      "*Therapy: DDAVP (0.3 mcg/kg IV; mild/mod FVIII & vWD 1/2), tranexamic acid (contraindicated in thrombosis & <2 y), 1 U/kg FVIII ↑2%, FIX ↑1%."
+    ],
+    "tr": [
+      "Trap: expecting prolonged PT/aPTT in Factor XIII deficiency (both are normal; use urea solubility test).",
+      "Look-alike: Hemophilia A (normal bleeding time, ↑aPTT) vs. vWD (↑bleeding time, ↑aPTT if FVIII low)."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "Which factor deficiency causes umbilical-cord bleeding with normal PT and aPTT?",
+        "Factor XIII deficiency (fibrin-stabilizing factor)."
+      ],
+      [
+        "How much does 1 U/kg of FVIII vs. FIX raise plasma factor activity?",
+        "FVIII rises ~2%; FIX rises ~1%."
+      ]
+    ],
+    "at": [
+      [
+        "Hemarthrosis & Deep Hematoma",
+        "Secondary hemostasis failure; knee arthropathy & psoas bleed.",
+        "",
+        "3-year-old boy with knee swelling, normal PT/INR, prolonged aPTT.",
+        "hemophilia hemarthrosis knee bleeding"
+      ],
+      [
+        "Ivy Bleeding Time & DIC",
+        "Platelet plug testing (4–9 min); puncture-site bleeding in DIC.",
+        "",
+        "Sepsis child with oozing venipuncture sites, burr cells, ↑D-dimer.",
+        "DIC coagulopathy bleeding time"
+      ]
+    ],
+    "mc": [
+      "Bleeding Work-Up",
+      [
+        "Bleeding pattern (mucosal vs deep/cord) & family history",
+        "CBC/smear, PT/INR, aPTT, TT & bleeding time",
+        "Mixing / factor assays (FVIII, FIX, vWF, FXIII)",
+        "Targeted therapy (DDAVP, antifibrinolytics, FFP/cryo/concentrates)"
+      ],
+      2,
+      "Treat clinical bleeding, not isolated lab numbers."
+    ],
+    "cd": [
+      [
+        "Hemophilia A factor?",
+        "Factor VIII (X-linked recessive)"
+      ],
+      [
+        "Most common inherited bleed?",
+        "von Willebrand disease (0.6–2%)"
+      ],
+      [
+        "Normal bleeding time?",
+        "4–9 minutes (Ivy method)"
+      ],
+      [
+        "Citrate blood ratio?",
+        "9:1 (3.2% trisodium citrate)"
+      ]
+    ],
+    "rp": [
+      "Bleeding: vWD vs hemophilia, FXIII normal PT/aPTT, DDAVP 0.3 mcg/kg.",
+      "FVIII ↑2% · FIX ↑1% · FXIII cord bleed",
+      "🧠 Mucosa = Platelets; Joints = Factors."
+    ],
+    "lk": [
+      [
+        "Look-alikes: how to tell them apart",
+        [
+          "Look-alike pair",
+          "Key difference"
+        ],
+        [
+          [
+            "Hemophilia A vs. von Willebrand disease",
+            "Hemophilia A: X-linked, hemarthrosis, normal bleeding time, ↑aPTT; vWD: usually AD, mucosal bleed, ↑bleeding time, variable ↑aPTT"
+          ],
+          [
+            "DIC vs. Isolated liver/vit K deficiency",
+            "DIC: consumption (↓platelets, ↓fibrinogen, ↑D-dimer, burr cells); early vit K/warfarin: isolated ↑PT"
+          ],
+          [
+            "FXIII deficiency vs. FVIII/FIX deficiency",
+            "FXIII: cord bleeding, normal PT & aPTT; FVIII/FIX: ↑aPTT"
+          ]
+        ]
+      ],
+      [
+        "Key finding → mechanism",
+        [
+          "Finding",
+          "Mechanism"
+        ],
+        [
+          [
+            "Prolonged aPTT with normal PT",
+            "Intrinsic/contact factor deficiency (<40% FVIII, FIX, FXI, FXII) or inhibitors/vWF-linked FVIII drop."
+          ],
+          [
+            "DIC consumptive coagulopathy",
+            "Systemic thrombin generation consumes platelets, fibrinogen, FV, and FVIII while plasmin elevates D-dimer."
+          ],
+          [
+            "Normal PT & aPTT with cord bleeding",
+            "Defective fibrin cross-linking (FXIII) leaves initial clot screens intact."
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Bleeding Disorders and Differential Diagnosis in Childhood\n• Primary hemostasis (platelets, vWF): early mucocutaneous bleeding (petechiae, epistaxis, gingival, menorrhagia). Secondary hemostasis (factors): delayed deep bleeding (hemarthrosis, muscle/psoas hematoma, post-circumcision). Cord bleeding: FXIII, fibrinogen, congenital vit K defects.\n• Screening: CBC/smear, PT/INR (10.1–14 s child/adult), aPTT (24–40 s child/adult; prolonged when factor <40%), TT (12–20 s), bleeding time (Ivy, 4–9 min). FXIII has normal PT & aPTT (urea solubility test). Citrate ratio 9:1.\n• Hemophilia: X-linked recessive (20/100,000 males); 85% FVIII (A), 15% FIX (B). Severe <1%, moderate 1–5%, mild >5%. vWD: most common inherited bleeding disorder (0.6–2%), types 1/2/3.\n• DIC: ↑aPTT, ↑PT, ↑TT, ↑D-dimer, ↓AT, ↓FVIII/FV/fibrinogen, thrombocytopenia, burr cells, puncture-site bleeding.\n• Management: avoid trauma/aspirin; DDAVP 0.3 mcg/kg IV (mild/mod FVIII, vWD 1–2); tranexamic acid (avoid in thrombosis & <2 y); 1 U/kg FVIII ↑2%, 1 U/kg FIX ↑1%; inhibitors occur in ~20%."
+  },
+  "questions": [
+    {
+      "id": "bld_m1",
+      "l": "bld",
+      "v": "Which factor deficiency is present in Hemophilia A?",
+      "o": [
+        "Factor IX deficiency",
+        "Factor II deficiency",
+        "Factor VIII deficiency",
+        "Factor VII deficiency",
+        "Factor XII deficiency"
+      ],
+      "a": 2,
+      "r": [
+        "Hemophilia B (Christmas disease).",
+        "Prothrombin.",
+        "Correct: Hemophilia A is X-linked Factor VIII deficiency.",
+        "Extrinsic pathway (PT).",
+        "Contact factor; usually asymptomatic."
+      ],
+      "g": "Hemophilia A factor (Q190 & Q411)",
+      "one": "Hemophilia A = Factor VIII.",
+      "src": "past"
+    },
+    {
+      "id": "bld_m2",
+      "l": "bld",
+      "v": "Which finding is WRONG regarding laboratory results in DIC?",
+      "o": [
+        "Fibrinogen level is increased",
+        "D-dimer is increased",
+        "PT is prolonged",
+        "Platelet count is decreased",
+        "aPTT is prolonged"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: DIC consumes fibrinogen, lowering serum fibrinogen (along with platelets and ↑D-dimer).",
+        "Expected.",
+        "Expected.",
+        "Expected consumption.",
+        "Expected."
+      ],
+      "g": "DIC labs (Q409)",
+      "one": "DIC lowers fibrinogen and platelets.",
+      "src": "past"
+    },
+    {
+      "id": "bld_m3",
+      "l": "bld",
+      "v": "Which is NOT a natural inhibitor of the coagulation cascade?",
+      "o": [
+        "Factor VIII",
+        "Protein C",
+        "Tissue factor pathway inhibitor",
+        "Protein S",
+        "Antithrombin"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: Factor VIII is a procoagulant cofactor, not a natural anticoagulant.",
+        "Natural inhibitor.",
+        "Natural inhibitor.",
+        "Natural inhibitor.",
+        "Natural inhibitor."
+      ],
+      "g": "Coagulation inhibitors (Q410)",
+      "one": "Factor VIII is a clotting factor, not an inhibitor.",
+      "src": "past"
+    },
+    {
+      "id": "bld_m4",
+      "l": "bld",
+      "v": "Which bleeding manifestation would you NOT expect in a primary hemostasis defect?",
+      "o": [
+        "Gingival bleeding",
+        "Hemarthrosis",
+        "Petechiae",
+        "Ecchymoses",
+        "Epistaxis"
+      ],
+      "a": 1,
+      "r": [
+        "Mucosal/primary.",
+        "Correct: hemarthrosis is classic for secondary hemostasis (clotting factor) disorders like hemophilia.",
+        "Platelet/vascular.",
+        "Common.",
+        "Mucosal/primary."
+      ],
+      "g": "Primary vs secondary bleeding (Q318 & Q474)",
+      "one": "Hemarthrosis points to factor deficiency.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}

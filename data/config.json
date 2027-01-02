@@ -10,21 +10,21 @@
     "emg": "Emergency",
     "card": "Cardiology",
     "rheum": "Rheumatology",
-    "inf": "Infectious Diseases"
+    "inf": "Infectious Diseases",
+    "heme": "Hematology / Oncology"
   },
   "doctors": {
     "nerin": "Prof. Nerin Bahçeciler",
     "ceyhun": "Prof. Ceyhun Dalkan",
     "nese": "Dr. Neşe Akcan Özlük",
-    "mustafa": "Dr. Mustafa",
-    "neuro": "Pediatric Neurology",
+    "mustafa": "Doç. Mustafa Behçet Şimşek",
+    "neuro": "Prof. Burçin Şanlıdağ",
     "arzu": "Prof. Arzu Babayiğit",
     "ipek": "Dr. İpek Özunan",
     "zeynep": "Doç. Zeynep Cerit",
     "isil": "Dr. Işıl İnan Erdoğan",
     "selman": "Prof. Selman Vefa Yıldırım",
-    "ilke": "Doç. İlke Beyitler",
-    "bank": "Question Bank / Supplemental"
+    "ilke": "Doç. İlke Beyitler"
   },
   "notebooks": {
     "gastro": "https://notebook.google.com/notebook/7249cc21-641b-49a1-9d28-153282daaa1c?authuser=1",

@@ -1,0 +1,264 @@
+{
+  "lesson": {
+    "id": "dka",
+    "s": "endo",
+    "dr": "nese",
+    "dn": 14,
+    "sn": "DKA in Childhood",
+    "c": "#d84315",
+    "n": "Diabetic Ketoacidosis in Childhood",
+    "see": [
+      [
+        "dm",
+        "Diabetes Mellitus"
+      ],
+      [
+        "hyp",
+        "Hypoglycemia"
+      ]
+    ],
+    "kn": [
+      [
+        ">200 mg/dL",
+        "DKA glucose",
+        "plus ketonemia/ketonuria + pH <7.3 / HCO3 <15"
+      ],
+      [
+        "0.1 U/kg/h",
+        "IV insulin",
+        "0.05 U/kg/h if <4 y; start after initial fluids"
+      ],
+      [
+        "320 mOsm/kg",
+        "Osmolality alert",
+        "2(Na+K)+Glu/20 (slide); cerebral edema risk"
+      ],
+      [
+        "0.25–1 g/kg",
+        "Mannitol IV",
+        "over 20 min for cerebral edema (0.4–1% incidence)"
+      ],
+      [
+        "pH <6.9",
+        "Bicarbonate rule",
+        "only if pH <6.9 (2 mEq/kg); hypokalemia risk"
+      ]
+    ],
+    "o": "Diagnose pediatric DKA, avoid surgical/pneumonia misdiagnosis, calculate corrected sodium and osmolality, execute staged fluid and insulin therapy, and recognize/treat cerebral edema.",
+    "a": "Analogy: DKA is an engine overheating from lack of fuel access—first restore radiator pressure (fluids & K+), then meter insulin back in slowly so coolant doesn't flood the brain (cerebral edema).",
+    "one": [
+      "*Criteria: BG >200 mg/dL, ketonemia/ketonuria, metabolic acidosis (pH <7.3, HCO3 <15); mimics appendicitis, pneumonia, gastroenteritis, UTI.",
+      "*Electrolytes: corrected Na = Na + 1.6 × [(Glu − 100)/100]; leukocytosis with left shift and ↑amylase/lipase (40%) can occur without pancreatitis/infection.",
+      "*Fluids & insulin: maintenance (48 h) + deficit over 48 h; start IV insulin (0.1 U/kg/h; 0.05 U/kg/h if <4 y) after initial shock/fluid step; add K+ after voiding/confirmation; D5% when BG <250.",
+      "*Stop IV insulin when BG <250, pH >7.3, HCO3 >15; cerebral edema (0.4–1%, 30–35% mortality/sequelae) → head elevation, mannitol 0.25–1 g/kg IV, reduce fluids."
+    ],
+    "tr": [
+      "Trap: operating on DKA abdominal pain as 'acute appendicitis' or giving routine bicarbonate (increases CNS acidosis/hypokalemia).",
+      "Look-alike: DKA Kussmaul breathing + abdominal pain mimics pneumonia or appendicitis—always check bedside glucose and urine ketones."
+    ],
+    "cf": [],
+    "ck": [
+      [
+        "What are the four bedside signs of cerebral edema during DKA therapy?",
+        "Headache/behavior change, bradycardia/BP shift, pupillary changes/anisocoria, and seizures/coma."
+      ],
+      [
+        "When do you transition off IV insulin in DKA?",
+        "When BG <250 mg/dL, pH >7.3, and HCO3 >15 mmol/L."
+      ]
+    ],
+    "at": [
+      [
+        "DKA Fluid & Electrolyte Shift",
+        "Osmotic water/K+/PO4 shifts; corrected Na formula.",
+        "",
+        "11-year-old with BG 420, pH 7.12, HCO3 8, positive ketones.",
+        "DKA fluid insulin cerebral edema"
+      ],
+      [
+        "Cerebral Edema Rescue",
+        "Mannitol 0.25–1 g/kg IV; head elevation; slow fluids.",
+        "",
+        "DKA child develops headache, bradycardia, and unequal pupils at 10 h.",
+        "DKA cerebral edema mannitol"
+      ]
+    ],
+    "mc": [
+      "DKA Resuscitation",
+      [
+        "ABC, O2, glucose/ketones, VBG, electrolytes & infection work-up",
+        "Initial isotonic fluids (correct shock); check K+ before/with KCl",
+        "IV insulin 0.1 U/kg/h (0.05 if <4 y); add D5% at BG <250",
+        "Hourly neuro checks; mannitol 0.25–1 g/kg if cerebral edema"
+      ],
+      2,
+      "Avoid hypotonic overhydration (>4 L/m²/d) and unindicated HCO3."
+    ],
+    "cd": [
+      [
+        "Corrected Na formula?",
+        "Na + 1.6 × [(Glucose − 100)/100]"
+      ],
+      [
+        "Bicarbonate threshold?",
+        "pH <6.9 (2 mEq/kg)"
+      ],
+      [
+        "Cerebral edema incidence?",
+        "0.4–1% (mortality/sequelae 30–35%)"
+      ],
+      [
+        "Routine SC maintenance?",
+        "~1 U/kg/day"
+      ]
+    ],
+    "rp": [
+      "DKA: mimics appendicitis/pneumonia, fluids→insulin, mannitol for edema.",
+      "pH <7.3 · 0.1 U/kg/h · mannitol",
+      "🧠 Check Glucose Before the Scalpel."
+    ],
+    "lk": [
+      [
+        "Look-alikes: how to tell them apart",
+        [
+          "Look-alike pair",
+          "Key difference"
+        ],
+        [
+          [
+            "DKA vs. Acute appendicitis",
+            "DKA: Kussmaul breathing, ketones, acidosis, hyperglycemia (can also elevate amylase/lipase in 40%)"
+          ],
+          [
+            "DKA vs. Hypoglycemic coma",
+            "DKA: BG >200, acidosis, ketosis; Hypoglycemia: low BG, neuroglycopenia, responds to dextrose"
+          ],
+          [
+            "DKA vs. Salicylate intoxication",
+            "Both cause anion-gap acidosis & tachypnea, but DKA has marked hyperglycemia & ketonemia"
+          ]
+        ]
+      ],
+      [
+        "Key finding → mechanism",
+        [
+          "Finding",
+          "Mechanism"
+        ],
+        [
+          [
+            "Osmotic pseudohyponatremia",
+            "Hyperglycemia draws intracellular water into ECF, diluting measured Na+ (~1.6 mEq/L drop per 100 mg/dL glucose rise)."
+          ],
+          [
+            "Ketonemia & anion-gap acidosis",
+            "Insulin deficiency accelerates lipolysis and hepatic ketogenesis (β-hydroxybutyrate, acetoacetate)."
+          ],
+          [
+            "DKA cerebral edema",
+            "Rapid osmolar shifts/excessive hypotonic fluids pull water into brain parenchyma, causing herniation."
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": {
+    "exact": true,
+    "t": "Diabetic Ketoacidosis in Childhood\n• Definition: BG >200 mg/dL, ketonemia/ketonuria + glucosuria, metabolic acidosis (pH <7.3, HCO3 <15). Causes: new onset, infection, missed/stopped insulin. Mimics appendicitis, pneumonia, gastroenteritis, UTI.\n• Labs & Shifts: corrected Na = Na + 1.6 × [(Glucose − 100)/100]; leukocytosis with left shift; amylase/lipase elevated in 40%; osmolality >320 mOsm/kg raises cerebral edema risk.\n• Management: ABC, O2, urine catheter, close neuro/pupil checks; 48-h fluid plan (maintenance 48 h + deficit); IV insulin 0.1 U/kg/h (0.05 U/kg/h if <4 y) after initial fluids; K+/phosphate replacement; D5% when BG <250; HCO3 only if pH <6.9 (2 mEq/kg). Stop IV insulin at BG <250, pH >7.3, HCO3 >15; oral intake ~12 h if alert/no emesis.\n• Cerebral edema (0.4–1%, first 24 h; mortality & neurologic sequelae 30–35%): headache, behavior change, bradycardia, anisocoria, seizures → head elevation, mannitol 0.25–1 g/kg IV over 20 min, decrease IV fluid rate, hyperventilation, ICU."
+  },
+  "questions": [
+    {
+      "id": "dka_m1",
+      "l": "dka",
+      "v": "Which laboratory finding is NOT relevant in DKA?",
+      "o": [
+        "Ketonemia",
+        "Hypernatremia",
+        "Hyperglycemia >250 mg/dL",
+        "Acidosis",
+        "Hyperlipidemia"
+      ],
+      "a": 1,
+      "r": [
+        "Expected.",
+        "Correct: osmotic water shift lowers measured Na (pseudohyponatremia); hypernatremia is not a DKA hallmark.",
+        "Diagnostic feature.",
+        "Expected.",
+        "Can accompany DKA."
+      ],
+      "g": "DKA labs (Q22)",
+      "one": "Hypernatremia is not a DKA finding.",
+      "src": "past"
+    },
+    {
+      "id": "dka_m2",
+      "l": "dka",
+      "v": "Which treatment approach is most appropriate for an 11-year-old with DKA (BG 420, pH 7.12, HCO3 8, ketones+)?",
+      "o": [
+        "Continue SC insulin only",
+        "Rapid IV insulin bolus before fluids",
+        "IV 10% dextrose bolus",
+        "Immediate IV sodium bicarbonate",
+        "Fluid resuscitation first, then IV insulin infusion while continuing fluids"
+      ],
+      "a": 4,
+      "r": [
+        "Insufficient for DKA.",
+        "Increases hypokalemia/edema risk.",
+        "Opposite emergency.",
+        "Avoid routine HCO3.",
+        "Correct: restore circulation/electrolytes first, then start continuous IV insulin with monitoring."
+      ],
+      "g": "DKA therapy (Q467 & Q493)",
+      "one": "Fluids first, then IV insulin.",
+      "src": "past"
+    },
+    {
+      "id": "dka_m3",
+      "l": "dka",
+      "v": "Which complication is the leading cause of DKA-related neurologic mortality in children?",
+      "o": [
+        "Cerebral edema",
+        "Hyperkalemic paralysis",
+        "Pneumothorax",
+        "Acute tubular necrosis alone",
+        "Infective endocarditis"
+      ],
+      "a": 0,
+      "r": [
+        "Correct: cerebral edema occurs in ~0.4–1% of pediatric DKA cases (mostly first 24 h) with 30–35% mortality/sequelae.",
+        "Not the primary neurologic killer.",
+        "Unrelated.",
+        "Uncommon vs cerebral edema.",
+        "Unrelated."
+      ],
+      "g": "DKA cerebral edema (Q493)",
+      "one": "Cerebral edema is the main neurologic risk.",
+      "src": "past"
+    },
+    {
+      "id": "dka_m4",
+      "l": "dka",
+      "v": "Which clinical finding is NOT expected in DKA?",
+      "o": [
+        "Fruity (acetone) breath",
+        "Abdominal pain",
+        "Polyuria and polydipsia",
+        "Kussmaul breathing",
+        "Bradycardia at presentation"
+      ],
+      "a": 4,
+      "r": [
+        "Classic.",
+        "Classic mimic of appendicitis.",
+        "Classic.",
+        "Classic.",
+        "Correct: dehydration/acidosis usually causes tachycardia; bradycardia in DKA is a red flag for cerebral edema."
+      ],
+      "g": "DKA presentation (Q488)",
+      "one": "Bradycardia warns of cerebral edema.",
+      "src": "past"
+    }
+  ],
+  "written": []
+}

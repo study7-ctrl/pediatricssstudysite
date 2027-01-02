@@ -13,10 +13,10 @@
     "index": 1
   },
   {
-    "id": "ana",
-    "file": "data/ana.json",
-    "title": "Anaphylaxis in Children (Prof. Dr. Nerin N. Bahçeciler Önder)",
-    "short": "Anaphylaxis",
+    "id": "ast",
+    "file": "data/ast.json",
+    "title": "Asthma in Children & Wheezing Phenotypes (GINA / Pediatric Allergy)",
+    "short": "Asthma",
     "subject": "immu",
     "doctor": "nerin",
     "order": 2,
@@ -26,10 +26,10 @@
     "index": 2
   },
   {
-    "id": "ast",
-    "file": "data/ast.json",
-    "title": "Asthma in Children & Wheezing Phenotypes (GINA / Pediatric Allergy)",
-    "short": "Asthma",
+    "id": "ana",
+    "file": "data/ana.json",
+    "title": "Anaphylaxis in Children (Prof. Dr. Nerin N. Bahçeciler Önder)",
+    "short": "Anaphylaxis",
     "subject": "immu",
     "doctor": "nerin",
     "order": 3,
@@ -37,6 +37,32 @@
     "questionCount": 6,
     "writtenCount": 0,
     "index": 3
+  },
+  {
+    "id": "imd",
+    "file": "data/imd.json",
+    "title": "Approach to Primary & Secondary Immune Deficiencies (Prof. Dr. Nerin Bahçeciler Önder)",
+    "short": "Immune Deficiencies",
+    "subject": "inf",
+    "doctor": "nerin",
+    "order": 4,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 4
+  },
+  {
+    "id": "cf",
+    "file": "data/cf.json",
+    "title": "Cystic Fibrosis (5 - Cystic Fibrosis.pdf — Dr. Neşe)",
+    "short": "Cystic Fibrosis",
+    "subject": "immu",
+    "doctor": "nerin",
+    "order": 5,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 5
   },
   {
     "id": "pe",
@@ -49,7 +75,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 4
+    "index": 6
   },
   {
     "id": "ne",
@@ -62,7 +88,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 5
+    "index": 7
   },
   {
     "id": "nr",
@@ -75,7 +101,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 6
+    "index": 8
   },
   {
     "id": "sep",
@@ -88,7 +114,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 7
+    "index": 9
   },
   {
     "id": "rdn",
@@ -101,7 +127,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 8
+    "index": 10
   },
   {
     "id": "bil",
@@ -114,7 +140,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 9
+    "index": 11
   },
   {
     "id": "hrn",
@@ -127,7 +153,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 10
+    "index": 12
   },
   {
     "id": "tha",
@@ -140,7 +166,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 11
+    "index": 13
   },
   {
     "id": "nmp",
@@ -153,7 +179,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 12
+    "index": 14
   },
   {
     "id": "ppi",
@@ -166,7 +192,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 13
+    "index": 15
   },
   {
     "id": "iui",
@@ -179,7 +205,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 14
+    "index": 16
   },
   {
     "id": "uri",
@@ -192,7 +218,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 15
+    "index": 17
   },
   {
     "id": "fv",
@@ -205,7 +231,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 16
+    "index": 18
   },
   {
     "id": "ge",
@@ -218,7 +244,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 17
+    "index": 19
   },
   {
     "id": "lym",
@@ -231,7 +257,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 18
+    "index": 20
   },
   {
     "id": "dsd",
@@ -244,7 +270,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 19
+    "index": 21
   },
   {
     "id": "leu",
@@ -257,7 +283,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 20
+    "index": 22
   },
   {
     "id": "gf",
@@ -270,7 +296,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 21
+    "index": 23
   },
   {
     "id": "ric",
@@ -283,7 +309,124 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 22
+    "index": 24
+  },
+  {
+    "id": "npub",
+    "file": "data/npub.json",
+    "title": "Normal Puberty (Physiology, Tanner Staging & Growth Spurt)",
+    "short": "Normal Puberty",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 9,
+    "hasNote": true,
+    "questionCount": 6,
+    "writtenCount": 0,
+    "index": 25
+  },
+  {
+    "id": "apub",
+    "file": "data/apub.json",
+    "title": "Abnormal Puberty (Precocious Puberty, Variants & Delayed Puberty)",
+    "short": "Abnormal Puberty",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 10,
+    "hasNote": true,
+    "questionCount": 6,
+    "writtenCount": 0,
+    "index": 26
+  },
+  {
+    "id": "hyp",
+    "file": "data/hyp.json",
+    "title": "Hypoglycemia & Adrenal Insufficiency in Children (Dr. Neşe / Prof. Rüveyde Bundak)",
+    "short": "Hypoglycemia & Adrenal Insufficiency",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 11,
+    "hasNote": true,
+    "questionCount": 6,
+    "writtenCount": 0,
+    "index": 27
+  },
+  {
+    "id": "ch",
+    "file": "data/ch.json",
+    "title": "Congenital Hypothyroidism (12 - Dr. Neşe)",
+    "short": "Congenital Hypothyroidism",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 12,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 28
+  },
+  {
+    "id": "dm",
+    "file": "data/dm.json",
+    "title": "Diabetes Mellitus in Childhood (13 - Dr. Neşe)",
+    "short": "Diabetes Mellitus",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 13,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 29
+  },
+  {
+    "id": "dka",
+    "file": "data/dka.json",
+    "title": "Diabetic Ketoacidosis in Childhood",
+    "short": "DKA in Childhood",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 14,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 30
+  },
+  {
+    "id": "ado",
+    "file": "data/ado.json",
+    "title": "Adolescence and Puberty (14 - Dr. Neşe)",
+    "short": "Adolescence & Puberty",
+    "subject": "endo",
+    "doctor": "nese",
+    "order": 15,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 31
+  },
+  {
+    "id": "onc",
+    "file": "data/onc.json",
+    "title": "Oncologic Emergencies (16 - Oncologic Emergencies.pdf — Dr. Neşe Akcan Özlük)",
+    "short": "Oncologic Emergencies",
+    "subject": "heme",
+    "doctor": "nese",
+    "order": 16,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 32
+  },
+  {
+    "id": "lap",
+    "file": "data/lap.json",
+    "title": "Lymphadenopathies in Children (15 - Lymphadenopathies in Children.pdf — Assoc. Prof. Dr. Neşe Akcan)",
+    "short": "Lymphadenopathies",
+    "subject": "heme",
+    "doctor": "nese",
+    "order": 17,
+    "hasNote": true,
+    "questionCount": 5,
+    "writtenCount": 0,
+    "index": 33
   },
   {
     "id": "vac",
@@ -296,7 +439,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 23
+    "index": 34
   },
   {
     "id": "hk",
@@ -309,7 +452,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 24
+    "index": 35
   },
   {
     "id": "ns",
@@ -322,7 +465,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 25
+    "index": 36
   },
   {
     "id": "nn",
@@ -335,7 +478,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 26
+    "index": 37
   },
   {
     "id": "htn",
@@ -348,7 +491,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 27
+    "index": 38
   },
   {
     "id": "vasc",
@@ -361,7 +504,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 28
+    "index": 39
   },
   {
     "id": "iem",
@@ -374,7 +517,20 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 29
+    "index": 40
+  },
+  {
+    "id": "vur",
+    "file": "data/vur.json",
+    "title": "Vesicoureteral Reflux & UTIs in Children (Dr. Behçet Şimşek)",
+    "short": "VUR & Pediatric UTI",
+    "subject": "neph",
+    "doctor": "mustafa",
+    "order": 8,
+    "hasNote": true,
+    "questionCount": 1,
+    "writtenCount": 0,
+    "index": 41
   },
   {
     "id": "nx",
@@ -387,7 +543,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 30
+    "index": 42
   },
   {
     "id": "nd",
@@ -400,7 +556,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 31
+    "index": 43
   },
   {
     "id": "nmd",
@@ -413,7 +569,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 32
+    "index": 44
   },
   {
     "id": "sz",
@@ -426,7 +582,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 33
+    "index": 45
   },
   {
     "id": "cnsi",
@@ -439,7 +595,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 34
+    "index": 46
   },
   {
     "id": "pdis",
@@ -452,7 +608,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 35
+    "index": 47
   },
   {
     "id": "epi",
@@ -465,7 +621,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 36
+    "index": 48
   },
   {
     "id": "rx",
@@ -478,7 +634,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 37
+    "index": 49
   },
   {
     "id": "cap",
@@ -491,7 +647,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 38
+    "index": 50
   },
   {
     "id": "rp",
@@ -504,7 +660,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 39
+    "index": 51
   },
   {
     "id": "aki",
@@ -517,7 +673,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 40
+    "index": 52
   },
   {
     "id": "ckd",
@@ -530,7 +686,20 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 41
+    "index": 53
+  },
+  {
+    "id": "uin",
+    "file": "data/uin.json",
+    "title": "Approach to a Child with Urinary Incontinence (Dr. İpek Özunan)",
+    "short": "Urinary Incontinence",
+    "subject": "neph",
+    "doctor": "ipek",
+    "order": 3,
+    "hasNote": true,
+    "questionCount": 6,
+    "writtenCount": 0,
+    "index": 54
   },
   {
     "id": "bls",
@@ -543,7 +712,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 42
+    "index": 55
   },
   {
     "id": "nu",
@@ -556,7 +725,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 43
+    "index": 56
   },
   {
     "id": "rdc",
@@ -569,7 +738,20 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 44
+    "index": 57
+  },
+  {
+    "id": "cvs",
+    "file": "data/cvs.json",
+    "title": "Examination of the Cardiovascular System",
+    "short": "CV System Exam",
+    "subject": "card",
+    "doctor": "zeynep",
+    "order": 4,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 58
   },
   {
     "id": "cvi",
@@ -578,11 +760,11 @@
     "short": "CV Infections",
     "subject": "card",
     "doctor": "zeynep",
-    "order": 4,
+    "order": 5,
     "hasNote": true,
     "questionCount": 8,
     "writtenCount": 0,
-    "index": 45
+    "index": 59
   },
   {
     "id": "ctum",
@@ -591,11 +773,11 @@
     "short": "Childhood Tumors",
     "subject": "endo",
     "doctor": "zeynep",
-    "order": 5,
+    "order": 6,
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 46
+    "index": 60
   },
   {
     "id": "ane",
@@ -604,11 +786,11 @@
     "short": "Childhood Anemias",
     "subject": "fun",
     "doctor": "zeynep",
-    "order": 6,
+    "order": 7,
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 47
+    "index": 61
   },
   {
     "id": "exd",
@@ -617,11 +799,11 @@
     "short": "Exanthematous Diseases",
     "subject": "inf",
     "doctor": "zeynep",
-    "order": 7,
+    "order": 8,
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 48
+    "index": 62
   },
   {
     "id": "cmp",
@@ -630,11 +812,24 @@
     "short": "Cardiomyopathies",
     "subject": "card",
     "doctor": "zeynep",
-    "order": 8,
+    "order": 9,
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 49
+    "index": 63
+  },
+  {
+    "id": "bld",
+    "file": "data/bld.json",
+    "title": "Bleeding Disorders and Differential Diagnosis in Childhood",
+    "short": "Bleeding Disorders",
+    "subject": "heme",
+    "doctor": "zeynep",
+    "order": 10,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 64
   },
   {
     "id": "abdx",
@@ -647,7 +842,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 50
+    "index": 65
   },
   {
     "id": "abp",
@@ -660,7 +855,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 51
+    "index": 66
   },
   {
     "id": "vom",
@@ -673,7 +868,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 52
+    "index": 67
   },
   {
     "id": "malab",
@@ -686,7 +881,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 53
+    "index": 68
   },
   {
     "id": "malnu",
@@ -699,7 +894,33 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 54
+    "index": 69
+  },
+  {
+    "id": "vhp",
+    "file": "data/vhp.json",
+    "title": "Viral Hepatitis in Children (Dr. Işıl İnan Erdoğan)",
+    "short": "Viral Hepatitis",
+    "subject": "gi",
+    "doctor": "isil",
+    "order": 6,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 70
+  },
+  {
+    "id": "cld",
+    "file": "data/cld.json",
+    "title": "Chronic Liver Diseases in Children & Neonatal Cholestasis (Dr. Işıl İnan Erdoğan)",
+    "short": "Chronic Liver Disease & Cholestasis",
+    "subject": "gi",
+    "doctor": "isil",
+    "order": 7,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 71
   },
   {
     "id": "icard",
@@ -712,7 +933,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 0,
-    "index": 55
+    "index": 72
   },
   {
     "id": "achd",
@@ -725,7 +946,7 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 56
+    "index": 73
   },
   {
     "id": "cchd",
@@ -738,7 +959,7 @@
     "hasNote": true,
     "questionCount": 10,
     "writtenCount": 1,
-    "index": 57
+    "index": 74
   },
   {
     "id": "arf",
@@ -751,7 +972,33 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 58
+    "index": 75
+  },
+  {
+    "id": "chf",
+    "file": "data/chf.json",
+    "title": "Congestive Heart Failure in Children (Prof. Dr. Selman Vefa Yıldırım)",
+    "short": "Congestive Heart Failure",
+    "subject": "card",
+    "doctor": "selman",
+    "order": 5,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 76
+  },
+  {
+    "id": "dys",
+    "file": "data/dys.json",
+    "title": "Pediatric Dysrhythmias & ECG Interpretation (Prof. Dr. Selman Vefa Yıldırım)",
+    "short": "Dysrhythmias",
+    "subject": "card",
+    "doctor": "selman",
+    "order": 6,
+    "hasNote": true,
+    "questionCount": 4,
+    "writtenCount": 0,
+    "index": 77
   },
   {
     "id": "uti",
@@ -764,45 +1011,45 @@
     "hasNote": true,
     "questionCount": 6,
     "writtenCount": 0,
-    "index": 59
+    "index": 78
   },
   {
-    "id": "imm",
-    "file": "data/imm.json",
-    "title": "Primary immunodeficiency",
-    "short": "Immunodeficiency",
-    "subject": "fun",
-    "doctor": "bank",
-    "order": 1,
-    "hasNote": true,
-    "questionCount": 10,
-    "writtenCount": 0,
-    "index": 60
-  },
-  {
-    "id": "pub",
-    "file": "data/pub.json",
-    "title": "Puberty and precocious puberty",
-    "short": "Puberty",
-    "subject": "endo",
-    "doctor": "bank",
+    "id": "deh",
+    "file": "data/deh.json",
+    "title": "Dehydration & Water/Electrolyte Therapy (Dr. İlke)",
+    "short": "Dehydration",
+    "subject": "neph",
+    "doctor": "ilke",
     "order": 2,
     "hasNote": true,
-    "questionCount": 10,
-    "writtenCount": 1,
-    "index": 61
+    "questionCount": 2,
+    "writtenCount": 0,
+    "index": 79
   },
   {
-    "id": "dm",
-    "file": "data/dm.json",
-    "title": "Diabetes, DKA and hypoglycemia",
-    "short": "Diabetes",
-    "subject": "endo",
-    "doctor": "bank",
+    "id": "edm",
+    "file": "data/edm.json",
+    "title": "Approach to Children with Edema (Dr. İlke)",
+    "short": "Edema in Children",
+    "subject": "neph",
+    "doctor": "ilke",
     "order": 3,
     "hasNote": true,
-    "questionCount": 10,
-    "writtenCount": 1,
-    "index": 62
+    "questionCount": 1,
+    "writtenCount": 0,
+    "index": 80
+  },
+  {
+    "id": "jia",
+    "file": "data/jia.json",
+    "title": "Juvenile Idiopathic Arthritis & MAS (Dr. İlke)",
+    "short": "Juvenile Idiopathic Arthritis",
+    "subject": "rheum",
+    "doctor": "ilke",
+    "order": 4,
+    "hasNote": true,
+    "questionCount": 1,
+    "writtenCount": 0,
+    "index": 81
   }
 ]
